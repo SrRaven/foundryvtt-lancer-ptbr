@@ -1,0 +1,29 @@
+<form class="{{cssClass}}" autocomplete="off">
+  {{! Sheet Header }}
+  <header class="sheet-header card clipped-bot">
+    <h1 class="name">
+      <input
+        class="lancer-input header-field"
+        name="name"
+        type="text"
+        value="{{item.name}}"
+        placeholder="{{localize 'lancer.placeholder.name'}}"
+      >
+    </h1>
+    {{{ref-portrait-img item.img "img" item}}}
+  </header>
+
+  {{! Sheet Body }}
+  <section class="sheet-body">
+    {{{textarea-card (localize "lancer.item-sheet.description") "system.description"}}}
+    {{! Comp/Con model has actions, but no way to edit them. Plain string doesn't make much sense
+          so we'll hide it too. }}
+    {{!-- {{{textarea-card (localize "lancer.item-sheet.actions") "system.actions"}}} --}}
+    {{!-- prettier-ignore --}}
+    <div class="flexrow">
+      {{{std-select       "system.purpose" org_types label=(localize "lancer.item-sheet.purpose")}}}
+      {{{std-num-input    "system.efficiency"   label=(localize "lancer.item-sheet.efficiency")}}}
+      {{{std-num-input    "system.influence"    label=(localize "lancer.item-sheet.influence")}}}
+    </div>
+  </section>
+</form>

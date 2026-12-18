@@ -1,0 +1,1511 @@
+{
+  "TYPES": {
+    "Actor": {
+      "deployable": "Deployable",
+      "mech": "Mech",
+      "npc": "NPC",
+      "pilot": "Pilot"
+    },
+    "Item": {
+      "bond": "Bond",
+      "core_bonus": "Core Bonus",
+      "frame": "Frame",
+      "license": "License",
+      "mech_system": "Mech System",
+      "mech_weapon": "Mech Weapon",
+      "npc_class": "NPC Class",
+      "npc_feature": "NPC Feature",
+      "npc_template": "NPC Template",
+      "organization": "Organization",
+      "pilot_armor": "Pilot Armor",
+      "pilot_gear": "Pilot Gear",
+      "pilot_weapon": "Pilot Weapon",
+      "reserve": "Reserve",
+      "skill": "Skill",
+      "status": "Status/Condition",
+      "talent": "Talent",
+      "weapon_mod": "Weapon Mod"
+    }
+  },
+  "lancer": {
+    "LancerPilotSheet": "Lancer System Pilot Sheet",
+    "LancerMechSheet": "Lancer System Mech Sheet",
+    "LancerDeployableSheet": "Lancer System Deployable Sheet",
+    "LancerNPCSheet": "Lancer System NPC Sheet",
+    "LancerItemSheet": "Lancer System Item Sheet",
+    "LancerFrameSheet": "Lancer System Frame Sheet",
+    "LancerLicenseSheet": "Lancer System License Sheet",
+    "LancerNPCClassSheet": "Lancer System NPC Class/Template Sheet",
+    "LancerNPCFeatureSheet": "Lancer System NPC Feature Sheet",
+    "Actor": {
+      "FIELDS": {
+        "activations": {
+          "label": "Activations"
+        }
+      }
+    },
+    "placeholder": {
+      "name": "Name",
+      "npc_class_role": "NPC Class Role"
+    },
+    "common-sheet": {
+      "tabs": {
+        "effects": "<EFFECTS//ACTIVE>"
+      },
+      "headers": {
+        "combatUtilities": "COMBAT UTILITIES"
+      },
+      "buttons": {
+        "basicAttack": "MELEE/RANGED",
+        "damage": "DAMAGE",
+        "fullRepair": "FULL REPAIR",
+        "overheat": "OVERHEAT",
+        "scan": "SCAN",
+        "stabilize": "STABILIZE",
+        "structure": "STRUCTURE",
+        "tech": "TECH"
+      },
+      "shortStats": {
+        "hull": "HUL",
+        "agi": "AGI",
+        "sys": "SYS",
+        "eng": "ENG",
+        "level": "LICENSE LEVEL",
+        "grit": "GRIT",
+        "tier": "TIER",
+        "activations": "ACTIV",
+        "hp": "HP",
+        "evasion": "EVA",
+        "armor": "ARM",
+        "structure": "STRUCT",
+        "heat": "HEAT",
+        "heatcap": "HEAT CAP",
+        "edef": "EDEF",
+        "stress": "STRESS",
+        "speed": "SPD",
+        "save": "SAVE",
+        "sensor_range": "SENS",
+        "tech_attack": "T ATK",
+        "overcharge": "OVERCHARGE",
+        "burn": "BURN",
+        "overshield": "O.SHLD",
+        "repairs": "REP",
+        "size": "SZ",
+        "cost": "COST"
+      }
+    },
+    "deployable-sheet": {
+      "header": {
+        "owner": "Owner"
+      },
+      "tabs": {
+        "status": "<STATUS>",
+        "config": "<CONFIG>"
+      },
+      "deployer": {
+        "label": "DEPLOYER"
+      },
+      "stats": {
+        "label": "BASE STATS"
+      },
+      "max-hp": "MAX HP"
+    },
+    "mech-sheet": {
+      "header": {
+        "inactive-warning": "Warning: Inactive Mech - Pilot bonuses not tracked"
+      },
+      "tabs": {
+        "stats": "<MECH//STATS>",
+        "loadout": "<MECH//LOADOUT>",
+        "talents": "<PILOT//TALENTS>"
+      },
+      "core": {
+        "label": "CORE"
+      },
+      "actions": {
+        "label": "ACTIONS"
+      },
+      "macros": {
+        "label": "MACROS"
+      },
+      "system": {
+        "label": "LOADOUT",
+        "sp-used": "SP USED"
+      },
+      "view-inventory": "View Inventory",
+      "inactive-warning": "Warning: Inactive Mech - Pilot bonuses not tracked",
+      "superheavy-bracing": "Superheavy Bracing"
+    },
+    "npc-sheet": {
+      "header": {
+        "class": "CLASS",
+        "templates": "TEMPLATES"
+      },
+      "class": {
+        "label": "CLASS",
+        "none": "NO CLASS FOUND"
+      },
+      "templates": {
+        "label": "TEMPLATES"
+      },
+      "features": {
+        "label": "FEATURES"
+      },
+      "effects": {
+        "label": "ACTIVE EFFECTS"
+      },
+      "recharge": "Recharge",
+      "base-features": "BASE FEATURES",
+      "optional-features": "OPTIONAL FEATURES"
+    },
+    "pilot-sheet": {
+      "header": {
+        "ll": "LL",
+        "cs": "CALLSIGN",
+        "name": "NAME",
+        "bg": "BACKGROUND"
+      },
+      "tabs": {
+        "cloud": "<RM-4://SYNC>",
+        "dossier": "<PILOT//DOSSIER>",
+        "narrative": "<PILOT//NARRATIVE>",
+        "tactical": "<PILOT//TACTICAL>",
+        "loadout": "<EQUIP//LOADOUT>",
+        "mech": "<MECH//ACTIVE>"
+      },
+      "cloud-header": {
+        "label": "RM-4://(OMNINET UPLINK ID)",
+        "raw-placeholder": "Paste Pilot Share Code"
+      },
+      "cloud-download": {
+        "label": "DOWNLOAD",
+        "description": "Use this section to import a Comp/Con share code.",
+        "lastSync": "Last synced: {timestamp}"
+      },
+      "cloud-upload": {
+        "label": "UPLOAD",
+        "wip": "FEATURE IN PROGRESS"
+      },
+      "json-import": {
+        "label": "FILE IMPORT",
+        "description": "Use this section to import a JSON file exported from Comp/Con.",
+        "placeholder": "Select JSON file…"
+      },
+      "dossier": {
+        "cs": "CALLSIGN",
+        "name": "NAME",
+        "background": "BACKGROUND"
+      },
+      "narrative": {
+        "bond": "BOND OF {bondName}",
+        "burdens": "BURDENS",
+        "clocks": "CLOCKS"
+      },
+      "tactical": {
+        "armor": "ARMOR",
+        "weapons": "WEAPONS",
+        "gear": "GEAR",
+        "reserves": "RESERVES",
+        "licenses": "LICENSES",
+        "cores": "CORE BONUSES"
+      },
+      "abilities": {
+        "skills": "SKILL TRIGGERS",
+        "talents": "TALENTS"
+      },
+      "browse": "Browse",
+      "boon-xp": "Boon XP from another PC.",
+      "tally-xp": "Tally XP",
+      "refresh-powers": "Refresh Powers",
+      "notify": {
+        "no-share-code": "You must enter a Comp/Con pilot share code before downloading!",
+        "importing-v3": "Importing character from V3 share code...",
+        "error-v3": "Error importing from V3 share code.",
+        "importing-v2": "Importing character from V2 share code...",
+        "error-v2": "Error importing from V2 share code. V2 share codes may no longer work, or this share code may need to be refreshed.",
+        "not-found": "Could not find character to import! No share code entered.",
+        "import-start": "Starting import of {name}, Callsign {callsign}. Please wait.",
+        "import-complete": "Import of {name}, Callsign {callsign} complete."
+      },
+      "active-suffix": " // ACTIVE",
+      "counters": "COUNTERS"
+    },
+    "chat-card": {
+      "title": {
+        "attack": "// ATTACK //",
+        "damage": "// DAMAGE //",
+        "reliable": "// RELIABLE //",
+        "crit-damage": "// CRIT DAMAGE //",
+        "self-heat": "// SELF HEAT //",
+        "defense-hit": "// ATTACK VS {defense} //",
+        "effect": "// EFFECT //",
+        "on-attack": "// ON ATTACK //",
+        "on-hit": "// ON HIT //",
+        "on-crit": "// ON CRIT //",
+        "charge-roll": "// CHARGE ROLL //",
+        "recharged": "// RECHARGED //",
+        "structure": "// STRUCTURE DAMAGE //",
+        "overheating": "// OVERHEATING //",
+        "cascade": "// CASCADE //",
+        "check": "// CHECK :: {check} //",
+        "system": "// SYSTEM :: {title} //",
+        "mod": "// MOD :: {title} //",
+        "trait": "// TRAIT :: {title} //",
+        "tech": "// TECH :: {title} //",
+        "reaction": "// REACTION :: {title} //"
+      },
+      "label": {
+        "trigger": "TRIGGER",
+        "effect": "EFFECT",
+        "init": "INIT"
+      },
+      "attack": {
+        "crit": "CRIT",
+        "hit": "HIT",
+        "miss": "MISS",
+        "roll-all-damage": "ROLL DAMAGE"
+      },
+      "exclamation": {
+        "overkill": "OVERKILL!"
+      },
+      "overcharge": {
+        "charged": "{target} + :: CHARGED",
+        "uncharged": "{target} + :: UNCHARGED"
+      },
+      "remaining": "{total} / {max} REMAINING",
+      "bonus": "BONUS",
+      "bonus-tooltip": "This row is bonus damage",
+      "talent": "TALENT",
+      "scan": {
+        "header": "SCAN",
+        "tier": "TIER",
+        "weapons": "WEAPONS",
+        "tech-attacks": "TECH ATTACKS",
+        "systems": "SYSTEMS",
+        "traits": "TRAITS"
+      },
+      "tech-attack": {
+        "invade": "INVADE",
+        "tech-atk": "TECH ATK",
+        "reroll": "Reroll this attack"
+      },
+      "apply-damage-tooltip": "Apply damage",
+      "resist": "Resist",
+      "resist-type": "Resist {type}",
+      "select-multiplier-tooltip": "Select damage multiplier",
+      "tag-ap": "Armor Piercing",
+      "tag-exposed": "Exposed"
+    },
+    "floatingDamageNumbers": {
+      "name": "Floating Damage Numbers",
+      "hint": "Enable floating damage numbers for changes to stats, including applying damage rolls. This setting is separate for each client."
+    },
+    "simpleFonts": {
+      "name": "Use Simple/Plain Fonts",
+      "hint": "Replace stylized sci-fi header fonts with Helvetica for legibility. This setting is separate for each client."
+    },
+    "uiTheme": {
+      "name": "UI Theme",
+      "hint": "Colour scheme for the UI, echoing Comp/Con's themes.",
+      "gms": "GMS Red (default)",
+      "gmsDark": "GMS Dark",
+      "msmc": "MSMC Solarized",
+      "horus": "HORUS Terminal",
+      "ha": "Harrison Armory Ras Shamra",
+      "ssc": "SSC Constellar Congress",
+      "ipsn": "IPS-N Carina",
+      "gal": "FORECAST/GALSIM"
+    },
+    "pauseIcon": {
+      "name": "Pause Icon",
+      "hint": "The icon graphic to use on the Foundry pause overlay.",
+      "gms": "Union/GMS (default)",
+      "horus": "HORUS",
+      "ha": "Harrison Armory",
+      "ssc": "SSC",
+      "ips-n": "IPS-N",
+      "albatross": "Albatross",
+      "aun": "Aun Ascendancy",
+      "barony": "Karrakin Trade Baronies",
+      "horizon": "Horizon Collective",
+      "ra": "RA",
+      "sparri": "Sparri",
+      "voladores": "Voladores"
+    },
+    "scanOutput": {
+      "name": "Scan Output Location",
+      "hint": "Where should scan results be recorded?",
+      "both": "Chat & Journal",
+      "chat": "Chat only",
+      "journal": "Journal only"
+    },
+    "statusIconsConfig": {
+      "menu-name": "Status Icons",
+      "menu-label": "Status Icon Configuration",
+      "menu-hint": "Configure the status icons that appear on the token HUD",
+      "defaultConditionsStatus": "Default Conditions & Status",
+      "defaultConditionsStatus-desc": "Enable the default icon set for conditions & status",
+      "cancerConditionsStatus": "Cancermantis' Conditions & Status",
+      "cancerConditionsStatus-desc": "Enable Cancermantis' icon set for conditions & status",
+      "cancerNPCTemplates": "Cancermantis' NPC Templates",
+      "cancerNPCTemplates-desc": "Enable Cancermantis' icon set for NPC templates",
+      "hayleyConditionsStatus": "Hayley's Condition & Status",
+      "hayleyConditionsStatus-desc": "Enable Hayley's icon set for conditions & status",
+      "hayleyPC": "Hayley's PC Systems",
+      "hayleyPC-desc": "Enable Hayley's icon set for PC system effects",
+      "hayleyNPC": "Hayley's NPC Systems",
+      "hayleyNPC-desc": "Enable Hayley's icon set for NPC system effects",
+      "hayleyUtility": "Hayley's Utility",
+      "hayleyUtility-desc": "Enable Hayley's icon set for utility indicators",
+      "tommyConditionsStatus": "Tommy's Condition & Status",
+      "tommyConditionsStatus-desc": "Enable Tommy's icon set for conditions & status"
+    },
+    "statusIconsNames": {
+      "abjure": "Abjure",
+      "aceso": "Aceso",
+      "blind": "Blind",
+      "bolster": "Bolster",
+      "burn": "Burn",
+      "camus_razor": "Camus' Razor",
+      "chain": "Chain",
+      "chains_of_prometheus": "Chains of Prometheus",
+      "clamp_bomb": "Clamp Bomb",
+      "commander": "Commander",
+      "cover_hard": "Cover - Hard",
+      "cover_soft": "Cover - Soft",
+      "dangerzone": "Danger Zone",
+      "destroyed": "Destroyed",
+      "dimensional_shackles": "Dimensional Shackles",
+      "dispersal_shield_1": "Dispersal Shield 1",
+      "dispersal_shield_2": "Dispersal Shield 2",
+      "dispersal_shield_3": "Dispersal Shield 3",
+      "dominions_breadth": "Dominion's Breadth",
+      "downandout": "Down and Out",
+      "duat_gate": "Duat Gate",
+      "echo_edge": "Echo Edge",
+      "elite": "Elite",
+      "engaged": "Engaged",
+      "excommunicate": "Excommunicate",
+      "exotic": "Exotic",
+      "exposed": "Exposed",
+      "fade_cloak": "Fade Cloak",
+      "flaw_minus": "FLAW_minus",
+      "flaw_plus": "FLAW_plus",
+      "flying": "Flying",
+      "focus_down": "Focus Down",
+      "follower_count": "Follower Count",
+      "grappled": "Grappled",
+      "gravity": "Gravity",
+      "grind_maniple": "Grind Maniple",
+      "grunt": "Grunt",
+      "haste": "Haste",
+      "hidden": "Hidden",
+      "hiddeninvis": "Hidden and Invisible",
+      "hunter_lock": "Hunter Lock",
+      "hyperdense_armor": "Hyperdense Armor",
+      "illusionary_subroutines": "Illusionary Subroutines",
+      "immobilized": "Immobilized",
+      "impaired": "Impaired",
+      "imperial_eye": "Imperial Eye",
+      "intangible": "Intangible",
+      "investiture": "Investiture",
+      "invisible": "Invisible",
+      "jammed": "Jammed",
+      "kraul_grapple": "Kraul Grapple",
+      "latch_drone": "Latch Drone",
+      "lockon": "Lock On",
+      "marked": "Marked",
+      "mercenary": "Mercenary",
+      "metahook": "Metahook",
+      "molten_puncture": "Molten Puncture",
+      "npc_tier_1": "Tier 1",
+      "npc_tier_2": "Tier 2",
+      "npc_tier_3": "Tier 3",
+      "overshield": "Overshield",
+      "pain_transference": "Pain Transference",
+      "petrify": "Petrify",
+      "pirate": "Pirate",
+      "prone": "Prone",
+      "reactor_meltdown": "Reactor Meltdown",
+      "resistance_burn": "Resist Burn",
+      "resistance_energy": "Resist Energy",
+      "resistance_explosive": "Resist Explosive",
+      "resistance_heat": "Resist Heat",
+      "resistance_kinetic": "Resist Kinetic",
+      "retort_loop": "Retort Loop",
+      "rpv": "RPV",
+      "sanctuary": "Sanctuary",
+      "shahnameh": "Shahnameh",
+      "ship": "Ship",
+      "shredded": "Shredded",
+      "shutdown": "Shut Down",
+      "slow": "Slowed",
+      "spacer": "Spacer",
+      "spike": "Spike",
+      "stasis": "Stasis",
+      "stunned": "Stunned",
+      "supercharger": "Supercharger",
+      "sympathetic_shield": "Sympathetic_shield",
+      "tachyon_shield": "Tachyon Shield",
+      "tear_down": "Tear Down",
+      "terrify": "Terrify",
+      "tiercust": "Custom Tier",
+      "tracking_bug": "Tracking Bug",
+      "trueblack": "Trueblack Aegis",
+      "ultra": "Ultra",
+      "unravel": "Unravel",
+      "vehicle": "Vehicle",
+      "veteran": "Veteran",
+      "viral_logic": "Viral Logic",
+      "walk_of_kings": "Walk of Kings",
+      "warp_sensors": "Warp Sensors"
+    },
+    "automation": {
+      "menu-name": "Automation",
+      "menu-label": "System Automation Settings",
+      "menu-hint": "Set up what system automation options are enabled, or turn them all off",
+      "master-switch": "Enabled",
+      "master-switch-desc": "Turn this off to do everything manually",
+      "attacks": "Attack roll evaluation",
+      "attacks-desc": "Toggle for whether or not you want the system to auto-calculate hits and other attack related automation.",
+      "damage": "Damage application",
+      "damage-desc": "Toggle for whether or not you want the system to apply rolled damage to targets.",
+      "structure": "Structure/Stress",
+      "structure-desc": "Automatically prompt for a structure or stress roll when a mech reaches 0 hp or exceeds its heat cap.",
+      "overcharge_heat": "Apply Overcharge Heat",
+      "overcharge_heat-desc": "Automatically apply heat when rolling overcharge",
+      "attack_self_heat": "Self Heat from Attacks",
+      "attack_self_heat-desc": "When a weapon has the Overkill or Heat (self) tags, automatically apply any heat.",
+      "remove_templates": "Autoremove Templates",
+      "remove_templates-desc": "When the turn changes, should measured templates from attacks be cleared?",
+      "limited_loading": "Manage Limited/Loading",
+      "limited_loading-desc": "When items are used, should their limited and loading status be automatically managed and tracked?",
+      "npc_recharge": "NPC Recharge",
+      "npc_recharge-desc": "Automatically roll to recharge NPC systems at the start of their turn.",
+      "token_size": "Manage Token Sizes",
+      "token_size-desc": "Automatically force tokens sizes to match the associated actor's size stat."
+    },
+    "actionTracker": {
+      "menu-name": "Action Tracker",
+      "menu-label": "Action Tracker Settings",
+      "menu-hint": "Configure options related to action tracker HUD and automations.",
+      "showHotbar": "Show Hotbar",
+      "showHotbar-desc": "Toggles the display of the floating hotbar during combat.",
+      "allowPlayers": "Allow Players",
+      "allowPlayers-desc": "Allows players to modify their own actions.",
+      "printMessages": "Print Messages",
+      "printMessages-desc": "Prints chat messages for start and end of a token's turn."
+    },
+    "initiative": {
+      "sorttracker": "Sort the tracker",
+      "sorttracker-desc": "Moves the unit currently taking their turn to the top of the tracker and moves units that have taken their turn to the end of the tracker.",
+      "appearancesettingslabel": "Appearance Settings",
+      "appearancesettingsbutton": "Appearance",
+      "appearancesettings-desc": "Configure the colors and icon used in the tracker"
+    },
+    "squaregriddiagonals": {
+      "111": "1-1-1: Diagonal moves cost 1 (default)",
+      "121": "1-2-1: Diagonal moves alternate cost from 1 to 2",
+      "222": "2-2-2: Manhattan distance. Diagonals cost 2",
+      "name": "Square Grid Diagonal Movement",
+      "hint": "How distances will be calculated when moving diagonally on a square grid.",
+      "euc": "Euclidean: Euclidian distance rounded"
+    },
+    "effect": {
+      "categories": {
+        "passive": "Passive",
+        "passthrough": "Passthrough",
+        "disabled": "Disabled",
+        "inherited": "Inherited"
+      }
+    },
+    "tables": {
+      "structure": {
+        "title": {
+          "crushing": "Crushing Hit",
+          "direct": "Direct Hit",
+          "trauma": "System Trauma",
+          "glancing": "Glancing Blow"
+        },
+        "description": {
+          "crushing": "Your mech is damaged beyond repair – it is destroyed. You may still exit it as normal.",
+          "direct": {
+            "1": "Your mech is destroyed.",
+            "2": "Roll a HULL check. On a success, your mech is @LancerID[stunned] until the end of your next turn. On a failure, your mech is destroyed.",
+            "3plus": "Your mech is @LancerID[stunned] until the end of your next turn."
+          },
+          "trauma": "Parts of your mech are torn off by the damage. Roll 1d6. On a 1–3, all weapons on one mount of your choice are destroyed; on a 4–6, a system of your choice is destroyed. LIMITED systems and weapons that are out of charges are not valid choices. If there are no valid choices remaining, it becomes the other result. If there are no valid systems or weapons remaining, this result becomes a DIRECT HIT instead.",
+          "glancing": "Emergency systems kick in and stabilize your mech, but it’s @LancerID[impaired] until the end of your next turn."
+        }
+      },
+      "overheat": {
+        "title": {
+          "irreversible": "Irreversible Meltdown",
+          "meltdown": "Meltdown",
+          "destabilized": "Destabilized Power Plant",
+          "shunt": "Emergency Shunt"
+        },
+        "description": {
+          "irreversible": "The reactor goes critical. your mech suffers a reactor meltdown at the end of your next turn.",
+          "meltdown": {
+            "1": "Your mech suffers a reactor meltdown at the end of your next turn.",
+            "2": "Roll an ENGINEERING check. On a success, your mech is @Compendium[world.status-items.Exposed]. On a failure, it suffers a reactor meltdown after 1d6 of your turns (rolled by the GM). A reactor meltdown can be prevented by retrying the ENGINEERING check as a full action.",
+            "3plus": "Your mech becomes @Compendium[world.status-items.Exposed]"
+          },
+          "destabilized": "The power plant becomes unstable, beginning to eject jets of plasma. Your mech becomes @Compendium[world.status-items.Exposed].",
+          "shunt": "Your mech’s cooling systems manage to contain the increasing heat; however, your mech becomes @Compendium[world.status-items.Impaired] until the end of your next turn."
+        }
+      },
+      "structureMonstrosity": {
+        "title": {
+          "fatal": "Fatal Hit",
+          "direct": "Direct Hit",
+          "dismember": "Dismemberment",
+          "powerful": "Powerful Hit",
+          "glancing": "Glancing Hit"
+        },
+        "description": {
+          "fatal": "The Monstrosity is destroyed.",
+          "direct": {
+            "1": "The Monstrosity is destroyed.",
+            "2": "The Monstrosity must succeed on a HULL save or be destroyed.",
+            "3plus": "The Monstrosity is smacked in the head and is @LancerID[stunned] until the end of its next turn."
+          },
+          "dismember": "The attack blows a limb or chunk off the Monstrosity; it takes 1d6 KINETIC damage and becomes @LancerID[slow] for the rest of the scene.",
+          "powerful": "The Monstrosity is knocked @LancerID[prone] by the force of the blow.",
+          "glancing": "The Monstrosity flinches in pain; it’s @LancerID[impaired] until the end of its next turn."
+        }
+      }
+    },
+    "compendium": {
+      "core_macros": "LANCER Macros",
+      "lancer_info": "LANCER Info",
+      "deployable": "Deployables",
+      "mech-items": "Mech Items",
+      "npc-actors": "Premade NPCs",
+      "npc-items": "NPC Items",
+      "pilot-items": "Pilot Items",
+      "player-actors": "Premade Player Actors",
+      "status-items": "Status/Condition",
+      "clearing": "Clearing all LANCER Compendium data. Please wait.",
+      "cleared": "LANCER Compendiums cleared."
+    },
+    "tokenConfig": {
+      "manual_token_size": {
+        "label": "Manual Token Sizing",
+        "hint": "Bypass system automation for determining token size"
+      }
+    },
+    "movement": {
+      "actions": {
+        "blink": "Teleport (Move)",
+        "forced": "Forced Move",
+        "ignore": "Ignore Terrain",
+        "teleport": "Teleport (Ability)"
+      }
+    },
+    "ui": {
+      "confirm": "Confirm",
+      "cancel": "Cancel",
+      "save": "Save",
+      "close": "Close",
+      "yes": "Yes",
+      "no": "No",
+      "roll": "Roll",
+      "submit": "Submit",
+      "refresh": "Refresh",
+      "export": "Export",
+      "roll-damage": "ROLL DAMAGE",
+      "undo-damage": "Undo this damage"
+    },
+    "dialog": {
+      "action-editing": "Action Editing",
+      "bonus-editing": "Bonus Editing",
+      "counter-editing": "Counter Editing",
+      "tag-editing": "Tag Editing",
+      "edit-text": "Edit Text"
+    },
+    "acc-diff": {
+      "accuracy": "Accuracy",
+      "difficulty": "Difficulty",
+      "flat-modifier": "Flat Modifier",
+      "total": "Total",
+      "targeting": "Targeting",
+      "manual-adjust": "Manual Adjust",
+      "increase-flat": "Increase flat bonus",
+      "decrease-flat": "Decrease flat bonus",
+      "increase-accuracy": "Increase accuracy",
+      "increase-difficulty": "Increase difficulty",
+      "add-global-accuracy": "Add global accuracy",
+      "add-global-difficulty": "Add global difficulty",
+      "adjust-tooltip": "Global Accuracy/Difficulty Adjustment",
+      "consume-lockon": "Consume Lock On (+1)",
+      "consume-lockon-label": "Consume Lock On (+1)",
+      "mod": {
+        "accurate": "Accurate (+1)",
+        "smart": "Smart (*)",
+        "seeking": "Seeking (*)",
+        "inaccurate": "Inaccurate (-1)",
+        "impaired": "Impaired (-1)",
+        "thrown": "Thrown (*)",
+        "engaged": "Engaged (-1)",
+        "prone": "Prone (+1)",
+        "stunned": "Stunned (EVA=5)",
+        "lockon": "Lock On (+1)"
+      },
+      "invisible": "Invisible (*)",
+      "spotter": "Spotter (*)",
+      "title": "Accuracy and Difficulty"
+    },
+    "damage-hud": {
+      "base-damage": "Base Damage",
+      "bonus-damage": "Bonus Damage",
+      "configuration": "Configuration",
+      "add-base": "Add new base damage type",
+      "add-base-tooltip": "Add a base damage type",
+      "add-bonus": "Add new bonus damage type",
+      "add-bonus-tooltip": "Add a bonus damage type",
+      "add-target-bonus": "Add a bonus damage type for only this target",
+      "ap": "Armor Piercing (AP)",
+      "overkill": "Overkill",
+      "cannot-be-reduced": "Cannot be Reduced",
+      "cannot-be-reduced-tooltip": "For 'cannot be reduced' effects like the Paracausal mod",
+      "half-damage": "Half Damage",
+      "half-damage-tooltip": "For effects which cause the attacker to deal half damage in addition to resistance, like Heavy Gunner",
+      "reliable": "Reliable",
+      "remove-type": "Remove this damage type",
+      "title": "Damage Roll"
+    },
+    "struct-stress": {
+      "unknown": "UNKNOWN MECH",
+      "taken": "{name} has taken {type} damage!",
+      "roll": "Roll {damage}d6 to determine what happens.",
+      "type": {
+        "structure": "Structure",
+        "stress": "Stress",
+        "heat": "Heat",
+        "reactor": "Stress"
+      },
+      "damage-amount": "{type} damage"
+    },
+    "stats": {
+      "full": {
+        "hull": "Hull",
+        "agility": "Agility",
+        "systems": "Systems",
+        "engineering": "Engineering",
+        "structure": "Structure",
+        "max-hp": "Max HP",
+        "evasion": "Evasion",
+        "armor": "Armor",
+        "stress": "Stress",
+        "heatcap": "Heat Cap",
+        "edef": "E-Defense",
+        "speed": "Speed",
+        "save": "Save Target",
+        "sensor-range": "Sensor Range"
+      }
+    },
+    "action-manager": {
+      "protocol": "Protocol",
+      "move": "Standard Move",
+      "full": "Full Action",
+      "quick": "Quick Action",
+      "reaction": "Reaction"
+    },
+    "action-editor": {
+      "action-name": "ACTION NAME",
+      "action-id": "ACTION ID",
+      "is-tech-attack": "IS TECH ATTACK?",
+      "reaction-init": "REACTION INIT",
+      "reaction-trigger": "REACTION TRIGGER",
+      "cost": "COST",
+      "frequency": "FREQUENCY",
+      "heat-cost": "HEAT COST",
+      "terse-description": "TERSE DESCRIPTION"
+    },
+    "activation": {
+      "none": "NONE",
+      "full": "FULL",
+      "quick": "QUICK",
+      "reaction": "REACTION",
+      "protocol": "PROTOCOL",
+      "passive": "PASSIVE",
+      "other": "OTHER"
+    },
+    "bond-sheet": {
+      "major-ideals": "MAJOR IDEALS",
+      "minor-ideals": "MINOR IDEALS",
+      "questions": "QUESTIONS",
+      "powers": "POWERS",
+      "prerequisite": "Prerequisite",
+      "effect": "Effect"
+    },
+    "frame-sheet": {
+      "available-mounts": "AVAILABLE WEAPON MOUNTS",
+      "mounts": {
+        "aux-aux": "AUX/AUX",
+        "main": "MAIN",
+        "main-aux": "MAIN/AUX",
+        "flex": "FLEX",
+        "heavy": "HEAVY",
+        "integrated": "INTEGRATED",
+        "superheavy": "SUPERHEAVY",
+        "delete": "DELETE"
+      },
+      "core-system": "CORE SYSTEM",
+      "passive": "PASSIVE",
+      "active": "ACTIVE",
+      "todo-action": "todo action"
+    },
+    "item-sheet": {
+      "traits": "TRAITS",
+      "unlocked-rank": "UNLOCKED RANK:",
+      "rank": "RANK",
+      "status": "STATUS",
+      "size": "SIZE",
+      "type": "TYPE",
+      "id": "ID:",
+      "lid": "LID:",
+      "manufacturer": "Manufacturer",
+      "integrated-gear": "INTEGRATED GEAR",
+      "description": "DESCRIPTION",
+      "details": "DETAILS",
+      "actions": "ACTIONS",
+      "deployables": "DEPLOYABLES",
+      "synergies": "SYNERGIES",
+      "tags": "TAGS",
+      "effect": "EFFECT",
+      "range": "RANGE",
+      "damage": "DAMAGE",
+      "history": "HISTORY",
+      "tactics": "TACTICS",
+      "purpose": "PURPOSE",
+      "notes": "NOTES",
+      "efficiency": "EFFICIENCY",
+      "influence": "INFLUENCE",
+      "basic-attack": "BASIC ATTACK",
+      "integrated-items": "INTEGRATED ITEMS",
+      "mounted-effect": "MOUNTED EFFECT",
+      "sys-points": "SYS POINTS",
+      "base-actions": "BASE ACTIONS",
+      "profile-actions": "PROFILE ACTIONS",
+      "on-attack": "ON ATTACK",
+      "on-crit": "ON CRIT",
+      "on-hit": "ON HIT",
+      "on-hit-effect": "ON HIT EFFECT",
+      "terse-description": "TERSE DESCRIPTION",
+      "value": "Value",
+      "action-activate": "ACTIVATE",
+      "action-deactivate": "DEACTIVATE",
+      "action-recall": "RECALL",
+      "action-redeploy": "REDEPLOY",
+      "active": "ACTIVE",
+      "added-damage": "ADDED DAMAGE",
+      "added-range": "ADDED RANGE",
+      "added-tags": "ADDED TAGS",
+      "attack-bonus-tooltip": "Attack Bonus",
+      "attack-label": "ATTACK",
+      "bonuses": "// Bonuses",
+      "charged": "CHARGED",
+      "delete-document": "Delete Document",
+      "drop-here": "DROP HERE",
+      "drop-npc-features": "DROP NPC FEATURES HERE",
+      "empty": "Empty",
+      "equip-armor": "Equip armor",
+      "equip-gear": "Equip gear",
+      "equip-reserve": "Equip reserve",
+      "equip-weapon": "Equip weapon",
+      "flat-attack-bonus": "Flat attack bonus",
+      "id-label": "ID",
+      "innate-accuracy": "+{bonus} ACCURACY",
+      "innate-accuracy-tooltip": "Innate Accuracy/Difficulty",
+      "innate-difficulty": "{penalty} DIFFICULTY",
+      "insert-weapon": "Insert {size} weapon",
+      "integrated-item": "INTEGRATED ITEM: {item}",
+      "loaded": "LOADED",
+      "locked-bracing": "LOCKED: BRACING",
+      "mark-destroyed": "Mark Destroyed",
+      "mark-repaired": "Mark Repaired",
+      "menu-edit": "Edit",
+      "menu-remove": "Remove",
+      "menu-unlink": "Unlink",
+      "menu-view": "View",
+      "missing-entry": "// MISSING ENTRY //",
+      "mounted-systems": "MOUNTED SYSTEMS",
+      "mounted-weapons": "MOUNTED WEAPONS",
+      "name-label": "Name",
+      "no-license": "No License",
+      "no-mod-installed": "No Mod Installed",
+      "passive": "PASSIVE",
+      "roll-attack-tooltip": "Roll an attack with this weapon",
+      "roll-basic-attack-tooltip": "Roll a basic attack",
+      "roll-burn-tooltip": "Roll a burn check and generate damage",
+      "roll-damage-tooltip": "Roll damage for this weapon without attacking",
+      "roll-tech-tooltip": "Roll an attack with this system",
+      "sp-used": "{used} / {max} SP USED",
+      "system-points": "{sp} SYSTEM POINTS",
+      "tech-short": "TECH",
+      "tier-option": "TIER {tier}",
+      "todo-counters-editor": "TODO: Add arrayed counters editor",
+      "unresolved-deployable": "Unresolved deployabled LID \"{lid}\". Re-import + Set yourself as its owner",
+      "use-label": "USE",
+      "use-prefix": "USE ",
+      "uses": "USES",
+      "uses-label": "Uses",
+      "weapon-mount": "{type} Weapon Mount"
+    },
+    "reserve-sheet": {
+      "consumable": "CONSUMABLE",
+      "resource-label": "RESOURCE LABEL"
+    },
+    "tag-sheet": {
+      "meta-info": "TAG META INFO",
+      "tag": "TAG",
+      "lid": "LID:",
+      "value": "Value",
+      "hidden": "Hidden:",
+      "filter-ignore": "Filter Ignore:"
+    },
+    "weapon-mod-sheet": {
+      "added-actions": "ADDED ACTIONS",
+      "added-damage": "ADDED DAMAGE",
+      "added-deployables": "ADDED DEPLOYABLES",
+      "added-range": "ADDED RANGE",
+      "added-tags": "ADDED TAGS",
+      "allowed-sizes": "Allowed Sizes",
+      "allowed-types": "Allowed Types"
+    },
+    "npc-feature-sheet": {
+      "feature-type": "FEATURE TYPE:",
+      "type": {
+        "reaction": "REACTION",
+        "system": "SYSTEM",
+        "trait": "TRAIT",
+        "weapon": "WEAPON"
+      },
+      "tech": "TECH",
+      "source": "SOURCE",
+      "origin-name": "Origin Name",
+      "origin": {
+        "class": "CLASS",
+        "template": "TEMPLATE"
+      },
+      "base-feature": "BASE FEATURE",
+      "optional-feature": "OPTIONAL FEATURE",
+      "uses": "USES:",
+      "activation": {
+        "quick": "QUICK",
+        "full": "FULL"
+      },
+      "tech-attack": "TECH ATTACK?",
+      "attack-bonus": "ATTACK BONUS",
+      "accuracy": "ACCURACY"
+    },
+    "counter": {
+      "min": "Min",
+      "value": "Value",
+      "max": "Max",
+      "invalid": "{value} is not a valid numeric value"
+    },
+    "bonus-editor": {
+      "edit-bonus": "Edit Bonus:",
+      "overwrite": "Overwrite",
+      "replace": "Replace",
+      "damage-types": "DAMAGE TYPES",
+      "range-types": "RANGES TYPES",
+      "weapon-types": "WEAPON TYPES",
+      "weapon-sizes": "WEAPON SIZES"
+    },
+    "html-editor": {
+      "edit-field": "Edit Field:"
+    },
+    "stabilize": {
+      "heading": "Please select your two Stabilize actions",
+      "option": "OPTION 1",
+      "option2": "OPTION 2",
+      "cool-mech": "Cool Mech",
+      "restore-hp": "Restore HP",
+      "reload": "Reload",
+      "clear-burn": "Clear Burn",
+      "clear-own": "Clear Own Condition",
+      "clear-ally": "Clear Ally Condition",
+      "dialog-title": "STABILIZE - {name}",
+      "no-repairs": "Mech has no repairs left. Please try again.",
+      "cooling-text": "Mech is cooling itself. Heat and @Compendium[world.status-items.Exposed] cleared.",
+      "spent-repair": "Mech has spent 1 repair to regain HP.",
+      "cleared-burn": "Mech has cleared all burn.",
+      "clear-own-text": "Mech has selected to clear own condition. Please clear manually.",
+      "clear-ally-text": "Mech has selected to clear an allied condition. Please clear manually.",
+      "full-reload": "Mech has selected full reload. Weapons reloaded:<ul>"
+    },
+    "help": {
+      "title": "LANCER Help",
+      "workflows": "Basic Workflows",
+      "intro-1": "First, make sure you have your LANCER data imported properly via the compendium manager in the \"Compendiums\" tab. If you have non-core content you want to use in your game, this would be the place to do it as well.",
+      "intro-2": "Next, go to the Actors tab and create any PCs you want to use. You can either import from COMP/CON using the RM-4://SYNC tab, or manually build it out yourself. NPCs have to be manually built out for now.",
+      "intro-3": "To manually build out an actor, there are two steps:",
+      "step-1": "Drag items from the relevant compendiums, such as Mech frames or NPC Features.",
+      "step-2": "(Optional) Manually adjust numeric stats for any special customizations you want to apply. For NPCs, you would do this by editing the actor's NPC Class item. For PC mechs, you can do this by editing their Frame item from the mech's Inventory.",
+      "links": "Helpful Links",
+      "link-faq": "FAQ",
+      "link-modules": "Recommended Modules",
+      "link-issues": "Report an Issue",
+      "link-discord": "Discord"
+    },
+    "lcp-manager": {
+      "title": "LANCER Compendium Manager",
+      "no-compendium-button": "Unable to add LCP Manager button - Compendium Tab buttons not found!",
+      "official-content": "Official LANCER Content",
+      "core-at": "Core Data is at v",
+      "core-not-built": "Core Data has not been built yet",
+      "update-core-title": "Update Core Data",
+      "update-to": "Update to v",
+      "rebuild-core-title": "Rebuild Core Data",
+      "rebuild-core": "Rebuild Core Data",
+      "import-update": "Import/Update LCP",
+      "import-lcp": "Import LCP",
+      "contains": "This LCP contains:",
+      "pilot-skills": "pilot skills",
+      "talents": "talents",
+      "pilot-gear": "pilot gear",
+      "frames": "frames",
+      "mech-systems": "mech systems",
+      "mech-weapons": "mech weapons",
+      "weapon-mods": "weapon mods",
+      "tags": "tags",
+      "statuses": "statuses/conditions",
+      "npc-classes": "NPC classes",
+      "npc-templates": "NPC templates",
+      "npc-features": "NPC features",
+      "bonds": "bonds",
+      "reserves": "reserves",
+      "imported": "Imported LCPs",
+      "name": "Name",
+      "author": "Author",
+      "version": "Version",
+      "clear-title": "Clear Compendiums",
+      "clear": "Clear LANCER Compendium Data",
+      "clear-data": "Clear Compendium Data",
+      "available-content": "Available and Installed Content",
+      "selected-sources": "Selected Official Sources",
+      "import-from-file": "Import From File",
+      "select-file": "Select LCP file",
+      "unselect-file": "Unselect File",
+      "choose-file": "Choose file...",
+      "no-lcp": "No LCP Selected",
+      "by": "by",
+      "contents": "Contents:",
+      "selected-lcps": "Selected LCPs",
+      "various": "Various",
+      "only-gm": "Only GM can modify the Compendiums.",
+      "update-core-first": "Please update the Core data before importing LCPs.",
+      "select-file-first": "You must select an LCP file before importing.",
+      "importing": "Importing {name} v{version}",
+      "loading": "Loading data, please wait…",
+      "clear-dialog-title": "Clear Compendiums",
+      "clear-confirm": "<p>Are you sure you want to delete all actors and items from the Lancer compendiums?</p><p><i class=\"fas fa-triangle-exclamation i--4\"></i> This action cannot be undone!</p>",
+      "failed-load": "Failed to load LCP {name}",
+      "could-not-load": "Could not load {name}: {error}",
+      "col": {
+        "title": "TITLE",
+        "author": "AUTHOR",
+        "current": "CURRENT",
+        "available": "AVAILABLE"
+      },
+      "import-selected": "Import/Update Selected",
+      "clear-dialog-clear": "Clear"
+    },
+    "inventory": {
+      "frames": "Frames",
+      "weapons": "Weapons",
+      "systems": "Systems",
+      "mods": "Mods",
+      "statuses": "Statuses",
+      "armor": "Armor",
+      "gear": "Gear",
+      "talents": "Talents",
+      "skills": "Skills",
+      "licenses": "Licenses",
+      "core-bonuses": "Core Bonuses",
+      "reserves": "Reserves",
+      "organizations": "Organizations",
+      "title": "{name}'s inventory"
+    },
+    "notify": {
+      "only-mechs-overcharge": "Only mechs can overcharge!",
+      "only-npcs-recharge": "Only NPCs can recharge!",
+      "only-mechs-npcs-tech": "Only mechs and NPCs can tech attack!",
+      "float-heat": "{sign}{amount} Heat",
+      "float-structure": "{sign}{amount} Structure",
+      "float-stress": "{sign}{amount} Stress",
+      "cannot-stabilize": "A {type} can't be stabilized!",
+      "no-repairs": "No repairs remaining!",
+      "invalid-stabilize": "Invalid Stabilize choice!",
+      "non-mech-weapon": "Non-mech cannot fire a mech weapon!",
+      "non-piloted-weapon": "Cannot fire a weapon on a non-piloted mech!",
+      "non-mech-system": "Non-mech cannot use a mech system!",
+      "non-piloted-system": "Cannot use a system on a non-piloted mech!",
+      "non-npc-weapon": "Non-NPC cannot fire an NPC weapon!",
+      "non-npc-system": "Non-NPC cannot use an NPC system!",
+      "non-pilot-weapon": "Non-pilot cannot fire a pilot weapon!",
+      "non-pilot-talent": "Non-pilot cannot use a pilot talent!",
+      "talent-no-mech": "Cannot use a talent without an active mech!",
+      "attack-invalid-type": "Error in attack flow - {name} is an invalid type!",
+      "tech-invalid-type": "Error in tech attack flow - {name} is an invalid type!",
+      "tech-error-macro": "Error rolling tech attack macro (not a valid tech attacker).",
+      "weapon-not-loaded": "Weapon {name} is not loaded!",
+      "no-core-power": "No core power remaining on this frame!",
+      "system-no-uses": "System {name} has no remaining uses!",
+      "weapon-no-uses": "Weapon {name} has no remaining uses!",
+      "item-no-uses": "{type} {name} has no remaining uses!",
+      "reserve-used": "Reserve {name} has already been used!",
+      "system-not-recharged": "System {name} has not recharged!",
+      "weapon-not-recharged": "Weapon {name} has not recharged!",
+      "only-stress-damage": "Only Mechs and NPCs can take stress damage",
+      "not-at-heatcap": "Token is not at heat cap. No need to roll stress.",
+      "full-stress": "The mech is at full Stress, no overheat check to roll.",
+      "only-overheat": "Only npcs and mechs can roll overheat.",
+      "only-structure-damage": "Only Mechs and NPCs can take structure damage",
+      "hp-remaining": "Token has hp remaining. No need to roll structure.",
+      "full-structure": "The mech is at full Structure, no structure check to roll.",
+      "only-structure-roll": "Only npcs and mechs can roll structure.",
+      "no-dismember-actor": "No actor found for dismemberment damage button.",
+      "only-structure-overheat": "Only npcs and mechs can roll structure/overheat.",
+      "remaining-structure-logic": "Only npcs and mechs can work with \"remaining structure\" logic.",
+      "scan-must-target": "You must target a token to scan.",
+      "scan-no-actor": "The targeted token has no associated actor.",
+      "scan-only-npc": "You can only scan NPC actors.",
+      "scan-journal-folder": "Journal folder {folder} does not exist and must be created by a user with permissions to do so.",
+      "only-cascade": "Only mechs can cascade.",
+      "burn-token": "Burn flow requires the actor to have a token in the scene",
+      "item-cant-damage": "Item {id} can't deal damage!",
+      "no-damage-configured": "No damage configured, skipping the roll.",
+      "damage-roll-btn-missing": "Damage roll button not in chat message",
+      "damage-roll-btn-no-data": "Damage roll button has no attack data available",
+      "invalid-attacker": "Invalid attacker for damage roll",
+      "not-owner-roll": "You do not own {name}, so you cannot roll damage for them",
+      "item-not-owned": "Item {item} is not owned by actor {actor}!",
+      "invalid-target-roll": "Invalid target for damage roll",
+      "damage-apply-btn-missing": "Damage application button not in chat message",
+      "damage-apply-btn-no-data": "Damage application button has no damage data available",
+      "no-target-apply": "No target for damage application",
+      "invalid-target-uuid": "Invalid target UUID for damage application",
+      "invalid-target-actor": "Invalid target for damage application, no actor found",
+      "not-owner-apply": "You cannot apply damage to an actor you do not own",
+      "damage-undo-btn-missing": "Damage undo button not in chat message",
+      "damage-undo-btn-no-chat": "Damage undo button has no chat message",
+      "damage-undo-btn-no-target": "Damage undo button has no target",
+      "not-owner-undo": "You cannot undo damage to an actor you do not own",
+      "damage-undo-no-damage": "Damage undo button has no damage to undo!",
+      "cannot-create-mech": "Could not import mech '{name}' as you lack the permission to create new actors. Please ask your GM for assistance (either they import for you, or give you permissions)",
+      "cannot-update-mech": "Could not import mech '{name}' as you lack the permission to update the actor. Please ask your GM for assistance.",
+      "failed-update-pilot": "Failed to update pilot: {error}",
+      "import-core-first": "You must import the Core Book Data in the Lancer Compendium Manager before importing a pilot.",
+      "actor-not-found": "Actor {id} not found.",
+      "bad-uuid": "Bad uuid: {uuid}",
+      "canvas-not-ready": "Cannot create WeaponRangeTemplate. Canvas is not ready",
+      "could-not-infer-action-type": "Could not infer action type",
+      "damage-taken": "{name} took {allDamage} {total}damage!",
+      "deprecated": "DEPRECATED",
+      "document-not-an-actor": "Document {id} not an actor.",
+      "document-not-an-item": "Document {id} not an item.",
+      "export-unsupported": "Exporting ran into an issue, or actor type is not supported.",
+      "float-burn": "{sign}{amount} Burn",
+      "float-overshield": "{sign}{amount} Overshield",
+      "float-repairs": "{sign}{amount} Repairs",
+      "flow-invalid-step": "Lancer flow error: {key} is not a valid step",
+      "hotbar-activation-no-path": "Activation flow drop on hotbar was missing an action path",
+      "hotbar-activation-not-item": "Activation flow drop on hotbar was not from an item",
+      "hotbar-attack-not-item": "Attack flow drop on hotbar was not from an item",
+      "hotbar-attack-not-weapon": "Attack flow drop on hotbar was not from a weapon",
+      "hotbar-basic-no-subtype": "No flow subtype provided for basic flow drop on hotbar",
+      "hotbar-basic-not-actor": "Basic flow drop on hotbar was not from an actor",
+      "hotbar-bond-no-index": "Bond power flow drop on hotbar was missing a power index",
+      "hotbar-bond-not-bond": "Bond power flow drop on hotbar was not from a bond power item",
+      "hotbar-bond-not-item": "Bond power flow drop on hotbar was not from an item",
+      "hotbar-chat-no-data": "Chat flow drop on hotbar was missing required data",
+      "hotbar-chat-not-item": "Chat flow drop on hotbar was not from an item",
+      "hotbar-core-no-path": "Core active flow drop on hotbar was missing an action path",
+      "hotbar-core-not-frame": "Core active flow drop on hotbar was not from a frame item",
+      "hotbar-core-not-item": "Core active flow drop on hotbar was not from an item",
+      "hotbar-damage-not-item": "Damage flow drop on hotbar was not from an item",
+      "hotbar-damage-not-weapon": "Damage flow drop on hotbar was not from a weapon",
+      "hotbar-effect-not-item": "Effect flow drop on hotbar was not from an item",
+      "hotbar-invalid-uuid": "Invalid UUID for flow drop on hotbar",
+      "hotbar-skill-not-item": "Skill flow drop on hotbar was not from an item",
+      "hotbar-skill-not-skill": "Skill flow drop on hotbar was not from a skill item",
+      "hotbar-stat-no-path": "Stat flow drop on hotbar was missing a stat path",
+      "hotbar-stat-not-actor": "Stat flow drop on hotbar was not from an actor",
+      "hotbar-tech-not-item": "Tech attack flow drop on hotbar was not from an item",
+      "hotbar-tech-not-system": "Tech attack flow drop on hotbar was not from a system or NPC feature",
+      "hotbar-unknown-flow": "Unknown flow type for flow drop on hotbar!",
+      "item-cannot-attack-system": "Item {id} cannot attack as it is not a system!",
+      "item-cannot-attack-weapon": "Item {id} cannot attack as it is not a weapon!",
+      "item-cannot-roll-damage": "Item {id} cannot roll damage as it is not a weapon!",
+      "item-no-actions": "Item {id} has no actions, how did you even get here?",
+      "item-no-bond-powers": "Item {id} has no bond powers!",
+      "item-not-found": "Item {id} not found.",
+      "item-not-mech-frame": "Item {id} is not a mech frame!",
+      "item-not-mech-system": "Item {id} is not a mech system, weapon mod, or NPC feature!",
+      "item-not-skill": "Item {id} is not a skill!",
+      "macro-stat-input-missing": "Error finding stat input for macro.",
+      "migrate-actor-compendium-error": "Error while migrating actor compendium {pack}. Check the console for details.",
+      "migrate-actor-error": "Error while migrating actor {name}. Check the console for details.",
+      "migrate-item-compendium-error": "Error while migrating item compendium {pack}. Check the console for details.",
+      "migrate-scene-compendium-error": "Error while migrating scene {pack}. Check the console for details.",
+      "migrate-scene-error": "Error while migrating scene {name}. Check the console for details.",
+      "migrate-token-error": "Error while migrating unlinked token {token} in scene {scene}. Check the console for details.",
+      "migrate-unlock": "Could not migrate {pack}: unable to unlock",
+      "no-macro-item-type": "Error - No macro exists for item type \"{type}\"",
+      "overcharge-no-data": "Data not found for overcharge flow!",
+      "overcharge-not-rolled": "Overcharge hasn't been rolled yet!",
+      "reset-weapons-todo": "TODO: Reset the weapons",
+      "subscriptions-not-made": "Subscriptions aren't made atm",
+      "tag-missing-path": "Tag edit button missing data-path attribute",
+      "token-other-scene": "Trying to access tokens from a different scene!"
+    },
+    "full-repair": {
+      "title": "FULL REPAIR - {name}",
+      "confirm": "Are you sure you want to fully repair the {type} \"{name}\"?"
+    },
+    "automation-dialog": {
+      "initiative-title": "Lancer Initiative Module is not Needed",
+      "initiative-body": "<p>The <b>Lancer Initiative</b> module is intended for use in non-Lancer systems to use Lancer-style initiative. Since all of its functionality is already included in the system, enabling the module can cause issues. <b>The module has been disabled.</b></p><p>The page must now be refreshed for the module change to take effect.</p>",
+      "conditions-title": "Lancer Condition Icons is Integrated",
+      "conditions-body": "<p>The icons and functionality from Lancer Condition Icons has been integrated with the system, and your settings have been migrated. Lancer Condition Icons will now be disabled, and you can feel free to uninstall it if no other worlds are using it.</p><p>The page must now be refreshed for the module change to take effect.</p>"
+    },
+    "migration": {
+      "cannot-title": "Cannot Migrate This World",
+      "cannot-content": "This world is too old to migrate directly to Lancer {version} and Foundry 13. Restore a backup of this world and migrate to Foundry 12.343 first.",
+      "in-progress": "Migration to v{version} in progress. Please do not shut down your world or refresh the page until migration is complete.",
+      "completed": "LANCER System migration to version {version} completed!"
+    },
+    "import": {
+      "cannot-create-title": "Cannot Create Actors",
+      "cannot-create-body": "You are not permitted to create actors and no GM's are online, so sync will not produce any new mechs or deployables.",
+      "cannot-create-hint": "Your GM can allow Players/Trusted Players to create actors in Settings->Configure Permissions.",
+      "select-loadout-title": "Select Pilot Loadout",
+      "select-loadout-body": "Multiple pilot loadouts found. Please select a single loadout to import and use:",
+      "import-selected-loadout": "Import Selected Loadout",
+      "success": "Successfully loaded pilot new state.",
+      "incomplete-title": "Incomplete Pilot Import",
+      "actors-not-created": "{count} actors could not be created or updated.",
+      "custom-skill": "Custom Skill",
+      "import-lcps-hint": "Import all necessary LCPs first using the <b>Lancer Compendium Manager</b>.",
+      "items-not-found": "{count} items could not be found.",
+      "missing-actors-header": "The following Actors could not be created or updated:",
+      "missing-items-header": "The following Items were not found in the compendium and could not be imported:",
+      "partially-loaded": "Partially loaded {name}'s new state.",
+      "see-dialog": "See dialog for details."
+    },
+    "defaults": {
+      "base-profile": "Base Profile",
+      "new-action": "New action",
+      "new-counter": "New Counter",
+      "new-power": "New Power",
+      "new-rank": "New Rank",
+      "new-trait": "New Trait",
+      "standard-profile": "Standard Profile",
+      "terse-description": "Terse Description",
+      "unnamed-organization": "Unnamed Organization",
+      "unnamed-reserve": "Unnamed Reserve"
+    },
+    "hotbar": {
+      "agility": "Agility - {name}",
+      "basic-attack": "Basic Attack - {name}",
+      "damage": "Damage - {name}",
+      "engineering": "Engineering - {name}",
+      "full-repair": "Full Repair - {name}",
+      "grit": "Grit - {name}",
+      "hull": "Hull - {name}",
+      "item-damage": "{name} Damage",
+      "overcharge": "Overcharge - {name}",
+      "overheat": "Overheat - {name}",
+      "scan": "Scan - {name}",
+      "stabilize": "Stabilize - {name}",
+      "structure": "Structure - {name}",
+      "system": "System - {name}",
+      "tech-attack": "Tech Attack - {name}",
+      "tier": "Tier - {name}"
+    },
+    "loadout-validation": {
+      "flex-mount-conflict": "Flex mounts can either have two Auxillary or one Main weapon.",
+      "superheavy-bracing": "Superheavy weapons require a mount to be set as \"Bracing\".",
+      "weapon-too-big": "Weapon of size {weapon} cannot fit on fitting of size {fitting}."
+    },
+    "roll": {
+      "burn-cleared": "BURN CLEARED!",
+      "burn-damage": "Burn Damage",
+      "burn-eng": "BURN :: ENG",
+      "cascade": "CASCADE",
+      "core-activation": "CORE ACTIVATION :: {name}",
+      "damage-roll": "Damage Roll",
+      "e-def": "E-DEF",
+      "equipment-destruction": "Equipment Destruction",
+      "evasion": "EVASION",
+      "full-repair-notice": "Notice: {name} has been fully repaired.",
+      "has-stabilized": "{name} HAS STABILIZED",
+      "is-overcharging": "{name} is OVERCHARGING",
+      "item-damage": "{name} DAMAGE",
+      "reserve": "RESERVE :: {name}",
+      "stress-damage": "Stress Damage",
+      "structure-damage": "Structure Damage",
+      "system-destruction": "System Destruction",
+      "system-destruction-desc": "On a 4–6, a system of your choice is destroyed",
+      "tech-attack": "TECH ATTACK",
+      "unknown-action": "UNKNOWN ACTION",
+      "weapon-damage": "{name} damage",
+      "weapon-destruction": "Weapon Destruction",
+      "weapon-destruction-desc": "On a 1–3, all weapons on one mount of your choice are destroyed",
+      "cascade-check": "CASCADE CHECK"
+    },
+    "scan": {
+      "enemy-unknown": "Enemy Unknown",
+      "exotic-system": "UNKNOWN EXOTIC SYSTEM",
+      "exotic-tech-attack": "UNKNOWN EXOTIC TECH ATTACK",
+      "exotic-trait": "UNKNOWN EXOTIC TRAIT",
+      "exotic-weapon": "UNKNOWN EXOTIC WEAPON",
+      "unknown": "Unknown",
+      "unknown-class": "Unknown Class"
+    },
+    "welcome": {
+      "alt": "Powered by Lancer",
+      "changelog": "Changelog",
+      "faq": "FAQ",
+      "legal": "Legal Information",
+      "migrating": "Migrating from Older Versions",
+      "recommended-modules": "Recommended Modules",
+      "wiki": "Check out the project {faq} and {modules} for more information about how to use the system."
+    },
+    "settings": {
+      "migration-version": "System Migration Version",
+      "core-data-version": "Lancer Data Version",
+      "installed-lcps": "Installed LCPs",
+      "tags": "Tags"
+    },
+    "document-type": {
+      "core_bonus": {
+        "singular": "Core Bonus",
+        "plural": "Core Bonuses"
+      },
+      "deployable": {
+        "singular": "Deployable",
+        "plural": "Deployables"
+      },
+      "frame": {
+        "singular": "Frame",
+        "plural": "Frames"
+      },
+      "license": {
+        "singular": "License",
+        "plural": "Licenses"
+      },
+      "mech": {
+        "singular": "Mech",
+        "plural": "Mechs"
+      },
+      "mech_system": {
+        "singular": "Mech System",
+        "plural": "Mech Systems"
+      },
+      "mech_weapon": {
+        "singular": "Mech Weapon",
+        "plural": "Mech Weapons"
+      },
+      "npc": {
+        "singular": "NPC",
+        "plural": "NPCs"
+      },
+      "npc_class": {
+        "singular": "NPC Class",
+        "plural": "NPC Classes"
+      },
+      "npc_feature": {
+        "singular": "NPC Feature",
+        "plural": "NPC Features"
+      },
+      "npc_template": {
+        "singular": "NPC Template",
+        "plural": "NPC Templates"
+      },
+      "organization": {
+        "singular": "Organization",
+        "plural": "Organizations"
+      },
+      "pilot": {
+        "singular": "Pilot",
+        "plural": "Pilots"
+      },
+      "pilot_armor": {
+        "singular": "Pilot Armor",
+        "plural": "Pilot Armors"
+      },
+      "pilot_gear": {
+        "singular": "Pilot Gear",
+        "plural": "Pilot Gear"
+      },
+      "pilot_weapon": {
+        "singular": "Pilot Weapon",
+        "plural": "Pilot Weapons"
+      },
+      "reserve": {
+        "singular": "Reserve",
+        "plural": "Reserves"
+      },
+      "skill": {
+        "singular": "Skill",
+        "plural": "Skills"
+      },
+      "status": {
+        "singular": "Status",
+        "plural": "Statuses"
+      },
+      "talent": {
+        "singular": "Talent",
+        "plural": "Talents"
+      },
+      "bond": {
+        "singular": "Bond",
+        "plural": "Bonds"
+      },
+      "weapon_mod": {
+        "singular": "Weapon Mod",
+        "plural": "Weapon Mods"
+      },
+      "unknown": {
+        "singular": "Unknown {type}",
+        "plural": "Unknown {type}s"
+      }
+    },
+    "refs": {
+      "async-not-handled": "ASYNC not handled yet",
+      "missing-item": "Missing item"
+    },
+    "enum": {
+      "action": "Action",
+      "academic": "Academic",
+      "ai": "AI",
+      "armor": "Armor",
+      "artillery": "Artillery",
+      "aux": "Aux",
+      "aux-aux": "Aux/Aux",
+      "auxiliary": "Auxiliary",
+      "balanced": "Balanced",
+      "blast": "Blast",
+      "biological": "Biological",
+      "bonus": "Bonus",
+      "burn": "Burn",
+      "burst": "Burst",
+      "cannon": "Cannon",
+      "cone": "Cone",
+      "condition": "Condition",
+      "controller": "Controller",
+      "cqb": "CQB",
+      "criminal": "Criminal",
+      "defender": "Defender",
+      "deployable": "Deployable",
+      "drone": "Drone",
+      "e-defense": "E-Defense",
+      "effect": "Effect",
+      "encounter": "Encounter",
+      "energy": "Energy",
+      "entertainment": "Entertainment",
+      "evasion": "Evasion",
+      "explosive": "Explosive",
+      "flex": "Flex",
+      "flight-system": "Flight System",
+      "free": "Free",
+      "full": "Full",
+      "full-tech": "Full Tech",
+      "grenade": "Grenade",
+      "heavy": "Heavy",
+      "humanitarian": "Humanitarian",
+      "industrial": "Industrial",
+      "integrated": "Integrated",
+      "invade": "Invade",
+      "kinetic": "Kinetic",
+      "launcher": "Launcher",
+      "line": "Line",
+      "main": "Main",
+      "main-aux": "Main/Aux",
+      "mech": "Mech",
+      "melee": "Melee",
+      "military": "Military",
+      "mine": "Mine",
+      "mission": "Mission",
+      "mod": "Mod",
+      "nexus": "Nexus",
+      "next-round": "Next Round",
+      "next-turn": "Next Turn",
+      "none": "None",
+      "organization": "Organization",
+      "other": "Other",
+      "passive": "Passive",
+      "political": "Political",
+      "project": "Project",
+      "protocol": "Protocol",
+      "quick": "Quick",
+      "quick-tech": "Quick Tech",
+      "range": "Range",
+      "reaction": "Reaction",
+      "resources": "Resources",
+      "rifle": "Rifle",
+      "round": "Round",
+      "scene": "Scene",
+      "scientific": "Scientific",
+      "shield": "Shield",
+      "ship": "Ship",
+      "specialty": "Specialty",
+      "squad": "Squad",
+      "status": "Status",
+      "striker": "Striker",
+      "superheavy": "Superheavy",
+      "support": "Support",
+      "system": "System",
+      "tactical": "Tactical",
+      "tech": "Tech",
+      "threat": "Threat",
+      "thrown": "Thrown",
+      "trait": "Trait",
+      "turn": "Turn",
+      "unlimited": "Unlimited",
+      "unknown": "Unknown",
+      "variable": "Variable",
+      "vehicle": "Vehicle",
+      "weapon": "Weapon"
+    }
+  },
+  "LANCERINITIATIVE": {
+    "COMBAT": {
+      "activateCombatantTurn": "Start this combatant's turn",
+      "deactivateCombatantTurn": "End this combatant's turn"
+    },
+    "IconSettingsMenu": "Icon Settings",
+    "Icon": "Action Icon",
+    "IconDesc": "CSS classes to define the activation icon.",
+    "DeactivateIcon": "Deactivation Icon",
+    "DeactivateIconDesc": "CSS classes to define the deactivation icon.",
+    "IconSize": "Icon Size",
+    "IconPreview": "Icon Preview",
+    "PCColor": "Player Color",
+    "PCColorDesc": "Default: #44abe0",
+    "FriendlyColor": "Friendly Color",
+    "FriendlyColorDesc": "Default: #44abe0",
+    "NeutralColor": "Neutral Color",
+    "NeutralColorDesc": "Default: #146464",
+    "EnemyColor": "Enemy Color",
+    "EnemyColorDesc": "Default: #d98f30",
+    "DoneColor": "Inactive Color",
+    "DoneColorDesc": "Default: #aaaaaa",
+    "ActivatedLast": "Activated Units Last",
+    "ActivatedLastDesc": "Moves units that have taken their turn to the end of the tracker.",
+    "SortTracker": "Sort the Tracker",
+    "SortTrackerDesc": "Moves the unit currently taking their turn to the top of the tracker and moves units that have taken their turn to the end of the tracker.",
+    "EnableInitiative": "Enable Initiative Rolling",
+    "EnableInitiativeDesc": "Adds a button to owned combatants for rolling initiative",
+    "AddActivation": "Add Activation",
+    "RemoveActivation": "Remove Activation",
+    "UndoActivation": "Undo Activation"
+  }
+}

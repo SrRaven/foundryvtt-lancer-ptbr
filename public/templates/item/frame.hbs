@@ -1,0 +1,177 @@
+<form class="{{cssClass}}" autocomplete="off">
+  {{!-- Sheet Header --}}
+  <header class="sheet-header card clipped-bot">
+    <h1 class="name">
+      <input
+        class="lancer-input header-field"
+        name="name"
+        type="text"
+        value="{{item.name}}"
+        placeholder='{{localize "lancer.placeholder.name"}}'
+      >
+    </h1>
+    {{{ref-portrait-img item.img "img" item}}}
+    <div class="header-details">
+      {{{item-edit-license}}}
+    </div>
+  </header>
+
+  {{{textarea-card (localize "lancer.item-sheet.description") "system.description"}}}
+
+  {{!-- Frame Stats --}}
+  <div class="card clipped wraprow quadruple">
+    <div class="wraprow quadruple">
+      {{{clicker-stat-card "HP"          "mdi mdi-heart-outline"     "system.stats.hp" false}}}
+      {{{clicker-stat-card "ARMOR"       "mdi mdi-shield-outline"    "system.stats.armor" false}}}
+      {{{clicker-stat-card "REPAIRS"     "cci cci-repair"            "system.stats.repcap" false}}}
+      {{{clicker-stat-card "EVASION"     "cci cci-evasion"           "system.stats.evasion" false}}}
+      {{{clicker-stat-card "E-DEF"       "cci cci-edef"              "system.stats.edef" false}}}
+      {{{clicker-stat-card (localize "lancer.common-sheet.shortStats.heatcap")    "cci cci-heatcap"           "system.stats.heatcap" false}}}
+      {{{clicker-stat-card "SPEED"       "mdi mdi-arrow-right-bold-hexagon-outline" "system.stats.speed" false}}}
+      {{{clicker-stat-card (localize "lancer.common-sheet.shortStats.tech_attack")    "cci cci-tech-full"         "system.stats.tech_attack" false}}}
+      {{{clicker-stat-card "SENSORS"     "cci cci-sensor"            "system.stats.sensor_range" false}}}
+      {{{clicker-stat-card "SAVE"        "cci cci-save"              "system.stats.save" false}}}
+      {{{clicker-stat-card (localize "lancer.item-sheet.sys-points")  "cci cci-system"            "system.stats.sp" false}}}
+      {{{clicker-stat-card "SIZE"        "cci cci-hexagon"           "system.stats.size" false}}}
+    </div>
+  </div>
+
+  {{!-- Mounts --}}
+  <div class="flexcol">
+    <div>
+      <span class="minor" style="float: left">{{localize "lancer.frame-sheet.available-mounts"}}</span>
+      <a
+        class="gen-control"
+        data-action="append"
+        data-path="system.mounts"
+        data-action-value="(struct)mount_type"
+        style="float: right"
+      >+</a>
+    </div>
+    <div class="flexrow">
+      {{#each system.mounts as |mount key|}}
+        <div class="flexrow mount arrayed-item">
+          <select class="mount-selector" name="system.mounts.{{key}}" data-type="String" index="{{key}}">
+            {{#select mount}}
+              <option value="Aux/Aux">{{localize "lancer.frame-sheet.mounts.aux-aux"}}</option>
+              <option value="Main">{{localize "lancer.frame-sheet.mounts.main"}}</option>
+              <option value="Main/Aux">{{localize "lancer.frame-sheet.mounts.main-aux"}}</option>
+              <option value="Flex">{{localize "lancer.frame-sheet.mounts.flex"}}</option>
+              <option value="Heavy">{{localize "lancer.frame-sheet.mounts.heavy"}}</option>
+              <option value="Integrated">{{localize "lancer.frame-sheet.mounts.integrated"}}</option>
+              <option value="Superheavy">{{localize "lancer.frame-sheet.mounts.superheavy"}}</option>
+              <option value="delete">{{localize "lancer.frame-sheet.mounts.delete"}}</option>
+            {{/select}}
+          </select>
+        </div>
+      {{/each}}
+    </div>
+  </div>
+
+  {{!-- Traits --}}
+  <div class="card">
+    <div class="lancer-header lancer-primary">
+      <span class="major left">{{localize "lancer.item-sheet.traits"}}</span>
+      <a
+        class="gen-control"
+        data-action="append"
+        data-path="system.traits"
+        data-action-value="(struct)frame_trait"
+        style="float: right"
+      >+</a>
+    </div>
+    {{#each system.traits as |trait trait_index|}}
+      <div class="card clipped lancer-trait">
+        <div class="lancer-header lancer-trait major">
+          <i class="cci cci-trait i--4 i--light header-icon"> </i>
+          <input
+            class="lancer-invisible-input i--light"
+            name="system.traits.{{trait_index}}.name"
+            value="{{trait.name}}"
+            type="text"
+            data-dtype="String"
+          >
+          {{{popout-editor-button (concat "system.traits." trait_index ".description")}}}
+          <a class="gen-control" data-action="splice" data-path="system.traits.{{trait_index}}">
+            <i class="fas fa-trash"></i>
+          </a>
+        </div>
+        <div class="desc-text">{{{safe-html trait.description}}}</div>
+        {{{bonuses-view (concat "system.traits." trait_index ".bonuses") ../editable}}}
+      </div>
+    {{/each}}
+  </div>
+
+  {{!-- Core System --}}
+  <div class="card clipped-top frame_core lancer-border-bonus">
+    {{!-- General Description --}}
+    <div class="lancer-header lancer-bonus frame_core medium">
+      <i></i>
+      <input
+        class="lancer-invisible-input major i--light"
+        name="system.core_system.name"
+        value="{{system.core_system.name}}"
+        data-dtype="String"
+      >
+      <div class="medium faded" style="justify-self: right">// {{localize "lancer.frame-sheet.core-system"}}</div>
+      {{{popout-editor-button "system.core_system.description"}}}
+    </div>
+    <div class="desc-text">{{{safe-html system.core_system.description}}}</div>
+
+    {{!-- Integrated --}}
+    <div class="integrated-wrapper card clipped flexcol">
+      <div class="lancer-header lancer-primary">{{localize "lancer.item-sheet.integrated-gear"}}</div>
+      <ul>
+        {{#each system.core_system.integrated as |integrated index|}}
+          <li>
+            <code>
+              {{integrated}}
+            </code>
+          </li>
+        {{/each}}
+        {{{item-edit-arrayed-deployables "system.core_system.deployables" (localize "lancer.item-sheet.deployables")}}}
+      </ul>
+    </div>
+
+    {{!-- Passive Description + Bonuses --}}
+    <div class="card clipped-top frame_core lancer-border-bonus">
+      <div class="lancer-header lancer-bonus">
+        <i class="mdi mdi-circle-expand i--4 i--light"> </i>
+        <input
+          class="lancer-invisible-input medium i--light"
+          name="system.core_system.passive_name"
+          value="{{system.core_system.passive_name}}"
+          data-dtype="String"
+        >
+        <div class="medium faded" style="justify-self: right">// {{localize "lancer.frame-sheet.passive"}}</div>
+        {{{popout-editor-button "system.core_system.passive_effect"}}}
+      </div>
+      <div class="desc-text">{{{safe-html system.core_system.passive_effect}}}</div>
+      {{{bonuses-view "system.core_system.passive_bonuses" editable}}}
+      {{#each system.core_system.passive_actions as |action index|}}
+        {{localize "lancer.frame-sheet.todo-action"}}
+      {{/each}}
+    </div>
+
+    {{!-- Active Description + Bonuses --}}
+    <div class="card clipped-top frame_core lancer-border-bonus">
+      <div class="lancer-header lancer-bonus">
+        <i class="cci cci-corebonus i--4 i--light"> </i>
+        <input
+          class="lancer-invisible-input medium i--light"
+          name="system.core_system.active_name"
+          value="{{system.core_system.active_name}}"
+          data-dtype="String"
+        >
+        <div class="faded" style="justify-self: right">// {{localize "lancer.frame-sheet.active"}}</div>
+        {{{popout-editor-button "system.core_system.active_effect"}}}
+      </div>
+      <div class="desc-text">{{{safe-html system.core_system.active_effect}}}</div>
+      {{{bonuses-view "system.core_system.active_bonuses" editable}}}
+      {{#each system.core_system.active_actions as |action index|}}
+        {{localize "lancer.frame-sheet.todo-action"}}
+      {{/each}}
+    </div>
+    {{{item-edit-arrayed-tags "system.core_system.tags" (localize "lancer.item-sheet.tags")}}}
+  </div>
+</form>

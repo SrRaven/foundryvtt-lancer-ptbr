@@ -1,0 +1,38 @@
+_id: 3KPsYon0LoANWX54
+name: Scan
+type: script
+author: 2a2IgZ2kiAqXSGqu
+img: systems/lancer/assets/icons/macro-icons/sensor.svg
+scope: global
+command: >-
+  const target = game.user.targets.first();
+
+  const actor = game.user.character
+    || canvas.tokens.controlled[0]?.document?.actor
+    || canvas.scene.tokens.find(t => t.isOwner)?.actor;
+  console.log(actor);
+
+  if (actor) {
+    return actor.beginScanFlow(target);
+  }
+
+
+  ui.notifications.error("You do not own any tokens in the current scene to
+  initiate a scan from!");
+folder: yxTxiLixDsbyThYC
+sort: 112500
+flags: {}
+ownership:
+  default: 0
+  2a2IgZ2kiAqXSGqu: 3
+_stats:
+  systemId: lancer
+  systemVersion: 2.1.7
+  coreVersion: '13.351'
+  createdTime: null
+  modifiedTime: 1779161987797
+  lastModifiedBy: SulMOSV4xCr20IqX
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!macros!3KPsYon0LoANWX54'

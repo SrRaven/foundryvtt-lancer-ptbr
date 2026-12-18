@@ -1,0 +1,1511 @@
+{
+  "TYPES": {
+    "Actor": {
+      "deployable": "Implantável",
+      "mech": "Mecha",
+      "npc": "NPC",
+      "pilot": "Piloto"
+    },
+    "Item": {
+      "bond": "Vínculo",
+      "core_bonus": "Bônus de Núcleo",
+      "frame": "Chassi",
+      "license": "Licença",
+      "mech_system": "Sistema de Mecha",
+      "mech_weapon": "Arma de Mecha",
+      "npc_class": "Classe de NPC",
+      "npc_feature": "Característica de NPC",
+      "npc_template": "Modelo de NPC",
+      "organization": "Organização",
+      "pilot_armor": "Armadura de Piloto",
+      "pilot_gear": "Equipamento de Piloto",
+      "pilot_weapon": "Arma de Piloto",
+      "reserve": "Reserva",
+      "skill": "Perícia",
+      "status": "Status/Condição",
+      "talent": "Talento",
+      "weapon_mod": "Modificação de Arma"
+    }
+  },
+  "lancer": {
+    "LancerPilotSheet": "Ficha de Piloto do Sistema Lancer",
+    "LancerMechSheet": "Ficha de Mecha do Sistema Lancer",
+    "LancerDeployableSheet": "Ficha de Implantável do Sistema Lancer",
+    "LancerNPCSheet": "Ficha de NPC do Sistema Lancer",
+    "LancerItemSheet": "Ficha de Item do Sistema Lancer",
+    "LancerFrameSheet": "Ficha de Chassi do Sistema Lancer",
+    "LancerLicenseSheet": "Ficha de Licença do Sistema Lancer",
+    "LancerNPCClassSheet": "Ficha de Classe/Modelo de NPC do Sistema Lancer",
+    "LancerNPCFeatureSheet": "Ficha de Característica de NPC do Sistema Lancer",
+    "Actor": {
+      "FIELDS": {
+        "activations": {
+          "label": "Ativações"
+        }
+      }
+    },
+    "placeholder": {
+      "name": "Nome",
+      "npc_class_role": "Função da Classe de PNJ"
+    },
+    "common-sheet": {
+      "tabs": {
+        "effects": "<EFEITOS//ATIVOS>"
+      },
+      "headers": {
+        "combatUtilities": "UTILITÁRIOS DE COMBATE"
+      },
+      "buttons": {
+        "basicAttack": "CORPO A CORPO/DISTÂNCIA",
+        "damage": "DANO",
+        "fullRepair": "REPARO TOTAL",
+        "overheat": "SUPERAQUECER",
+        "scan": "ESCANEAR",
+        "stabilize": "ESTABILIZAR",
+        "structure": "ESTRUTURA",
+        "tech": "TÉCNICO"
+      },
+      "shortStats": {
+        "hull": "CAS",
+        "agi": "AGI",
+        "sys": "SIS",
+        "eng": "ENG",
+        "level": "NÍVEL DE LICENÇA",
+        "grit": "GRIT",
+        "tier": "NÍVEL",
+        "activations": "ATIV",
+        "hp": "PV",
+        "evasion": "EVA",
+        "armor": "ARM",
+        "structure": "ESTRUT",
+        "heat": "CALOR",
+        "heatcap": "CAP. CALOR",
+        "edef": "EDEF",
+        "stress": "ESTRESSE",
+        "speed": "VEL",
+        "save": "TESTE",
+        "sensor_range": "SENS",
+        "tech_attack": "ATQ T",
+        "overcharge": "SOBRECARGA",
+        "burn": "QUEIM.",
+        "overshield": "S.ESC",
+        "repairs": "REP",
+        "size": "TAM",
+        "cost": "CUSTO"
+      }
+    },
+    "deployable-sheet": {
+      "header": {
+        "owner": "Dono"
+      },
+      "tabs": {
+        "status": "<STATUS>",
+        "config": "<CONFIG>"
+      },
+      "deployer": {
+        "label": "IMPLANTADOR"
+      },
+      "stats": {
+        "label": "ATRIBUTOS BASE"
+      },
+      "max-hp": "PV MÁXIMOS"
+    },
+    "mech-sheet": {
+      "header": {
+        "inactive-warning": "Aviso: Mecha inativo - bônus de piloto não contabilizados"
+      },
+      "tabs": {
+        "stats": "<MECHA//ATRIBUTOS>",
+        "loadout": "<MECHA//EQUIPAMENTO>",
+        "talents": "<PILOTO//TALENTOS>"
+      },
+      "core": {
+        "label": "NÚCLEO"
+      },
+      "actions": {
+        "label": "AÇÕES"
+      },
+      "macros": {
+        "label": "MACROS"
+      },
+      "system": {
+        "label": "EQUIPAMENTO",
+        "sp-used": "SP USADOS"
+      },
+      "view-inventory": "Ver Inventário",
+      "inactive-warning": "Aviso: Mecha Inativo - bônus do Piloto não contabilizados",
+      "superheavy-bracing": "Braçamento Superpesado"
+    },
+    "npc-sheet": {
+      "header": {
+        "class": "CLASSE",
+        "templates": "MODELOS"
+      },
+      "class": {
+        "label": "CLASSE",
+        "none": "NENHUMA CLASSE ENCONTRADA"
+      },
+      "templates": {
+        "label": "MODELOS"
+      },
+      "features": {
+        "label": "CARACTERÍSTICAS"
+      },
+      "effects": {
+        "label": "EFEITOS ATIVOS"
+      },
+      "recharge": "Recarga",
+      "base-features": "CARACTERÍSTICAS BASE",
+      "optional-features": "CARACTERÍSTICAS OPCIONAIS"
+    },
+    "pilot-sheet": {
+      "header": {
+        "ll": "NL",
+        "cs": "INDICATIVO",
+        "name": "NOME",
+        "bg": "ANTECEDENTE"
+      },
+      "tabs": {
+        "cloud": "<RM-4://SINCRONIZAÇÃO>",
+        "dossier": "<PILOTO//DOSSIÊ>",
+        "narrative": "<PILOTO//NARRATIVA>",
+        "tactical": "<PILOTO//TÁTICO>",
+        "loadout": "<EQUIPAMENTO//CARGA>",
+        "mech": "<MECHA//ATIVO>"
+      },
+      "cloud-header": {
+        "label": "RM-4://(ID DE UPLINK OMNINET)",
+        "raw-placeholder": "Cole o Código de Compartilhamento do Piloto"
+      },
+      "cloud-download": {
+        "label": "BAIXAR",
+        "description": "Use esta seção para importar um código de compartilhamento do Comp/Con.",
+        "lastSync": "Última sincronização: {timestamp}"
+      },
+      "cloud-upload": {
+        "label": "ENVIAR",
+        "wip": "RECURSO EM DESENVOLVIMENTO"
+      },
+      "json-import": {
+        "label": "IMPORTAR ARQUIVO",
+        "description": "Use esta seção para importar um arquivo JSON exportado do Comp/Con.",
+        "placeholder": "Selecione o arquivo JSON…"
+      },
+      "dossier": {
+        "cs": "INDICATIVO",
+        "name": "NOME",
+        "background": "ANTECEDENTE"
+      },
+      "narrative": {
+        "bond": "VÍNCULO COM {bondName}",
+        "burdens": "ÔNUS",
+        "clocks": "RELÓGIOS"
+      },
+      "tactical": {
+        "armor": "ARMADURA",
+        "weapons": "ARMAS",
+        "gear": "EQUIPAMENTO",
+        "reserves": "RESERVAS",
+        "licenses": "LICENÇAS",
+        "cores": "BÔNUS DE NÚCLEO"
+      },
+      "abilities": {
+        "skills": "GATILHOS DE PERÍCIA",
+        "talents": "TALENTOS"
+      },
+      "browse": "Procurar",
+      "boon-xp": "XP de Bônus de outro PJ.",
+      "tally-xp": "Contar XP",
+      "refresh-powers": "Renovar Poderes",
+      "notify": {
+        "no-share-code": "Você deve inserir um código de compartilhamento de piloto do COMP/CON antes de baixar!",
+        "importing-v3": "Importando personagem do código de compartilhamento V3...",
+        "error-v3": "Erro ao importar do código de compartilhamento V3.",
+        "importing-v2": "Importando personagem do código de compartilhamento V2...",
+        "error-v2": "Erro ao importar do código de compartilhamento V2. Códigos V2 podem não funcionar mais, ou este código precisa ser atualizado.",
+        "not-found": "Não foi possível encontrar o personagem para importar! Nenhum código inserido.",
+        "import-start": "Iniciando importação de {name}, Indicativo {callsign}. Aguarde.",
+        "import-complete": "Importação de {name}, Indicativo {callsign} concluída."
+      },
+      "active-suffix": " // ATIVO",
+      "counters": "CONTADORES"
+    },
+    "chat-card": {
+      "title": {
+        "attack": "// ATAQUE //",
+        "damage": "// DANO //",
+        "reliable": "// CONFIÁVEL //",
+        "crit-damage": "// DANO CRÍTICO //",
+        "self-heat": "// CALOR PRÓPRIO //",
+        "defense-hit": "// ATAQUE VS {defense} //",
+        "effect": "// EFEITO //",
+        "on-attack": "// AO ATACAR //",
+        "on-hit": "// AO ACERTAR //",
+        "on-crit": "// NO CRÍTICO //",
+        "charge-roll": "// ROLAGEM DE CARGA //",
+        "recharged": "// RECARREGADO //",
+        "structure": "// DANO ESTRUTURAL //",
+        "overheating": "// SUPERAQUECIMENTO //",
+        "cascade": "// CASCATA //",
+        "check": "// TESTE :: {check} //",
+        "system": "// SISTEMA :: {title} //",
+        "mod": "// MOD :: {title} //",
+        "trait": "// TRAÇO :: {title} //",
+        "tech": "// TÉCNICO :: {title} //",
+        "reaction": "// REAÇÃO :: {title} //"
+      },
+      "label": {
+        "trigger": "GATILHO",
+        "effect": "EFEITO",
+        "init": "INÍCIO"
+      },
+      "attack": {
+        "crit": "CRÍTICO",
+        "hit": "ACERTO",
+        "miss": "ERRO",
+        "roll-all-damage": "ROLAR DANO"
+      },
+      "exclamation": {
+        "overkill": "EXCESSO!"
+      },
+      "overcharge": {
+        "charged": "{target} + :: CARREGADO",
+        "uncharged": "{target} + :: DESCARREGADO"
+      },
+      "remaining": "{total} / {max} RESTANTES",
+      "bonus": "BÔNUS",
+      "bonus-tooltip": "Esta linha é dano bônus",
+      "talent": "TALENTO",
+      "scan": {
+        "header": "ESCANEAMENTO",
+        "tier": "NÍVEL",
+        "weapons": "ARMAS",
+        "tech-attacks": "ATAQUES TÉCNICOS",
+        "systems": "SISTEMAS",
+        "traits": "TRAÇOS"
+      },
+      "tech-attack": {
+        "invade": "INVADIR",
+        "tech-atk": "ATQ TÉCNICO",
+        "reroll": "Rolar este ataque novamente"
+      },
+      "apply-damage-tooltip": "Aplicar dano",
+      "resist": "Resistir",
+      "resist-type": "Resistir a {type}",
+      "select-multiplier-tooltip": "Selecionar multiplicador de dano",
+      "tag-ap": "Perfurante",
+      "tag-exposed": "Exposto"
+    },
+    "floatingDamageNumbers": {
+      "name": "Números de Dano Flutuantes",
+      "hint": "Ativa números flutuantes de dano para mudanças de atributos, incluindo a aplicação de rolagens de dano. Configuração individual por cliente."
+    },
+    "simpleFonts": {
+      "name": "Usar Fontes Simples",
+      "hint": "Substitui as fontes estilizadas de ficção científica por Helvetica para melhor legibilidade. Configuração individual por cliente."
+    },
+    "uiTheme": {
+      "name": "Tema da Interface",
+      "hint": "Esquema de cores da interface, inspirado nos temas do Comp/Con.",
+      "gms": "GMS Vermelho (padrão)",
+      "gmsDark": "GMS Escuro",
+      "msmc": "MSMC Solarizado",
+      "horus": "Terminal HORUS",
+      "ha": "Harrison Armory Ras Shamra",
+      "ssc": "SSC Congresso Estelar",
+      "ipsn": "IPS-N Carina",
+      "gal": "FORECAST/GALSIM"
+    },
+    "pauseIcon": {
+      "name": "Ícone de Pausa",
+      "hint": "Ícone exibido na sobreposição de pausa do Foundry.",
+      "gms": "União/GMS (padrão)",
+      "horus": "HORUS",
+      "ha": "Harrison Armory",
+      "ssc": "SSC",
+      "ips-n": "IPS-N",
+      "albatross": "Albatross",
+      "aun": "Ascendência Aun",
+      "barony": "Baronias Comerciais Karrakin",
+      "horizon": "Coletivo Horizon",
+      "ra": "RA",
+      "sparri": "Sparri",
+      "voladores": "Voladores"
+    },
+    "scanOutput": {
+      "name": "Local do Resultado do Escaneamento",
+      "hint": "Onde os resultados de escaneamento devem ser registrados?",
+      "both": "Chat e Diário",
+      "chat": "Somente chat",
+      "journal": "Somente diário"
+    },
+    "statusIconsConfig": {
+      "menu-name": "Ícones de Status",
+      "menu-label": "Configuração de Ícones de Status",
+      "menu-hint": "Configure os ícones de status exibidos na HUD do token",
+      "defaultConditionsStatus": "Condições e Status Padrão",
+      "defaultConditionsStatus-desc": "Ativa o conjunto padrão de ícones para condições e status",
+      "cancerConditionsStatus": "Condições e Status de Cancermantis",
+      "cancerConditionsStatus-desc": "Ativa o conjunto de ícones de Cancermantis para condições e status",
+      "cancerNPCTemplates": "Modelos de NPC de Cancermantis",
+      "cancerNPCTemplates-desc": "Ativa o conjunto de ícones de Cancermantis para modelos de NPC",
+      "hayleyConditionsStatus": "Condições e Status de Hayley",
+      "hayleyConditionsStatus-desc": "Ativa o conjunto de ícones de Hayley para condições e status",
+      "hayleyPC": "Sistemas de PC de Hayley",
+      "hayleyPC-desc": "Ativa o conjunto de ícones de Hayley para efeitos de sistemas de PC",
+      "hayleyNPC": "Sistemas de NPC de Hayley",
+      "hayleyNPC-desc": "Ativa o conjunto de ícones de Hayley para efeitos de sistemas de NPC",
+      "hayleyUtility": "Utilitários de Hayley",
+      "hayleyUtility-desc": "Ativa o conjunto de ícones de Hayley para indicadores utilitários",
+      "tommyConditionsStatus": "Condições e Status de Tommy",
+      "tommyConditionsStatus-desc": "Ativa o conjunto de ícones de Tommy para condições e status"
+    },
+    "statusIconsNames": {
+      "abjure": "Abjurar",
+      "aceso": "Aceso",
+      "blind": "Cego",
+      "bolster": "Reforçar",
+      "burn": "Queimadura",
+      "camus_razor": "Navalha de Camus",
+      "chain": "Corrente",
+      "chains_of_prometheus": "Correntes de Prometeu",
+      "clamp_bomb": "Bomba de Grampo",
+      "commander": "Comandante",
+      "cover_hard": "Cobertura - Firme",
+      "cover_soft": "Cobertura - Leve",
+      "dangerzone": "Zona de Perigo",
+      "destroyed": "Destruído",
+      "dimensional_shackles": "Grilhões Dimensionais",
+      "dispersal_shield_1": "Escudo de Dispersão 1",
+      "dispersal_shield_2": "Escudo de Dispersão 2",
+      "dispersal_shield_3": "Escudo de Dispersão 3",
+      "dominions_breadth": "Amplidão do Domínio",
+      "downandout": "Caído e Fora",
+      "duat_gate": "Portal de Duat",
+      "echo_edge": "Fio do Eco",
+      "elite": "Elite",
+      "engaged": "Engajado",
+      "excommunicate": "Excomungado",
+      "exotic": "Exótico",
+      "exposed": "Exposto",
+      "fade_cloak": "Manto de Desvanecimento",
+      "flaw_minus": "DEFEITO_menos",
+      "flaw_plus": "DEFEITO_mais",
+      "flying": "Voando",
+      "focus_down": "Foco Reduzido",
+      "follower_count": "Contagem de Seguidores",
+      "grappled": "Agarrado",
+      "gravity": "Gravidade",
+      "grind_maniple": "Manípulo de Moagem",
+      "grunt": "Recruta",
+      "haste": "Pressa",
+      "hidden": "Oculto",
+      "hiddeninvis": "Oculto e Invisível",
+      "hunter_lock": "Trava de Caçador",
+      "hyperdense_armor": "Armadura Hiperdensa",
+      "illusionary_subroutines": "Sub-rotinas Ilusórias",
+      "immobilized": "Imobilizado",
+      "impaired": "Prejudicado",
+      "imperial_eye": "Olho Imperial",
+      "intangible": "Intangível",
+      "investiture": "Investidura",
+      "invisible": "Invisível",
+      "jammed": "Interferido",
+      "kraul_grapple": "Agarre Kraul",
+      "latch_drone": "Drone de Engate",
+      "lockon": "Travado",
+      "marked": "Marcado",
+      "mercenary": "Mercenário",
+      "metahook": "Metagancho",
+      "molten_puncture": "Perfuração Fundida",
+      "npc_tier_1": "Nível 1",
+      "npc_tier_2": "Nível 2",
+      "npc_tier_3": "Nível 3",
+      "overshield": "Sobre-escudo",
+      "pain_transference": "Transferência de Dor",
+      "petrify": "Petrificar",
+      "pirate": "Pirata",
+      "prone": "Caído",
+      "reactor_meltdown": "Fusão do Reator",
+      "resistance_burn": "Resistir a Queimadura",
+      "resistance_energy": "Resistir a Energia",
+      "resistance_explosive": "Resistir a Explosivo",
+      "resistance_heat": "Resistir a Calor",
+      "resistance_kinetic": "Resistir a Cinético",
+      "retort_loop": "Ciclo de Réplica",
+      "rpv": "RPV",
+      "sanctuary": "Santuário",
+      "shahnameh": "Shahnameh",
+      "ship": "Nave",
+      "shredded": "Retalhado",
+      "shutdown": "Desligado",
+      "slow": "Desacelerado",
+      "spacer": "Espaçador",
+      "spike": "Espinho",
+      "stasis": "Estase",
+      "stunned": "Atordoado",
+      "supercharger": "Supercarregador",
+      "sympathetic_shield": "Escudo Simpático",
+      "tachyon_shield": "Escudo de Táquions",
+      "tear_down": "Desmontar",
+      "terrify": "Aterrorizar",
+      "tiercust": "Nível Personalizado",
+      "tracking_bug": "Bug de Rastreamento",
+      "trueblack": "Égide Preto Absoluto",
+      "ultra": "Ultra",
+      "unravel": "Desfiar",
+      "vehicle": "Veículo",
+      "veteran": "Veterano",
+      "viral_logic": "Lógica Viral",
+      "walk_of_kings": "Caminhada dos Reis",
+      "warp_sensors": "Sensores de Dobra"
+    },
+    "automation": {
+      "menu-name": "Automação",
+      "menu-label": "Configurações de Automação do Sistema",
+      "menu-hint": "Defina quais opções de automação do sistema estão ativas ou desative todas",
+      "master-switch": "Ativada",
+      "master-switch-desc": "Desative para fazer tudo manualmente",
+      "attacks": "Avaliação de rolagens de ataque",
+      "attacks-desc": "Alterna se o sistema calcula automaticamente acertos e outras automações relacionadas a ataques.",
+      "damage": "Aplicação de dano",
+      "damage-desc": "Alterna se o sistema aplica o dano rolado aos alvos.",
+      "structure": "Estrutura/Estresse",
+      "structure-desc": "Solicita automaticamente uma rolagem de estrutura ou estresse quando uma mecha chega a 0 PV ou excede a capacidade de calor.",
+      "overcharge_heat": "Aplicar Calor de Sobrecarga",
+      "overcharge_heat-desc": "Aplica calor automaticamente ao rolar sobrecarga",
+      "attack_self_heat": "Calor Próprio de Ataques",
+      "attack_self_heat-desc": "Quando uma arma possui os traços Excesso ou Calor (próprio), aplica o calor automaticamente.",
+      "remove_templates": "Remover Modelos Automaticamente",
+      "remove_templates-desc": "Ao trocar o turno, os modelos medidos de ataques devem ser limpos?",
+      "limited_loading": "Gerenciar Limitado/Recarregando",
+      "limited_loading-desc": "Quando itens são usados, o estado limitado e de recarga deve ser gerenciado e rastreado automaticamente?",
+      "npc_recharge": "Recarga de NPC",
+      "npc_recharge-desc": "Rola automaticamente a recarga de sistemas de NPC no início do turno deles.",
+      "token_size": "Gerenciar Tamanho de Tokens",
+      "token_size-desc": "Força automaticamente o tamanho dos tokens para corresponder ao atributo de tamanho do ator associado."
+    },
+    "actionTracker": {
+      "menu-name": "Rastreador de Ações",
+      "menu-label": "Configurações do Rastreador de Ações",
+      "menu-hint": "Configure opções relacionadas à HUD e às automações do rastreador de ações.",
+      "showHotbar": "Mostrar Barra Rápida",
+      "showHotbar-desc": "Alterna a exibição da barra rápida flutuante durante o combate.",
+      "allowPlayers": "Permitir aos Jogadores",
+      "allowPlayers-desc": "Permite que os jogadores modifiquem suas próprias ações.",
+      "printMessages": "Imprimir Mensagens",
+      "printMessages-desc": "Imprime mensagens no chat para o início e o fim do turno de um token."
+    },
+    "initiative": {
+      "sorttracker": "Ordenar o rastreador",
+      "sorttracker-desc": "Move a unidade cujo turno está em andamento para o topo do rastreador e as unidades que já jogaram para o final.",
+      "appearancesettingslabel": "Configurações de Aparência",
+      "appearancesettingsbutton": "Aparência",
+      "appearancesettings-desc": "Configure as cores e o ícone usados no rastreador"
+    },
+    "squaregriddiagonals": {
+      "111": "1-1-1: Movimentos diagonais custam 1 (padrão)",
+      "121": "1-2-1: Movimentos diagonais alternam o custo entre 1 e 2",
+      "222": "2-2-2: Distância de Manhattan. Diagonais custam 2",
+      "name": "Movimento Diagonal em Grade Quadrada",
+      "hint": "Como as distâncias serão calculadas ao mover na diagonal em uma grade quadrada.",
+      "euc": "Euclidiana: Distância euclidiana arredondada"
+    },
+    "effect": {
+      "categories": {
+        "passive": "Passivo",
+        "passthrough": "Repassado",
+        "disabled": "Desativado",
+        "inherited": "Herdado"
+      }
+    },
+    "tables": {
+      "structure": {
+        "title": {
+          "crushing": "Golpe Esmagador",
+          "direct": "Golpe Direto",
+          "trauma": "Trauma de Sistema",
+          "glancing": "Golpe de Raspão"
+        },
+        "description": {
+          "crushing": "Sua mecha está danificada além do reparo – ela é destruída. Você ainda pode sair dela normalmente.",
+          "direct": {
+            "1": "Sua mecha é destruída.",
+            "2": "Role um teste de CASCO. Em caso de sucesso, sua mecha fica @LancerID[stunned] até o final do seu próximo turno. Em caso de falha, sua mecha é destruída.",
+            "3plus": "Sua mecha fica @LancerID[stunned] até o final do seu próximo turno."
+          },
+          "trauma": "Partes da sua mecha são arrancadas pelo dano. Role 1d6. Em 1–3, todas as armas de um suporte à sua escolha são destruídas; em 4–6, um sistema à sua escolha é destruído. Sistemas e armas LIMITADOS que estão sem cargas não são escolhas válidas. Se não houver escolhas válidas restantes, o resultado muda para o outro caso. Se não houver sistemas ou armas válidos restantes, este resultado se torna um GOLPE DIRETO.",
+          "glancing": "Os sistemas de emergência entram em ação e estabilizam sua mecha, mas ela fica @LancerID[impaired] até o final do seu próximo turno."
+        }
+      },
+      "overheat": {
+        "title": {
+          "irreversible": "Fusão Irreversível",
+          "meltdown": "Fusão do Núcleo",
+          "destabilized": "Usina Desestabilizada",
+          "shunt": "Desvio de Emergência"
+        },
+        "description": {
+          "irreversible": "O reator entra em estado crítico. Sua mecha sofre uma fusão do reator no final do seu próximo turno.",
+          "meltdown": {
+            "1": "Sua mecha sofre uma fusão do reator no final do seu próximo turno.",
+            "2": "Role um teste de ENGENHARIA. Em caso de sucesso, sua mecha fica @Compendium[world.status-items.Exposed]. Em caso de falha, ela sofre uma fusão do reator após 1d6 dos seus turnos (rolado pelo MJ). Uma fusão do reator pode ser evitada repetindo o teste de ENGENHARIA como ação completa.",
+            "3plus": "Sua mecha se torna @Compendium[world.status-items.Exposed]"
+          },
+          "destabilized": "A usina fica instável e começa a ejetar jatos de plasma. Sua mecha se torna @Compendium[world.status-items.Exposed].",
+          "shunt": "Os sistemas de refrigeração da sua mecha conseguem conter o calor crescente; porém, sua mecha fica @Compendium[world.status-items.Impaired] até o final do seu próximo turno."
+        }
+      },
+      "structureMonstrosity": {
+        "title": {
+          "fatal": "Golpe Fatal",
+          "direct": "Golpe Direto",
+          "dismember": "Desmembramento",
+          "powerful": "Golpe Poderoso",
+          "glancing": "Golpe de Raspão"
+        },
+        "description": {
+          "fatal": "A Monstruosidade é destruída.",
+          "direct": {
+            "1": "A Monstruosidade é destruída.",
+            "2": "A Monstruosidade deve ter sucesso em um teste de CASCO ou será destruída.",
+            "3plus": "A Monstruosidade é atingida na cabeça e fica @LancerID[stunned] até o final do próximo turno dela."
+          },
+          "dismember": "O ataque arranca um membro ou pedaço da Monstruosidade; ela sofre 1d6 de dano CINÉTICO e fica @LancerID[slow] pelo resto da cena.",
+          "powerful": "A Monstruosidade é derrubada e fica @LancerID[prone] pela força do golpe.",
+          "glancing": "A Monstruosidade estremece de dor; ela fica @LancerID[impaired] até o final do próximo turno dela."
+        }
+      }
+    },
+    "compendium": {
+      "core_macros": "Macros do LANCER",
+      "lancer_info": "Informações do LANCER",
+      "deployable": "Implantáveis",
+      "mech-items": "Itens de Mecha",
+      "npc-actors": "NPCs Prontos",
+      "npc-items": "Itens de NPC",
+      "pilot-items": "Itens de Piloto",
+      "player-actors": "Atores de Jogador Prontos",
+      "status-items": "Status/Condição",
+      "clearing": "Limpando todos os dados dos Compêndios LANCER. Aguarde.",
+      "cleared": "Compêndios LANCER limpos."
+    },
+    "tokenConfig": {
+      "manual_token_size": {
+        "label": "Tamanho Manual de Token",
+        "hint": "Ignora a automação do sistema para determinar o tamanho do token"
+      }
+    },
+    "movement": {
+      "actions": {
+        "blink": "Teleporte (Movimento)",
+        "forced": "Movimento Forçado",
+        "ignore": "Ignorar Terreno",
+        "teleport": "Teleporte (Habilidade)"
+      }
+    },
+    "ui": {
+      "confirm": "Confirmar",
+      "cancel": "Cancelar",
+      "save": "Salvar",
+      "close": "Fechar",
+      "yes": "Sim",
+      "no": "Não",
+      "roll": "Rolar",
+      "submit": "Enviar",
+      "refresh": "Atualizar",
+      "export": "Exportar",
+      "roll-damage": "ROLAR DANO",
+      "undo-damage": "Desfazer este dano"
+    },
+    "dialog": {
+      "action-editing": "Edição de Ação",
+      "bonus-editing": "Edição de Bônus",
+      "counter-editing": "Edição de Contador",
+      "tag-editing": "Edição de Tag",
+      "edit-text": "Editar Texto"
+    },
+    "acc-diff": {
+      "accuracy": "Precisão",
+      "difficulty": "Dificuldade",
+      "flat-modifier": "Modificador Fixo",
+      "total": "Total",
+      "targeting": "Alvo",
+      "manual-adjust": "Ajuste Manual",
+      "increase-flat": "Aumentar bônus fixo",
+      "decrease-flat": "Diminuir bônus fixo",
+      "increase-accuracy": "Aumentar precisão",
+      "increase-difficulty": "Aumentar dificuldade",
+      "add-global-accuracy": "Adicionar precisão global",
+      "add-global-difficulty": "Adicionar dificuldade global",
+      "adjust-tooltip": "Ajuste Global de Precisão/Dificuldade",
+      "consume-lockon": "Consumir Foco (+1)",
+      "consume-lockon-label": "Consumir Foco (+1)",
+      "mod": {
+        "accurate": "Preciso (+1)",
+        "smart": "Inteligente (*)",
+        "seeking": "Perseguidor (*)",
+        "inaccurate": "Impreciso (-1)",
+        "impaired": "Debilitado (-1)",
+        "thrown": "Arremessado (*)",
+        "engaged": "Envolvido (-1)",
+        "prone": "Caído (+1)",
+        "stunned": "Atordoado (EVA=5)",
+        "lockon": "Foco (+1)"
+      },
+      "invisible": "Invisível (*)",
+      "spotter": "Observador (*)",
+      "title": "Precisão e Dificuldade"
+    },
+    "damage-hud": {
+      "base-damage": "Dano Base",
+      "bonus-damage": "Dano Bônus",
+      "configuration": "Configuração",
+      "add-base": "Adicionar novo tipo de dano base",
+      "add-base-tooltip": "Adicionar um tipo de dano base",
+      "add-bonus": "Adicionar novo tipo de dano bônus",
+      "add-bonus-tooltip": "Adicionar um tipo de dano bônus",
+      "add-target-bonus": "Adicionar um tipo de dano bônus somente para este alvo",
+      "ap": "Perfurante (AP)",
+      "overkill": "Excesso",
+      "cannot-be-reduced": "Não pode ser Reduzido",
+      "cannot-be-reduced-tooltip": "Para efeitos de 'não pode ser reduzido' como o mod Paracausal",
+      "half-damage": "Metade do Dano",
+      "half-damage-tooltip": "Para efeitos que fazem o atacante causar metade do dano além de resistência, como Artilheiro Pesado",
+      "reliable": "Confiável",
+      "remove-type": "Remover este tipo de dano",
+      "title": "Rolagem de Dano"
+    },
+    "struct-stress": {
+      "unknown": "MECHA DESCONHECIDO",
+      "taken": "{name} sofreu dano de {type}!",
+      "roll": "Role {damage}d6 para determinar o que acontece.",
+      "type": {
+        "structure": "Estrutura",
+        "stress": "Estresse",
+        "heat": "Calor",
+        "reactor": "Estresse"
+      },
+      "damage-amount": "dano de {type}"
+    },
+    "stats": {
+      "full": {
+        "hull": "Casco",
+        "agility": "Agilidade",
+        "systems": "Sistemas",
+        "engineering": "Engenharia",
+        "structure": "Estrutura",
+        "max-hp": "PV Máximos",
+        "evasion": "Evasão",
+        "armor": "Armadura",
+        "stress": "Estresse",
+        "heatcap": "Capacidade de Calor",
+        "edef": "E-Defesa",
+        "speed": "Velocidade",
+        "save": "Alvo de Salvaguarda",
+        "sensor-range": "Alcance de Sensores"
+      }
+    },
+    "action-manager": {
+      "protocol": "Protocolo",
+      "move": "Movimento Padrão",
+      "full": "Ação Completa",
+      "quick": "Ação Rápida",
+      "reaction": "Reação"
+    },
+    "action-editor": {
+      "action-name": "NOME DA AÇÃO",
+      "action-id": "ID DA AÇÃO",
+      "is-tech-attack": "É ATAQUE TÉCNICO?",
+      "reaction-init": "INIC. DE REAÇÃO",
+      "reaction-trigger": "GATILHO DE REAÇÃO",
+      "cost": "CUSTO",
+      "frequency": "FREQUÊNCIA",
+      "heat-cost": "CUSTO DE CALOR",
+      "terse-description": "DESCRIÇÃO CURTA"
+    },
+    "activation": {
+      "none": "NENHUMA",
+      "full": "COMPLETA",
+      "quick": "RÁPIDA",
+      "reaction": "REAÇÃO",
+      "protocol": "PROTOCOLO",
+      "passive": "PASSIVA",
+      "other": "OUTRA"
+    },
+    "bond-sheet": {
+      "major-ideals": "IDEIAS PRINCIPAIS",
+      "minor-ideals": "IDEIAS SECUNDÁRIAS",
+      "questions": "PERGUNTAS",
+      "powers": "PODERES",
+      "prerequisite": "Pré-requisito",
+      "effect": "Efeito"
+    },
+    "frame-sheet": {
+      "available-mounts": "MONTAGENS DE ARMA DISPONÍVEIS",
+      "mounts": {
+        "aux-aux": "AUX/AUX",
+        "main": "PRINCIPAL",
+        "main-aux": "PRINCIPAL/AUX",
+        "flex": "FLEXÍVEL",
+        "heavy": "PESADA",
+        "integrated": "INTEGRADA",
+        "superheavy": "SUPERPESADA",
+        "delete": "EXCLUIR"
+      },
+      "core-system": "SISTEMA CENTRAL",
+      "passive": "PASSIVO",
+      "active": "ATIVO",
+      "todo-action": "ação pendente"
+    },
+    "item-sheet": {
+      "traits": "TRAÇOS",
+      "unlocked-rank": "RANK DESBLOQUEADO:",
+      "rank": "RANK",
+      "status": "ESTADO",
+      "size": "TAMANHO",
+      "type": "TIPO",
+      "id": "ID:",
+      "lid": "LID:",
+      "manufacturer": "Fabricante",
+      "integrated-gear": "EQUIPAMENTO INTEGRADO",
+      "description": "DESCRIÇÃO",
+      "details": "DETALHES",
+      "actions": "AÇÕES",
+      "deployables": "IMPLANTÁVEIS",
+      "synergies": "SINERGIAS",
+      "tags": "TAGS",
+      "effect": "EFEITO",
+      "range": "ALCANCE",
+      "damage": "DANO",
+      "history": "HISTÓRICO",
+      "tactics": "TÁTICAS",
+      "purpose": "PROPÓSITO",
+      "notes": "NOTAS",
+      "efficiency": "EFICIÊNCIA",
+      "influence": "INFLUÊNCIA",
+      "basic-attack": "ATAQUE BÁSICO",
+      "integrated-items": "ITENS INTEGRADOS",
+      "mounted-effect": "EFEITO DE MONTAGEM",
+      "sys-points": "PONTOS DE SIS",
+      "base-actions": "AÇÕES BASE",
+      "profile-actions": "AÇÕES DE PERFIL",
+      "on-attack": "NO ATAQUE",
+      "on-crit": "NO CRÍTICO",
+      "on-hit": "NO ACERTO",
+      "on-hit-effect": "EFEITO AO ACERTAR",
+      "terse-description": "DESCRIÇÃO CURTA",
+      "value": "Valor",
+      "action-activate": "ATIVAR",
+      "action-deactivate": "DESATIVAR",
+      "action-recall": "RECOLHER",
+      "action-redeploy": "REIMPLANTAR",
+      "active": "ATIVO",
+      "added-damage": "DANO ADICIONADO",
+      "added-range": "ALCANCE ADICIONADO",
+      "added-tags": "TAGS ADICIONADAS",
+      "attack-bonus-tooltip": "Bônus de Ataque",
+      "attack-label": "ATAQUE",
+      "bonuses": "// Bônus",
+      "charged": "CARREGADO",
+      "delete-document": "Excluir Documento",
+      "drop-here": "SOLTE AQUI",
+      "drop-npc-features": "SOLTE CARACTERÍSTICAS DE PNJ AQUI",
+      "empty": "Vazio",
+      "equip-armor": "Equipar armadura",
+      "equip-gear": "Equipar equipamento",
+      "equip-reserve": "Equipar reserva",
+      "equip-weapon": "Equipar arma",
+      "flat-attack-bonus": "Bônus de ataque fixo",
+      "id-label": "ID",
+      "innate-accuracy": "+{bonus} PRECISÃO",
+      "innate-accuracy-tooltip": "Precisão/Dificuldade Inata",
+      "innate-difficulty": "{penalty} DIFICULDADE",
+      "insert-weapon": "Inserir arma {size}",
+      "integrated-item": "ITEM INTEGRADO: {item}",
+      "loaded": "CARREGADA",
+      "locked-bracing": "TRAVADO: BRAÇAMENTO",
+      "mark-destroyed": "Marcar como Destruído",
+      "mark-repaired": "Marcar como Reparado",
+      "menu-edit": "Editar",
+      "menu-remove": "Remover",
+      "menu-unlink": "Desvincular",
+      "menu-view": "Ver",
+      "missing-entry": "// ENTRADA AUSENTE //",
+      "mounted-systems": "SISTEMAS MONTADOS",
+      "mounted-weapons": "ARMAS MONTADAS",
+      "name-label": "Nome",
+      "no-license": "Sem Licença",
+      "no-mod-installed": "Nenhum Mod Instalado",
+      "passive": "PASSIVO",
+      "roll-attack-tooltip": "Rolar um ataque com esta arma",
+      "roll-basic-attack-tooltip": "Rolar um ataque básico",
+      "roll-burn-tooltip": "Rolar um teste de queimadura e gerar dano",
+      "roll-damage-tooltip": "Rolar dano desta arma sem atacar",
+      "roll-tech-tooltip": "Rolar um ataque com este sistema",
+      "sp-used": "{used} / {max} SP USADOS",
+      "system-points": "{sp} PONTOS DE SISTEMA",
+      "tech-short": "TÉC",
+      "tier-option": "NÍVEL {tier}",
+      "todo-counters-editor": "TODO: Adicionar editor de contadores em array",
+      "unresolved-deployable": "LID de implantável não resolvido \"{lid}\". Reimporte e defina-se como proprietário",
+      "use-label": "USAR",
+      "use-prefix": "USAR ",
+      "uses": "USOS",
+      "uses-label": "Usos",
+      "weapon-mount": "Suporte de Arma {type}"
+    },
+    "reserve-sheet": {
+      "consumable": "CONSUMÍVEL",
+      "resource-label": "RÓTULO DO RECURSO"
+    },
+    "tag-sheet": {
+      "meta-info": "METADADOS DA TAG",
+      "tag": "TAG",
+      "lid": "LID:",
+      "value": "Valor",
+      "hidden": "Oculta:",
+      "filter-ignore": "Ignorar Filtro:"
+    },
+    "weapon-mod-sheet": {
+      "added-actions": "AÇÕES ADICIONADAS",
+      "added-damage": "DANO ADICIONADO",
+      "added-deployables": "IMPLANTÁVEIS ADICIONADOS",
+      "added-range": "ALCANCE ADICIONADO",
+      "added-tags": "TAGS ADICIONADAS",
+      "allowed-sizes": "Tamanhos Permitidos",
+      "allowed-types": "Tipos Permitidos"
+    },
+    "npc-feature-sheet": {
+      "feature-type": "TIPO DE CARACTERÍSTICA:",
+      "type": {
+        "reaction": "REAÇÃO",
+        "system": "SISTEMA",
+        "trait": "TRAÇO",
+        "weapon": "ARMA"
+      },
+      "tech": "TÉCNICA",
+      "source": "ORIGEM",
+      "origin-name": "Nome da Origem",
+      "origin": {
+        "class": "CLASSE",
+        "template": "MODELO"
+      },
+      "base-feature": "CARACTERÍSTICA BASE",
+      "optional-feature": "CARACTERÍSTICA OPCIONAL",
+      "uses": "USOS:",
+      "activation": {
+        "quick": "RÁPIDA",
+        "full": "COMPLETA"
+      },
+      "tech-attack": "ATAQUE TÉCNICO?",
+      "attack-bonus": "BÔNUS DE ATAQUE",
+      "accuracy": "PRECISÃO"
+    },
+    "counter": {
+      "min": "Mín",
+      "value": "Valor",
+      "max": "Máx",
+      "invalid": "{value} não é um valor numérico válido"
+    },
+    "bonus-editor": {
+      "edit-bonus": "Editar Bônus:",
+      "overwrite": "Sobrescrever",
+      "replace": "Substituir",
+      "damage-types": "TIPOS DE DANO",
+      "range-types": "TIPOS DE ALCANCE",
+      "weapon-types": "TIPOS DE ARMA",
+      "weapon-sizes": "TAMANHOS DE ARMA"
+    },
+    "html-editor": {
+      "edit-field": "Editar Campo:"
+    },
+    "stabilize": {
+      "heading": "Selecione suas duas ações de Estabilização",
+      "option": "OPÇÃO 1",
+      "option2": "OPÇÃO 2",
+      "cool-mech": "Resfriar Mecha",
+      "restore-hp": "Recuperar PV",
+      "reload": "Recarregar",
+      "clear-burn": "Remover Queimadura",
+      "clear-own": "Remover Própria Condição",
+      "clear-ally": "Remover Condição de Aliado",
+      "dialog-title": "ESTABILIZAR - {name}",
+      "no-repairs": "O mecha não tem reparos restantes. Tente novamente.",
+      "cooling-text": "O mecha está resfriando. Calor e @Compendium[world.status-items.Exposed] removidos.",
+      "spent-repair": "O mecha gastou 1 reparo para recuperar PV.",
+      "cleared-burn": "O mecha removeu toda a queimadura.",
+      "clear-own-text": "O mecha optou por remover a própria condição. Remova manualmente.",
+      "clear-ally-text": "O mecha optou por remover uma condição de um aliado. Remova manualmente.",
+      "full-reload": "O mecha optou por recarga completa. Armas recarregadas:<ul>"
+    },
+    "help": {
+      "title": "Ajuda do LANCER",
+      "workflows": "Fluxos Básicos",
+      "intro-1": "Primeiro, verifique se os dados de LANCER foram importados corretamente pelo gerenciador de compêndios na aba \"Compêndios\". Se houver conteúdo não central que você queira usar no jogo, este também é o lugar para importá-lo.",
+      "intro-2": "Em seguida, vá à aba de Atores e crie os PJs que deseja usar. Você pode importar do COMP/CON pela aba RM-4://SYNC ou montar manualmente. PNJs precisam ser montados manualmente por enquanto.",
+      "intro-3": "Para montar um ator manualmente, há duas etapas:",
+      "step-1": "Arraste itens dos compêndios relevantes, como Chassis de Mecha ou Características de PNJ.",
+      "step-2": "(Opcional) Ajuste manualmente os atributos numéricos para personalizações especiais. Para PNJs, edite o item Classe de PNJ do ator. Para mechas de PJ, edite o item Chassi pelo Inventário do mecha.",
+      "links": "Links Úteis",
+      "link-faq": "Perguntas Frequentes (FAQ)",
+      "link-modules": "Módulos Recomendados",
+      "link-issues": "Relatar um Problema",
+      "link-discord": "Discord"
+    },
+    "lcp-manager": {
+      "title": "Gerenciador de Compêndios LANCER",
+      "no-compendium-button": "Não foi possível adicionar o botão do Gerenciador de LCP - botões da aba de Compêndios não encontrados!",
+      "official-content": "Conteúdo Oficial de LANCER",
+      "core-at": "Os Dados Centrais estão na v",
+      "core-not-built": "Os Dados Centrais ainda não foram construídos",
+      "update-core-title": "Atualizar Dados Centrais",
+      "update-to": "Atualizar para v",
+      "rebuild-core-title": "Reconstruir Dados Centrais",
+      "rebuild-core": "Reconstruir Dados Centrais",
+      "import-update": "Importar/Atualizar LCP",
+      "import-lcp": "Importar LCP",
+      "contains": "Este LCP contém:",
+      "pilot-skills": "perícias de piloto",
+      "talents": "talentos",
+      "pilot-gear": "equipamento de piloto",
+      "frames": "chassis",
+      "mech-systems": "sistemas de mecha",
+      "mech-weapons": "armas de mecha",
+      "weapon-mods": "mods de arma",
+      "tags": "tags",
+      "statuses": "estados/condições",
+      "npc-classes": "classes de PNJ",
+      "npc-templates": "modelos de PNJ",
+      "npc-features": "características de PNJ",
+      "bonds": "vínculos",
+      "reserves": "reservas",
+      "imported": "LCPs Importados",
+      "name": "Nome",
+      "author": "Autor",
+      "version": "Versão",
+      "clear-title": "Limpar Compêndios",
+      "clear": "Limpar Dados dos Compêndios LANCER",
+      "clear-data": "Limpar Dados dos Compêndios",
+      "available-content": "Conteúdo Disponível e Instalado",
+      "selected-sources": "Fontes Oficiais Selecionadas",
+      "import-from-file": "Importar de Arquivo",
+      "select-file": "Selecionar arquivo LCP",
+      "unselect-file": "Desmarcar Arquivo",
+      "choose-file": "Escolher arquivo...",
+      "no-lcp": "Nenhum LCP Selecionado",
+      "by": "por",
+      "contents": "Conteúdo:",
+      "selected-lcps": "LCPs Selecionados",
+      "various": "Vários",
+      "only-gm": "Somente o GM pode modificar os Compêndios.",
+      "update-core-first": "Atualize os Dados Centrais antes de importar LCPs.",
+      "select-file-first": "Você deve selecionar um arquivo LCP antes de importar.",
+      "importing": "Importando {name} v{version}",
+      "loading": "Carregando dados, aguarde…",
+      "clear-dialog-title": "Limpar Compêndios",
+      "clear-confirm": "<p>Tem certeza de que deseja excluir todos os atores e itens dos compêndios de Lancer?</p><p><i class=\"fas fa-triangle-exclamation i--4\"></i> Esta ação não pode ser desfeita!</p>",
+      "failed-load": "Falha ao carregar o LCP {name}",
+      "could-not-load": "Não foi possível carregar {name}: {error}",
+      "col": {
+        "title": "TÍTULO",
+        "author": "AUTOR",
+        "current": "ATUAL",
+        "available": "DISPONÍVEL"
+      },
+      "import-selected": "Importar/Atualizar Selecionados",
+      "clear-dialog-clear": "Limpar"
+    },
+    "inventory": {
+      "frames": "Chassis",
+      "weapons": "Armas",
+      "systems": "Sistemas",
+      "mods": "Mods",
+      "statuses": "Estados",
+      "armor": "Armadura",
+      "gear": "Equipamento",
+      "talents": "Talentos",
+      "skills": "Perícias",
+      "licenses": "Licenças",
+      "core-bonuses": "Bônus de Núcleo",
+      "reserves": "Reservas",
+      "organizations": "Organizações",
+      "title": "Inventário de {name}"
+    },
+    "notify": {
+      "only-mechs-overcharge": "Somente mechas podem sobrecarregar!",
+      "only-npcs-recharge": "Somente PNJs podem recarregar!",
+      "only-mechs-npcs-tech": "Somente mechas e PNJs podem fazer ataques técnicos!",
+      "float-heat": "{sign}{amount} Calor",
+      "float-structure": "{sign}{amount} Estrutura",
+      "float-stress": "{sign}{amount} Estresse",
+      "cannot-stabilize": "Um ator do tipo {type} não pode ser estabilizado!",
+      "no-repairs": "Nenhum reparo restante!",
+      "invalid-stabilize": "Escolha de Estabilização inválida!",
+      "non-mech-weapon": "Não-mecha não pode disparar uma arma de mecha!",
+      "non-piloted-weapon": "Não é possível disparar uma arma em um mecha sem piloto!",
+      "non-mech-system": "Não-mecha não pode usar um sistema de mecha!",
+      "non-piloted-system": "Não é possível usar um sistema em um mecha sem piloto!",
+      "non-npc-weapon": "Não-PNJ não pode disparar uma arma de PNJ!",
+      "non-npc-system": "Não-PNJ não pode usar um sistema de PNJ!",
+      "non-pilot-weapon": "Não-piloto não pode disparar uma arma de piloto!",
+      "non-pilot-talent": "Não-piloto não pode usar um talento de piloto!",
+      "talent-no-mech": "Não é possível usar um talento sem um mecha ativo!",
+      "attack-invalid-type": "Erro no fluxo de ataque - {name} é um tipo inválido!",
+      "tech-invalid-type": "Erro no fluxo de ataque técnico - {name} é um tipo inválido!",
+      "tech-error-macro": "Erro ao rolar macro de ataque técnico (atacante técnico inválido).",
+      "weapon-not-loaded": "A arma {name} não está carregada!",
+      "no-core-power": "Não há mais energia central neste chassi!",
+      "system-no-uses": "O sistema {name} não tem usos restantes!",
+      "weapon-no-uses": "A arma {name} não tem usos restantes!",
+      "item-no-uses": "{type} {name} não tem usos restantes!",
+      "reserve-used": "A reserva {name} já foi usada!",
+      "system-not-recharged": "O sistema {name} não recarregou!",
+      "weapon-not-recharged": "A arma {name} não recarregou!",
+      "only-stress-damage": "Somente Mechas e PNJs podem sofrer dano de estresse",
+      "not-at-heatcap": "O token não está na capacidade de calor. Não é preciso rolar estresse.",
+      "full-stress": "O mecha está no Estresse máximo, não há teste de superaquecimento a rolar.",
+      "only-overheat": "Somente PNJs e mechas podem rolar superaquecimento.",
+      "only-structure-damage": "Somente Mechas e PNJs podem sofrer dano de estrutura",
+      "hp-remaining": "O token ainda tem PV. Não é preciso rolar estrutura.",
+      "full-structure": "O mecha está na Estrutura máxima, não há teste de estrutura a rolar.",
+      "only-structure-roll": "Somente PNJs e mechas podem rolar estrutura.",
+      "no-dismember-actor": "Nenhum ator encontrado para o botão de dano de desmembramento.",
+      "only-structure-overheat": "Somente PNJs e mechas podem rolar estrutura/superaquecimento.",
+      "remaining-structure-logic": "Somente PNJs e mechas podem usar a lógica de \"estrutura restante\".",
+      "scan-must-target": "Você deve ter um token como alvo para escanear.",
+      "scan-no-actor": "O token alvo não tem um ator associado.",
+      "scan-only-npc": "Você só pode escanear atores PNJ.",
+      "scan-journal-folder": "A pasta de diário {folder} não existe e deve ser criada por um usuário com permissão para isso.",
+      "only-cascade": "Somente mechas podem fazer cascata.",
+      "burn-token": "O fluxo de queimadura requer que o ator tenha um token na cena",
+      "item-cant-damage": "O item {id} não pode causar dano!",
+      "no-damage-configured": "Nenhum dano configurado, pulando a rolagem.",
+      "damage-roll-btn-missing": "Botão de rolagem de dano não está na mensagem de chat",
+      "damage-roll-btn-no-data": "Botão de rolagem de dano não tem dados de ataque disponíveis",
+      "invalid-attacker": "Atacante inválido para rolagem de dano",
+      "not-owner-roll": "Você não é dono de {name}, então não pode rolar dano por ele",
+      "item-not-owned": "O item {item} não pertence ao ator {actor}!",
+      "invalid-target-roll": "Alvo inválido para rolagem de dano",
+      "damage-apply-btn-missing": "Botão de aplicação de dano não está na mensagem de chat",
+      "damage-apply-btn-no-data": "Botão de aplicação de dano não tem dados de dano disponíveis",
+      "no-target-apply": "Nenhum alvo para aplicação de dano",
+      "invalid-target-uuid": "UUID de alvo inválido para aplicação de dano",
+      "invalid-target-actor": "Alvo inválido para aplicação de dano, nenhum ator encontrado",
+      "not-owner-apply": "Você não pode aplicar dano a um ator que não possui",
+      "damage-undo-btn-missing": "Botão de desfazer dano não está na mensagem de chat",
+      "damage-undo-btn-no-chat": "Botão de desfazer dano não tem mensagem de chat",
+      "damage-undo-btn-no-target": "Botão de desfazer dano não tem alvo",
+      "not-owner-undo": "Você não pode desfazer dano em um ator que não possui",
+      "damage-undo-no-damage": "Botão de desfazer dano não tem dano para desfazer!",
+      "cannot-create-mech": "Não foi possível importar o mecha '{name}' porque você não tem permissão para criar novos atores. Peça ajuda ao seu GM (ele importa para você ou concede permissão)",
+      "cannot-update-mech": "Não foi possível importar o mecha '{name}' porque você não tem permissão para atualizar o ator. Peça ajuda ao seu GM.",
+      "failed-update-pilot": "Falha ao atualizar piloto: {error}",
+      "import-core-first": "Você deve importar os Dados do Livro Central no Gerenciador de Compêndios Lancer antes de importar um piloto.",
+      "actor-not-found": "Ator {id} não encontrado.",
+      "bad-uuid": "UUID inválido: {uuid}",
+      "canvas-not-ready": "Não é possível criar WeaponRangeTemplate. O canvas não está pronto",
+      "could-not-infer-action-type": "Não foi possível inferir o tipo de ação",
+      "damage-taken": "{name} recebeu {allDamage} {total}de dano!",
+      "deprecated": "OBSOLETO",
+      "document-not-an-actor": "O documento {id} não é um ator.",
+      "document-not-an-item": "O documento {id} não é um item.",
+      "export-unsupported": "A exportação encontrou um problema ou o tipo de ator não é suportado.",
+      "float-burn": "{sign}{amount} Queimadura",
+      "float-overshield": "{sign}{amount} Sobre-escudo",
+      "float-repairs": "{sign}{amount} Reparos",
+      "flow-invalid-step": "Erro de fluxo do Lancer: {key} não é um passo válido",
+      "hotbar-activation-no-path": "O arrasto do fluxo de Ativação para a barra de atalhos não tinha um caminho de ação",
+      "hotbar-activation-not-item": "O arrasto do fluxo de Ativação para a barra de atalhos não veio de um item",
+      "hotbar-attack-not-item": "O arrasto do fluxo de Ataque para a barra de atalhos não veio de um item",
+      "hotbar-attack-not-weapon": "O arrasto do fluxo de Ataque para a barra de atalhos não veio de uma arma",
+      "hotbar-basic-no-subtype": "Nenhum subtipo de fluxo fornecido para o arrasto de fluxo básico na barra de atalhos",
+      "hotbar-basic-not-actor": "O arrasto do fluxo básico para a barra de atalhos não veio de um ator",
+      "hotbar-bond-no-index": "O arrasto do fluxo de Poder de Vínculo para a barra de atalhos não tinha um índice de poder",
+      "hotbar-bond-not-bond": "O arrasto do fluxo de Poder de Vínculo para a barra de atalhos não veio de um item de poder de vínculo",
+      "hotbar-bond-not-item": "O arrasto do fluxo de Poder de Vínculo para a barra de atalhos não veio de um item",
+      "hotbar-chat-no-data": "O arrasto do fluxo de Chat para a barra de atalhos não tinha os dados necessários",
+      "hotbar-chat-not-item": "O arrasto do fluxo de Chat para a barra de atalhos não veio de um item",
+      "hotbar-core-no-path": "O arrasto do fluxo de Núcleo Ativo para a barra de atalhos não tinha um caminho de ação",
+      "hotbar-core-not-frame": "O arrasto do fluxo de Núcleo Ativo para a barra de atalhos não veio de um item de chassi",
+      "hotbar-core-not-item": "O arrasto do fluxo de Núcleo Ativo para a barra de atalhos não veio de um item",
+      "hotbar-damage-not-item": "O arrasto do fluxo de Dano para a barra de atalhos não veio de um item",
+      "hotbar-damage-not-weapon": "O arrasto do fluxo de Dano para a barra de atalhos não veio de uma arma",
+      "hotbar-effect-not-item": "O arrasto do fluxo de Efeito para a barra de atalhos não veio de um item",
+      "hotbar-invalid-uuid": "UUID inválido para o arrasto de fluxo na barra de atalhos",
+      "hotbar-skill-not-item": "O arrasto do fluxo de Perícia para a barra de atalhos não veio de um item",
+      "hotbar-skill-not-skill": "O arrasto do fluxo de Perícia para a barra de atalhos não veio de um item de perícia",
+      "hotbar-stat-no-path": "O arrasto do fluxo de Atributo para a barra de atalhos não tinha um caminho de atributo",
+      "hotbar-stat-not-actor": "O arrasto do fluxo de Atributo para a barra de atalhos não veio de um ator",
+      "hotbar-tech-not-item": "O arrasto do fluxo de Ataque Técnico para a barra de atalhos não veio de um item",
+      "hotbar-tech-not-system": "O arrasto do fluxo de Ataque Técnico para a barra de atalhos não veio de um sistema ou característica de PNJ",
+      "hotbar-unknown-flow": "Tipo de fluxo desconhecido para o arrasto de fluxo na barra de atalhos!",
+      "item-cannot-attack-system": "O item {id} não pode atacar porque não é um sistema!",
+      "item-cannot-attack-weapon": "O item {id} não pode atacar porque não é uma arma!",
+      "item-cannot-roll-damage": "O item {id} não pode rolar dano porque não é uma arma!",
+      "item-no-actions": "O item {id} não tem ações, como você chegou aqui?",
+      "item-no-bond-powers": "O item {id} não tem poderes de vínculo!",
+      "item-not-found": "Item {id} não encontrado.",
+      "item-not-mech-frame": "O item {id} não é um chassi de mecha!",
+      "item-not-mech-system": "O item {id} não é um sistema de mecha, mod de arma ou característica de PNJ!",
+      "item-not-skill": "O item {id} não é uma perícia!",
+      "macro-stat-input-missing": "Erro ao encontrar a entrada do atributo para a macro.",
+      "migrate-actor-compendium-error": "Erro ao migrar o compêndio de atores {pack}. Verifique o console para detalhes.",
+      "migrate-actor-error": "Erro ao migrar o ator {name}. Verifique o console para detalhes.",
+      "migrate-item-compendium-error": "Erro ao migrar o compêndio de itens {pack}. Verifique o console para detalhes.",
+      "migrate-scene-compendium-error": "Erro ao migrar a cena {pack}. Verifique o console para detalhes.",
+      "migrate-scene-error": "Erro ao migrar a cena {name}. Verifique o console para detalhes.",
+      "migrate-token-error": "Erro ao migrar o token desvinculado {token} na cena {scene}. Verifique o console para detalhes.",
+      "migrate-unlock": "Não foi possível migrar {pack}: não foi possível desbloquear",
+      "no-macro-item-type": "Erro - Não existe macro para o tipo de item \"{type}\"",
+      "overcharge-no-data": "Dados não encontrados para o fluxo de sobrecarga!",
+      "overcharge-not-rolled": "A sobrecarga ainda não foi rolada!",
+      "reset-weapons-todo": "TODO: Resetar as armas",
+      "subscriptions-not-made": "As inscrições não estão sendo feitas no momento",
+      "tag-missing-path": "O botão de edição de tag não tem o atributo data-path",
+      "token-other-scene": "Tentando acessar tokens de uma cena diferente!"
+    },
+    "full-repair": {
+      "title": "REPARO COMPLETO - {name}",
+      "confirm": "Tem certeza de que deseja reparar completamente o {type} \"{name}\"?"
+    },
+    "automation-dialog": {
+      "initiative-title": "O módulo Lancer Initiative não é necessário",
+      "initiative-body": "<p>O módulo <b>Lancer Initiative</b> destina-se ao uso em sistemas que não são Lancer para obter iniciativa no estilo Lancer. Como toda a sua funcionalidade já está incluída no sistema, ativar o módulo pode causar problemas. <b>O módulo foi desativado.</b></p><p>A página precisa ser atualizada para que a mudança do módulo tenha efeito.</p>",
+      "conditions-title": "Lancer Condition Icons está integrado",
+      "conditions-body": "<p>Os ícones e funcionalidades do Lancer Condition Icons foram integrados ao sistema e suas configurações foram migradas. O Lancer Condition Icons será desativado; você pode desinstalá-lo se nenhum outro mundo o estiver usando.</p><p>A página precisa ser atualizada para que a mudança do módulo tenha efeito.</p>"
+    },
+    "migration": {
+      "cannot-title": "Não é possível migrar este mundo",
+      "cannot-content": "Este mundo é antigo demais para migrar diretamente para Lancer {version} e Foundry 13. Restaure um backup deste mundo e migre primeiro para Foundry 12.343.",
+      "in-progress": "Migração para v{version} em andamento. Não desligue seu mundo nem atualize a página até a migração terminar.",
+      "completed": "Migração do Sistema LANCER para a versão {version} concluída!"
+    },
+    "import": {
+      "cannot-create-title": "Não é possível criar atores",
+      "cannot-create-body": "Você não tem permissão para criar atores e nenhum GM está online, então a sincronização não produzirá novos mechas ou implantáveis.",
+      "cannot-create-hint": "Seu GM pode permitir que Jogadores/Jogadores Confiáveis criem atores em Configurações->Configurar Permissões.",
+      "select-loadout-title": "Selecionar Equipamento do Piloto",
+      "select-loadout-body": "Vários equipamentos de piloto encontrados. Selecione um único equipamento para importar e usar:",
+      "import-selected-loadout": "Importar Equipamento Selecionado",
+      "success": "Novo estado do piloto carregado com sucesso.",
+      "incomplete-title": "Importação de Piloto Incompleta",
+      "actors-not-created": "{count} atores não puderam ser criados ou atualizados.",
+      "custom-skill": "Perícia Personalizada",
+      "import-lcps-hint": "Importe todos os LCPs necessários primeiro usando o <b>Gerenciador de Compêndios Lancer</b>.",
+      "items-not-found": "{count} itens não puderam ser encontrados.",
+      "missing-actors-header": "Os seguintes Atores não puderam ser criados ou atualizados:",
+      "missing-items-header": "Os seguintes Itens não foram encontrados no compêndio e não puderam ser importados:",
+      "partially-loaded": "O novo estado de {name} foi parcialmente carregado.",
+      "see-dialog": "Veja o diálogo para detalhes."
+    },
+    "defaults": {
+      "base-profile": "Perfil Base",
+      "new-action": "Nova ação",
+      "new-counter": "Novo Contador",
+      "new-power": "Novo Poder",
+      "new-rank": "Novo Rank",
+      "new-trait": "Novo Traço",
+      "standard-profile": "Perfil Padrão",
+      "terse-description": "Descrição Curta",
+      "unnamed-organization": "Organização Sem Nome",
+      "unnamed-reserve": "Reserva Sem Nome"
+    },
+    "hotbar": {
+      "agility": "Agilidade - {name}",
+      "basic-attack": "Ataque Básico - {name}",
+      "damage": "Dano - {name}",
+      "engineering": "Engenharia - {name}",
+      "full-repair": "Reparo Total - {name}",
+      "grit": "Grit - {name}",
+      "hull": "Casco - {name}",
+      "item-damage": "Dano de {name}",
+      "overcharge": "Sobrecarga - {name}",
+      "overheat": "Superaquecer - {name}",
+      "scan": "Escanear - {name}",
+      "stabilize": "Estabilizar - {name}",
+      "structure": "Estrutura - {name}",
+      "system": "Sistema - {name}",
+      "tech-attack": "Ataque Técnico - {name}",
+      "tier": "Nível - {name}"
+    },
+    "loadout-validation": {
+      "flex-mount-conflict": "Suportes Flex podem ter duas armas Auxiliares ou uma arma Principal.",
+      "superheavy-bracing": "Armas Superpesadas exigem que um suporte seja definido como \"Braçamento\".",
+      "weapon-too-big": "Arma de tamanho {weapon} não cabe em um encaixe de tamanho {fitting}."
+    },
+    "roll": {
+      "burn-cleared": "QUEIMADURA REMOVIDA!",
+      "burn-damage": "Dano de Queimadura",
+      "burn-eng": "QUEIMADURA :: ENG",
+      "cascade": "CASCATA",
+      "core-activation": "ATIVAÇÃO DE NÚCLEO :: {name}",
+      "damage-roll": "Rolagem de Dano",
+      "e-def": "DEF-E",
+      "equipment-destruction": "Destruição de Equipamento",
+      "evasion": "EVASÃO",
+      "full-repair-notice": "Aviso: {name} foi totalmente reparado.",
+      "has-stabilized": "{name} SE ESTABILIZOU",
+      "is-overcharging": "{name} ESTÁ SOBRECARREGANDO",
+      "item-damage": "DANO DE {name}",
+      "reserve": "RESERVA :: {name}",
+      "stress-damage": "Dano de Estresse",
+      "structure-damage": "Dano de Estrutura",
+      "system-destruction": "Destruição de Sistema",
+      "system-destruction-desc": "Em um 4–6, um sistema à sua escolha é destruído",
+      "tech-attack": "ATAQUE TÉCNICO",
+      "unknown-action": "AÇÃO DESCONHECIDA",
+      "weapon-damage": "dano de {name}",
+      "weapon-destruction": "Destruição de Arma",
+      "weapon-destruction-desc": "Em um 1–3, todas as armas em um suporte à sua escolha são destruídas",
+      "cascade-check": "TESTE DE CASCATA"
+    },
+    "scan": {
+      "enemy-unknown": "Inimigo Desconhecido",
+      "exotic-system": "SISTEMA EXÓTICO DESCONHECIDO",
+      "exotic-tech-attack": "ATAQUE TÉCNICO EXÓTICO DESCONHECIDO",
+      "exotic-trait": "TRAÇO EXÓTICO DESCONHECIDO",
+      "exotic-weapon": "ARMA EXÓTICA DESCONHECIDA",
+      "unknown": "Desconhecido",
+      "unknown-class": "Classe Desconhecida"
+    },
+    "welcome": {
+      "alt": "Desenvolvido com Lancer",
+      "changelog": "Registro de Alterações",
+      "faq": "Perguntas Frequentes",
+      "legal": "Informações Legais",
+      "migrating": "Migrando de Versões Anteriores",
+      "recommended-modules": "Módulos Recomendados",
+      "wiki": "Confira as {faq} do projeto e os {modules} para mais informações sobre como usar o sistema."
+    },
+    "settings": {
+      "migration-version": "Versão de Migração do Sistema",
+      "core-data-version": "Versão dos Dados do Lancer",
+      "installed-lcps": "LCPs Instalados",
+      "tags": "Tags"
+    },
+    "document-type": {
+      "core_bonus": {
+        "singular": "Bônus de Núcleo",
+        "plural": "Bônus de Núcleo"
+      },
+      "deployable": {
+        "singular": "Implantável",
+        "plural": "Implantáveis"
+      },
+      "frame": {
+        "singular": "Chassi",
+        "plural": "Chassis"
+      },
+      "license": {
+        "singular": "Licença",
+        "plural": "Licenças"
+      },
+      "mech": {
+        "singular": "Mecha",
+        "plural": "Mechas"
+      },
+      "mech_system": {
+        "singular": "Sistema de Mecha",
+        "plural": "Sistemas de Mecha"
+      },
+      "mech_weapon": {
+        "singular": "Arma de Mecha",
+        "plural": "Armas de Mecha"
+      },
+      "npc": {
+        "singular": "PNJ",
+        "plural": "PNJs"
+      },
+      "npc_class": {
+        "singular": "Classe de PNJ",
+        "plural": "Classes de PNJ"
+      },
+      "npc_feature": {
+        "singular": "Característica de PNJ",
+        "plural": "Características de PNJ"
+      },
+      "npc_template": {
+        "singular": "Modelo de PNJ",
+        "plural": "Modelos de PNJ"
+      },
+      "organization": {
+        "singular": "Organização",
+        "plural": "Organizações"
+      },
+      "pilot": {
+        "singular": "Piloto",
+        "plural": "Pilotos"
+      },
+      "pilot_armor": {
+        "singular": "Armadura de Piloto",
+        "plural": "Armaduras de Piloto"
+      },
+      "pilot_gear": {
+        "singular": "Equipamento de Piloto",
+        "plural": "Equipamentos de Piloto"
+      },
+      "pilot_weapon": {
+        "singular": "Arma de Piloto",
+        "plural": "Armas de Piloto"
+      },
+      "reserve": {
+        "singular": "Reserva",
+        "plural": "Reservas"
+      },
+      "skill": {
+        "singular": "Perícia",
+        "plural": "Perícias"
+      },
+      "status": {
+        "singular": "Estado",
+        "plural": "Estados"
+      },
+      "talent": {
+        "singular": "Talento",
+        "plural": "Talentos"
+      },
+      "bond": {
+        "singular": "Vínculo",
+        "plural": "Vínculos"
+      },
+      "weapon_mod": {
+        "singular": "Mod de Arma",
+        "plural": "Mods de Arma"
+      },
+      "unknown": {
+        "singular": "Tipo desconhecido: {type}",
+        "plural": "Tipos desconhecidos: {type}"
+      }
+    },
+    "refs": {
+      "async-not-handled": "Async ainda não suportado",
+      "missing-item": "Item ausente"
+    },
+    "enum": {
+      "action": "Ação",
+      "academic": "Acadêmica",
+      "ai": "IA",
+      "armor": "Armadura",
+      "artillery": "Artilharia",
+      "aux": "Auxiliar",
+      "aux-aux": "Aux/Aux",
+      "auxiliary": "Auxiliar",
+      "balanced": "Equilibrado",
+      "blast": "Explosão",
+      "biological": "Biológico",
+      "bonus": "Bônus",
+      "burn": "Queimadura",
+      "burst": "Rajada",
+      "cannon": "Canhão",
+      "cone": "Cone",
+      "condition": "Condição",
+      "controller": "Controlador",
+      "cqb": "CQB",
+      "criminal": "Criminosa",
+      "defender": "Defensor",
+      "deployable": "Implantável",
+      "drone": "Drone",
+      "e-defense": "E-Defesa",
+      "effect": "Efeito",
+      "encounter": "Encontro",
+      "energy": "Energia",
+      "entertainment": "Entretenimento",
+      "evasion": "Evasão",
+      "explosive": "Explosivo",
+      "flex": "Flexível",
+      "flight-system": "Sistema de Voo",
+      "free": "Livre",
+      "full": "Completa",
+      "full-tech": "Técnica Completa",
+      "grenade": "Granada",
+      "heavy": "Pesada",
+      "humanitarian": "Humanitária",
+      "industrial": "Industrial",
+      "integrated": "Integrada",
+      "invade": "Invadir",
+      "kinetic": "Cinético",
+      "launcher": "Lançador",
+      "line": "Linha",
+      "main": "Principal",
+      "main-aux": "Principal/Aux",
+      "mech": "Mecha",
+      "melee": "Corpo a corpo",
+      "military": "Militar",
+      "mine": "Mina",
+      "mission": "Missão",
+      "mod": "Mod",
+      "nexus": "Nexus",
+      "next-round": "Próxima Rodada",
+      "next-turn": "Próximo Turno",
+      "none": "Nenhuma",
+      "organization": "Organização",
+      "other": "Outra",
+      "passive": "Passiva",
+      "political": "Política",
+      "project": "Projeto",
+      "protocol": "Protocolo",
+      "quick": "Rápida",
+      "quick-tech": "Técnica Rápida",
+      "range": "Alcance",
+      "reaction": "Reação",
+      "resources": "Recursos",
+      "rifle": "Rifle",
+      "round": "Rodada",
+      "scene": "Cena",
+      "scientific": "Científica",
+      "shield": "Escudo",
+      "ship": "Nave",
+      "specialty": "Especialidade",
+      "squad": "Esquadrão",
+      "status": "Estado",
+      "striker": "Atacante",
+      "superheavy": "Superpesada",
+      "support": "Suporte",
+      "system": "Sistema",
+      "tactical": "Tático",
+      "tech": "Técnico",
+      "threat": "Ameaça",
+      "thrown": "Arremesso",
+      "trait": "Traço",
+      "turn": "Turno",
+      "unlimited": "Ilimitado",
+      "unknown": "Desconhecido",
+      "variable": "Variável",
+      "vehicle": "Veículo",
+      "weapon": "Arma"
+    }
+  },
+  "LANCERINITIATIVE": {
+    "COMBAT": {
+      "activateCombatantTurn": "Iniciar o turno deste combatente",
+      "deactivateCombatantTurn": "Encerrar o turno deste combatente"
+    },
+    "IconSettingsMenu": "Configurações de Ícone",
+    "Icon": "Ícone de Ação",
+    "IconDesc": "Classes CSS que definem o ícone de ativação.",
+    "DeactivateIcon": "Ícone de Desativação",
+    "DeactivateIconDesc": "Classes CSS que definem o ícone de desativação.",
+    "IconSize": "Tamanho do Ícone",
+    "IconPreview": "Pré-visualização do Ícone",
+    "PCColor": "Cor de Jogador",
+    "PCColorDesc": "Padrão: #44abe0",
+    "FriendlyColor": "Cor de Aliado",
+    "FriendlyColorDesc": "Padrão: #44abe0",
+    "NeutralColor": "Cor de Neutro",
+    "NeutralColorDesc": "Padrão: #146464",
+    "EnemyColor": "Cor de Inimigo",
+    "EnemyColorDesc": "Padrão: #d98f30",
+    "DoneColor": "Cor de Inativo",
+    "DoneColorDesc": "Padrão: #aaaaaa",
+    "ActivatedLast": "Unidades Ativadas por Último",
+    "ActivatedLastDesc": "Move as unidades que já jogaram para o final do rastreador.",
+    "SortTracker": "Ordenar o Rastreador",
+    "SortTrackerDesc": "Move a unidade cujo turno está em andamento para o topo do rastreador e as unidades que já jogaram para o final.",
+    "EnableInitiative": "Ativar Rolagem de Iniciativa",
+    "EnableInitiativeDesc": "Adiciona um botão aos combatentes controlados para rolar iniciativa",
+    "AddActivation": "Adicionar Ativação",
+    "RemoveActivation": "Remover Ativação",
+    "UndoActivation": "Desfazer Ativação"
+  }
+}

@@ -1,0 +1,14 @@
+<form class="{{cssClass}}" onsubmit="event.preventDefault()">
+  <div class="card">
+    <span class="lancer-header lancer-primary">{{localize "lancer.html-editor.edit-field"}}</span>
+
+    <div class="big-editor">
+      {{editor text target="text" button=false owner=true editable=true}}
+    </div>
+
+    <button class="dialog-button done-button">
+      <i class="fas fa-save"></i>
+      {{localize "lancer.ui.save"}}
+    </button>
+  </div>
+</form>

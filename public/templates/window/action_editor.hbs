@@ -1,0 +1,24 @@
+<form>
+    <div class="flexcol">
+        {{{std-text-input "action.name" label=(localize "lancer.action-editor.action-name")}}}
+        {{{std-text-input "action.lid" label=(localize "lancer.action-editor.action-id")}}}
+        <div class="flexrow">
+            {{{std-select "action.activation" activation_type label=(localize "lancer.item-sheet.type")}}}
+            {{{std-checkbox "action.tech_attack" label=(localize "lancer.action-editor.is-tech-attack")}}}
+        </div>
+        {{{std-text-input "action.init" label=(localize "lancer.action-editor.reaction-init")}}}
+        {{{std-text-input "action.trigger" label=(localize "lancer.action-editor.reaction-trigger")}}}
+        {{{std-num-input "action.cost" label=(localize "lancer.action-editor.cost")}}}
+        {{{std-text-input "action.frequency" label=(localize "lancer.action-editor.frequency")}}}
+        {{{std-num-input "action.heat_cost" label=(localize "lancer.action-editor.heat-cost")}}}
+        {{{std-text-input "action.terse" label=(localize "lancer.action-editor.terse-description")}}}
+        <!-- TODO: Synergy --> 
+        <!-- TODO: damage and range
+        {{{item-edit-arrayed-damage "action.damage" "DAMAGE"}}}
+        {{{item-edit-arrayed-range "action.range" (localize "lancer.item-sheet.range")}}}
+        -->
+    </div>
+
+    {{> dialog-save-buttons}}
+</form>
+
