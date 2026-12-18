@@ -38,27 +38,27 @@
   "suggestedNextTours": [],
   "localization": {
     "lancer.tour.attack-dialog": {
-      "title": "Attack Dialog",
-      "description": "Using the LANCER sliding HUD attack dialog",
+      "title": "Diálogo de Ataque",
+      "description": "Usando o diálogo de ataque do HUD deslizante do LANCER",
       "accuracy": {
-        "title": "Accuracy",
-        "content": "Confirm the Accuracy bonuses here"
+        "title": "Precisão",
+        "content": "Confirme os bônus de Precisão aqui"
       },
       "difficulty": {
-        "title": "Difficulty",
-        "content": "Confirm any Difficulty penalties here"
+        "title": "Dificuldade",
+        "content": "Confirme quaisquer penalidades de Dificuldade aqui"
       },
       "template": {
-        "title": "Place a Measured Template",
-        "content": "If the attack is an AoE attack, this button will allow you to place a measured template. Scrollwheel rotates the template and left click confirms placement. Targets will be automatically selected when to template is placed."
+        "title": "Colocar um Modelo de Medição",
+        "content": "Se o ataque for um ataque de área (AoE), este botão permitirá colocar um modelo de medição. A roda do mouse gira o modelo e o clique esquerdo confirma o posicionamento. Os alvos serão selecionados automaticamente quando o modelo for posicionado."
       },
       "targeting": {
-        "title": "Targets",
-        "content": "Any targets, whether manually selected or automatically selected using a template will appear here allowing individual bonuses and penalties to be applied as necessary."
+        "title": "Alvos",
+        "content": "Quaisquer alvos, selecionados manualmente ou automaticamente por meio de um modelo, aparecerão aqui, permitindo aplicar bônus e penalidades individuais conforme necessário."
       },
       "finish": {
-        "title": "Finishing up",
-        "content": "Once targets, bonuses and penalties are verified, confirm or cancel here."
+        "title": "Finalizando",
+        "content": "Depois de verificar os alvos, bônus e penalidades, confirme ou cancele aqui."
       }
     }
   }

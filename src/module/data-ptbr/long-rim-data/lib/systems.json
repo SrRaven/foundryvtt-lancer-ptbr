@@ -1,0 +1,601 @@
+[
+  {
+    "id": "ms_multi_gear_maneuver_system",
+    "name": "Sistema de manobra multi-engrenagem",
+    "type": "System",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "SSC",
+    "license": "Atlas",
+    "license_level": 1,
+    "actions": [
+      {
+        "name": "Tirolesa de Fogo",
+        "activation": "Quick",
+        "detail": "Você dispara uma tirolesa de 8 espaços que conecta 2 espaços livres na linha de visão, um dos quais deve estar adjacente a você. Ambas as extremidades devem ser fixadas a uma superfície, como parede ou chão. Ele é ativado no final do seu turno com os seguintes benefícios: <ul> <li> Personagens de tamanho 1/2 adjacentes a qualquer extremidade da linha podem se mover para a outra extremidade como uma ação rápida, desde que sejam capazes de agarrá-la. Eles podem desembarcar em qualquer ponto da linha, se desejarem. </li> <li>Sempre que personagens de Tamanho 1 ou maior cruzam o espaço ocupado pela linha pela primeira vez em uma rodada ou iniciam seu turno dentro de uma, eles devem ter sucesso em um teste de Agilidade ou cairão Propensos. </li> </ul>Qualquer personagem adjacente ao início ou ao final da linha pode destrui-la obtendo sucesso em um teste de Casco como uma ação rápida ou realizando com sucesso um ataque corpo a corpo contra qualquer uma das extremidades. A linha tem 1 HP e Evasão 10. Destruir a tirolesa dessa forma não destrói este sistema. Caso contrário, a linha dura até você usar este sistema novamente."
+      }
+    ],
+    "description": "Utilizado pelos caçadores Sparri para colmatar as vastas lacunas na camada de gelo que cobre o seu mundo, este sistema é muito procurado por aventureiros e aventureiros em todo o planeta.",
+    "license_id": "mf_atlas"
+  },
+  {
+    "id": "ms_jäger_kunst_i",
+    "name": "Jäger Kunst I",
+    "type": "System",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 1
+      }
+    ],
+    "source": "SSC",
+    "license": "Atlas",
+    "license_level": 2,
+    "actions": [
+      {
+        "name": "Jäger Kunst I",
+        "activation": "Protocol",
+        "detail": "Pelo resto do turno, sempre que você se mover adjacente a um objeto ou pedaço de terreno independente maior que você, você se move 2 espaços em qualquer direção como uma ação livre, ignorando engajamento e reações, correndo, cambaleando ou deslizando. Você pode fazer isso várias vezes por turno, mas apenas uma vez para cada objeto ou pedaço de terreno único."
+      }
+    ],
+    "description": "Baseado nas artes marciais hardsuit anteriores, Jäger Kunst leva a forma além dos parâmetros humanos, permitindo ações e movimentos mais rápidos do que o pensamento humano. Muitos trajes Atlas podem ser impressos com um conjunto de formas de combate já habilitadas, embora deixar o chassi realizar esses movimentos sem que o usuário primeiro os aprenda possa levar a autolesões catastróficas."
+  },
+  {
+    "id": "ms_ricochet_blades",
+    "name": "Lâminas de Ricochete",
+    "type": "System",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 3
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "SSC",
+    "license": "Atlas",
+    "license_level": 2,
+    "actions": [
+      {
+        "name": "Lançar lâmina de ricochete",
+        "activation": "Quick",
+        "detail": "Como uma ação rápida, você lança uma lâmina que ricocheteia ao longo do caminho da linha 3, causando 2 de Dano Cinético a todos os personagens dentro da área afetada. Se a linha inicial atingir um pedaço de terreno ou objeto de Tamanho 1 ou maior, desenhe outro caminho de linha 3 a partir desse objeto em uma nova direção que não se sobreponha ao objeto no qual ela ricocheteou. Personagens dentro da área afetada devem ter sucesso em um teste de Agilidade ou sofrerão 1d6+3 de dano cinético."
+      }
+    ],
+    "description": "Essas lâminas em forma de disco são projetadas, produzidas e acabadas à mão pelo enclave de lâminas de Toledo da SSC. O material é flexível o suficiente para saltar ao bater em superfícies, mas afiado o suficiente para cortar ossos e metal. Ao contrário das armas afiadas fabricadas pelo enclave mais restritivo de Terashima, o enclave de Toledo produz estas armas com a expectativa de que serão utilizadas e descartadas. Isto não afeta a sua qualidade, mas leva à escassez de oferta de vez em quando – esta exclusividade é intencional. Devido à sua relativa raridade, os discos de Toledo são frequentemente usados ​​como moeda pelas espadas Sparri; seu uso em combate ou caça é uma marca de status.",
+    "license_id": "mf_atlas"
+  },
+  {
+    "id": "ms_jäger_kunst_ii",
+    "name": "Jäger Kunst II",
+    "type": "System",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 3
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "SSC",
+    "license": "Atlas",
+    "license_level": 3,
+    "actions": [
+      {
+        "name": "Confronto Fatal",
+        "activation": "Reaction",
+        "frequency": "1/round",
+        "trigger": "Você sofre dano ou causa dano com um ataque corpo a corpo",
+        "detail": "Depois que o dano for resolvido, você e seu alvo fazem um teste contestado de Casco ou Agilidade (cada grupo escolhe qual rolar). O perdedor é derrubado, sofre 1d6 de dano cinético e é repelido 3 espaços na direção escolhida pelo vencedor. O vencedor poderá então mover 3 espaços em qualquer direção, ignorando o envolvimento e não provocando reações. O perdedor pode sofrer imediatamente 2 PA de dano cinético para forçar a disputa a ser lançada novamente. Este dano não pode ser evitado ou reduzido de forma alguma.<br>Se o resultado for um empate, a disputa termina imediatamente. Caso contrário, a disputa continua até que um personagem perca sem forçar uma nova jogada ou sofra dano estrutural, caso em que perde imediatamente."
+      }
+    ],
+    "description": "As mais raras molduras Atlas podem ser impressas com as memórias musculares incorporadas dos mestres da Jäger Kunst: o velho Sparri e outros que dedicaram vidas à sua arte marcial. A SSC não recomenda o uso desses sistemas embarcados sem o preparo corporal adequado e não liberará esses programas para pilotos não qualificados.",
+    "license_id": "mf_atlas"
+  },
+  {
+    "id": "ms_hardpoint_reinforcement",
+    "name": "Reforço de Hardpoint",
+    "type": "Shield",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_shield"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Caliban",
+    "license_level": 2,
+    "effect": "Contanto que você não esteja Lento ou Imobilizado, você ganha Resistência a todos os danos durante o seu turno.",
+    "description": "Também desenvolvidos no projeto de campo Titan-Enceladus em andamento da IPS-N, os sistemas de reforço de hardpoint fortalecem ainda mais as estruturas, garantindo um aumento geral no chassi Caliban TTK.",
+    "license_id": "mf_caliban"
+  },
+  {
+    "id": "ms_spike_charges",
+    "name": "Taxas de pico",
+    "type": "Deployable",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_grenade"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Caliban",
+    "license_level": 2,
+    "actions": [
+      {
+        "name": "Granada de Espigão",
+        "activation": "Quick",
+        "detail": "Jogue uma Granada de Espigão em um alvo dentro do Alcance 5. Seu alvo deve passar em um teste de Agilidade ou a granada será anexada a ele e se armará. Ele é anexado automaticamente a objetos. No início ou no final de qualquer turno, enquanto uma granada de espinhos estiver acoplada, você poderá detonar todas as granadas de espinhos armadas como reação. Os personagens aos quais eles estão anexados sofrem 1d6+3 de dano cinético e são repelidos 3 espaços na direção de sua escolha, enquanto os objetos apenas sofrem o dano. Os personagens podem separar granadas de espinhos de si mesmos passando por outro teste de Agilidade como uma ação rápida em seu turno. Todas as granadas se destacam no final da cena."
+      }
+    ],
+    "deployables": [
+      {
+        "name": "Mina de espinhos",
+        "activation": "Quick",
+        "type": "Mine",
+        "range": [
+          {
+            "type": "Burst",
+            "val": 2
+          }
+        ],
+        "detail": "Uma vez ativado, os personagens dentro de um Burst 2 devem passar por um teste de Agilidade ou uma granada de espinhos será anexada a eles conforme descrito acima."
+      }
+    ],
+    "description": "Originalmente projetadas como uma variante de carga para uso com o Hammer U-RPL, as cargas de espinhos carregam dezenas de flechas endurecidas projetadas para tombar, ricochetear e perfurar após a detonação do projétil, destruindo carne e alvos macios com puro torque. Como carga útil para granadas ativadas por impacto e minas ativadas por proximidade, esses dispositivos encontraram seu uso primeiro em combate micro/gravidade nula, em que naves e unidades fora de controle poderiam ser transformadas em mísseis. No combate gravitacional, este sistema é menos mortal, mas não menos caótico.",
+    "license_id": "mf_caliban"
+  },
+  {
+    "id": "ms_rapid_maneuver_jets",
+    "name": "Jatos de manobra rápida",
+    "type": "System",
+    "sp": 4,
+    "tags": [
+      {
+        "id": "tg_overshield"
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 1
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Caliban",
+    "license_level": 3,
+    "effect": "1/rodada, quando você impulsiona, você voa, ganha Sobre-escudo 3 e ignora o envolvimento e pode passar livremente por espaços ocupados por personagens maiores (mas não termina seu turno nos espaços deles). Você deve terminar esse movimento em um espaço onde possa ficar de pé, caso contrário você cairá.",
+    "synergies": [
+      {
+        "locations": [
+          "boost"
+        ],
+        "detail": "1/rodada, quando você impulsiona, você voa, ganha Sobre-escudo 3 e ignora o envolvimento e pode passar livremente por espaços ocupados por personagens maiores (mas não termina seu turno nos espaços deles). Você deve terminar esse movimento em um espaço onde possa ficar de pé, caso contrário você cairá."
+      }
+    ],
+    "description": "Simplificando e miniaturizando ainda mais o sistema Ramjet do IPS-N, o novo pacote de volatilidade do quadro RMJ do IPS-N aumenta o envelope de controle do chassi, garantindo que seu piloto possa manter maior mobilidade no ritmo. Esse controle, juntamente com um aumento bruto na velocidade, torna qualquer chassi muito mais difícil de ser acionado com sucesso.",
+    "license_id": "mf_caliban"
+  },
+  {
+    "id": "ms_forge_clamps",
+    "name": "Grampos de Forja",
+    "type": "System",
+    "sp": 1,
+    "source": "HORUS",
+    "license": "Kobold",
+    "license_level": 1,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Você afunda as mandíbulas de sua pinça em um objeto adjacente ou pedaço de terreno de Tamanho 1 ou maior. Você fica imobilizado, mas ganha imunidade a empurrões e propensas. Este efeito termina se aquilo em que você está preso for destruído ou se você soltar o grampo como protocolo."
+      }
+    ],
+    "description": "Reaproveitados a partir de pinças de fundição de policreto, esses manipuladores simples são incrivelmente resistentes ao calor e à deformação. Usando os protocolos KOBOLD, os grampos de forja anteriormente inertes tornam-se as superfícies aderentes para finas bainhas de plasma; como lâminas, eles podem cortar armaduras, terra ou anteparas com facilidade. Uma tática comum envolve “lançar” plasma através dos grampos, fundindo-os ao seu alvo até que o piloto Kobold os “libere”.",
+    "license_id": "mf_kobold"
+  },
+  {
+    "id": "ms_seismic_pulse",
+    "name": "Estripador Sísmico",
+    "type": "System",
+    "sp": 2,
+    "source": "HORUS",
+    "license": "Kobold",
+    "license_level": 2,
+    "actions": [
+      {
+        "activation": "Full",
+        "detail": "Você libera um pulso sísmico no caminho da linha 10: os personagens na área afetada devem passar em um salvamento de casco ou serão derrubados e todos os objetos e pedaços de terreno recebem automaticamente 10 PA de dano de energia. Se isso destruir um pedaço de terreno ou objeto, ele explodirá com uma área de Explosão 1. Personagens pegos na área de terreno ou objetos explodindo devem passar em um teste de Agilidade ou sofrerão 2d6 de dano explosivo. Se passarem, sofrem metade do dano. Cada personagem só pode ser afetado por uma dessas explosões por vez, mesmo que várias se sobreponham."
+      }
+    ],
+    "description": "Uma arma mortal criada a partir de cargas de formato simples – o catalisador perfeito para a insurreição. Facilmente obtidas e disfarçadas como equipamento necessário para a mineração explosiva, as cargas manipuladas para produzir um pulso sísmico linear eram comuns nos primeiros dias da atividade Ingrata. À medida que a segurança Barónica adaptava as suas estratégias, os Ingratos também o faziam; agora, estes dispositivos explosivos, outrora simples, são muito mais complexos – mais difíceis de detectar e muito mais mortais.",
+    "license_id": "mf_kobold"
+  },
+  {
+    "id": "ms_purifying_code",
+    "name": "Código Purificador",
+    "type": "System",
+    "sp": 2,
+    "source": "HORUS",
+    "license": "Kobold",
+    "license_level": 3,
+    "actions": [
+      {
+        "name": "FLAW_plus",
+        "activation": "Invade",
+        "detail": "Você injeta um vírus memético baseado em proximidade no reator do alvo. No final do próximo turno, se eles não estiverem adjacentes a outro personagem ou pedaço de terreno de Tamanho 1 ou maior, o vírus é catalisado e eles sofrem 1d6+2 PA de dano explosivo. Uma vez catalisado, o efeito termina.<br>Um personagem só pode ser afetado por uma opção do Código Purificador por vez e está ciente de seus efeitos."
+      },
+      {
+        "name": "FLAW_menos",
+        "activation": "Invade",
+        "detail": "Você injeta um vírus memético baseado em proximidade no reator do alvo. No final do próximo turno, se eles estiverem adjacentes a outro personagem ou pedaço de terreno de Tamanho 1 ou maior, o vírus é catalisado e eles sofrem 1d6+2 PA de dano explosivo. Uma vez catalisado, o efeito termina.<br>Um personagem só pode ser afetado por uma opção do Código Purificador por vez e está ciente de seus efeitos"
+      }
+    ],
+    "description": "A chave para a criação do KOBOLD – um código aparentemente simples que desbloqueia limitadores de segurança de reatores em mecanismos de mineração civis. Isso também traz a única evidência que aponta para um possível criador: “Cachorro”.",
+    "license_id": "mf_kobold"
+  },
+  {
+    "id": "ms_immolate",
+    "name": "IMOLAR",
+    "type": "System",
+    "sp": 2,
+    "source": "HORUS",
+    "license": "Kobold",
+    "license_level": 3,
+    "actions": [
+      {
+        "name": "Ejetar escória",
+        "activation": "Invade",
+        "detail": "Você força o reator do alvo a ejetar líquido em chamas em uma área de Burst 2 ao redor dele, sem afetar o espaço que ocupam. A área afetada torna-se um terreno difícil e os personagens que iniciam seu turno nela ou que entram nela pela primeira vez em uma rodada devem ter sucesso em um salvamento de Engenharia ou sofrer 2 Calor e 1 Queimadura. O líquido esfria e se dissipa no final do seu próximo turno."
+      },
+      {
+        "name": "Punção Fundida",
+        "activation": "Invade",
+        "detail": "Até o final do próximo turno do alvo, a blindagem do reator fica temporariamente quebrada. Eles recebem 2 Queima para cada espaço que movem voluntariamente (até um máximo de 6 Queima)."
+      }
+    ],
+    "description": "O código do Kobold PG é único, pois pode ser injetado em mecanismos de mineração civis existentes, permitindo-lhes interagir com o conjunto completo de armas e sistemas adaptados e amplamente improvisados. O processo ignora totalmente as impressoras; no entanto, ao evitar as restrições das impressoras monitoradas pela União, o processo também evita padrões de segurança amplamente aceitos – um tema comum entre os PGs da HORUS. Sem reguladores ou padrões consistentes no envelope operacional do K-PG, alguns pilotos descobriram os limites terminais de seus chassis da maneira mais difícil.",
+    "license_id": "mf_kobold"
+  },
+  {
+    "id": "ms_tear_firmament",
+    "name": "Pesadelo Errante",
+    "type": "Tech",
+    "sp": 1,
+    "source": "HORUS",
+    "license": "Lich",
+    "license_level": 1,
+    "actions": [
+      {
+        "activation": "Full Tech",
+        "name": "Pesadelo Errante",
+        "detail": "Você gera uma zona Blast 2 de fluxo de tempo distorcido dentro dos SENSORES e da linha de visão que afeta todos os personagens, exceto você. Personagens dentro da área afetada não podem realizar reações e, se começarem seu turno dentro dela, deverão ter sucesso em um salvamento de Sistemas ou sofrerão 2 Aquecimentos e ficarão Lentos até o final do próximo turno. Este efeito dura até que esta ação seja realizada novamente ou a cena termine."
+      }
+    ],
+    "description": "Alto-falante 1 (M.A2.SP1) [Áudio, Duração: 150:06][Datado 7658U, 35:50] (recuperado: GZ Alhambra) [UIBTERMAGANT-TANGENT ROYAL]<br>\"Para onde vai? Para onde vai? Para onde vai? Para onde vai? Para onde vai? Para onde vai? Para onde vai? Para onde vai? Para onde vai vai? Para onde vai?",
+    "license_id": "mf_lich"
+  },
+  {
+    "id": "ms_rewrite",
+    "name": "Tempo Antilinear",
+    "type": "Tech",
+    "sp": 2,
+    "source": "HORUS",
+    "license": "Lich",
+    "license_level": 2,
+    "actions": [
+      {
+        "activation": "Quick Tech",
+        "detail": "Escolha um personagem em Sensores e linha de visão. Eles eliminam todas as condições, exceto Atordoado, que não foram autoinfligidas, e você recebe imediatamente todas as condições que eles eliminaram até o final do seu próximo turno."
+      }
+    ],
+    "description": "M.A2.SP1 [Loop de áudio, duração 93:03][Datado 5008U, 16:50] (recuperado: GZ Alhambra) [UIB-TERMAGANTTANGENT ROYAL]<br>“Nunca estive aqui: não sei onde é aqui: Ainda não aconteceu: Uma vez, eu estive: nunca estive aqui: Você é tudo que vejo: Como você pode ser tudo que vejo: Onde estou: Onde eu fui: nunca estive aqui…”",
+    "license_id": "mf_lich"
+  },
+  {
+    "id": "ms_unhinge_chronoflow",
+    "name": "Cronologia Desequilibrada",
+    "type": "Tech",
+    "sp": 2,
+    "source": "HORUS",
+    "license": "Lich",
+    "license_level": 2,
+    "actions": [
+      {
+        "name": "Pressa",
+        "activation": "Quick Tech",
+        "detail": "Escolha um personagem dentro de Sensores e linha de visão. Pelo resto desta cena, ou até que sofram dano, eles podem Reforçar 1/rodada como uma ação livre durante seu turno."
+      },
+      {
+        "name": "Pesado",
+        "activation": "Quick Tech",
+        "detail": "Escolha um personagem dentro de Sensores e linha de visão. Eles devem passar em um salvamento de Sistemas ou sofrer 2 Heat, ficarem Lentos e incapazes de reagir. Este efeito termina se eles sofrerem qualquer quantidade de dano ou fizerem um salvamento de Sistemas bem-sucedido como uma ação rápida."
+      }
+    ],
+    "description": "M.A2.SP2 [Loop de áudio, instância de desvio nº 1, carimbo de data / hora 45:50] (recuperado: GZ Alhambra) [UIBTERMAGANT-TANGENT ROYAL]<br>“Escuro. Molhado. Beba fundo e desça. A água é quente e boa. É muito movimentado aqui, embora você não possa ver. Os nadadores estão curiosos. A pulga sempre pula de vez em quando. Ela vai beber tudo. Ela vai beber. profundo—“",
+    "license_id": "mf_lich"
+  },
+  {
+    "id": "ms_stay_of_execution",
+    "name": "Suspensão de Execução",
+    "type": "Tech",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_limited",
+        "val": 2
+      }
+    ],
+    "source": "HORUS",
+    "license": "Lich",
+    "license_level": 3,
+    "actions": [
+      {
+        "activation": "Quick Tech",
+        "detail": "Escolha você mesmo ou outro personagem dentro dos sensores e da linha de visão. Seu alvo ganha Imunidade a todos os danos e efeitos de fontes externas até o final do próximo turno, momento em que ele fica ATORDOADO até o final do turno seguinte. Nada pode impedir ou eliminar esta condição.<br>Durante esse tempo, quaisquer efeitos ativos em seu alvo são congelados no tempo - efetivamente pausados ​​- e quaisquer cronômetros relevantes não fazem contagem regressiva (por exemplo, condições que expirariam no final do turno agora expiram no final do turno seguinte, os cronômetros de fusão do reator não diminuem, etc.).<br>Um personagem relutante pode ignorar este efeito com um salvamento de Sistemas bem-sucedido."
+      }
+    ],
+    "description": "Palestrante 1 (M.A2.SP1) [Áudio, Duração: 150:06][Datado 5006U, 01:50] (recuperado: GZ Alhambra) [UIBTERMAGANT-TANGENT ROYAL]<br>“Senti a bala me rasgar. Senti a bala me rasgar. Senti a pressão e era meu irmão, seu punho, meu peito, e eu estava deitado de costas e o céu estava azul, e minha mãe gritou com ele e a bala nunca havia me atingido, e o legionário que atirou em mim ainda não havia puxado o gatilho, então eu o matei, bebi profundamente e o matei.",
+    "license_id": "mf_lich"
+  },
+  {
+    "id": "ms_didymos_class_nhp",
+    "name": "PNH Classe DIDYMOS",
+    "type": "AI",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_ai"
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_limited",
+        "val": 3
+      }
+    ],
+    "source": "HORUS",
+    "license": "Lich",
+    "license_level": 3,
+    "actions": [
+      {
+        "name": "Divisão de tempo",
+        "activation": "Quick Tech",
+        "detail": "Escolha você mesmo ou outro personagem dentro dos sensores e da linha de visão. Seu alvo desaparece e você cria uma divisão cronológica em sua linha do tempo, substituindo-os por dois campos de energia paradoxal mutante que aparecem o mais próximo possível de sua posição original. Esses campos são novos caracteres que parecem buracos no espaço do mesmo tamanho e aproximadamente do mesmo formato do seu alvo (embora você não deva olhar para eles por muito tempo). Eles têm 10 HP, SPEED 5, Evasion 5, E-Defense 5, Heat Cap 5 e têm imunidade a todas as condições e status. Eles são controlados pelo jogador do personagem afetado e ambos atuam no turno daquele personagem, começando no próximo turno. As únicas ações que os campos podem realizar são movimentos padrão e Impulsionar, e a única reação que eles podem realizar é dispersar (veja abaixo). Eles são obstruções e garantem cobertura rígida.<br>Se um campo exceder seu limite de calor ou for reduzido a 0 HP, ele desaparece imediatamente. O jogador também pode fazer com que um campo desapareça como uma reação no final do turno de qualquer personagem.<br>Se um campo desaparecer, o outro imediatamente se funde no personagem original, que retorna ao campo no espaço daquele campo. Se ambos os campos desaparecerem ao mesmo tempo, o jogador decide qual campo desaparece primeiro.<br>Um personagem relutante pode ignorar este efeito com um sucesso no salvamento de Sistemas"
+      }
+    ],
+    "description": "PREPARADO POR: UIB-TERMAGANT<br>RECUPERADO PARA: CC_HOME OFFICE<br>REQ DE LIBERAÇÃO: VIGÍLIA SOLENE (ADENDO REAL DA TANGENT)<br>Didymos. Significa gêmeo em uma língua muito antiga. Pode ser um pouco fofo, mas é o nome que nosso barril cuspiu para nós. Observamos Didymos Prime em ação durante a queda da Zona Verde Alhambra, montado em um chassi que inicialmente classificamos como um HORUS Minotaur PG, um dos três que identificamos operando entre a célula Ingrata em Nova Madrassa.<br>Não foi aquele Minotauro.<br>Alhambra caiu em três dias. O Arsenal não estava interessado em desistir, mas decidiu reduzir as perdas e recuar, em vez de esperar por reforços. Nós nos mudamos depois, durante o saque. Nosso contato local [][][][][][][][] nos acompanhou até os novos comandantes de Madrassan, nos apresentou a eles e garantiu uma audiência com o piloto do chassi.<br>Tenho certeza de que você revisou os registros do interrogatório que gravamos. Não sabemos como chegou a Nova Madrassa; os Ingratos dizem que receberam o código inicial de seu contato nos Voladores. Os Voladores negam isso; a entidade, no entanto, está em conformidade com suas descrições de uma entidade chamada “la pulga” ou “A Pulga”. Nós o designamos LICH. Didymos é o animus ativo: o que serve de piloto.<br>Levamos a entidade sob custódia. Não recomendamos dar uma rédea longa a este.",
+    "license_id": "mf_lich"
+  },
+  {
+    "id": "ms_accelerate",
+    "name": "Acelerar",
+    "type": "Tech",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HA",
+    "license": "Sunzi",
+    "license_level": 1,
+    "actions": [
+      {
+        "activation": "Quick Tech",
+        "detail": "Escolha e marque dois espaços livres dentro de sua linha de visão que compartilhem uma superfície e estejam dentro do Alcance 5 um do outro. Os personagens que iniciam seu turno em um desses espaços ou entram em um deles pela primeira vez em uma rodada são empurrados o mais longe possível em linha reta em direção ao outro espaço. Se colidirem com uma obstrução, param de se mover. Eles podem evitar ser empurrados com um salvamento bem-sucedido do Casco. Granadas, Implantáveis ​​ou outros objetos soltos de Tamanho 1 ou menor que são lançados ou implantados em um dos espaços também são empurrados em direção ao outro espaço antes de serem ativados ou detonados. Eles são ativados ou detonados antecipadamente se forem forçados a parar por outro personagem ou objeto. Este efeito dura pelo resto da cena ou até você escolher esta opção Quick Tech novamente."
+      }
+    ],
+    "description": "Guillermo, não é suficiente saber caminhar; Debes saber onde e onde não pisar. O lugar incorreto, e você perderá. É um plano de tela onde construímos nossa casa: pise ligeramente cuando vaya.<br>[Guillermo, não basta saber andar; você deve saber onde e onde não pisar; o local incorreto e você estará perdido. É num plano de teia de aranha que construímos a nossa casa: ande com cuidado quando for.]",
+    "license_id": "mf_sunzi"
+  },
+  {
+    "id": "ms_blink_charges",
+    "name": "Taxas de piscar",
+    "type": "Deployable",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_limited",
+        "val": 3
+      },
+      {
+        "id": "tg_grenade"
+      }
+    ],
+    "source": "HA",
+    "license": "Sunzi",
+    "license_level": 1,
+    "deployables": [
+      {
+        "name": "Pisque meu",
+        "type": "Mine",
+        "detail": "Uma vez detonado, o personagem que o acionou deve passar em um salvamento de Engenharia ou ser teletransportado para um espaço livre e válido de sua escolha dentro do Alcance 5 da mina e ficar ATOLADO até o final do próximo turno. Se eles passarem, eles ainda se teletransportarão, mas não ficarão presos."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Granada de Dobra",
+        "activation": "Quick",
+        "detail": "Jogue uma granada com Alcance 5 e Explosão 3. No impacto, escolha qualquer personagem dentro da área afetada e teletransporte-o para qualquer espaço válido e livre dentro da mesma área. Um personagem relutante pode passar em um salvamento de Engenharia para evitar esse efeito"
+      }
+    ],
+    "description": "Isso é o que não se suena: usar o vácuo contra a Ley da Madre. Marcamos esta en nuestro historia con lagrimas, y ennegrecer la pagina.<br>[Isto é o impensável: usar a não-forma contra a Lei Materna. Com lágrimas, marcamos sua necessidade em nossa história e depois escurecemos a página]",
+    "license_id": "mf_sunzi"
+  },
+  {
+    "id": "ms_distort",
+    "name": "Violação do espaço real",
+    "type": "Tech",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HA",
+    "license": "Sunzi",
+    "license_level": 3,
+    "actions": [
+      {
+        "activation": "Quick Tech",
+        "detail": "Você abre um buraco no espaço, criando uma área de Explosão 1 em um espaço livre dentro dos Sensores e da linha de visão. Armas com propriedades Explosão, Linha, Explosão ou Cone não afetam esta área e ela não pode ser ocupada por personagens ou objetos por qualquer motivo. Qualquer personagem ou objeto que se mova pelo menos 1 espaço para a área afetada imediatamente se teletransporta para qualquer espaço livre adjacente à área (à escolha do jogador) ou o mais próximo possível. A área afetada bloqueia a linha de visão; entretanto, qualquer personagem pode mirar no buraco no espaço com uma arma de longo alcance (excluindo armas Blast, Line, Burst ou Cone) como se estivesse atacando-o. Os atacantes não rolam para acertar o buraco – em vez disso, ele absorve o ataque e o redireciona contra um novo alvo à escolha do atacante dentro do Alcance 10 da zona. O ataque é resolvido como se tivesse origem no buraco. Este efeito dura pelo resto da cena, ou até você realizar esta ação novamente ou encerrá-la como uma ação rápida."
+      }
+    ],
+    "description": "Dicen: \"Incluso é difícil de ver neste lugar\". Decimos: \"Usted tiene razón. É porque este lugar não te quiere aqui.”<br>[Dizem: “É até difícil de ver neste lugar.” Dizemos: \"Você está certo. É porque este lugar não quer você aqui.\"]",
+    "license_id": "mf_sunzi"
+  },
+  {
+    "id": "ms_blinkspace_tunneler",
+    "name": "Túnel Blinkspace",
+    "type": "System",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_heat_self",
+        "val": 1
+      }
+    ],
+    "source": "HA",
+    "license": "Sunzi",
+    "license_level": 2,
+    "actions": [
+      {
+        "activation": "Protocol",
+        "detail": "Você abre um piscar de olhos em um espaço adjacente livre. Dura até o final do seu próximo turno. Como parte de qualquer movimento, outros personagens além de você (hostis ou aliados) que entrarem no espaço pelo menos parcialmente podem se teletransportar para um espaço livre adjacente a você. Você só pode abrir um rasgo de cada vez e, se criar um novo rasgo, ele substituirá o anterior."
+      }
+    ],
+    "description": "MEMO (TT_CLEARANCE_01) (01200): VAI FICAR MUITO ESCURO.",
+    "license_id": "mf_sunzi"
+  },
+  {
+    "id": "ms_unravel",
+    "name": "Segredo Final",
+    "type": "Tech",
+    "sp": 2,
+    "tags": [],
+    "source": "HA",
+    "license": "Sunzi",
+    "license_level": 3,
+    "actions": [
+      {
+        "activation": "Quick Tech",
+        "detail": "Escolha você mesmo ou outro personagem dentro dos sensores e da linha de visão. Seu alvo fica carregado com energia instável até o início do seu próximo turno. Personagens relutantes ou hostis podem ignorar este efeito obtendo sucesso em um salvamento de Engenharia.<br>Cada vez que seu alvo sofrer dano durante esse período, você pode teletransportá-lo até 4 espaços para um espaço livre e válido de sua escolha como reação."
+      }
+    ],
+    "description": "Dicen: \"Cuéntanos el secreto de tu larga vida, o openemos la puerta de tu home a todo el mundo\".<br>Nosotros decimos: “Para vivir una larga vida, vives una larga vida. No tenemos secretos, todo lo que tenemos és el conocimiento que deseamos ocultarle. Por favor no hagas esto; tu no sabes nada.\"<br>[Eles dizem: “Conte-nos o segredo do seu vida longa, ou abriremos nossa porta e deixaremos aqueles que retemos entrar em seu terreno seguro.”<br>Dizemos: “Para viver uma vida longa, você vive uma vida longa. Não temos segredos, tudo o que temos é o conhecimento que desejamos esconder de você.”]",
+    "license_id": "mf_sunzi"
+  },
+  {
+    "id": "ms_total_strength_suite_i",
+    "name": "Suíte Força Total I",
+    "type": "System",
+    "sp": 1,
+    "source": "IPS-N",
+    "license": "Zheng",
+    "license_level": 1,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Você rasga um pedaço do ambiente e o arremessa em um personagem dentro do Alcance 5 e da linha de visão. Seu alvo deve passar em um teste de Agilidade ou sofrerá 1d6 de dano cinético e será repelido 1 espaço diretamente para longe de você. Depois de realizar esta ação, coloque um pedaço de terreno de Tamanho 1 que conceda cobertura rígida em um espaço livre adjacente ao seu alvo, mesmo que ele tenha passado no teste. O terreno tem 10 HP e Evasão 5.<br>Se houver um objeto de Tamanho 1 ou peça de cobertura adjacente a você, você pode movê-lo como parte desta ação; caso contrário, seu projétil será arrancado do solo ou do ambiente. Se não houver nada para agarrar por perto ou se você não estiver no chão, você não poderá realizar esta ação"
+      }
+    ],
+    "description": "Essa atualização de todo o sistema foi o resultado de ajustes que Xiong Xiaoli fez em seu mecanismo ao longo de uma longa carreira no MSMC, muitos dos quais foram agora incorporados ao protocolo padrão de construção de quadros IPS-N. O pacote vem em três estágios, o primeiro dos quais contém um conjunto de melhorias na coluna que permitem que um mecanismo levante e mova rapidamente grandes pesos sem danos sistêmicos.",
+    "license_id": "mf_zheng"
+  },
+  {
+    "id": "ms_total_strength_suite_ii",
+    "name": "Suíte Força Total II",
+    "type": "System",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Zheng",
+    "license_level": 2,
+    "actions": [
+      {
+        "activation": "Protocol",
+        "detail": "Causa 1d6 de dano cinético a um personagem que você está lutando."
+      }
+    ],
+    "description": "A segunda parte do pacote de aprimoramento de Xiong: placas análogas aos músculos entrelaçadas sob a armadura, ajustadas para multiplicar enormemente a força de esmagamento.",
+    "license_id": "mf_zheng"
+  },
+  {
+    "id": "ms_total_strength_suite_iii",
+    "name": "Suíte de Força Total III",
+    "type": "System",
+    "sp": 3,
+    "source": "IPS-N",
+    "license": "Zheng",
+    "license_level": 3,
+    "actions": [
+      {
+        "activation": "Full",
+        "detail": "Você finaliza um Agarrar, empurrando o outro personagem 5 espaços em qualquer direção e derrubando-o. Este movimento pode passar por espaços ocupados por outros personagens, mas deve terminar num espaço livre. Todos os personagens pelos quais eles passam devem passar por um salvamento de Casco ou serão derrubados. Se o seu alvo colidir com um objeto ou pedaço de terreno, ele para, sofre 1d6 de dano cinético e deve passar em um salvamento de Casco ou ficar ATORDOADO até o final do próximo turno."
+      }
+    ],
+    "description": "O último componente do pacote de atualização Total Strength dá ao mecha a capacidade de injetar rajadas rápidas de energia intensa em seus sistemas locomotivos, resultando em uma força de curta duração, mas incrível. Os sistemas subjacentes são cuidadosamente calibrados e o uso indevido pode destruir os sistemas internos de um mecha por dentro.",
+    "license_id": "mf_zheng"
+  },
+  {
+    "id": "ms_spaceborn_1",
+    "name": "EVA nascido no espaço",
+    "type": "System",
+    "talent_item": true,
+    "talent_id": "t_spaceborn",
+    "talent_rank": 1,
+    "sp": 0,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_indestructible"
+      }
+    ],
+    "source": "",
+    "license": "",
+    "license_level": 0,
+    "effect": "Todos os seus mechas que você constrói vêm com recursos EVA integrados, o que significa que você não sofre penalidades ao operar debaixo d’água ou em ambientes de gravidade zero.",
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Você pode desviar energia para este componente para voar 3 espaços e receber Calor igual ao Tamanho do seu mecha + 1, embora você deva pousar no final deste movimento ou cairá."
+      }
+    ],
+    "description": "Obtido com o talento piloto <i>Spaceborn: Rank I</i>.",
+    "license_id": ""
+  }
+]

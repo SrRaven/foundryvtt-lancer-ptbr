@@ -1,0 +1,212 @@
+[
+  {
+    "id": "mf_lancaster_alt_taraxacum",
+    "source": "IPS-N",
+    "license_level": 2,
+    "name": "Taraxaco",
+    "mechtype": [
+      "Support"
+    ],
+    "variant": "Lancaster",
+    "description": "<p>Aqueles que examinam o esforço da Casa da Memória para colonizar as suas propriedades em Dawnline Shore frequentemente destacam os paralelos entre as extensas florestas tropicais de Crossland e um passado mitologizado de Arrudyen, bem como a pressão política sobre a casa liberal por parte dos seus elementos de tendência republicana. Menos frequentemente examinado é o impacto cultural generalizado da indústria que foi construída - quase do zero - para apoiar os objectivos coloniais da casa.</p><p>O Taraxacum tornou-se quase sinónimo nos omnivídeos populares do espírito pioneiro do esforço colonial. A imagem de um mecha pesado levantando sem esforço equipamentos, veículos, equipamentos industriais e até mesmo componentes de construção pré-fabricados para dentro e acima das copas espessas é um símbolo do poder de Arrudyen em terras distantes. Além disso, o Taraxacum é uma estrutura militar capaz, valorizada pelos comandantes Karrakin em toda a Costa Dawnline, tanto como um multiplicador de mobilidade, como pelo seu desempenho como uma plataforma aérea de alerta precoce e vigilância em apoio às operações terrestres.</p>",
+    "mounts": [
+      "Main/Aux"
+    ],
+    "stats": {
+      "size": 2,
+      "structure": 4,
+      "stress": 4,
+      "armor": 1,
+      "hp": 6,
+      "evasion": 10,
+      "edef": 8,
+      "heatcap": 8,
+      "repcap": 4,
+      "sensor_range": 15,
+      "tech_attack": 1,
+      "save": 10,
+      "speed": 6,
+      "sp": 8
+    },
+    "traits": [
+      {
+        "name": "Sistema de vôo ROC Superlifter",
+        "description": "O Taraxacum pode pairar quando se move. Contanto que esteja carregando apenas objetos ou personagens aliados, o Taraxacum pode ignorar as restrições de transporte causadas pelo voo.<br><br>No final de qualquer turno do Taraxacum em que ele usa esta característica, ele recebe calor igual a 1 + o Tamanho total dos objetos e personagens que está carregando."
+      },
+      {
+        "name": "Acoplamento de relé",
+        "description": "Quando o Taraxacum tem como alvo um personagem aliado dentro de sensores com um sistema ou ação tecnológica, ele pode usar os sensores e a linha de visão do Taraxacum para ações tecnológicas até o início do próximo turno."
+      }
+    ],
+    "core_system": {
+      "name": "Sensores de levantamento de padrão Crossland",
+      "active_name": "Explosão do Sensor Omnispectrum",
+      "active_effect": "Examine todos os personagens hostis dentro e abaixo de uma área de explosão 4. Você pode aplicar Lock On a quaisquer caracteres digitalizados dessa maneira. Esta ação é <b>Eficiente</b> e devolverá 1 Ponto Central ao final de qualquer cena em que esta ação tenha sido usada.",
+      "activation": "Quick",
+      "description": "<p>Os rascunhos iniciais do projeto do Taraxacum exigiam um conjunto de sensores altamente sensíveis e impressos de forma personalizada. Infelizmente, uma série de falhas de projeto forçou os engenheiros de Crossland a equipar os primeiros protótipos com módulos de sensores existentes destinados a drones de pesquisa de alta altitude.</p><p>Os pilotos de teste imediatamente gostaram dos sensores substitutos, apesar do consumo significativo de energia, referindo-se a eles como “olhos de Deus”. Sua capacidade de resolver terrenos até mesmo através da vegetação mais densa simplificou enormemente a navegação e o pouso em regiões selvagens, ao mesmo tempo em que os ajustou para captar faixas de emissão específicas conferiu uma vantagem óbvia de combate em ambientes de alta densidade.</p>",
+      "active_actions": [],
+      "active_bonuses": [],
+      "active_synergies": [],
+      "passive_name": "Correção de precisão",
+      "passive_effect": "Quando você Escaneia um personagem, ele não pode se beneficiar de cobertura ou de ficar Invisível até o final do seu próximo turno.",
+      "passive_actions": [],
+      "passive_bonuses": [],
+      "passive_synergies": [],
+      "tags": []
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/taraxacum.png",
+    "y_pos": 0
+  },
+  {
+    "id": "mf_balor_alt_hecatoncheires",
+    "source": "HORUS",
+    "license_level": 2,
+    "name": "Hecatonquiros",
+    "mechtype": [
+      "Striker",
+      "Controller"
+    ],
+    "variant": "Balor",
+    "description": "<p>Oficialmente, os Hecatonquiros não existem. A Inteligência Barônica nega a domesticação de sementes liturgicódicas recuperadas do Deserto de Blanca após a derrota do Maw em Khayradin e, em vez disso, os Hecatoncheires são descritos como uma variante local do grupo do padrão HÓRUS. O chassi é mais frequentemente encontrado nas mãos da Companhia Centimane, cujo status como Companhia Livre (e o aparecimento ocasional do grupo padrão em outros lugares) empresta um fino verniz de plausibilidade à história oficial.</p><p>Em Free Sanjak, os Hecatoncheires são uma arma de terror, um pesadelo que ganha forma a partir da neblina e da fumaça. Sabe-se que equipes de bombeiros revolucionárias caminham pelas selvas tropicais e sob as chuvas das monções durante dias, perdendo membros um por um enquanto são perseguidos por algo que está fora de vista. Sob as águas das praias paradisíacas de Ludra, diz-se que um monstro se esconde – destruindo comunidades costeiras e navios. Nos túneis profundos, persistem histórias apócrifas sobre uma espessa nuvem cinzenta que varre e não deixa nada além de poeira em seu rastro.</p><p>Enquanto isso, uma operação secreta do DoJ/HR trabalhando com o apoio da Casa da Poeira tem tentado desenterrar evidências sólidas que ligam diretamente os Hecatônquiros às autoridades barônicas – um elo que pode ser aproveitado para mobilizar a causa republicana e finalmente aliviar a pressão sobre Sanjak.</p>",
+    "mounts": [
+      "Main",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 0.5,
+      "structure": 4,
+      "stress": 4,
+      "armor": 0,
+      "hp": 6,
+      "evasion": 10,
+      "edef": 10,
+      "heatcap": 5,
+      "repcap": 3,
+      "sensor_range": 10,
+      "tech_attack": 1,
+      "save": 10,
+      "speed": 5,
+      "sp": 6
+    },
+    "traits": [
+      {
+        "name": "Perfil Disperso",
+        "description": "Quando os Hecatônquiros estão em cobertura mole, os atacantes de longo alcance recebem +2 de dificuldade em vez de +1 de dificuldade."
+      },
+      {
+        "name": "Fumaça e Espelhos",
+        "description": "Os Hecatônquiros sempre podem se esconder em uma área de cobertura suave, independentemente do engajamento ou das características e sistemas do inimigo."
+      },
+      {
+        "name": "Segmentação Panoptes",
+        "description": "As armas inteligentes dos Hecatônquiros ignoram o status invisível dos personagens dentro dos sensores."
+      }
+    ],
+    "core_system": {
+      "name": "Greywash dirigido com trela longa MYRIOS",
+      "active_name": "Enfurecer Enxame",
+      "active_effect": "",
+      "activation": "",
+      "description": "<p>Lições difíceis foram aprendidas com a queda do Maw, mais difíceis ainda do que aquelas aprendidas com o consumo invisível e imparável de Bo. Dessas lições veio o terror visceral, aperfeiçoado. A tecnologia de trela longa permite que enxames de greywash operem persistentemente longe de suas colmeias e obtenham energia de fontes alternativas enquanto permanecem sob o controle à prova de falhas de seu operador.</p><p>Este nível de segurança operacional traz pouco conforto para as vítimas dos enxames MYRIOS, no entanto, já que os enxames se especializam em corroer seus alvos em atos hediondos de consumo mal temperados pelas instruções de seus controladores.</p>",
+      "deactivation": "",
+      "active_actions": [
+        {
+          "name": "Enfurecer Enxame",
+          "activation": "Quick",
+          "detail": "Cada personagem hostil em uma ou mais áreas criadas por seus Drones sofre 4 queimaduras. Esta ação é <b>Eficiente</b> e devolverá 1 Ponto Central ao final de qualquer cena em que esta ação tenha sido usada."
+        }
+      ],
+      "active_bonuses": [],
+      "active_synergies": [],
+      "passive_name": "Colmeia Navalha",
+      "passive_effect": "",
+      "passive_actions": [
+        {
+          "name": "Implantar Razor Swarm",
+          "activation": "Quick",
+          "detail": "Implante um Razor Swarm em uma área válida do Blast 1 dentro dos Sensores que não contenha personagens hostis. Os Hecatônquiros só podem ter um único Razor Swarm implantado por vez. O Enxame Navalha persiste até o final da cena ou até ser recuperado ou redistribuído como uma ação rápida."
+        }
+      ],
+      "passive_bonuses": [],
+      "passive_synergies": [],
+      "deployables": [
+        {
+          "name": "Enxame Navalha",
+          "type": "Drone",
+          "detail": "<p>Um Razor Swarm é uma área de Explosão 1 que fornece cobertura suave para personagens aliados que estão pelo menos parcialmente dentro da área. Personagens hostis que iniciam seu turno pelo menos parcialmente dentro da área ou se movem para ela pela primeira vez em uma rodada recebem 2 Queima.</p><p>Um Enxame Navalha conta como um Drone para fins de sistemas, talentos, características e assim por diante, seus e de seus aliados, mas não é um personagem e é tratado como uma zona no campo de batalha. Ele não obstrui o movimento nem causa envolvimento, e personagens hostis não podem afetar o Razor Swarm de forma alguma.</p>",
+          "activation": "Quick",
+          "recall": "Quick",
+          "redeploy": "Quick"
+        }
+      ],
+      "tags": []
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/hecatoncheires.png",
+    "y_pos": 0
+  },
+  {
+    "id": "mf_sherman_alt_tagetes",
+    "source": "HA",
+    "license_level": 2,
+    "name": "Tagetes",
+    "mechtype": [
+      "Artillery"
+    ],
+    "variant": "Sherman",
+    "description": "<p>O Tagetes foi o produto de uma colaboração entre o Karrakin Cavalry College – cujos kavalieres exigiam um mecanismo de linha de alto desempenho que pudesse superar e superar o agora onipresente Sherman Mk I em compromissos prolongados – e um coletivo dos principais designers Ispahsalari, celebrados pelo desempenho de seu trabalho nos House Games.</p><p>Os modelos de produção iniciais excederam os padrões de desempenho, mas sofreram com uma série de problemas práticos que só se tornaram aparentes em campo. Foi somente após extensos testes de campo nos desertos de Tilimsan que o Tagetes realmente encontrou seu equilíbrio, à medida que as revisões de design da altamente conceituada variante Fusilier rapidamente retornaram ao chassi da linha principal – que agora está em produção em massa em fábricas tanto na Concern quanto na Interest.</p>",
+    "mounts": [
+      "Flex",
+      "Main",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 1,
+      "hp": 8,
+      "evasion": 7,
+      "edef": 8,
+      "heatcap": 8,
+      "repcap": 4,
+      "sensor_range": 8,
+      "tech_attack": -1,
+      "save": 10,
+      "speed": 3,
+      "sp": 5
+    },
+    "traits": [
+      {
+        "name": "Fuzileiro",
+        "description": "Ao instalar uma arma de longo alcance no Tagetes (ou durante uma Reparação Completa), você pode alterar o tipo de arma para Rifle. Armas com seu tipo alterado desta forma ganham Overkill."
+      },
+      {
+        "name": "Disciplina de Classificação",
+        "description": "Enquanto estiver adjacente a um mecha aliado, o Tagetes ganha +1 de Precisão em todos os testes de habilidade e salvamentos."
+      },
+      {
+        "name": "Construção Eterano",
+        "description": "Ao estabilizar, você pode escolher uma das seguintes opções, além de outras opções:<ul><li>Recarregar todas as armas carregadas</li><li>Limpar qualquer queimadura que esteja afetando seu mecanismo.</li><li>Limpar uma condição que não foi causada por um de seus próprios sistemas, talentos, etc.</li><li>Limpar a condição de um personagem aliado adjacente que não foi causada por um de seus próprios sistemas, talentos, etc.</li></ul>"
+      }
+    ],
+    "core_system": {
+      "name": "Equipamento de combate Chorak",
+      "active_name": "Sistema de dispersão de calor SANDSTORM",
+      "active_effect": "Ao estabilizar, você pode ativar este sistema para criar uma zona estacionária de explosão 2 de cobertura flexível que dura até o final do seu próximo turno. Enquanto se beneficia desta capa mole, você e personagens aliados podem eliminar 1d3+1 bateria como protocolo. Esta habilidade é <b>Eficiente</b> e devolverá 1 Ponto Central no final de qualquer cena em que esta habilidade tenha sido usada.",
+      "activation": "",
+      "description": "Tilimsan é um campo de provas difícil para qualquer mecha. O calor escaldante, a areia abrasadora, os relâmpagos secos e o terreno traiçoeiro são desafios suficientes para os projetistas, mas os requisitos técnicos da Empresa Tempeste são tão intransigentes quanto a paisagem. Há rumores populares de que um teimoso artesão Ispahsalari que se recusou a integrar as modificações pós-venda da empresa por motivos estéticos simplesmente nunca mais regressou do deserto.",
+      "deactivation": "",
+      "active_actions": [],
+      "active_bonuses": [],
+      "active_synergies": [],
+      "passive_name": "Mira Longa Sincronizada Tempeste",
+      "passive_effect": "Você pode atacar com rifles como se eles tivessem alcance +5, desde que Lock On seja consumido durante o ataque.",
+      "passive_actions": [],
+      "passive_bonuses": [],
+      "passive_synergies": [],
+      "tags": []
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/tagetes.png",
+    "y_pos": 0
+  }
+]

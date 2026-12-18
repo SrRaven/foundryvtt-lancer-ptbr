@@ -1,0 +1,113 @@
+[
+  {
+    "id": "ms_iconoclast",
+    "name": "PNH instável",
+    "type": "AI",
+    "talent_item": true,
+    "talent_id": "t_iconoclast",
+    "talent_rank": 1,
+    "sp": 0,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_round",
+        "val": 1
+      }
+    ],
+    "source": "",
+    "license": "GMS",
+    "license_level": 0,
+    "effect": "Seu Mecha ganha a etiqueta AI; no entanto, este PNH não conta para o número de IAs que você pode ter instalado de uma só vez. Você não pode entregar o controle do seu mecha ao PNH instável como um protocolo, mas ele pode entrar em cascata. <br>Seu mecha ganha “Centelha Memética”.",
+    "actions": [
+      {
+        "name": "Centelha Memética",
+        "activation": "Quick",
+        "detail": "1/Rodada você pode causar 1 PA de dano de Energia a um personagem dentro do Alcance 3 como uma Ação Rápida. <br>A faísca causa +1 de dano para cada PNH não destruído em seu mecha, incluindo este. “PNHs” são sistemas que concedem ao seu Mecha a etiqueta de IA e podem ser colocados em cascata ou podem ser colocados em cascata."
+      }
+    ],
+    "description": "<span class='horus--subtle'>[durmo, mas anseio por acordar].</span><br>Obtido com o talento de piloto <i>Iconoclast: Rank I</i>."
+  },
+  {
+    "id": "ms_cockpit_integrated_stim_pump",
+    "name": "Bomba de estimulação integrada no cockpit",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      },
+      {
+        "id": "tg_limited",
+        "val": 2
+      }
+    ],
+    "source": "EXOTIC",
+    "license_level": 0,
+    "effect": "Como protocolo, você pode gastar uma carga para escolher qualquer número dos estímulos a seguir e aplicar seus efeitos. Role 1d6 para cada estímulo escolhido: se quaisquer dois dados mostrarem o mesmo resultado, você fica imediatamente Atordoado até o final do seu turno atual, em vez de aplicar os efeitos. Todos os efeitos deste sistema duram até o início do seu próximo turno.",
+    "actions": [
+      {
+        "name": "Agitron",
+        "activation": "Protocol",
+        "detail": "<ul><li>Você fica Prejudicado.</li><li>Você ganha imunidade a Despedaçado.</li><li>Seus ataques corpo a corpo ganham Empurrão 1 e causam +2 de dano adicional.</li></ul>"
+      },
+      {
+        "name": "Enduritrano",
+        "activation": "Protocol",
+        "detail": "<ul><li>Você fica Apertado.</li><li>Você ganha Imunidade a Prejudicado.</li><li>Você ganha +2 de Armadura. Isso pode levar você a mais de 4 de Armadura.</li></ul>"
+      },
+      {
+        "name": "Borda",
+        "activation": "Protocol",
+        "detail": "<ul><li>Você fica Lento.</li><li>Você ganha Imunidade a Preso.</li><li>Seu próximo ataque neste turno ganha +1 de Precisão.</li></ul>"
+      },
+      {
+        "name": "Impulsionadores nervosos",
+        "activation": "Protocol",
+        "detail": "<ul><li>Você fica Despedaçado.</li><li>Você ganha Imunidade a Lentidão.</li><li>Você ganha +1 de Velocidade e ignora o Engajamento e seus movimentos não desencadeiam Reações.</li></ul>"
+      }
+    ],
+    "description": "Bombas de estimulação poderosas são conectadas diretamente à cabine e administram por via intravenosa ao piloto uma potente série de drogas. Embora possam aumentar a capacidade de combate de um piloto a níveis sobre-humanos, os utilizadores devem estar bem conscientes dos vários efeitos secundários das substâncias. Embora o aparelho seja teoricamente capaz de misturar e administrar cocktails complexos de drogas, isto deve ser feito com extrema cautela, pois as misturas ou doses erradas podem levar a uma paragem cardíaca súbita, exigindo a reanimação do piloto através de desfibrilhadores incorporados e uma injecção de “adrenadron” para purgar o seu sistema.",
+    "license_id": ""
+  },
+  {
+    "id": "ms_mesmertrance_dampener",
+    "name": "Amortecedor MesmerTrance",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "source": "EXOTIC",
+    "license_level": 0,
+    "effect": "1/Cena como reação quando você é alvo de um ataque técnico, você pode conceder a esse ataque +1 de dificuldade. Além disso, você ganha imunidade ao perigo ambiental MesmerTrance.",
+    "description": "Entregue a você pelos Talons, o amortecedor MesmerTrance supostamente impede que o altamente avançado e agressivo vírus “MesmerTrance” afete seu mecha. Como efeito colateral, também fornece proteção limitada contra outros ataques menos sofisticados aos sistemas do seu mecha.",
+    "license_id": ""
+  },
+  {
+    "id": "ms_armament_redundancy",
+    "name": "Redundância de Armamento",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_indestructible"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "effect": "Você pode optar por ignorar a destruição da arma como resultado do TRAUMA DO SISTEMA ao sofrer danos à estrutura. Este sistema só pode ser usado uma vez antes de cada REPARO COMPLETO e não é um alvo válido para destruição do sistema.",
+    "description": "Ao instalar blindagem adicional, circuitos de disparo redundantes e isolamento aprimorado nos carregadores, a longevidade dos armamentos de uma armação pode ser bastante aumentada.",
+    "license_id": ""
+  }
+]

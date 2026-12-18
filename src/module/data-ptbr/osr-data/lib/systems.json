@@ -1,0 +1,159 @@
+[
+  {
+    "id": "ms_adjutant_class_compcon",
+    "name": "ADJUTANTE-Classe Comp/Con",
+    "source": "EXOTIC",
+    "license": "",
+    "license_level": 0,
+    "effect": "<p>Seu mecha ganha a etiqueta de IA e o Active Assist.</p><p>Além disso, você pode carregar uma classificação de talento para a qual se qualifica, mas que não possui, na ponte ontológica deste sistema. Você ganha acesso a esse talento enquanto pilota seu mecha. Se este sistema for destruído, nem este talento nem quaisquer sistemas ou capacidades mecânicas que ele conceda poderão ser usados ​​até que seja reparado. Você pode escolher uma classificação de talento diferente sempre que fizer um Reparo Completo.</p><p>Este sistema não é um PNH completo e não pode entrar em cascata.</p>",
+    "type": "AI",
+    "sp": 3,
+    "description": "<p>Um dos principais pilares da iniciativa de tecnologia avançada da GMS é o desenvolvimento planejado de um sistema complementar/concierge de próxima geração para substituir o padrão EPIPHANY-Class C/C atualmente em uso pelos pilotos da Union. Por razões tanto práticas como éticas, a disseminação generalizada de sistemas C/C compatíveis com chassis está actualmente a ser promovida pela Union CentComm sobre o design militar do PNH, e o ADJUTANT é o modelo mais recente a ser aprovado para ensaios de campo limitados após a avaliação de conformidade dos Acordos de Primeiro Contacto. Utilizando uma estrutura de ponte ontológica de novo modelo, ADJUTANT permite que o uso de arquiteturas simulantes/reflexas selecionadas seja carregado em uma matriz engramática para integração piloto compatível ao longo de processos neurais de primeira e segunda camadas. Os efeitos a longo prazo da síntese egramática repetida são atualmente desconhecidos, mas o feedback inicial é promissor, com os pilotos de teste relatando dificuldade mínima em expressar aptidões anteriormente não demonstradas.</p>",
+    "tags": [
+      {
+        "id": "tg_ai"
+      },
+      {
+        "id": "tg_no_cascade"
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "actions": [
+      {
+        "name": "Assistência Ativa",
+        "activation": "Free",
+        "detail": "1/cena, você pode realizar uma ação rápida de sua escolha. Esta ação não pode ser um ataque ou forçar qualquer salvamento.",
+        "cost": 0
+      }
+    ]
+  },
+  {
+    "id": "ms_pattern_c_advanced_charges",
+    "name": "Cargas Avançadas Padrão-C",
+    "source": "EXOTIC",
+    "license": "",
+    "license_level": 0,
+    "effect": "Gaste uma carga deste sistema para um dos seguintes efeitos:",
+    "type": "System",
+    "sp": 3,
+    "description": "<p>O mais recente sistema de munição inteligente da GMS é uma arma autônoma e multimodo projetada para ser facilmente implantável a partir de uma variedade de chassis. Com recursos avançados de tomada de decisão, cada carga de nível de drone é capaz de selecionar e interceptar alvos de forma independente, mantendo protocolos regulares de piloto no circuito para garantir parâmetros de detonação ideais.</p>",
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_limited",
+        "val": 3
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "actions": [
+      {
+        "name": "Granada Inteligente",
+        "activation": "Quick",
+        "detail": "Todos os personagens hostis dentro da área afetada devem passar em um salvamento de Sistemas ou sofrerão 1d6 de dano de energia e ganharão Bloqueio. Em caso de sucesso, eles ganham apenas Bloqueio.",
+        "pilot": false,
+        "damage": [
+          {
+            "type": "Energy",
+            "val": "1d6"
+          }
+        ],
+        "range": [
+          {
+            "type": "Range",
+            "val": "5"
+          },
+          {
+            "type": "Blast",
+            "val": "1"
+          }
+        ]
+      }
+    ],
+    "deployables": [
+      {
+        "name": "Mina Espreitadora",
+        "type": "Mine",
+        "detail": "Esta mina não detona normalmente. Em vez disso, ganhe a reação de Detonação Seletiva, que pode ser executada uma vez por mina furtiva implantada.",
+        "damage": [
+          {
+            "type": "Explosive",
+            "val": "2d6"
+          }
+        ],
+        "range": [
+          {
+            "type": "Burst",
+            "val": 1
+          }
+        ],
+        "actions": [
+          {
+            "name": "Detonação Seletiva",
+            "activation": "Reaction",
+            "detail": "A mina explode e os personagens afetados devem passar em um teste de Agilidade ou sofrer 2d6 de dano explosivo. Se obtiver sucesso, eles sofrem metade do dano.",
+            "trigger": "Um personagem entra no espaço da mina espreitadora ou em um espaço adjacente, ou começa seu turno lá.",
+            "damage": [
+              {
+                "type": "Explosive",
+                "val": "2d6"
+              }
+            ],
+            "range": [
+              {
+                "type": "Burst",
+                "val": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ms_miniaturized_linac_coherent_beam_cannon",
+    "name": "Canhão de feixe coerente LinAc miniaturizado",
+    "source": "EXOTIC",
+    "license": "",
+    "license_level": 0,
+    "effect": "Seu mecha ganha um Sistema Central adicional que pode ser usado 1/missão.",
+    "type": "System",
+    "sp": 1,
+    "description": "<p>O isolamento auto-imposto do Cressidium levou a uma série de avanços tecnológicos divergentes ao longo dos séculos, entre eles a busca pelo desenvolvimento de armas de lança mais compactas, em oposição a uma maior exploração e refinamento de armamento naval de ciclo longo. Os engenheiros de armas buscaram a miniaturização, incorporando baterias químicas e de metais exóticos e sistemas de ciclo de disparo de carga rápida adequados para uso em plataformas cada vez menores, incluindo, em última análise, chassis mecanizados. Este exemplo, submetido à engenharia reversa a partir de dados de combate coletados por pilotos da União durante um combate contra as forças especiais da Soberania de Vestan, parece ser um descendente de antigos projetos de canhões de feixe coerente de aceleradores lineares – armas agora consideradas desatualizadas pelos padrões navais contemporâneos, mas que são, no entanto, extremamente letais quando empregadas nesta escala.</p>",
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "actions": [
+      {
+        "name": "LinAc CBC",
+        "activation": "Full",
+        "detail": "Ative este devastador canhão de partículas carregadas, disparando-o no caminho da Linha 30. Todas as fontes de cobertura, terreno, objetos e dispositivos implantáveis ​​menores que Tamanho 5 nesta área são evaporados instantaneamente e então todos os personagens dentro da área devem passar em um teste de Agilidade ou sofrer 14 de dano de energia. Se obtiver sucesso, eles sofrem metade do dano. Este dano não pode ser reduzido de forma alguma. Personagens com 7 HP ou menos, apenas 1 estrutura restante e sem imunidade a danos são destruídos instantânea e automaticamente, aniquilados completamente e não deixando nenhum destroço para trás.<br>Você não pode realizar outras ações no mesmo turno em que ativa este canhão de partículas, exceto seu movimento padrão ou Impulsionar, e o estresse de dispará-lo faz com que você fique atordoado até o início do seu próximo turno.",
+        "damage": [
+          {
+            "type": "Energy",
+            "val": 14
+          }
+        ],
+        "range": [
+          {
+            "type": "Line",
+            "val": 30
+          }
+        ]
+      }
+    ]
+  }
+]

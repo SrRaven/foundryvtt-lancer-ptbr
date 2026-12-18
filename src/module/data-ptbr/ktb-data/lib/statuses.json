@@ -1,0 +1,9 @@
+[
+  {
+    "name": "Intangível",
+    "icon": "",
+    "type": "Status",
+    "terse": "Não é possível interagir com nada que também não seja intangível.",
+    "effects": "Personagens INTANGÍVEIS podem se mover através de obstruções como personagens ou terreno, mas não podem terminar seus turnos neles. Eles, suas ações e quaisquer efeitos que possuam ou controlem só podem afetar outros personagens e objetos intangíveis. Personagens tangíveis podem se mover através de personagens e objetos INTANGÍVEIS, mas não terminam seus turnos dentro de seus espaços e não podem afetá-los de forma alguma. Personagens INTANGÍVEIS não podem capturar pontos ou contar para zonas (para sitreps) e não contam como adjacentes a personagens tangíveis.<br>Os efeitos que já estão ativos em um personagem quando se tornam INTANGÍVEIS, como status, permanecem ativos, mas os efeitos que exigem uma interação contínua entre dois personagens ou objetos (como armadilhas ou campos de força) terminam. Se um mecha se tornar INTANGÍVEL, seu piloto permanecerá INTANGÍVEL pelo mesmo período."
+  }
+]

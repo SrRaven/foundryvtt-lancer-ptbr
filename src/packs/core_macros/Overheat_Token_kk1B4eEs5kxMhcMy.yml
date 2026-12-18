@@ -1,12 +1,12 @@
 _id: kk1B4eEs5kxMhcMy
-name: Overheat Token
+name: Token de Superaquecimento
 type: script
 author: eC9B4k0LaO1597E7
 img: systems/lancer/assets/icons/macro-icons/damage_heat.svg
 scope: global
 command: |-
   if (canvas.tokens.controlled.length !== 1) {
-    ui.notifications.error("Select one and only one token");
+    ui.notifications.error("Selecione um e apenas um token");
     return;
   }
   canvas.tokens.controlled[0].actor.beginOverheatFlow();

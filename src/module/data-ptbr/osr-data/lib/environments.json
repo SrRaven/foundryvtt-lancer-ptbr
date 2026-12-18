@@ -1,0 +1,12 @@
+[
+  {
+    "id": "env_improvisedexplosives",
+    "name": "Explosivos improvisados",
+    "description": "Vários explosivos improvisados ​​estão marcados no mapa. Cada um é um objeto de tamanho 1/2 com Evasão 5 e Defesa E 5 que explode com uma área de Explosão 1 ao receber qualquer dano ou calor. Todos os personagens dentro da área afetada devem ter sucesso em um teste de Agilidade ou sofrerão 2d6 de dano explosivo. Se obtiver sucesso, eles sofrem metade do dano."
+  },
+  {
+    "id": "env_fueltanks",
+    "name": "Tanques de combustível",
+    "description": "Vários tanques de combustível estão marcados no mapa. Cada um é um objeto de Tamanho 1 com Evasão 5 e Defesa E 5 que explode com uma área de Explosão 1 ao receber qualquer dano ou calor. Todos os personagens dentro da área afetada devem ter sucesso em um teste de Agilidade ou sofrerão 2d6 de dano explosivo. Se obtiver sucesso, eles sofrem metade do dano. A área afetada então se torna uma mancha de combustível em chamas que conta como terreno perigoso que inflige 5 Queimaduras. Objetos e terrenos dentro da área afetada são completamente destruídos."
+  }
+]

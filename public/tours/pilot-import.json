@@ -43,31 +43,31 @@
   "suggestedNextTours": [],
   "localization": {
     "lancer.tour.pilot-import": {
-      "title": "Importing Pilots",
-      "description": "Import a pilot and its mechs from COMP/CON",
+      "title": "Importando Pilotos",
+      "description": "Importe um piloto e seus mechas do COMP/CON",
       "compconLogin": {
-        "title": "COMP/CON Login (Optional)",
-        "content": "You may log into a COMP/CON account using this menu. This isn't required."
+        "title": "Login no COMP/CON (Opcional)",
+        "content": "Você pode entrar em uma conta do COMP/CON usando este menu. Isso não é obrigatório."
       },
       "pilotCloudTab": {
-        "title": "Sync Tab",
-        "content": "Importing is done from this sheet tab."
+        "title": "Aba de Sincronização",
+        "content": "A importação é feita nesta aba da ficha."
       },
       "codeEntry": {
-        "title": "Enter Code",
-        "content": "Enter the share code from COMP/CON."
+        "title": "Inserir Código",
+        "content": "Insira o código de compartilhamento do COMP/CON."
       },
       "download": {
-        "title": "Download",
-        "content": "Once a share code has been entered, this button will start the process of syncing."
+        "title": "Baixar",
+        "content": "Depois de inserir um código de compartilhamento, este botão inicia o processo de sincronização."
       },
       "folders": {
-        "title": "Folders",
-        "content": "If a pilot is inside of a folder, any mechs and deployables owned by the pilot will imported into the same folder"
+        "title": "Pastas",
+        "content": "Se um piloto estiver dentro de uma pasta, quaisquer mechas e implantáveis pertencentes ao piloto serão importados para a mesma pasta."
       },
       "jsonImport": {
-        "title": "JSON import",
-        "content": "A Pilot JSON file exported from COMP/CON can be uploaded here instead of using cloud sync."
+        "title": "Importação de JSON",
+        "content": "Um arquivo JSON de Piloto exportado do COMP/CON pode ser enviado aqui em vez de usar a sincronização na nuvem."
       }
     }
   }

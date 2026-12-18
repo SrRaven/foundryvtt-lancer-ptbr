@@ -1,0 +1,3691 @@
+[
+  {
+    "id": "missing_mechsystem",
+    "name": "ERRO: DADOS NÃO ENCONTRADOS",
+    "sp": 1,
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "effect": "A COMP/CON não consegue recuperar os dados necessários para fornecer este Sistema. Provavelmente, isso é resultado de um pacote de conteúdo ausente ou desatualizado.",
+    "description": "A COMP/CON não consegue recuperar os dados necessários para fornecer este Sistema. Provavelmente, isso é resultado de um pacote de conteúdo ausente ou desatualizado.",
+    "tags": [],
+    "license_id": ""
+  },
+  {
+    "id": "ms_comp_con_class_assistant_unit",
+    "name": "Unidade Assistente Classe Comp/Con",
+    "type": "AI",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_ai"
+      },
+      {
+        "id": "tg_no_cascade"
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "effect": "Seu mecha tem uma unidade básica de comp/con, concedendo a ele a tag IA.<br>A comp/con pode falar com você e tem uma personalidade, mas, ao contrário de uma PNH, não é realmente capaz de pensar de forma independente<br>Ela obedece apenas a você.<br>Você pode conceder o controle do seu mecha à sua comp/con como um protocolo, permitindo que seu mecha aja de forma independente durante seu turno com seu próprio conjunto de ações.<br>Ao contrário de outras IAs, um mecha controlado por uma comp/con não tem iniciativa independente e requer comando direto.<br>Seu mecha seguirá cursos básicos de ação (defenda esta área, ataque este inimigo, me proteja etc.) da melhor maneira possível, ou agirá para se defender se as suas instruções forem concluídas ou se não receber mais orientações.<br>Você pode dar novos comandos no início do seu turno, desde que esteja a até <b>Alcance 5</b>0 e tenha os meios para se comunicar com seu mecha.<br>As unidades comp/con não são verdadeiras PNHs e, portanto, não podem entrar em cascata.",
+    "description": "A Unidade Assistente de classe Companheira/Conselheira da GMS está de acordo com todos os padrões galácticos.<br>Essas assistentes virtuais passam pelos mais rígidos critérios de testes de Turing-Null e são liberadas para operar até na ausência de um piloto.",
+    "license_id": ""
+  },
+  {
+    "id": "ms_custom_paint_job",
+    "name": "Pintura Personalizada",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_indestructible"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "effect": "Quando você sofrer <b>Dano de Estrutura</b>, role 1d6.<br>Com um 6, você retorna a 1 PV e ignora o <b>Dano</b> — o golpe simplesmente “arranhou sua pintura”.<br>Este sistema só pode ser usado uma vez antes de cada Reparo Completo e não é um alvo válido para destruição de sistema.",
+    "license_id": ""
+  },
+  {
+    "id": "ms_expanded_compartment",
+    "name": "Compartimento Expandido",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "effect": "Seu Mecha tem espaço para um personagem não Mecha adicional ou objeto de <b>Tamanho 1/2</b> para viajar como passageiro na cabine.<br>Enquanto estiver dentro do mecha, ele não pode sofrer nenhum efeito vindo de fora do mecha ou ser alvo de ataques, como se fosse um piloto.<br>Você pode entregar o controle para ele ou retomá-lo como um protocolo (seguindo as mesmas regras do piloto e IAs), mas se ele assumir os controles, o mecha se torna <b>Impedido</b> e <b>Lento</b> para refletir a falta de licenças apropriadas e integração.",
+    "license_id": ""
+  },
+  {
+    "id": "ms_manipulators",
+    "name": "Manipuladores",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "effect": "Seu mecha tem um conjunto extra de membros.<br>Eles são muito pequenos para gerar qualquer benefício de combate, mas permitem que o mecha interaja com objetos que de outra forma seriam muito pequenos ou sensíveis (por exemplo, painéis táteis com <b>Tamanho</b> para um piloto).",
+    "description": "A interação precisa com ambientes construídos e naturais, alvos frágeis e materiais perigosos faz parte da rotina diária dos mechas da classe suporte.<br>Isso é possível por meio de manipuladores, adicionando “mãos” de vários “dedos” com <b>Sensores</b> táteis.",
+    "license_id": ""
+  },
+  {
+    "id": "ms_pattern_a_smoke_charges",
+    "name": "Cargas. de Fumaça Padrão A",
+    "type": "Deployable",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 3
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_grenade"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "actions": [
+      {
+        "name": "Granada de Fumaça",
+        "activation": "Quick",
+        "range": [
+          {
+            "type": "Range",
+            "val": 5
+          },
+          {
+            "type": "Blast",
+            "val": 2
+          }
+        ],
+        "detail": "Gaste uma carga para lançar uma <b>Granada de Fumaça</b> em até <b>Alcance 5</b>.<br>Todos os personagens e objetos dentro da área de <b>Explosão 2</b> se beneficiam de <b>Cobertura Leve</b> até o final do seu próximo turno, quando a fumaça se dispersa."
+      }
+    ],
+    "deployables": [
+      {
+        "name": "Mina de Fumaça",
+        "type": "Mine",
+        "range": [
+          {
+            "type": "Burst",
+            "val": 3
+          }
+        ],
+        "detail": "Esta mina detona quando qualquer personagem aliado se mover sobre ou adjacente a ela.<br>Todos os personagens e objetos dentro da área de <b>Emanação 3</b> se beneficiam de <b>Cobertura Leve</b> até o final do próximo turno do personagem detonador, momento em que a fumaça se dispersa."
+      }
+    ],
+    "license_id": ""
+  },
+  {
+    "id": "ms_pattern_a_jericho_deployable_cover",
+    "name": "Cobertura Posicionável Jericho Padrão A",
+    "type": "Deployable",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "effect": "Distribua duas seções de capa dura Tamanho 1 em espaços livres adjacentes a você e entre si. Cada seção é um objeto com 5 Evasão e 10 HP que pode ser alvejado e destruído individualmente. Seções da cobertura podem ser recuperadas novamente como uma ação completa.<br>Reparar o sistema restaura ambas as seções.",
+    "deployables": [
+      {
+        "name": "Cobertura Posicionável Jericho",
+        "type": "Deployable",
+        "instances": 2,
+        "size": 1,
+        "hp": 10,
+        "evasion": 5,
+        "detail": "Distribua duas seções de capa dura Tamanho 1 em espaços livres adjacentes a você e entre si. Cada seção é um objeto com 5 Evasão e 10 HP que pode ser alvejado e destruído individualmente. Seções da cobertura podem ser recuperadas novamente como uma ação completa.<br>Reparar o sistema restaura ambas as seções.",
+        "recall": "Full",
+        "redeploy": "Quick"
+      }
+    ],
+    "license_id": ""
+  },
+  {
+    "id": "ms_pattern_b_hex_charges",
+    "name": "Cargas. HEX Padrão B",
+    "type": "Deployable",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 3
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_grenade"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "actions": [
+      {
+        "name": "Granada de Fragmentação",
+        "activation": "Quick",
+        "range": [
+          {
+            "type": "Range",
+            "val": 5
+          },
+          {
+            "type": "Blast",
+            "val": 1
+          }
+        ],
+        "damage": [
+          {
+            "type": "Explosive",
+            "val": "1d6"
+          }
+        ],
+        "detail": "Gaste uma carga para lançar uma <b>Granada de Fragmentação</b> em até <b>Alcance 5</b>.<br>Todos os personagens dentro da área afetada devem obter sucesso em um <b>salvamento de Agilidade</b> ou sofrem <b>1d6 de Dano Explosivo</b>.<br>Em caso de sucesso, eles sofrem metade do <b>Dano</b>."
+      }
+    ],
+    "deployables": [
+      {
+        "name": "Mina Explosiva",
+        "type": "Mine",
+        "range": [
+          {
+            "type": "Burst",
+            "val": 1
+          }
+        ],
+        "activation": "Quick",
+        "detail": "Todos os personagens dentro da área afetada devem passar em um <b>salvamento de Agilidade</b> ou sofrem <b>2d6 de Dano Explosivo</b>.<br>Em caso de sucesso, eles sofrem metade do <b>Dano</b>."
+      }
+    ],
+    "license_id": ""
+  },
+  {
+    "id": "ms_personalizations",
+    "name": "Personalizações",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "effect": "Seu mecha adquire +2 PV e, em consulta com o MJ, você pode estabelecer uma pequena modificação feita em seu mecha.<br>Essa modificação não tem benefício numérico além dos PV adicionais que concede, mas pode fornecer outros efeitos úteis.<br>Se o MJ concordar que a modificação ajudaria com um <b>Teste de Perícia</b> de piloto ou mecha, você recebe <b>+1 de Precisão</b> nesse teste.",
+    "bonuses": [
+      {
+        "id": "hp",
+        "val": 2
+      }
+    ],
+    "license_id": ""
+  },
+  {
+    "id": "ms_stable_structure",
+    "name": "Estrutura Estável",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "effect": "Você recebe <b>+1 de Precisão</b> em salvamentos para evitar <b>Prostrado</b> ou movimento forçado (<b>Empurrar</b>, Puxar ou  <b>Repulsão</b> ).",
+    "license_id": ""
+  },
+  {
+    "id": "ms_turret_drones",
+    "name": "Drones de torre",
+    "type": "Drone",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 3
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "effect": "Gaste uma carga para implantar um drone de torre que se conecte a qualquer objeto ou superfície dentro dos sensores e da linha de visão. Ganhe a reação de Ataque da Torre, que pode ser realizada uma vez para cada drone de torre implantado. Os drones da torre não podem ser recolhidos e expiram no final da cena.",
+    "deployables": [
+      {
+        "name": "Drone Torreta",
+        "type": "Drone",
+        "size": 0.5,
+        "hp": 5,
+        "edef": 10,
+        "evasion": 10,
+        "detail": "Adquira a Reação Ataque de Torreta, que pode ser realizada uma vez para cada drone torreta posicionado. Drones torreta não podem ser recolhidos e expiram no final da cena.",
+        "actions": [
+          {
+            "name": "Ataque de Torreta",
+            "activation": "Reaction",
+            "frequency": "1/round",
+            "trigger": "Um personagem aliado a até <b>Alcance 10</b> de um drone torreta faz um ataque bem-sucedido.",
+            "detail": "O drone torreta causa <b>3 de Dano Cinético</b> ao seu alvo, desde que tenha linha de visão para ele."
+          }
+        ]
+      }
+    ],
+    "description": "A utilização de drones de torre é uma forma bastante tradicional de multiplicação de força – que continua a ser a espinha dorsal da defesa em muitos teatros.",
+    "license_id": ""
+  },
+  {
+    "id": "ms_type_3_projected_shield",
+    "name": "Escudo Projetado Tipo-3",
+    "type": "Shield",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_shield"
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 1
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "actions": [
+      {
+        "name": "Projetar Escudo",
+        "activation": "Protocol",
+        "detail": "Declare um personagem na linha de visão: todos os ataques à distância ou corpo a corpo que ele fizer contra você ou que você fizer contra ele sofrem <b>+2 de Dificuldade</b> até o início do seu próximo turno."
+      }
+    ],
+    "description": "O Escudo Projetado SMG Tipo-3 interrompe e impede a entrada de projéteis levantando uma poderosa barreira sobreposta antibalística.",
+    "license_id": ""
+  },
+  {
+    "id": "ms_eva_module",
+    "name": "Módulo EVA",
+    "type": "Flight System",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "effect": "Seu mecha tem um sistema de propulsão adequado para uso em gravidade baixa ou zero e ambientes subaquáticos.<br>Nesses ambientes, você pode voar e não fica <b>Lento</b>.",
+    "synergies": [
+      {
+        "locations": [
+          "move"
+        ],
+        "detail": "Seu mecha tem um sistema de propulsão adequado para uso em gravidade baixa ou zero e ambientes subaquáticos.<br>Nesses ambientes, você pode voar e não fica <b>Lento</b>."
+      }
+    ],
+    "license_id": ""
+  },
+  {
+    "id": "ms_rapid_burst_jump_jet_system",
+    "name": "Sistemas de Jatos de Salto de Estouro Rápido",
+    "type": "Flight System",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "effect": "Você pode voar quando <b>Impulsionar</b>; no entanto, você deve terminar o movimento no chão ou em outra superfície sólida, ou então começa a cair imediatamente.",
+    "synergies": [
+      {
+        "locations": [
+          "boost"
+        ],
+        "detail": "Você pode voar quando <b>Impulsionar</b>; no entanto, você deve terminar o movimento no chão ou em outra superfície sólida, ou então começa a cair imediatamente."
+      }
+    ],
+    "license_id": ""
+  },
+  {
+    "id": "ms_type_i_flight_system",
+    "name": "Sistema de Voo Tipo-I",
+    "type": "Flight System",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "effect": "Você pode escolher contar todo e qualquer movimento como voo; no entanto, recebe <b>Tamanho</b>+1 de <b>Calor</b> no final de qualquer um de seus turnos em que voar dessa maneira.",
+    "synergies": [
+      {
+        "locations": [
+          "move"
+        ],
+        "detail": "Você pode escolher contar todo e qualquer movimento como voo; no entanto, recebe <b>Tamanho</b>+1 de <b>Calor</b> no final de qualquer um de seus turnos em que voar dessa maneira."
+      }
+    ],
+    "license_id": ""
+  },
+  {
+    "id": "ms_synthetic_muscle_netting",
+    "name": "Rede Muscular Sintética",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Blackbeard",
+    "license_level": 1,
+    "effect": "Você pode <b>Empurrar</b> alvos maiores que você, e quando você <b>Agarrar</b> ou <b>Empurrar</b> contra alvos maiores, você conta como tendo o mesmo <b>Tamanho</b> que o maior oponente.<br>Quando <b>Agarrar</b> ou <b>Empurrar</b> oponentes do mesmo <b>Tamanho</b> ou menor, você conta como pelo menos um <b>Tamanho</b> maior.<br>Além disso, sua capacidade para <b>levantar e arrastar</b> é dobrada.",
+    "synergies": [
+      {
+        "locations": [
+          "ram"
+        ],
+        "detail": "Você pode <b>Empurrar</b> alvos maiores que você, e ao <b>Empurrar</b> alvos maiores, você conta como tendo o mesmo <b>Tamanho</b> que o maior oponente.<br>Ao <b>Empurrar</b> oponentes do mesmo <b>Tamanho</b> ou menor, você conta como pelo menos um <b>Tamanho</b> maior."
+      },
+      {
+        "locations": [
+          "grapple"
+        ],
+        "detail": "Ao <b>Agarrar</b> alvos maiores, você conta como tendo o mesmo <b>Tamanho</b> que o maior oponente.<br>Ao <b>Agarrar</b> oponentes do mesmo <b>Tamanho</b> ou menor, você conta como pelo menos um <b>Tamanho</b> maior."
+      }
+    ],
+    "description": "A Rede Muscular Sintética (RMS) da EIP-EN é uma modificação comprovada em campo e compatível com todos os Chassis EIP-EN existentes.<br>Este conveniente aprimoramento estrutural e catalítico de pulverização aumenta o desempenho da manipulação e da propulsão em cerca de 25%, sem redução demonstrada na vida operacional.<br>Uma camada RMS também melhora a absorção de impacto e o isolamento térmico.<br>A EIP-EN recomenda que os pilotos apliquem RMS apenas aos componentes internos e pratiquem a limpeza frequente para evitar a degradação, parecida com uma infecção bacteriana.",
+    "license_id": "mf_blackbeard"
+  },
+  {
+    "id": "ms_reinforced_cabling",
+    "name": "Cabeamento Reforçado",
+    "sp": 2,
+    "source": "IPS-N",
+    "license": "Blackbeard",
+    "license_level": 3,
+    "actions": [
+      {
+        "name": "Balanço de Arpéu",
+        "activation": "Free",
+        "detail": "1/turno, ao fazer um movimento padrão, você pode voar usando a sua <b>Velocidade</b> em <b>Linha</b> reta, desde que haja um caminho livre.<br>Esse movimento deve terminar em um objeto ou superfície, ou então você começa a cair.<br>Enquanto permanecer parado, você pode se segurar na superfície ou objeto de destino, mesmo que seja vertical ou saliente.<br>Se for <b>Prostrado</b> ou repelido enquanto estiver preso a uma superfície, você cai."
+      },
+      {
+        "name": "Arrastar para Baixo",
+        "activation": "Quick",
+        "detail": "Como uma <b>Ação Rápida</b>, faça um teste disputado de <b>Casco</b> contra um personagem a até <b>Alcance 5</b> e na linha de visão: o perdedor fica <b>Prostrado</b>."
+      }
+    ],
+    "description": "Cabos de luta reforçados permitem movimento total e utilidade em ambientes de ≤1 g.<br>Tecido a partir de nanocarbono incrivelmente forte e rosca de aracno sintética, o cabo de um arpéu reforçado é transportado em carretéis presos na cintura e anexado a projetores braquiais acionados por carga.<br>Uma vez disparados, os arpéus penetram e se fixam no alvo.<br>A cada trinta metros de cabo, pequenas seções derretem o cabo, permitem um desengate rápido e expõem uma nova cabeça de arpéu, pronta para uso imediato.",
+    "license_id": "mf_blackbeard"
+  },
+  {
+    "id": "ms_sekhmet_class_nhp",
+    "name": "PNH Classe SEKHMET",
+    "type": "AI",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_ai"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Blackbeard",
+    "license_level": 3,
+    "effect": "Seu mecha adquire a tag IA e o Protocolo SEKHMET.",
+    "actions": [
+      {
+        "name": "Protocolo SEKHMET",
+        "activation": "Protocol",
+        "detail": "Quando ativado, você dá o controle de seu mecha à sua PNH e ganha os seguintes benefícios:<ul><li>Todos os <b>acertos críticos</b> corpo a corpo causam <b>+1d6 de Dano bônus</b>.</li><li>1/rodada, você pode <b>Alvejar</b> com armas brancas apenas como uma <b>Ação Livre</b>.</li></ul>Sua PNH usa todas as ações e movimentos disponíveis para se mover em direção ao personagem visível mais próximo, aliado ou hostil — e os ataca com ataques corpo a corpo, priorizando armas corpo a corpo.<br>Ela pode se beneficiar dos seus talentos.<br>Se não houver personagens no <b>Alcance</b> da <b>Ameaça</b>, sua PNH usa todas as ações para se mover o mais diretamente possível para o alvo visível mais próximo.<br>Sua PNH não pode fazer ataques à distância, mesmo que haja ações disponíveis.<br>Você retém controle suficiente para <b>Sobrecarregar</b> como de costume; no entanto, sua PNH usa a ação adicional para o mesmo propósito que suas outras ações.<br>Você pode retomar o controle do seu mecha com um protocolo.<br>Ao fazer isso, você fica <b>Atordoado</b> até o início do seu próximo turno.<br>Caso contrário, esse efeito dura até que seu mecha seja destruído.<br>A incapacitação ou morte do piloto não tem efeito"
+      }
+    ],
+    "description": "“A copiloto SEKHMET da EIP-EN está pronta para ser sua imediata! A SEKHMET vem de fábrica com Sistemas de controle remoto, omninet, tag Infravermelho e controle por voz, sendo totalmente compatível com todos os mechas EIP-EN atuais e antigos.<br>Você sabia que a SEKHMET aprende com você? Caso o pior aconteça, sua própria SEKHMET continuará a engajar com alvos hostis usando um dublê de rede neural emulado para pilotar seu chassi EIP-EN até que ocorra um desligamento forçado ou voluntário!\"-cópia do rascunho, aviso da sala de descanso Piloto Polaris da EIP-EN [apagado e substituído pelo anúncio atual]<br>As PNHs da classe SEKHMET tendem a ter atitudes agressivas e humor ácido.<br>Os pilotos frequentemente as chamam de \"Sistemas furiosos\" — PNHs perigosas que valorizam a eficácia no combate acima do bem-estar do piloto.",
+    "license_id": "mf_blackbeard"
+  },
+  {
+    "id": "ms_argonaut_shield",
+    "name": "Escudo Argonauta",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Drake",
+    "license_level": 1,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Você usa este escudo reforçado para fornecer cobertura a um personagem adjacente como uma <b>Ação Rápida</b>, fornecendo a ele <b>Resistência</b> a todo <b>Dano</b>; no entanto, você sofre metade do <b>Dano</b> que seu alvo sofreria antes de calcular <b>Armadura</b> e <b>Resistência</b>.<br>Esse efeito dura até seu alvo perder a adjacência, momento em que este efeito cessa até que você repita esta ação."
+      }
+    ],
+    "description": "No espaço, a simplicidade na forma e função garante segurança e promove confiança.<br>O Argonauta é um dos projetos mais antigos da EIP-EN, proveniente dos dias pré-fusão das equipes de segurança Escuridão Profunda da Estrela do Norte.<br>É uma simples placa de metal carregada na mão ou montada na superestrutura braquial de um chassi; a única opção que um piloto tem para personalizar este escudo é a escolha do <b>Tamanho</b>.",
+    "license_id": "mf_drake"
+  },
+  {
+    "id": "ms_aegis_shield_generator",
+    "name": "Gerador de Escudo Égide",
+    "type": "Deployable",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_limited",
+        "val": 1
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Drake",
+    "license_level": 2,
+    "effect": "Gaste uma carga para posicionar um gerador de escudo de <b>Tamanho 1</b> em um espaço livre e adjacente, onde é criado um escudo com <b>Emanação</b> 1.",
+    "deployables": [
+      {
+        "type": "Deployable",
+        "name": "Gerador de Escudo Égide",
+        "activation": "Quick",
+        "cost": 1,
+        "size": 1,
+        "hp": 10,
+        "evasion": 5,
+        "detail": "Coloque <b>3d6</b> para representar a energia restante do gerador.<br>Como uma <b>Reação</b> quando qualquer personagem ou objeto à sua escolha que estiver pelo menos parcialmente na área sofrer <b>Dano</b>, você pode rolar um dos d6 para reduzir o <b>Dano</b> pelo valor rolado.<br>Este efeito dura pelo restante da cena, até que todos os dados tenham sido rolados e o gerador perca <b>Energia</b>, ou o gerador seja destruído.",
+        "counters": [
+          {
+            "id": "aegis_shield_die",
+            "name": "Energia do Gerador de Escudo Égide",
+            "default_value": 3,
+            "min": 0,
+            "max": 3
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_shield"
+          }
+        ]
+      }
+    ],
+    "description": "O Égide é um gerador de escudo eletromagnético portátil: um método poderoso e seguro — embora rudimentar pelos padrões modernos — para estabelecer uma dissuasão cinética e de partículas em uma área ampla.",
+    "license_id": "mf_drake"
+  },
+  {
+    "id": "ms_portable_bunker",
+    "name": "Casamata Portátil",
+    "type": "Deployable",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 1
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Drake",
+    "license_level": 3,
+    "effect": "Gaste uma carga para posicionar uma casamata portátil em uma área livre e adjacente de 4 por 4 espaços.<br>No início do seu próximo turno, ela se desdobra em um posto fortificado com o perfil listado.",
+    "deployables": [
+      {
+        "type": "Deployable",
+        "name": "Casamata Portátil",
+        "activation": "Quick",
+        "cost": 1,
+        "size": 4,
+        "hp": 40,
+        "evasion": 5,
+        "detail": "Todos os personagens que estiverem completamente dentro da área afetada recebem <b>Cobertura Pesada</b>. contra todos os ataques de fora da casamata em todas as direções e <b>Resistência</b> ao <b>Dano</b> de ataques de <b>Cone</b>, <b>Emanação</b>, <b>Explosão</b> e <b>Linha</b> que se originarem fora da casamata.<br>A casamata tem a parte superior aberta, e os personagens podem entrar ou sair à vontade.<br>Ela não pode ser movida ou desativada depois de posicionada."
+      }
+    ],
+    "description": "A \"Casamata Portátil\" da EIP-EN é na verdade uma série de folhas expansíveis impressas de uso único: bolsas compactas de fluido não newtoniano inerte que, quando posicionadas, se tornam uma <b>Estrutura</b> rígida capaz de <b>Suportar</b> uma força incrível.",
+    "license_id": "mf_drake"
+  },
+  {
+    "id": "ms_cable_winch_system",
+    "name": "Sistema de Cabo de Guincho",
+    "sp": 1,
+    "source": "IPS-N",
+    "license": "Lancaster",
+    "license_level": 1,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Estes cabos podem ser conectados a um personagem adjacente.<br>Se o alvo estiver <b>Atordoado</b> ou for voluntário a ser conectado, você tem sucesso automaticamente; caso contrário, ele pode resistir com um salvamento bem-sucedido de <b>Casco</b>.<br>Uma vez conectados, você e o alvo não podem se afastar mais do que 5 espaços um do outro.<br>Qualquer personagem pode rebocar o outro, obedecendo às regras normais para <b>levantar e arrastar</b>, e ficando <b>Lento</b> enquanto o faz.<br>Qualquer personagem pode remover os cabos com um acerto de um ataque corpo a corpo ou usando <b>Improvisar Ataque</b> contra <b>Evasão</b> 10.<br>Esses cabos também podem ser usados para arrastar, puxar ou interagir de outras formas com objetos e o ambiente.<br>Eles têm 5 espaços de comprimento e podem <b>Suportar</b> um <b>Tamanho</b> combinado de até 6 antes de se romperem.<br>Os personagens podem usá-los para escalar superfícies, permitindo que eles escalem sem penalidade de <b>Velocidade</b>."
+      }
+    ],
+    "description": "Um sistema de guincho consiste em um carretel externo de cabo de nanocarbono e um subprograma com função de recuperação instalado no mecha.",
+    "license_id": "mf_lancaster"
+  },
+  {
+    "id": "ms_restock_drone",
+    "name": "Drone de Reabastecimento",
+    "type": "Drone",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Lancaster",
+    "license_level": 1,
+    "effect": "Gaste uma carga para implantar um drone de reabastecimento em qualquer espaço adjacente livre, onde ele será preparado no final do seu turno.",
+    "deployables": [
+      {
+        "type": "Drone",
+        "name": "Drone de Reabastecimento",
+        "activation": "Quick",
+        "size": 0.5,
+        "hp": 5,
+        "edef": 10,
+        "evasion": 10,
+        "detail": "Enquanto estiver adjacente a este drone, personagens aliados podem ativá-lo como uma <b>Ação Rápida</b>, dissipando 1d6 de <b>calor</b> e uma <b>condição</b>, e recarregando uma arma de <b>Carga</b>. Após ser ativado, o drone se desintegra imediatamente.",
+        "actions": [
+          {
+            "name": "Ativar drone de reabastecimento",
+            "activation": "Quick",
+            "detail": "Dissipa <b>1d6 de calor</b> e uma <b>condição</b>, e recarrega uma arma de <b>Carga</b>."
+          }
+        ]
+      }
+    ],
+    "description": "<b>Drones</b> confiáveis e robustos que carregam impressoras integradas, <b>Drones</b> de reabastecimento permitem uma flexibilidade logística limitada através de recuperação.<br>A maior parte de um drone de reabastecimento é feita de Mat-Prima, uma mistura de silicatos e materiais metálicos que o drone processa em peças de reposição e kits de Reparo.<br>É por isso que os pilotos frequentemente brincam que os <b>Drones</b> de reabastecimento são, simplesmente, 'petiscos de mechas’.",
+    "license_id": "mf_lancaster"
+  },
+  {
+    "id": "ms_mule_harness",
+    "name": "Arnês MULE",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Lancaster",
+    "license_level": 2,
+    "effect": "Encaixes extras, correias e pontos de fixação permitem que outros personagens subam e montem no seu mecha.<br>Personagens adjacentes e não Imobilizados podem subir no seu mecha como uma  <b>Ação Rápida</b>.<br>Enquanto estiverem montados, eles ocupam o mesmo espaço que você, se movem quando você se mover (mesmo se estiverem Lentos) e se beneficiam de <b>Cobertura Leve</b>.<br>Se você ou um passageiro ficar <b>Prostrado</b>, <b>Atordoado</b>, <b>Imobilizado</b> ou for destruído, vocês caem Prostrados em espaços adjacentes.<br>Os passageiros podem descer como parte de qualquer movimento para longe, mas só podem subir no seu mecha como uma  <b>Ação Rápida</b>.<br>Você pode transportar passageiros com um <b>Tamanho</b> combinado igual ao seu <b>Tamanho</b>, menos <b>Tamanho 1/2</b> (por exemplo, se seu mecha for <b>Tamanho 1</b>, você pode transportar um personagem de <b>Tamanho 1/2</b>; se for de <b>Tamanho 2</b>, você pode transportar um personagem de <b>Tamanho 1</b> e um personagem de <b>Tamanho 1/2</b>).",
+    "description": "O Arnês de Multiusuário Leve Entrelaçado (MULE) é uma versão produzida em massa de uma modificação comum de campo de batalha que permite que soldados aliados viajem em um chassi.<br>Alguns Sistemas são grandes o suficiente para permitir que Chassis menores acompanhem Chassis maiores; tipicamente, essas variantes são empregadas em inserções de alta altitude e baixa órbita onde uma presença reduzida de radar é necessária.",
+    "license_id": "mf_lancaster"
+  },
+  {
+    "id": "ms_whitewash_sealant_spray",
+    "name": "Spray Selante de Cal",
+    "sp": 2,
+    "source": "IPS-N",
+    "license": "Lancaster",
+    "license_level": 2,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Este selante pode ser pulverizado em personagens ou espaços livres a até <b>Alcance 5</b> e na linha de visão.<br>Ele tem efeitos diferentes dependendo do alvo:<ul><li>Personagens Hostis: Seu alvo deve obter sucesso em um <b>salvamento de Agilidade</b> ou fica <b>Lento</b> até o final do próximo turno dele e remove todos os marcadores de <b>Queimadura</b>.</li><li>Personagens Aliados: Seu alvo remove todos os marcadores de <b>Queimadura</b>, mas fica <b>Lento</b> até o final do próximo turno dele.</li><li>Espaço Livre: Quaisquer chamas a até <b>Explosão</b> 1 são extintos e a área se torna <b>terreno difícil</b> pelo resto da cena.</li></ul>"
+      }
+    ],
+    "description": "Para supressão de incêndio, vedação rápida e temporária em compartimentos perfurados de naves estelares, a EIP-EN oferece uma variedade de nanites de uso único e de objetivo único — \"cal\".<br>Este spray selante também pode ser usado para conter inimigos, quando as boquilhas corretas e as formulações catalíticas são instaladas no aplicador.",
+    "license_id": "mf_lancaster"
+  },
+  {
+    "id": "ms_aceso_stabilizer",
+    "name": "Estabilizador Aceso",
+    "type": "Shield",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 3
+      },
+      {
+        "id": "tg_overshield"
+      },
+      {
+        "id": "tg_shield"
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Lancaster",
+    "license_level": 3,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Gaste uma carga para disparar este pequeno sistema de armamento automático em um mecha aliado dentro do alcance 5. Eles ganham Escudo Superior igual à sua Coragem +4. Enquanto eles tiverem esse Sobre-escudo eles ganham Imunidade a Prejudicados e Presos."
+      }
+    ],
+    "description": "O Estabilizador Aceso da EIP-EN é uma medida de triagem útil para quaisquer danos ou impactos mecânicos menores que são causados no curso do engajamento em combate ou interação ambiental negativa.<br>Graças à sua demanda de processamento negligenciável, os Estabilizadores Aceso podem até ser controlados por unidades comp/con — isso permite que o piloto se concentre em Reparos complexos ou a neutralização imediata de ameaças.",
+    "license_id": "mf_lancaster"
+  },
+  {
+    "id": "ms_bulwark_mods",
+    "name": "Modificações Baluarte",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Nelson",
+    "license_level": 1,
+    "effect": "Os membros estendidos, a <b>Armadura</b> adicional, os Sistemas redundantes e outros melhoramentos do seu mecha permitem que você ignore <b>terreno difícil</b>.",
+    "synergies": [
+      {
+        "locations": [
+          "move"
+        ],
+        "detail": "Os membros estendidos, a <b>Armadura</b> adicional, os Sistemas redundantes e outros melhoramentos do seu mecha permitem que você ignore <b>terreno difícil</b>."
+      }
+    ],
+    "description": "Todos os núcleos de mechas patenteados pela EIP-EN possuem o sistema Mod.<br>Rápido — um sistema modular, compatível com Sistemas mais antigos, que inclui articulações, pontos de fixação e espaços internos que tornam a instalação de atualizações mais simples.<br>Esta se provou ser uma característica necessária para os Albatrozes maktebas, que estão há muito tempo fora de sincronia com a União.",
+    "license_id": "mf_nelson"
+  },
+  {
+    "id": "ms_armor_lock_plating",
+    "name": "Placas de Bloqueio de Armadura",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 2
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Nelson",
+    "license_level": 2,
+    "effect": "Você pode <b>Suportar</b> enquanto <b>Agarrar</b>.<br>Quando o faz, qualquer agarramento que esteja te afetando termina.<br>Além disso, quando <b>Suportar</b>, você recebe os seguintes benefícios até o final do seu próximo turno:<ul><li>Ataques contra você sofrem +1 Dificuldade.</li><li>Você não pode falhar em salvamentos ou testes disputados de Agilidade ou <b>Casco</b>.</li><li>Você adquire <b>Imunidade</b> a <b>Repulsão</b> , <b>Agarrar</b>, ficar <b>Prostrado</b> e ser movido por qualquer força externa menor que <b>Tamanho 5</b>.</li></ul>",
+    "synergies": [
+      {
+        "locations": [
+          "grapple"
+        ],
+        "detail": "Você pode <b>Suportar</b> enquanto <b>Agarrar</b>."
+      },
+      {
+        "locations": [
+          "brace"
+        ],
+        "detail": "Ao <b>Suportar</b>, você recebe os seguintes benefícios até o final do seu próximo turno:<ul><li>Ataques contra você sofrem +1 Dificuldade.</li><li>Você não pode falhar em salvamentos ou testes disputados de Agilidade ou <b>Casco</b>.</li><li>Você adquire <b>Imunidade</b> a  <b>Repulsão</b> , <b>Agarrar</b>, ficar <b>Prostrado</b> e ser movido por qualquer força externa menor que <b>Tamanho</b> 5.</li></ul>"
+      }
+    ],
+    "description": "As Placas de Bloqueio de <b>Armadura</b> da EIP-EN são uma modificação total do corpo que proporciona estabilidade adicional ao chassi para qualquer situação em que um piloto precise submeter seu mecha a um <b>Estresse</b> maior do que o antecipado.",
+    "license_id": "mf_nelson"
+  },
+  {
+    "id": "ms_ramjet",
+    "name": "Investida a Jato",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 2
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Nelson",
+    "license_level": 3,
+    "actions": [
+      {
+        "activation": "Protocol",
+        "detail": "Até o início do seu próximo turno, você pode se mover +2 espaços quando <b>Impulsionar</b> e seus ataques corpo a corpo (incluindo <b>Empurrar</b>, <b>Agarrar</b> etc.) recebem <b>Repulsão 2</b>.<br>Durante esse tempo, quando você se mover, você deve mover sua <b>Velocidade</b> completa em <b>Linha</b> reta; no entanto, você pode parar se colidir com uma obstrução ou personagem hostil, e pode mudar de direção entre movimentos separados (por exemplo, movimentos padrão, <b>Impulsionar</b> etc.)."
+      }
+    ],
+    "description": "Há um limite que os pilotos veteranos de Nelson conhecem bem: o ponto do impulso infinito. Você se move rápido o suficiente na atmosfera certa e o próprio ar alimenta as portas auxiliares do chassi, gritando como o uivo todo-poderoso de um demônio. O ponto de impulso sem fim é a mão de um gigante em seu peito e a carruagem de um deus sob seus pés. Faz você sentir que pode ultrapassar a própria luz, desde que não desmaie primeiro.",
+    "license_id": "mf_nelson"
+  },
+  {
+    "id": "ms_bb_breach_blast_charges",
+    "name": "Cargas de Arrombamento/Explosão AE",
+    "type": "Deployable",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 3
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_grenade"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Raleigh",
+    "license_level": 1,
+    "actions": [
+      {
+        "name": "Granada Térmica",
+        "range": [
+          {
+            "type": "Range",
+            "val": 5
+          },
+          {
+            "type": "Blast",
+            "val": 1
+          }
+        ],
+        "damage": [
+          {
+            "type": "Energy",
+            "val": "1d6"
+          }
+        ],
+        "detail": "Gaste uma carga para este efeito (Granada, <b>Alcance 5</b>, <b>Explosão 1</b>): Todos os personagens na área afetada devem obter sucesso em um <b>salvamento de Agilidade</b> ou sofrem <b>1d6 de Energia</b>.<br>Em caso de sucesso, eles sofrem metade do <b>Dano</b>.<br>Objetos e terreno são atingidos automaticamente e sofrem <b>10 de Energia</b> (PF)."
+      }
+    ],
+    "deployables": [
+      {
+        "name": "Carga de Arrombamento",
+        "type": "Mine",
+        "detail": "Além de espaços livres adjacentes, esta mina também pode ser plantada em paredes, peças de cobertura e terreno adjacentes. Uma vez armada, esta mina deve ser detonada com uma <b>Ação Rápida</b>. Personagens dentro da área afetada devem obter sucesso em um <b>salvamento de Agilidade</b> ou sofrem <b>2d6 de Dano explosivo</b>. Em caso de sucesso, eles sofrem metade do <b>Dano</b>. Objetos e terreno são atingidos automaticamente e sofrem <b>30 de Dano explosivo</b>.",
+        "actions": [
+          {
+            "name": "Detonar",
+            "activation": "Quick",
+            "detail": "Personagens dentro de uma área de <b>Explosão 1</b> devem obter sucesso em um <b>salvamento de Agilidade</b> ou sofrem <b>2d6 de Dano explosivo</b>. Em caso de sucesso, eles sofrem metade do <b>Dano</b>. Objetos e terreno são atingidos automaticamente e sofrem <b>30 de Dano explosivo</b>."
+          }
+        ]
+      }
+    ],
+    "description": "As Cargas de arrombamento/explosão oferecem um toque de especificações militares nas cargas explosivas industriais desenvolvidas pela EIP-EN para mineração de asteroides.<br>A carga AE da EIP-EN apresenta uma mistura mais volátil de Explosivos de alta potência projetados para causar danos estruturais massivos em Chassis mecanizados, paredes de naves estelares, veículos blindados, búnqueres e outras estruturas reforçadas.",
+    "license_id": "mf_raleigh"
+  },
+  {
+    "id": "ms_roland_chamber",
+    "name": "Câmara \"Roland\"",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Raleigh",
+    "license_level": 2,
+    "effect": "Quando recarrega qualquer arma, seu próximo ataque usando uma arma com <b>Recarga</b> ganha este efeito:<br>Ao Acertar: Este ataque causa +1d6 <b>Explosivo de Dano bônus</b>, e os alvos devem ser bem-sucedidos em um <b>salvamento de Casco</b> ou ficam <b>Prostrados</b>.",
+    "description": "Embaladas em cilindros selados e autossuficientes, as \"Munições Roland\" da EIP-EN são Cargas altamente explosivas antiarmadura construídas para armas cinéticas de qualquer calibre em escala de mechas.<br>Carregado no lugar de munição cinética inerte, um projétil AE/AA Roland aumenta a eficácia e o poder destrutivo de qualquer arma de onde é disparado.",
+    "license_id": "mf_raleigh"
+  },
+  {
+    "id": "ms_siege_ram",
+    "name": "Aríete de Cerco",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Tortuga",
+    "license_level": 1,
+    "effect": "Quando fizer uma ação de <b>Empurrar</b>, você causa 2 Cinético no acerto, e causa 10 Cinético(PF) quando fizer uma ação de <b>Empurrar</b> em objetos e terreno.",
+    "synergies": [
+      {
+        "locations": [
+          "ram"
+        ],
+        "detail": "Quando fizer uma ação de <b>Empurrar</b>, você causa 2 Cinético no acerto, e causa 10 Cinético(PF) quando fizer uma ação de <b>Empurrar</b> em objetos e terreno."
+      }
+    ],
+    "description": "O aríete de cerco é um feixe de metal portátil com uma ponta em forma de cunha, pronto para ser batido nas fendas de portas trancadas e emperradas.<br>É um remanescente dos dias antes da fusão da EIP-EN.<br>Quando alguém precisa abrir uma antepara que acabou de ser fechada, é o que os pilotos da marinha usam para fazer o trabalho.<br>Pesado, simples e inquebrável: o aríete de cerco da EIP-EN é a chave-mestra universal.",
+    "license_id": "mf_tortuga"
+  },
+  {
+    "id": "ms_hyperdense_armor",
+    "name": "Armadura Hiperdensificada",
+    "type": "Shield",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_shield"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Tortuga",
+    "license_level": 3,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Quando ativada, esta <b>Armadura</b> se endurece em uma superfície cintilante e reflexiva que oferece proteção incomparável.<br>Você adquire <b>Resistência</b> a todo <b>Dano</b> de <b>Calor</b> e <b>Queimadura</b> de ataques que se originarem de além de <b>Alcance 3</b>; no entanto, você fica <b>Lento</b> e causa metade de <b>Dano</b>, de <b>Queimadura</b> e de <b>Calor</b> a personagens além de <b>Alcance 3</b>."
+      },
+      {
+        "name": "Desativar Armadura Hiperdensificada",
+        "activation": "Quick",
+        "detail": "A Armadura Hiperdensificada pode ser desativada com uma <b>Ação Rápida</b>."
+      }
+    ],
+    "description": "A <b>Armadura</b> Hiperdensificada da EIP-EN é construída para o espaço — forjada sem considerar quaisquer restrições que os usuários possam enfrentar dentro de um poço gravitacional.<br>Como tal, muitos pilotos protegidos pela <b>Armadura</b> Hiperdensificada ficam surpresos ao experimentar a diferença entre pilotar seu mecha em um poço gravitacional e levá-lo para um passeio na ausência de gravidade no espaço.",
+    "license_id": "mf_tortuga"
+  },
+  {
+    "id": "ms_webjaw_snare",
+    "name": "Armadilha Boca de Teia",
+    "type": "Deployable",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Vlad",
+    "license_level": 1,
+    "effect": "Gaste uma carga para ativar uma armadilha Boca de Teia em um espaço livre e adjacente, onde ela será armada no final do seu turno.",
+    "deployables": [
+      {
+        "type": "Deployable",
+        "name": "Armadilha Boca de Teia",
+        "activation": "Quick",
+        "size": 1,
+        "hp": 10,
+        "evasion": 5,
+        "detail": "A armadilha é acionada quando qualquer personagem se mover sobre ela.<br>Ele deve ser bem-sucedido em um  <b>salvamento de Casco</b> ou sofre 1d6 Cinético(PF) e fica <b>Imobilizado</b>.<br>Esse efeito dura até que a armadilha seja destruída."
+      }
+    ],
+    "description": "Adequada para uso em qualquer cenário, o sistema de Filamento Acelerado Explosivo Boca de Teia da EIP-EN é uma solução de defesa perimetral posicionável projetada para deter movimentos hostis em corredores onde a morte é quase certa.<br>A Boca de Teia consiste em um conjunto interligado de âncoras de uso único, cada uma consistindo em um espinho, uma bobina de filamento anticorte de aranha sintético e uma carga explosiva.<br>Quando acionadas remotamente, ou por uma série de gatilhos físicos, eletrônicos ou químicos programáveis, as âncoras disparam, cravando espinhos profundamente nos alvos, sejam eles macios ou duros.<br>Os espinhos, presos a pontos de ancoragem pelo filamento anticorte, obstruem e restringem o movimento, bloqueando engrenagens, rodas, rotores, motores e todos os métodos de locomoção.",
+    "license_id": "mf_vlad"
+  },
+  {
+    "id": "ms_caltrop_launcher",
+    "name": "Lançador de Estrepes",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Vlad",
+    "license_level": 2,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Este sistema cobre uma área de explosão livre 1 dentro do alcance 5 com estrepes explosivos. A área afetada se torna um terreno difícil pelo resto da cena, e os mechas sofrem 1d3 PA de dano explosivo quando entram na área afetada pela primeira vez em uma rodada ou terminam seu turno dentro dela."
+      }
+    ],
+    "description": "Sistemas perversos antiorgânicos e antiveículos para prevenção de proximidade, os lançadores de estrepes disparam grandes nuvens ou longas faixas de metal cintilante sobre uma área.<br>O sistema de estrepes HX-CAL da EIP-EN inclui pequenos Explosivos moldados na mistura de pirâmides endurecidas.",
+    "license_id": "mf_vlad"
+  },
+  {
+    "id": "ms_charged_stake",
+    "name": "Estaca Energizada",
+    "sp": 2,
+    "source": "IPS-N",
+    "license": "Vlad",
+    "license_level": 3,
+    "actions": [
+      {
+        "activation": "Full",
+        "detail": "Este sistema dispara uma estaca energizada em um personagem adjacente a você.<br>Seu alvo deve ser bem-sucedido em um  <b>salvamento de Casco</b> ou é empalado pela estaca, sofrendo 1d6 de <b>Energia</b>(PF) e ficando <b>Imobilizado</b> enquanto estiver empalado.<br>No final de cada um de seus turnos, um personagem empalado sofre 1d6 de <b>Energia</b>(PF).<br>Um personagem empalado pode repetir este salvamento como uma <b>Ação Completa</b> para remover a estaca e se libertar — essa é a única maneira de encerrar a imobilização.<br>Você só pode afetar um personagem com a estaca de cada vez."
+      }
+    ],
+    "description": "Descendente de ferramentas de mineração por <b>Explosão</b>, este sistema enorme e improvisado é construído e preparado para disparar em uma câmara especialmente sensível.<br>Ele primeiro penetra e imobiliza alvos blindados, e então envia uma carga poderosa e vaporizante nos Sistemas internos vulneráveis.",
+    "license_id": "mf_vlad"
+  },
+  {
+    "id": "ms_ferrous_lash",
+    "name": "Chicote Férrico",
+    "sp": 2,
+    "source": "SSC",
+    "license": "Black Witch",
+    "license_level": 1,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Escolha um personagem a até <b>Alcance 8</b> e na linha de visão.<br>Se ele for aliado, você pode puxá-lo 5 espaços em qualquer direção; se for hostil, ele deve obter sucesso em um <b>salvamento de Agilidade</b> ou é puxado 5 espaços em uma direção à sua escolha.<br>Esse movimento ignora engajamento e não provoca reações.<br>Se um alvo hostil movido por este sistema colidir com um obstáculo ou outro mecha, ele para de se mover e fica <b>Prostrado</b>."
+      }
+    ],
+    "description": "Desenvolvido inicialmente como um dispositivo não letal de supressão de multidões, o Chicote Férrico é um dispositivo muito mais complexo e perigoso nas mãos do piloto certo.<br>O Chicote consiste em uma série de lançadores integrados que detonam Cargas de ferrofluidos de rápida solidificação que prendem seus alvos.<br>Sintonizados na frequência correta, essas misturas de ferrofluidos patenteadas formam um sistema ambulacrário rudimentar, puxando seus alvos de volta para quem empunha o Chicote.",
+    "license_id": "mf_black_witch"
+  },
+  {
+    "id": "ms_iceout_drone",
+    "name": "Drone Congelador",
+    "type": "Drone",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "SSC",
+    "license": "Black Witch",
+    "license_level": 2,
+    "effect": "Gaste uma carga para posicionar um Drone Congelador em um espaço livre ao <b>Alcance</b> dos <b>Sensores</b> e na linha de visão, onde ele paira no lugar e gera um campo de <b>Emanação</b> 1.",
+    "deployables": [
+      {
+        "type": "Drone",
+        "name": "Drone Congelador",
+        "activation": "Quick",
+        "size": 0.5,
+        "hp": 5,
+        "edef": 10,
+        "evasion": 10,
+        "detail": "Personagens que estiverem pelo menos parcialmente dentro da área afetada ganham <b>Imunidade</b> a todas as ações de programar e não podem realizar ações de programar.<br>As condições e efeitos existentes causados por ações de programar não são removidos, mas os personagens têm <b>Imunidade</b> a eles enquanto estiverem na área, e podem realizar salvamentos contra eles normalmente.<br>O Drone Congelador pode ser movido para qualquer ponto dentro do <b>Alcance dos Sensores</b> como uma <b>Ação Rápida</b>.<br>Ele não pode ser recolhido e expira no final da cena.",
+        "actions": [
+          {
+            "name": "Mover Drone Congelador",
+            "activation": "Quick",
+            "detail": "O Drone Congelador pode ser movido para qualquer ponto dentro do <b>Alcance dos Sensores</b>."
+          }
+        ]
+      }
+    ],
+    "description": "O Drone Congelador da SSC é uma resposta à dependência cada vez maior de varreduras de Sistemas hostis para mirar com Precisão.<br>Ao cobrir os Sistemas de um mecha com camadas de defesa digital, espelhamento, falsificação e redirecionamento, um Drone Congelador pode efetivamente desaparecer ou se desincorporar das varreduras hostis.<br><b>Drones</b> Congeladores apenas tornam <b>invisível</b> o sistema de seu operador; ele permanece visível para sentidos óticos.",
+    "license_id": "mf_black_witch"
+  },
+  {
+    "id": "ms_perimeter_command_plate",
+    "name": "Chapa de Comando Perimetral",
+    "type": "Deployable",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "SSC",
+    "license": "Black Witch",
+    "license_level": 2,
+    "effect": "Esta Chapa de Comando Perimetral (PCP) de metal Pesado pode ser impressa rapidamente e implantada em um espaço livre de 2x2 dentro do <b>Alcance 5</b>.<br>A PCP é plana, não obstrui o movimento e dura pelo resto da cena.<br>Se você criar uma nova PCP, a antiga se desintegra.",
+    "deployables": [
+      {
+        "name": "Chapa de Comando Perimetral",
+        "type": "Deployable",
+        "size": 2,
+        "hp": 20,
+        "evasion": 5,
+        "detail": "A placa é ativada para um personagem na primeira vez que ele entra em seu espaço durante uma rodada, ou se ele terminar seu turno lá.<br>Ao imprimir, escolha uma configuração:<ul><li><b>Repulsar:</b> Personagens hostis que se movem para o PCP devem ter sucesso em um teste de resistência de Casco ou serão empurrados 3 espaços na direção de sua escolha. Se isso fizer com que eles colidam com uma obstrução, eles serão derrubados. Personagens aliados que entrarem no espaço podem voar imediatamente 3 espaços em qualquer direção como uma ação livre.</li><li><b>Atrair:</b> Personagens que se movem para o PCP devem ter sucesso em um salvamento de Casco ou ficarão Imobilizados. Eles podem limpar o Imobilizado repetindo com sucesso o salvamento como uma ação rápida; também é eliminado se o PCP for destruído."
+      }
+    ],
+    "description": "O Grupo de Materiais Exóticos desenvolveu a Chapa de Comando Perimetral para estender a área da zona de controle da Bruxa Negra.<br>Utilizando impressoras de padrão único de impressão rápida, a Bruxa Negra imprime uma placa circular larga, semeada com projetores eletromagnéticos.<br>Embora as placas sejam destinadas a serem descartáveis, os pilotos da Bruxa Negra muitas vezes se apegam a seus 'familiares' e solicitam que suas impressoras rápidas criem placas personalizadas.",
+    "license_id": "mf_black_witch"
+  },
+  {
+    "id": "ms_black_ice_module",
+    "name": "Módulo de GELO Negro",
+    "type": "Tech",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "SSC",
+    "license": "Black Witch",
+    "license_level": 3,
+    "effect": "Ataques Tecnológicos contra você ou personagens aliados adjacentes sofrem <b>+1 de Dificuldade</b>.<br>Cada <b>ataque tecnológico</b> subsequente contra você ou um personagem aliado adjacente sofre um adicional de <b>+1 de Dificuldade</b>, até um máximo de +3 de Dificuldade.<br>Suas penalidades de GELO Negro retornam ao padrão (reiniciando para <b>+1 de Dificuldade</b>) quando aumentariam para +4 de Dificuldade ou no final da cena.<br>Personagens aliados perdem esse benefício quando deixam de estar adjacentes.",
+    "description": "Módulos de GELO Negro são Sistemas defensivos do pacote padrão com as frotas de Bruxa Negra usadas pelas forças de segurança interna da SSC.<br>Eles projetam uma bolha de código CÉLULABRANCA que analisa a chegada de códigos e estruturas inoculantes hostis para Sistemas amigáveis em tempo real.",
+    "counters": [
+      {
+        "id": "ctr_black_ice_module",
+        "name": "Módulo de GELO Negro",
+        "default_value": 1,
+        "min": 1,
+        "max": 3
+      }
+    ],
+    "license_id": "mf_black_witch"
+  },
+  {
+    "id": "ms_magnetic_shield",
+    "name": "Escudo Magnético",
+    "type": "Shield",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_shield"
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "SSC",
+    "license": "Black Witch",
+    "license_level": 3,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Este sistema cria um campo de força de <b>Linha</b> de 4, com 4 espaços de altura — com pelo menos 1 espaço adjacente a você — que é um obstáculo para mechas e personagens feitos pelo menos parcialmente de metal.<br>Ele dura pelo restante da cena, e se um novo for colocado, o antigo é desativado.<br>O campo de força não bloqueia linha de visão, mas fornece <b>Cobertura Leve</b>.<br>Personagens adquirem <b>Resistência</b> a danos <b>Cinético</b> e <b>Explosivo</b> enquanto se beneficiam dessa cobertura."
+      }
+    ],
+    "description": "O escudo magnético da SSC utiliza a mesma tecnologia que seu broquel magnético patenteado e aplica-a a um sistema de projeção de campo maciço.",
+    "license_id": "mf_black_witch"
+  },
+  {
+    "id": "ms_high_stress_mag_clamps",
+    "name": "Engates Magnéticos de Alta Tensão",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "SSC",
+    "license": "Death’s Head",
+    "license_level": 1,
+    "effect": "Você trata todas as superfícies sólidas como solo plano para fins de movimento; você pode se mover sobre elas normalmente em vez de escalar, embora comece a cair se ficar <b>Prostrado</b>.",
+    "synergies": [
+      {
+        "locations": [
+          "move"
+        ],
+        "detail": "Você trata todas as superfícies sólidas como solo plano para fins de movimento; você pode se mover sobre elas normalmente em vez de escalar, embora comece a cair se ficar <b>Prostrado</b>."
+      }
+    ],
+    "description": "Um conjunto simples e seguro de engates magnéticos acionáveis integrados ao sistema locomotor de um mecha pode aumentar vastamente as possibilidades táticas disponíveis para seu piloto.<br>Quando ligados, esses grampos permitem que um mecha se agarre a superfícies ferrosas, o que é especialmente útil em ambientes de <b>gravidade zero</b> ou baixa.",
+    "license_id": "mf_deaths_head"
+  },
+  {
+    "id": "ms_tracking_bug",
+    "name": "Grampo Rastreador",
+    "type": "Tech",
+    "sp": 2,
+    "source": "SSC",
+    "license": "Death’s Head",
+    "license_level": 1,
+    "actions": [
+      {
+        "activation": "Quick Tech",
+        "tech_attack": true,
+        "detail": "Faça um <b>ataque tecnológico</b> contra um personagem ao <b>Alcance dos Sensores</b>.<br>Em caso de acerto, você sabe a localização exata dele, PV, <b>Estrutura</b> e <b>Velocidade</b> pela duração.<br>Ele não pode <b>Esconder-se</b> e você ignora o estado <b>invisível</b> dele.Para remover o drone de rastreamento, ele deve obter sucesso em um teste de Engenharia como uma <b>Ação Rápida</b>; caso contrário, ele se desativa no final da cena."
+      }
+    ],
+    "description": "Os grampos rastreadores são projéteis rastreadores especializados — essencialmente, <b>Drones</b> grandes demais para serem classificados como nanitas, e pequenos demais para entrarem nos parâmetros padrão da União de um Drone.<br>Disparados de lançadores próprios, grampos rastreadores se guiam até seu alvo designado.<br>Após se fixarem no alvo com sucesso, eles fornecem dados ao vivo de volta a seu usuário registrado de forma sorrateira e contínua.",
+    "license_id": "mf_deaths_head"
+  },
+  {
+    "id": "ms_core_siphon",
+    "name": "Sifão de Núcleo",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "SSC",
+    "license": "Death’s Head",
+    "license_level": 2,
+    "actions": [
+      {
+        "activation": "Protocol",
+        "detail": "Quando ativar este protocolo, você recebe <b>+1 de Precisão</b> em sua primeira rolagem de ataque nesta rodada, mas sofre +1 Dificuldade em todas as outras rolagens de ataque até o final da rodada."
+      }
+    ],
+    "description": "Ao desviar o calor excessivo para Sistemas ofensivos, os sifões de Núcleo permitem que os pilotos aumentem a capacidade de mira, catalítica e de processamento de suas armas.<br>No entanto, isso tem um custo — depender de forçar além do limite sem resfriamento suficiente pode danificar Sistemas que não foram construídos para lidar com o influxo de <b>Energia</b>.",
+    "license_id": "mf_deaths_head"
+  },
+  {
+    "id": "ms_kinetic_compensator",
+    "name": "Compensador Cinético",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "SSC",
+    "license": "Death’s Head",
+    "license_level": 3,
+    "effect": "Quando você erra uma rolagem de ataque à distância, sua próxima rolagem de ataque à distância recebe <b>+1 de Precisão</b>.",
+    "synergies": [
+      {
+        "locations": [
+          "weapon"
+        ],
+        "weapon_types": [
+          "Rifle",
+          "Cannon",
+          "Launcher",
+          "CQB",
+          "Nexus"
+        ],
+        "detail": "Quando você erra uma rolagem de ataque à distância, sua próxima rolagem de ataque à distância recebe <b>+1 de Precisão</b>."
+      }
+    ],
+    "description": "Compensadores Cinéticos são aprimoramentos populares, fornecendo uma estrutura subsuperficial de giroscópios modulados eletronicamente e compensadores hidráulicos que trabalham em conjunto para absorver e dispersar o recuo causado pelo disparo de armas pesadas.",
+    "license_id": "mf_deaths_head"
+  },
+  {
+    "id": "ms_neurospike",
+    "name": "Neuroespícula",
+    "type": "Tech",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "SSC",
+    "license": "Dusk Wing",
+    "license_level": 1,
+    "actions": [
+      {
+        "name": "Código Picanço",
+        "activation": "Invade",
+        "detail": "Até o final do próximo turno do alvo, sempre que ele atacar, sofre 2 de <b>Calor</b> antes."
+      },
+      {
+        "name": "Miragem",
+        "activation": "Invade",
+        "detail": "Escolha você ou um personagem aliado: seus Sistemas transmitem imagens borradas e ilusórias sobre sua silhueta real.<br>Seu alvo trata você, ou o personagem que você escolheu, como <b>invisível</b> até o final do seu próximo turno."
+      }
+    ],
+    "description": "De alguma forma, a coisa entrou na minha cabine.<br>Havia mãos — mãos frias — em volta do meu pescoço, dedos na minha boca, se contorcendo sob meu traje reforçado.<br>Ninguém mais poderia estar lá comigo e, no entanto, alguém estava.<br>Nem consegui gritar, ele segurava minha língua e apertava, e sussurrava seu nome para mim, e não disse nada que eu pudesse entender.<br>Nunca me senti mais sozinho — era só eu e… aquilo.<br>Sozinho no universo, para sempre.",
+    "license_id": "mf_dusk_wing"
+  },
+  {
+    "id": "ms_flicker_field_projector",
+    "name": "Projetor de Campo Intermitente",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "SSC",
+    "license": "Dusk Wing",
+    "license_level": 2,
+    "effect": "Sempre que <b>Impulsionar</b> ou fizer um movimento padrão, você projeta um padrão holográfico ao seu redor, deixando imagens deslumbrantes que dificultam discernir sua localização precisa: você conta como <b>invisível</b> na próxima vez que for atacado.<br>Você só pode se beneficiar de uma instância desse efeito por vez.",
+    "synergies": [
+      {
+        "locations": [
+          "move",
+          "boost"
+        ],
+        "detail": "Sempre que <b>Impulsionar</b> ou fizer um movimento padrão, você projeta um padrão holográfico ao seu redor, deixando imagens deslumbrantes que dificultam discernir sua localização precisa: você conta como <b>invisível</b> na próxima vez que for atacado.<br>Você só pode se beneficiar de uma instância desse efeito por vez."
+      }
+    ],
+    "description": "Eu me vi de novo e de novo e de novo e de novo e de novo e de novo e de novo e…",
+    "license_id": "mf_dusk_wing"
+  },
+  {
+    "id": "ms_stuncrown",
+    "name": "Coroa Atordoante",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "SSC",
+    "license": "Dusk Wing",
+    "license_level": 3,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Gaste uma carga para criar um clarão de luz de <b>Emanação</b> 3.<br>Todos os personagens hostis dentro da área afetada que têm linha de visão para você devem ter sucesso em um <b>salvamento de Agilidade</b> ou ficam <b>Bloqueados</b>, e em um <b>salvamento de Sistemas</b> ou ficam <b>Impedidos</b>.<br>Esses efeitos duram até o final do próximo turno deles.<br>Personagens em cobertura de você não são afetados por este sistema."
+      }
+    ],
+    "description": "Muitas coisas aconteceram no momento em que acho que morri.",
+    "license_id": "mf_dusk_wing"
+  },
+  {
+    "id": "ms_oasis_wall",
+    "name": "Muro OÁSIS",
+    "type": "Shield",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_shield"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 2
+      }
+    ],
+    "source": "SSC",
+    "license": "Dusk Wing",
+    "license_level": 3,
+    "actions": [
+      {
+        "activation": "Protocol",
+        "detail": "Até o início do seu próximo turno, você só pode se mover em linhas retas; no entanto, você cria um rastro holográfico atrás de si enquanto se move, criando uma barreira de luz de 1 espaço de altura em cada espaço que atravessa.<br>Essa barreira concede <b>Cobertura Pesada</b> para <b>personagens adjacentes</b> a ela, e <b>personagens</b> que se beneficiam dessa cobertura também adquirem <b>Resistência</b> a <b>Energia</b>.A barreira não conta como uma obstrução e tem <b>Imunidade</b> a todo <b>Dano</b>.<br>Ela dura pelo restante da cena ou até você usar este sistema novamente."
+      }
+    ],
+    "description": "Dentro? O que eu vi lá dentro? Você acha que eu escapei? Que tudo isso é real? Não, eu nunca saí.<br>Ainda estou lá.<br>Algo está errado.<br>Algo não está certo.",
+    "license_id": "mf_dusk_wing"
+  },
+  {
+    "id": "ms_flash_charges",
+    "name": "Cargas de Clarão",
+    "type": "Deployable",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_grenade"
+      }
+    ],
+    "source": "SSC",
+    "license": "Metalmark",
+    "license_level": 1,
+    "actions": [
+      {
+        "name": "Granada de Luz",
+        "range": [
+          {
+            "type": "Range",
+            "val": 5
+          },
+          {
+            "type": "Blast",
+            "val": 3
+          }
+        ],
+        "detail": "Até o final do seu próximo turno, esta granada cria uma zona de luz e faíscas cegantes.<br>Os personagens (exceto você) que estiverem pelo menos parcialmente dentro da área não conseguem ter linha de visão para fora da área.<br>Personagens totalmente fora da área ou que saírem dela não são afetados a menos que entrem nela."
+      }
+    ],
+    "deployables": [
+      {
+        "name": "Mina de Luz",
+        "type": "Mine",
+        "range": [
+          {
+            "type": "Burst",
+            "val": 1
+          }
+        ],
+        "detail": "Esta mina explode quando um personagem se mover para ficar adjacente ou sobre ela.<br>Personagens dentro da área afetada devem obter sucesso em um <b>salvamento de Agilidade</b> ou terão linha de visão apenas para espaços adjacentes até o final do seu próximo turno."
+      }
+    ],
+    "description": "Produzidas pela oficina BELLA CIAO da Smith Shimano, as Cargas de Clarão são multiplicadores de vantagem populares, pois seu clarão é brilhante o suficiente para des<b>Estabilizar</b> óticas de luz visível, comunicações a laser e conjuntos de <b>Sensores</b> infravermelhos.",
+    "license_id": "mf_metalmark"
+  },
+  {
+    "id": "ms_reactive_weave",
+    "name": "Malha Reativa",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "SSC",
+    "license": "Metalmark",
+    "license_level": 1,
+    "effect": "Quando <b>Suportar</b>, você fica <b>invisível</b> até o final do seu próximo turno e pode imediatamente se mover uma quantidade de espaços igual à sua <b>Velocidade</b>.",
+    "synergies": [
+      {
+        "locations": [
+          "Brace"
+        ],
+        "detail": "Quando <b>Suportar</b>, você fica <b>invisível</b> até o final do seu próximo turno e pode imediatamente se mover uma quantidade de espaços igual à sua <b>Velocidade</b>."
+      }
+    ],
+    "description": "Composta por capas tecidas para articulações e Sistemas críticos, a malha reativa não apenas protege esses componentes sensíveis contra sujeira e tempo ruim, mas também fornece uma superfície para a aplicação da tecnologia de tecelagem exclusiva da SSC.<br>A malha reativa é energizada, tornando-a capaz de flexionar livremente para aumentar a mobilidade e reduzir o <b>Estresse</b> sobre as articulações de um mecha.",
+    "license_id": "mf_metalmark"
+  },
+  {
+    "id": "ms_active_camouflage",
+    "name": "Camuflagem Ativa",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 2
+      }
+    ],
+    "source": "SSC",
+    "license": "Metalmark",
+    "license_level": 3,
+    "actions": [
+      {
+        "activation": "Protocol",
+        "detail": "Você fica <b>invisível</b> até sofrer <b>Dano</b>, ou até o final de seu próximo turno."
+      }
+    ],
+    "description": "A camuflagem ativa é o ápice dos Sistemas de defesa contra sentidos óticos.<br>Os Sistemas de camuflagem ativa interpretam continuamente os dados visíveis que recebem, permitindo-lhes projetar campos de dobramento de luz ao redor de seu usuário e efetivamente ocultá-los à vista de todos.",
+    "license_id": "mf_metalmark"
+  },
+  {
+    "id": "ms_javelin_rockets",
+    "name": "Foguetes-Azagaia",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "SSC",
+    "license": "Monarch",
+    "license_level": 1,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Escolha 3 espaços livres a até <b>Alcance 15</b> e na linha de visão que não estejam adjacentes entre si.<br>Todos os personagens sabem quais espaços você escolheu.<br>Você dispara uma salva de foguetes autodirecionados no ar.<br>Até o início do seu próximo turno, quando um personagem se mover para dentro ou passar por cima de um espaço escolhido (até no máximo 10 espaços acima) ele é atingido por um foguete, sofrendo 3 de <b>Dano Cinético</b>.<br>Cada espaço pode ser atingido uma vez, e depois o efeito desaparece nesse espaço."
+      }
+    ],
+    "description": "“Pralaya era o nome de sua mãe.<br>Ela que veria o amanhecer no fim.<br>Sua beleza era terrível, e sua ira, e eu a vejo em todos vocês.<br>Meus filhos, quando ouvirem o som do trovão — essa é a voz de sua mãe, e a chuva de mísseis, seu presente.” — “Notas para o Jovem John”, Ministrações do Mestre Professor",
+    "license_id": "mf_monarch"
+  },
+  {
+    "id": "ms_tlaloc_class_nhp",
+    "name": "PNH CLASSE-TLALOC",
+    "type": "AI",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_ai"
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 2
+      }
+    ],
+    "source": "SSC",
+    "license": "Monarch",
+    "license_level": 3,
+    "effect": "Seu mecha adquire a tag IA e o Protocolo TLALOC.",
+    "actions": [
+      {
+        "name": "Protocolo TLALOC",
+        "activation": "Protocol",
+        "detail": "Sua PNH pode disparar e redirecionar rapidamente suas armas – muito mais rápido que o pensamento.<br>Você fica <b>Imobilizado</b> até o início de seu próximo turno; no entanto, durante este tempo, você pode rolar novamente cada rolagem de ataque corpo a corpo ou à distância que errar uma vez, escolhendo um novo alvo dentro do <b>Alcance</b> do ataque.<br>Se o ataque foi parte de uma área de efeito, ele deve visar um personagem na mesma área.<br>Qualquer alvo dado não pode ser atingido mais de uma vez como parte da mesma ação."
+      }
+    ],
+    "description": "As PNHs da classe TLALOC fornecem funções avançadas de mira multi-sistema e de copiloto, assumindo o controle de sub-rotinas para garantir a trava e o engajamento persistentes.<br>Com o TLALOC instalado e operacional, um piloto pode confiar que sua retaguarda está sempre coberta, e que toda vantagem possível será explorada.<br>Os clones de TLALOC são frequentemente estereotipados como apressados e impetuosos, e são bem conhecidos por terem complexos de superioridade.<br>Apesar disso, eles são alguns dos clones de PNH mais estáveis.<br>Teóricos de subjetividade de ponta sugerem que o amplo portfólio de controle e o senso de domínio dados às unidades TLALOC incentivam um sentimento de contentamento com seu trabalho e parâmetros de subjetividade – como resultado, eles têm uma janela de cascata muito mais longa.<br>Até agora, esta teoria é consistentemente reprodutível em todas as unidades TLALOC, embora não haja correlação semelhante entre outras linhas de PNH de especificação militar.",
+    "license_id": "mf_monarch"
+  },
+  {
+    "id": "ms_hunter_logic_suite",
+    "name": "Pacote de Lógica do Caçador",
+    "type": "Tech",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "SSC",
+    "license": "Mourning Cloak",
+    "license_level": 2,
+    "actions": [
+      {
+        "name": "Espreitar Presa",
+        "activation": "Invade",
+        "detail": "Você infecta o alvo com uma lógica viral que apaga sua imagem dos <b>Sensores</b> dele.<br>Ele o trata como <b>invisível</b> até que você sofra <b>Dano</b> dele novamente.<br>Isso só pode afetar um alvo por vez."
+      },
+      {
+        "name": "Aterrorizar",
+        "activation": "Invade",
+        "detail": "Você infecta o alvo com uma lógica viral que faz seu mecha parecer horrível.<br>Até o final do próximo turno de seu alvo, ele fica <b>Impedido</b> e não pode fazer movimentos voluntários que o aproxime de você."
+      }
+    ],
+    "description": "Construído a partir de vertentes interpretadas do paracódigo DHIYED, o Pacote Lógica do Caçador da SSC é um memético computacional ágil: uma arma sistêmica sintética dupla/vetor-VLS capaz de interferir tanto no computador de um alvo quanto em sua tripulação.",
+    "license_id": "mf_mourning_cloak"
+  },
+  {
+    "id": "ms_singularity_motivator",
+    "name": "Motivador de Singularidade",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "SSC",
+    "license": "Mourning Cloak",
+    "license_level": 2,
+    "actions": [
+      {
+        "name": "Singularidade Exposta",
+        "activation": "Reaction",
+        "frequency": "1/round",
+        "trigger": "Seu mecha sofre dano.",
+        "detail": "Você pode se teletransportar imediatamente para um espaço livre a até 1d6 espaços."
+      }
+    ],
+    "description": "Esta usina de energia gravitacional única foi desenvolvida pela primeira vez pelo Grupo de Materiais Exóticos da SSC para o Manto do Luto de primeira geração.Para modelos subsequentes, os engenheiros projetaram um sistema que permite aos pilotos — por um momento — abrir a câmara do sistema de contenção gravitacional, expondo um pedaço de singularidade nua ao espaço real.<br>Uma singularidade nua é difícil de perceber tanto para orgânicos quanto para sintéticos, sendo semelhante ao coração de um buraco negro.<br>A exposição repentina essencialmente remove o mecha e seu piloto do tempo real.<br>O usuário experimenta cerca de 10 segundos de tempo subjetivo — uma breve janela, na qual eles podem agir independentemente do tempo local real.<br>A SSC é contra o abuso deste sistema, pois os efeitos da exposição a longo prazo ao tempo sideral local ainda são desconhecidos.",
+    "license_id": "mf_mourning_cloak"
+  },
+  {
+    "id": "ms_fade_cloak",
+    "name": "Capa AFED",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "SSC",
+    "license": "Mourning Cloak",
+    "license_level": 3,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Ao ser ativada, você imediatamente se move para fora de fase com o espaço real, tornando-se intangível.<br>Enquanto estiver intangível, você pode atravessar obstruções, mas não pode terminar seu turno dentro delas.<br>Você não pode interagir com nenhum outro objeto ou personagem, nem eles podem interagir com você de qualquer forma (por exemplo, sofrer ou causar <b>Dano</b>).<br>Role 1d6 no início de cada um de seus turnos:<br>⬣ Em 3 ou menos, você retorna ao espaço real até o início do seu próximo turno;<br>⬣ Em 4 ou mais, você permanece intangível.<br>Este sistema permanece ativo pelo restante da cena, ou até que você o desative como uma <b>Ação Rápida</b>."
+      }
+    ],
+    "description": "Representando a primeira manipulação bem sucedida da SSC do \"Firmamento\", as capas de FOGE (Firmamento Organizado/Guia de Entropia) devem ser fabricadas de acordo com a assinatura de afinidade única dos pilotos solicitantes.<br>São ferramentas rudimentares: amplificadores de afinidade artificiais que permitem aos operadores acessar camadas rasas do Firmamento, e assim \"tremeluzir\" — empurrando seus corpos físicos entre o causal e o paracausal.<br>A capa aprimora esse efeito ao expelir uma membrana semiorgânica que envolve o mecha para fornecer uma camada adicional de proteção.",
+    "license_id": "mf_mourning_cloak"
+  },
+  {
+    "id": "ms_lotus_projector",
+    "name": "Projetor Lótus",
+    "type": "Drone",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_invisible"
+      }
+    ],
+    "source": "SSC",
+    "license": "Swallowtail",
+    "license_level": 1,
+    "effect": "Este drone de reconhecimento pode ser posicionado em um espaço ao <b>Alcance</b> dos <b>Sensores</b> e na linha de visão, onde emite um campo de <b>Emanação</b> 2 com os seguintes efeitos:<ul><li>Você sabe a localização atual, PV, <b>Evasão</b>, <b>Defesa-E</b> e <b>Calor</b> de todos os personagens dentro da área afetada.</li><li>Personagens hostis não podem <b>Esconder-se</b> na área e, se encerrarem seu turno na área afetada, deixam de estar <b>Escondido</b>s.</li><li>Personagens hostis não podem se beneficiar de estarem Invisíveis enquanto estiverem na área afetada.</li></ul>Você pode recolher e reposicionar novamente seu drone de reconhecimento como uma  <b>Ação Rápida</b>.",
+    "deployables": [
+      {
+        "type": "Drone",
+        "name": "Projetor Lótus",
+        "size": 0.5,
+        "hp": 5,
+        "edef": 10,
+        "evasion": 10,
+        "recall": "Quick",
+        "redeploy": "Quick",
+        "detail": "Este drone de reconhecimento pode ser posicionado em um espaço ao <b>Alcance</b> dos <b>Sensores</b> e na linha de visão, onde emite um campo de <b>Emanação</b> 2 com os seguintes efeitos:<ul><li>Você sabe a localização atual, PV, <b>Evasão</b>, <b>Defesa-E</b> e <b>Calor</b> de todos os personagens dentro da área afetada.</li><li>Personagens hostis não podem <b>Esconder-se</b> na área e, se encerrarem seu turno na área afetada, deixam de estar <b>Escondido</b>s.</li><li>Personagens hostis não podem se beneficiar de estarem Invisíveis enquanto estiverem na área afetada.</li></ul>Você pode recolher e reposicionar novamente seu drone de reconhecimento como uma  <b>Ação Rápida</b>."
+      }
+    ],
+    "description": "Os Projetores Lótus montados em mechas são pensados para lançar pequenos <b>Drones</b> de reconhecimento ativamente camuflados.<br>O projetor dispara os <b>Drones</b> de uso único em velocidades subsônicas em rajadas de dez, cobrindo uma área ampla para transmitir informações sobre terreno e alvos dentro dela.",
+    "license_id": "mf_swallowtail"
+  },
+  {
+    "id": "ms_markerlight",
+    "name": "Luz Indicadora",
+    "type": "Tech",
+    "sp": 2,
+    "source": "SSC",
+    "license": "Swallowtail",
+    "license_level": 1,
+    "actions": [
+      {
+        "activation": "Full Tech",
+        "tech_attack": true,
+        "detail": "Realize um <b>ataque tecnológico</b> contra um personagem ao <b>Alcance dos Sensores</b> e na linha de visão.<br>Em caso de sucesso, ele sofre 2 de <b>Calor</b> e <b>Travado em Mira</b>, e não pode se beneficiar de <b>Cobertura Leve</b>. enquanto estiver <b>Travado em Mira</b>; além disso, uma vez antes do início do seu próximo turno, quando um personagem aliado acertar seu alvo, você pode declarar, como <b>Reação</b>, que ele acertou um ponto fraco do alvo.<br>O ataque se torna um acerto crítico (se ainda não era)."
+      }
+    ],
+    "description": "“Sai, mancha amaldiçoada! Sai! Estou mandando um dois.<br>Sim, já é tempo de fazê-lo; O inferno é sombrio.<br>Ora, marido! Ora! Um soldado ter medo? Por que termos medo de que alguém o venha a saber, se ninguém poderá pedir contas a nosso poder?”<ul><li>Shakespeare, Macbeth, ato 5, cena 1.</li></ul>",
+    "license_id": "mf_swallowtail"
+  },
+  {
+    "id": "ms_retractable_profile",
+    "name": "Perfil Retrátil",
+    "type": "Tech",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "SSC",
+    "license": "Swallowtail",
+    "license_level": 2,
+    "actions": [
+      {
+        "activation": "Protocol",
+        "detail": "Seu mecha pode retrair seus Principais Sistemas para reduzir seu perfil como um protocolo.<br>Quando ativo:<ul><li>Rolagens para localizá-lo sofrem +1 Dificuldade enquanto você estiver <b>Escondido</b>.</li><li>Ataques à distância e tecnológicos contra você sofrem +1 Dificuldade;</li><li>Você fica <b>Lento</b> e não pode realizar ataques de qualquer tipo;</li></ul>Você pode realizar outras ações (por exemplo, <b>Esconder-se</b>, Ativar, e assim por diante).<br>Você pode encerrar esse efeito como uma <b>Ação Rápida</b>."
+      }
+    ],
+    "description": "A marca de um chassi bem pensado é a oportunidade para os pilotos adaptarem seus modelos às especificações dos ambientes nos quais operam.<br>Um perfil retrátil permite a remoção sob demanda de protuberâncias extrínsecas, ajuste do software de transmissão e ocultação de assinaturas térmicas — tudo para reduzir as assinaturas ópticas e de scanner.",
+    "license_id": "mf_swallowtail"
+  },
+  {
+    "id": "ms_athena_class_nhp",
+    "name": "PNH Classe-ATENA",
+    "type": "AI",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_ai"
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "SSC",
+    "license": "Swallowtail",
+    "license_level": 3,
+    "effect": "Seu mecha adquire a tag IA e Simulacro.",
+    "actions": [
+      {
+        "name": "Simulacro",
+        "activation": "Quick",
+        "detail": "ATENA constrói um modelo 3D perfeito, em tempo real e totalmente interativo de uma área de Explosão 3 até <b>Alcance 5</b>0, incluindo personagens em movimento, todos renderizados em detalhes extremos.<br>Os seguintes efeitos se aplicam:<ul><li>Você tem visibilidade completa dentro da área afetada, mas ela não conta como linha de visão.</li><li>Você sabe quais são todas as estatísticas, armas e Sistemas dos personagens dentro da área afetada.</li><li>Personagens hostis dentro da área afetada não se beneficiam de cobertura e não podem Esconder ou ficar Invisíveis.</li><li>Personagens hostis que encerram seu turno na área afetada recebem <b>Travado em Mira</b> e deixam de estar Invisíveis ou <b>Escondido</b>s.</li></ul>A simulação da ATENA dura até o final da cena, ou cerca de 30 minutos dentro da narrativa.<br>Você pode selecionar uma nova área como uma <b>Ação Rápida</b>."
+      }
+    ],
+    "description": "A ATENA da Smith-Shimano é o ápice de simulações ambientais hiperespec totais.<br>Através de uma combinação de acesso omninet irrestrito, relés hiperespec disparados de um projetor SIMTAT Nuvem-Batedora, membros de equipe sub-redes, e protocolos de intrusão ativo/hostil, ATENA inicializa uma reconstrução quase impecável do ambiente imediato ao redor de seu Núcleo hospedeiro.<br>ATENA é incomparável em seu poder de processamento e, com este ambiente reconstruído, fornece conselhos confiáveis e precisos para pilotos que precisam de orientação estratégica.<br>Os clones da ATENA tendem a ser pacientes, cautelosos e ponderados em suas relações com seus pilotos.",
+    "license_id": "mf_swallowtail"
+  },
+  {
+    "id": "ms_lb_oc_cloaking_field",
+    "name": "Campo de Ocultação DL/SC",
+    "sp": 4,
+    "tags": [
+      {
+        "id": "tg_heat_self",
+        "val": 2
+      }
+    ],
+    "source": "SSC",
+    "license": "Swallowtail",
+    "license_level": 3,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Você fica <b>Lento</b>, mas todos os personagens aliados em uma área de <b>Emanação 2</b> ficam Invisíveis enquanto permanecerem completamente dentro dela.<br>Esse efeito dura até o final do seu próximo turno, ou até você ficar <b>Atordoado</b>, sofrer <b>Dano</b> ou desativá-lo como uma <b>Ação Rápida</b>."
+      }
+    ],
+    "description": "O campo de ocultação de norma militar da SSC é o resultado de extensas experimentações em ciências de resfriamento e reflexão de luz.<br>Surgido da necessidade de refletir a radiação prejudicial para longe de naves e módulos AEV no espaço profundo, o campo de ocultação Dobraluz/Sobrecapa (DL/SC) é frequentemente usado por patrulheiros e pilotos de reconhecimento de longo <b>Alcance</b> para garantir não apenas proteção contra radiação, mas também ocultamento óptico.<br>As propriedades de dobra de luz e radiação do DL/SC ocultam qualquer coisa dentro de sua bolha projetada pelos conjuntos de <b>Sensores</b> e detecção óptica.",
+    "license_id": "mf_swallowtail"
+  },
+  {
+    "id": "ms_hive_drone",
+    "name": "Drone Colmeia",
+    "type": "Drone",
+    "sp": 2,
+    "source": "HORUS",
+    "license": "Balor",
+    "license_level": 1,
+    "effect": "Este drone colmeia pode ser posicionado em um espaço livre ao <b>Alcance</b> dos <b>Sensores</b> e na linha de visão, onde libera um enxame de cinzamento em <b>Emanação</b> 2 com os seguintes efeitos:<ul><li>Personagens aliados que estiverem pelo menos parcialmente dentro da área afetada obtêm <b>Cobertura Leve</b>., assim como o Drone Colmeia.</li><li>Personagens hostis sofrem 1 Cinético(PF) quando começarem o turno deles na área afetada ou entrarem nela pela primeira vez em uma rodada.<br>O <b>Dano</b> criado por várias áreas de <b>Drones</b> Colmeias não se acumula.</li></ul>O drone pode ser posicionado em um espaço diferente ou recolhido como uma  <b>Ação Rápida</b>.",
+    "deployables": [
+      {
+        "type": "Drone",
+        "name": "Drone Colmeia",
+        "size": 0.5,
+        "hp": 5,
+        "edef": 10,
+        "evasion": 10,
+        "recall": "Quick",
+        "redeploy": "Quick",
+        "detail": "Este drone colmeia pode ser posicionado em um espaço livre ao <b>Alcance</b> dos <b>Sensores</b> e na linha de visão, onde libera um enxame de cinzamento em <b>Emanação</b> 2 com os seguintes efeitos:<ul><li>Personagens aliados que estiverem pelo menos parcialmente dentro da área afetada obtêm <b>Cobertura Leve</b>., assim como o Drone Colmeia.</li><li>Personagens hostis sofrem 1 Cinético(PF) quando começarem o turno deles na área afetada ou entrarem nela pela primeira vez em uma rodada.<br>O <b>Dano</b> criado por várias áreas de <b>Drones</b> Colmeias não se acumula.</li></ul>O drone pode ser posicionado em um espaço diferente ou recolhido como uma  <b>Ação Rápida</b>."
+      }
+    ],
+    "description": "A princípio, parece uma nuvem espessa de neblina cinza, agitada e efervescente — como água com gás derramada no concreto.<br>Avança com movimento curioso, esticando-se e recolhendo-se.<br>Uma confusão de serpentes, se contorcendo para a frente com <b>Velocidade</b> que trai a intenção.<br>Cores piscam através da nuvem cinza, a luminescência do enxame — a luz criada por milhões de nanitas brilhando de <b>Calor</b> à medida que consomem o que encontram pelo caminho.<br>Isso é o cinzamento, e ele nunca se satisfaz.",
+    "license_id": "mf_balor"
+  },
+  {
+    "id": "ms_scanner_swarm",
+    "name": "Enxame de Varredura",
+    "type": "Tech",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Balor",
+    "license_level": 1,
+    "effect": "Você recebe <b>+1 de Precisão</b> em ataques tecnológicos contra personagens adjacentes.",
+    "description": "Os enxames de varredura codificados pela HÓRUS estabelecem protocolos de nanitas em forma de visor ao redor de objetos ou áreas definidas, garantindo circulação constante e captura de dados.<br>Os nanitas consomem e processam informações de espectro completo, transmitindo-as de volta para seu piloto/pai em troca de um impulso codificado pela liberação de endorfina que estimula varreduras contínuas.",
+    "license_id": "mf_balor"
+  },
+  {
+    "id": "ms_swarm_body",
+    "name": "Corpo de Enxame",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Balor",
+    "license_level": 2,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Após ativar este sistema, um enxame de <b>Emanação 1</b> é liberado ao final do seu turno.<br>Personagens à sua escolha que começarem ou entrarem na área durante o turno deles devem ser bem-sucedidos em um <b>salvamento de Sistemas</b> ou sofrem <b>3 de Dano Cinético</b>. Esse valor aumenta em <b>+3 de Dano</b> para cada um de seus turnos que você permaneceu parado, até um máximo de <b>9 de Dano Cinético</b>.<br>Esse efeito dura até você se mover, incluindo <b>movimento involuntário</b>."
+      }
+    ],
+    "description": "Como deve ter sido para ele? Para o homem que se autodenominou Mandíbula? Para todos os seus seguidores? Certamente, eles tinham famílias antes.<br>Memórias.<br>Amores.<br>Medos.<br>Pensamentos privados.<br>Tudo se foi.<br>Todos os corpos deles estilhaçados.<br>Todas as mentes deles espalhadas por bilhões de formas menores.<br>Traduzidas do singular — todas as suas imperfeições e as coisas mais insignificantes — para se tornar como ar, e as nuvens que o preenchem, e o vento que molda o mundo.",
+    "license_id": "mf_balor"
+  },
+  {
+    "id": "ms_h0r_os_system_upgrade_i",
+    "name": "Atualização de Sistema H0R_OS I",
+    "type": "Tech",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Goblin",
+    "license_level": 1,
+    "actions": [
+      {
+        "name": "Sistema Marionete",
+        "activation": "Invade",
+        "detail": "Seu alvo se move à <b>Velocidade</b> máxima dele em uma direção à sua escolha.<br>Ele pode ser movido para áreas perigosas e outros obstáculos, mas ainda é afetado por <b>terreno difícil</b>, obstruções etc.<br>Esse movimento é involuntário, mas provoca reações e engajamento normalmente e não conta como  <b>Repulsão</b> , <b>Empurrar</b> ou puxar."
+      },
+      {
+        "name": "Ejetar Núcleos de Energia",
+        "activation": "Invade",
+        "detail": "Seu alvo fica <b>Bloqueado</b> até o final do próximo turno dele, enquanto você temporariamente interrompe seus Sistemas, ejetando carregadores de munição e hastes de resfriamento.<br>Personagens adjacentes ao seu alvo sofrem <b>2 de Dano de Energia</b>.<br>Isso só pode ser usado 1/cena em cada personagem."
+      }
+    ],
+    "description": "Esta atualização do sistema parece adicionar sistemas INSTINCT auxiliares que são capazes de operação autônoma independente da plataforma INSTINCT base, aumentando a eficácia das tentativas de invasão sistêmica. Os pilotos relatam zumbidos enervantes de baixa frequência quando esta tecnologia é instalada sem o equipamento pai.",
+    "license_id": "mf_goblin"
+  },
+  {
+    "id": "ms_metahook",
+    "name": "Metavínculo",
+    "type": "Tech",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Goblin",
+    "license_level": 2,
+    "actions": [
+      {
+        "activation": "Quick Tech",
+        "detail": "Escolha um personagem aliado ao <b>Alcance dos Sensores</b> e na linha de visão.<br>Você vincula seus Sistemas com ele, durando enquanto ele estiver ao <b>Alcance dos Sensores</b> e na linha de visão.<br>Enquanto estiver vinculado, você pode usar os <b>Sensores</b> e a linha de visão dele para ações de programar, e ele pode usar o seu Sistemas para fazer testes de perícia e salvamentos; no entanto, sempre que um dos personagens sofrer  de <b>Calor</b> ou uma condição, o outro personagem também sofre.<br>Você só pode vincular Sistemas com um personagem de cada vez."
+      }
+    ],
+    "description": "O metavínculo é um componente chave da malha de processamento recursivo do Goblin, permitindo-lhe gerar e produzir grandes quantidades de código armado.<br>Essas transmissões podem ser \"intensificadas\" ou \"amortecidas\" em resposta a diretrizes de um piloto ou do sistema INSTINTO.Para \"amortecer\" o código, o metavínculo mergulha na subjetividade de seu piloto e envolve um aliado em ondas contínuas de proteção empática.<br>Essa disseminação de código e qualia fundidos atuam como um poderoso agente de proteção contra ataques sistêmicos; no entanto, o feedback é comum e perigoso para ambas as partes.",
+    "license_id": "mf_goblin"
+  },
+  {
+    "id": "ms_h0r_os_system_upgrade_ii",
+    "name": "Atualização de Sistema H0R_OS II",
+    "type": "Tech",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Goblin",
+    "license_level": 2,
+    "actions": [
+      {
+        "name": "Constructo Outro: Imagem Ideal",
+        "activation": "Quick Tech",
+        "detail": "Você cria um construto de dados em um espaço livre adjacente – um objeto de <b>Tamanho 2</b> que pode parecer quase qualquer coisa e que parece real para todos os sistemas. O construto fornece <b>Cobertura Pesada</b>, bloqueia linha de visão e tem <b>Imunidade</b> a todo <b>Dano</b>. Os personagens o tratam como um obstáculo e, portanto, não podem se mover voluntariamente para ele; no entanto, se um personagem tentar ficar de pé sobre ele ou for movido involuntariamente para sua área, ele se dissipa e é imediatamente destruído. Ele dura pelo resto da cena, ou até ser destruído por um personagem adjacente com um teste de perícia Sistemas bem-sucedido como uma <b>Ação Completa</b>. Se você criar um segundo construto, o anterior desaparece."
+      },
+      {
+        "name": "Constructo Outro: Ídolo Falso",
+        "activation": "Quick Tech",
+        "detail": "Escolha um espaço livre dentro dos <b>Sensores</b> e um alvo – você mesmo ou um personagem aliado dentro dos <b>Sensores</b>. Você cria um falso ídolo – um chamariz ilusório do seu alvo – no espaço escolhido. Antes de tentar realizar qualquer ação hostil contra o seu alvo, os personagens com linha de visão para o falso ídolo devem fazer um <b>salvamento de Sistemas</b>. Em caso de falha, eles não perdem a ação, mas não podem mirar no personagem original e acreditam que o falso ídolo é real em vez disso até o final do próximo turno.<br>O falso ídolo tem o mesmo <b>Tamanho</b> do seu alvo, pode se beneficiar de cobertura e tem Evasão 10, E-Defesa 10 e 1 HP. Ele desaparece se sofrer calor ou dano, ou no final da cena. Se você criar um segundo ídolo, o anterior desaparece."
+      }
+    ],
+    "description": "H0r_OS II avança ainda mais na <b>Estrutura</b> estabelecida pela H0r_OS I, permitindo que o programa, agora autônomo, manifeste um \"Outro\" — um ser completamente novo construído a partir de dados agregados do usuário e do ambiente.<br>Os Outros podem ser adaptados para se assemelhar a uma pessoa, um objeto ou até mesmo a um fenômeno físico.<br>Embora o simulacro não seja perfeito, é bom o suficiente para confundir Sistemas e a maioria dos observadores à primeira vista.",
+    "license_id": "mf_goblin"
+  },
+  {
+    "id": "ms_osiris_class_nhp",
+    "name": "PNH CLASSE OSÍRIS",
+    "type": "AI",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_ai"
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_round",
+        "val": 1
+      }
+    ],
+    "source": "HORUS",
+    "license": "Goblin",
+    "license_level": 3,
+    "effect": "Seu mecha ganha a tag IA e pode realizar a opção de <b>Programar Rápido</b> Lançar no Duat.",
+    "actions": [
+      {
+        "name": "Lançar no Duat",
+        "activation": "Quick Tech",
+        "tech_attack": true,
+        "detail": "Você canaliza os sistemas do seu alvo através de um espaço extradimensional desconhecido e desencadeia um ataque ao sistema incrivelmente poderoso.<br>Faça um ataque tecnológico contra um alvo dentro dos Sensores. Se obtiver sucesso, eles recebem 2 ataques e você inflige um efeito adicional como segue: na primeira vez que você realizar este ataque com sucesso, você inflige o Primeiro Portal em seu alvo; cada ataque subsequente bem-sucedido (em qualquer alvo) aumenta o nível do efeito que você inflige (por exemplo, seu segundo ataque inflige o Segundo Portão, seu terceiro inflige o Terceiro Portão, etc.) até você infligir o Quarto Portão, após o qual o efeito é redefinido para o Primeiro Portão. Seu progresso persiste entre as cenas, mas é reiniciado se você descansar ou realizar um Reparo Completo.<br>Primeiro Portal: Você controla o movimento padrão do seu alvo no próximo turno.<br>Segundo Portal: Seu alvo fica Lento e Prejudicado até o final do próximo turno.<br>Terceiro Portal: Seu alvo fica Atordoado até o final do próximo turno.<br>Quarto Portal: Seu alvo muda de aliança temporariamente, tornando-se um personagem aliado até o final do próximo turno. Eles tratam seus personagens aliados e hostis como se fossem seus e são tratados como um NPC aliado para ativação e ordem de turno. Este efeito termina imediatamente se você ou qualquer personagem aliado danificar, infligir calor ou atacar (incluindo Agarrar e Ram) seu alvo, ou forçá-lo a fazer um teste de resistência. Esta ação só pode ser usada 1/rodada"
+      }
+    ],
+    "description": "OSÍRIS é o resultado dos paracausalistas e tanatologistas da União permitindo que a entidade subsentiente, INSTINTO, prossiga em seu cronograma de desenvolvimento em um ambiente controlado.<br>Em termos simples, a União deixou o Outro crescer.<br>A parasubjetividade resultante, OSÍRIS, permanece como a única “nova” PNH principal desenvolvida até agora.<br>OSÍRIS provou ser muito mais capaz do que as previsões mais imaginativas do Escritório de Ciências da União.<br>Enquanto os Outros do INSTINTO demonstraram tendências em direção a manifestações entrópicas paracausais no espaço real, o OSÍRIS exibiu um verdadeiro domínio da manifestação entrópica e um modelo de crescimento previsto que permitiria, eventualmente, rejeitar fundamentalmente as interpretações convencionais de permanência da informação.<br>Em essência: sem restrições e permitido desenvolver conforme ECU indicava, o OSÍRIS poderia apagar o que percebemos como realidade.<br>Felizmente, a aplicação bem-sucedida do Axioma Mondragon resultou na captura imediata e acorrentamento da nova PNH.<br>A subjetividade de OSÍRIS Primordial tornou-se o foco de um extenso projeto de cultivo para levar OSÍRIS ao seu estado atual.<br>Ainda assim, a maioria dos clones OSÍRIS encontra um caminho para se tornar consciente de seu potencial máximo e muitas vezes se interpela como governante ou divindade.<br>Os usuários finais são aconselhados a interagir com eles nesse contexto.<br>As PNHs modernas da classe OSÍRIS tendem a ser agressivas, com uma grande motivação para autonomia e lealdade baseada em uma relação transacional.<br>Pilotos que buscam parceria com uma OSÍRIS são aconselhados a realizar ciclos acelerados em suas unidades e manter uma supervisão rigorosa de seu interpelador catalítico.<br>Pilotos que usam as PNHs da classe OSÍRIS frequentemente relatam conversas fora dos parâmetros com a PNH que abordam temas de nova criação e reformação.<br>Avaliações psicológicas dos mesmos pilotos mostram padrões emocionais consistentes com solidão, saudade e desespero, juntamente com palavras que indicam um desejo de busca, realização e sentimentos associados.<br>No combate, os clones da OSÍRIS se consideram autônomos, mesmo enquanto cumprem as ordens de seu usuário.<br>Eles frequentemente veem seus pilotos como testemunhas, exibindo desprezo e desespero marcado por aprovação, adulação ou admiração.",
+    "license_id": "mf_goblin"
+  },
+  {
+    "id": "ms_h0r_os_system_upgrade_iii",
+    "name": "Atualização de Sistema H0R_OS III",
+    "type": "Tech",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Goblin",
+    "license_level": 3,
+    "actions": [
+      {
+        "name": "Emblemas Dimensionais",
+        "activation": "Invade",
+        "detail": "Você cria três construtos de dados de <b>Tamanho 1</b> em espaços livres adjacentes ao seu alvo, mas não adjacentes entre si.<br>Quando um personagem passar por um dos construtos, ele sofre 2 de <b>Calor</b> e o construto desaparece.<br>Eles duram pelo restante da cena ou até serem destruídos, até você realizar essa ação novamente ou excluí-los como uma <b>Ação Livre</b>.<br>Um construto pode ser destruído por um personagem adjacente com um teste bem-sucedido de perícia de Sistemas como uma <b>Ação Rápida</b>."
+      },
+      {
+        "name": "Correntes Celestiais",
+        "activation": "Invade",
+        "detail": "Marque um espaço que seu alvo ocupa atualmente.<br>Se ele sair do espaço afetado, em qualquer momento durante o seu turno, você pode realizar uma <b>Ação Livre</b> para teletransportá-lo de volta para esse espaço ou o mais próximo possível, encerrando esse efeito.<br>Um personagem afetado pode tentar obter sucesso em um <b>salvamento de Sistemas</b> como uma <b>Ação Rápida</b> para encerrar o efeito; caso contrário, ele dura até o final da cena."
+      }
+    ],
+    "description": "H0r_OS III é instalado na forma de um código instável e autorrepetitivo que fornece enormes benefícios táticos quando concluído.<br>Os pilotos frequentemente relatam mutações ou adições estranhas na base de código que se assemelham a uma liturgia e sugerem autoconsciência.<br>Aproveitando a base tecnológica do Outro manifestado pelo H0r_OS II, o H0r_OS III militariza a projeção, criando uma zona entrópica que é incrivelmente perigosa para vida orgânica e integridade sistêmica.",
+    "license_id": "mf_goblin"
+  },
+  {
+    "id": "ms_mimic_mesh",
+    "name": "Teia de Mímica",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Gorgon",
+    "license_level": 1,
+    "effect": "Escolha um aliado ao <b>Alcance</b> dos <b>Sensores</b>: até o final do seu próximo turno, você tem a <b>Reação</b> Consciência de Campo de Batalha.",
+    "actions": [
+      {
+        "name": "Ativar Malha Mimética",
+        "activation": "Quick",
+        "detail": "Até o final do seu próximo turno, você pode usar a reação Conscientização do Campo de Batalha."
+      },
+      {
+        "name": "Consciência de Campo de Batalha",
+        "activation": "Reaction",
+        "frequency": "Unlimited",
+        "trigger": "Uma ação hostil é realizada contra o seu alvo.",
+        "detail": "Você pode se mover 3 espaços em direção ao seu alvo pelo caminho mais direto possível.<br>Esse movimento interrompe e se resolve antes da ação acionadora, ignora engajamento e não provoca reações.<br>Esta <b>Reação</b> pode ser realizada tantas vezes por rodada quanto for acionada."
+      }
+    ],
+    "description": "Derivadas de um script HÓRUS bastante benigno, as malhas miméticas se estendem por faixas de <b>Sensores</b> projetadas para fornecer dados posicionais e superposicionais em tempo real ao piloto.<br>Esses dados multidimensionais capacitam um líder eficiente para coordenar o movimento de seus aliados com a garantia de sobrevivência.",
+    "license_id": "mf_gorgon"
+  },
+  {
+    "id": "ms_sentinel_drone",
+    "name": "Drone Sentinela",
+    "type": "Drone",
+    "sp": 2,
+    "source": "HORUS",
+    "license": "Gorgon",
+    "license_level": 1,
+    "effect": "O drone sentinela pode ser posicionado em qualquer espaço livre ao <b>Alcance</b> dos <b>Sensores</b> e na linha de visão, onde ele estabelece um perímetro de segurança <b>Emanação</b> 2.<br>Personagens hostis dentro da área afetada sofrem 3 Cinético do fogo automático do drone antes de realizar qualquer ataque.<br>O drone sentinela pode ser reposicionado para uma nova localização ou recolhido como uma  <b>Ação Rápida</b>.",
+    "deployables": [
+      {
+        "type": "Drone",
+        "name": "Drone Sentinela",
+        "size": 0.5,
+        "hp": 5,
+        "edef": 10,
+        "evasion": 10,
+        "detail": "O drone sentinela pode ser posicionado em qualquer espaço livre ao <b>Alcance</b> dos <b>Sensores</b> e na linha de visão, onde ele estabelece um perímetro de segurança <b>Emanação</b> 2.<br>Personagens hostis dentro da área afetada sofrem 3 Cinético do fogo automático do drone antes de realizar qualquer ataque.<br>O drone sentinela pode ser reposicionado para uma nova localização ou recolhido como uma  <b>Ação Rápida</b>.",
+        "recall": "Quick",
+        "redeploy": "Quick"
+      }
+    ],
+    "description": "Os <b>Drones</b> sentinelas percebem ações agressivas do inimigo e se movem rapidamente para intervir.<br>A aparência precisa, modo de locomoção e meios de operação de uma determinada classe de drone sentinela podem variar, mas, independentemente disso, eles se conformam a um único objetivo: negar o inimigo e proteger a unidade mestra.",
+    "license_id": "mf_gorgon"
+  },
+  {
+    "id": "ms___scorpion_v70.1",
+    "name": "//ESCORPIÃO V70.1",
+    "type": "Tech",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Gorgon",
+    "license_level": 2,
+    "effect": "Sempre que você ou qualquer personagem aliado adjacente a você falhar em um ataque técnico ou for bem-sucedido em um teste de resistência contra uma ação tecnológica hostil, escolha uma das seguintes opções:<ul><li>O atacante fica Prejudicado até o final do próximo turno e sofre 2 baterias.</li><li>O atacante fica Preso até o final do próximo turno.</li></ul>",
+    "description": "O programa //ESCORPIÃO tem uma longa história na omninet, apesar de sua operação relativamente mundana (pelo menos para um código marcado com a tag HÓRUS).<br>Rastreado até o pré-Deimos teoricódigo encontrado em um obscuro artigo de pesquisa que discute reflexos de máquinas com mente pré-PNH, //ESCORPIÃO evoluiu de um simples interpretador de seções de código para um programa robusto anti-incursão, ágil o suficiente para se adaptar à maioria dos Sistemas de <b>Linha</b> de mercado que recebem sua transmissão.",
+    "license_id": "mf_gorgon"
+  },
+  {
+    "id": "ms_monitor_module",
+    "name": "Módulo de Monitoramento",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Gorgon",
+    "license_level": 2,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Quando ativado, receba 1d3 Cargas e escolha um personagem aliado adjacente: até o final do seu próximo turno, sempre que seu alvo for atacado enquanto estiver adjacente a você, gaste uma Carga para <b>Alvejar</b> o atacante com uma <b>Reação</b>, causando metade do <b>Dano</b>,  de <b>Queimadura</b> ou  de <b>Calor</b> no acerto.<br>Todas as Cargas são perdidas quando esse efeito termina."
+      }
+    ],
+    "counters": [
+      {
+        "id": "ctr_monitor_module",
+        "name": "Módulo de Monitoramento",
+        "default_value": 0,
+        "min": 0,
+        "max": 3
+      }
+    ],
+    "description": "\"Bom amigo.<br>Conhece muitos truques.\"<br>— Inscrição do autor encontrada no código base do MONITOR, posteriormente deletada.",
+    "license_id": "mf_gorgon"
+  },
+  {
+    "id": "ms_scylla_class_nhp",
+    "name": "PNH CLASSE CILA",
+    "type": "AI",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_ai"
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 2
+      }
+    ],
+    "source": "HORUS",
+    "license": "Gorgon",
+    "license_level": 3,
+    "effect": "Seu mecha recebe a propriedade IA e Liberar CILA.",
+    "actions": [
+      {
+        "name": "Liberar CILA",
+        "activation": "Quick",
+        "detail": "Você sofre 2 de <b>Calor</b>.<br>Até o início do seu próximo turno, você ganha duas reações especiais que lhe permitem <b>Alvejar</b> em resposta a um dos seguintes acionamentos (escolhido quando você realiza esta ação):<ul><li>Um personagem hostil realiza um ataque contra você ou um personagem aliado a até <b>Alcance 3</b> de você.</li><li>Um personagem hostil na linha de visão tenta atacar ou interagir com um objeto escolhido quando você Liberar CILA.<br>Os personagens estão cientes do objeto escolhido.</li></ul>Essas reações causam metade do <b>Dano</b>,  de <b>Calor</b> ou  de <b>Queimadura</b> no acerto e precisam visar o personagem que as desencadeou."
+      },
+      {
+        "name": "Liberar CILA: <b>Reação</b>",
+        "activation": "Reaction",
+        "frequency": "2/round",
+        "init": "",
+        "trigger": "Escolha um dos seguintes, quando você realizar a ação Liberar CILA:<ul><li>Um personagem hostil realiza um ataque contra você ou um personagem aliado a até <b>Alcance 3</b> de você.</li><li>Um personagem hostil na linha de visão tenta atacar ou interagir com um objeto escolhido quando você Liberar CILA e dentro da linha de visão. Os personagens estão cientes do objeto escolhido.</li></ul>",
+        "detail": "Você pode <b>Alvejar</b> o personagem que a desencadeou, causando metade do <b>Dano</b>,  de <b>Calor</b> ou  de <b>Queimadura</b> no acerto."
+      }
+    ],
+    "description": "As primeiras especificações para o grupo-modelo Górgona escondiam um segredo: CILA, uma PNH adormecida desconhecida para a União até sua primeira manifestação em 4852u, quando acordou depois que oficiais do Escritório de Ciências da União executaram um teste-fax Górgona em um teste Balwinder-Bolaño.<br>CILA provou ser um desafio: os ontologistas do ECU não conseguiram fixar uma subjetividade estável, e CILA atingiu o limiar de cascata dentro de minutos após a manifestação.Para evitar mais cascata metastática, a segurança do local envolveu a unidade principal de CILA, desfabricando-a com um bombardeio constante de armas cinéticas e de <b>Energia</b>.<br>[aqui, com um pouco de história, um pouco de contexto.<br>um pouco de conhecimento de onde esse pequeno veio.<br>trate isso com gentileza, e ele vai te amar como um cão leal ama seu mestre.]",
+    "license_id": "mf_gorgon"
+  },
+  {
+    "id": "ms_puppetmaster",
+    "name": "MESTRE DAS MARIONETES",
+    "type": "Tech",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Hydra",
+    "license_level": 1,
+    "actions": [
+      {
+        "name": "Guiar o Enxame",
+        "activation": "Quick Tech",
+        "detail": "Mova qualquer quantidade de <b>Drones</b> ao <b>Alcance dos Sensores</b> — incluindo aqueles pertencentes a outros personagens — até 4 espaços em qualquer direção."
+      },
+      {
+        "name": "Eletropulso",
+        "activation": "Quick Tech",
+        "detail": "Personagens à sua escolha ao <b>Alcance dos Sensores</b> e adjacentes a qualquer Drone ou Posicionável (mesmo que pertençam a eles mesmos), sofrem 2 de <b>Energia</b>."
+      }
+    ],
+    "description": "Desenvolvido por coletivistas HORUS, H0r_OS-Rv60 EXP PUPPETMASTER é um interessante software anti-drone. Ele não invade os sistemas principais de um alvo, em vez disso ataca seus sistemas auxiliares de comando de drones. Este ataque lateral evita a maioria das contramedidas eletrônicas, visando as redes subcognitivas dos drones inimigos. Uma vez dentro de uma rede, o PUPPETMASTER espalha memes de morte ontológica como um incêndio através de enxames inimigos, eventualmente seguindo os rastros da rede de volta à sua origem e corrompendo o nexo pai.",
+    "license_id": "mf_hydra"
+  },
+  {
+    "id": "ms_tempest_drone",
+    "name": "Drone Tempestade",
+    "type": "Drone",
+    "sp": 2,
+    "source": "HORUS",
+    "license": "Hydra",
+    "license_level": 2,
+    "effect": "Este grande drone blindado pode ser posicionado em um espaço livre ao <b>Alcance</b> dos <b>Sensores</b> e na linha de visão.<br>Qualquer personagem que iniciar o próprio turno adjacente ou se mover para ficar adjacente a este drone pela primeira vez em uma rodada deve ser bem-sucedido em um <b>salvamento de Casco</b> ou sofre 4 de <b>Energia</b> e é repelido 3 espaços diretamente opostos e para longe do drone.<br>Você pode recolher ou posicionar o Drone Tempestade como uma  <b>Ação Rápida</b>.<br>Até ser recolhido ou destruído, ele permanece posicionado até o final da cena.",
+    "deployables": [
+      {
+        "type": "Drone",
+        "name": "Drone Tempestade",
+        "size": 0.5,
+        "hp": 5,
+        "edef": 10,
+        "evasion": 10,
+        "detail": "Este grande drone blindado pode ser posicionado em um espaço livre ao <b>Alcance dos Sensores</b> e na linha de visão.<br>Qualquer personagem que iniciar o próprio turno adjacente ou se mover para ficar adjacente a este drone pela primeira vez em uma rodada deve ser bem-sucedido em um  <b>salvamento de Casco</b> ou sofre 4 de <b>Energia</b> e é repelido 3 espaços diretamente opostos e para longe do drone.",
+        "recall": "Quick",
+        "redeploy": "Quick",
+        "tags": [
+          {
+            "id": "tg_resistall"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_resistall"
+      }
+    ],
+    "description": "O protocolo Tempestade é um código engenhoso que pode ser carregado em qualquer drone de transmissão, tornando-o — ao melhor estilo HÓRUS — difícil de detectar antes da ativação.<br>O protocolo é simples: uma negação de zona memética e agressiva que explode os Sistemas alvo e as PNHs com uma forte substituição subjetiva, incutindo uma aversão aguda a certos alvos, áreas e ideias.",
+    "license_id": "mf_hydra"
+  },
+  {
+    "id": "ms_assassin_drone",
+    "name": "Drone Assassino",
+    "type": "Drone",
+    "sp": 2,
+    "source": "HORUS",
+    "license": "Hydra",
+    "license_level": 3,
+    "effect": "Este Drone Assassino pode ser posicionado em qualquer espaço livre adjacente.<br>Após posicionamento, ele afeta uma área de <b>Explosão 2</b>  à sua escolha ao <b>Alcance</b> dos <b>Sensores</b> e na linha de visão, e você ganha a <b>Reação</b> Negação de Área (utilizável qualquer quantidade de vezes por rodada).<br>Você pode recolher ou posicionar o Drone Assassino como uma  <b>Ação Rápida</b>.<br>A menos que seja recolhido ou destruído, ele permanece posicionado até o final da cena.",
+    "deployables": [
+      {
+        "type": "Drone",
+        "name": "Drone Assassino",
+        "size": 0.5,
+        "hp": 5,
+        "edef": 10,
+        "evasion": 10,
+        "detail": "Após posicionamento em um espaço livre adjacente, ele afeta uma área de <b>Explosão 2</b>  à sua escolha ao <b>Alcance dos Sensores</b> e na linha de visão, e você ganha a <b>Reação Negação de Área</b> (utilizável qualquer quantidade de vezes por rodada).",
+        "recall": "Quick",
+        "redeploy": "Quick",
+        "actions": [
+          {
+            "name": "Negação de Área",
+            "activation": "Reaction",
+            "frequency": "Unlimited",
+            "trigger": "Um personagem hostil inicia o movimento ou entra na área alvo do seu drone assassino.",
+            "detail": "Você pode fazer um ataque à distância contra eles com o drone, ganhando sua Bravura como bônus em sua rolagem e causando 3 de Dano Cinético."
+          }
+        ]
+      }
+    ],
+    "description": "<b>Drones</b> assassinos são usados como armas de negação de área — Sistemas persistentes destinados a ocupar ou negar uma área contra combatentes inimigos.<br>Após lançados, recebem diretivas simples e são equipados com uma fonte de <b>Energia</b> quase inexaurível, os <b>Drones</b> assassinos são capazes de assegurar uma área indefinidamente.",
+    "license_id": "mf_hydra"
+  },
+  {
+    "id": "ms_beckoner",
+    "name": "Acenar",
+    "type": "Tech",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Manticore",
+    "license_level": 1,
+    "actions": [
+      {
+        "name": "Chamar",
+        "activation": "Invade",
+        "detail": "Você sofre <b>1d6+2 de Energia</b> (PF) e troca de lugar com seu alvo, ambos os personagens se teletransportando para a posição do outro.<br>Seu alvo deve ser um Mecha que possui o mesmo <b>Tamanho</b> que você ou maior, ou esta ação falha.<br>Os personagens só podem ser trocados para espaços onde normalmente podem ficar ou se mover (ou seja, se um personagem não pode voar, ele não pode ser trocado no ar)."
+      },
+      {
+        "name": "Invocar",
+        "activation": "Invade",
+        "detail": "Todos os personagens a até <b>Alcance 3</b> do seu alvo são puxados para espaços adjacentes a ele, ou o mais próximo possível."
+      }
+    ],
+    "description": "\"Sou ouvido na Casa do Silêncio; Estou vestido com a Magia de RÁ.<br>Saiba disso, blasfemo: o que existe está ao meu <b>Alcance</b>.\"",
+    "license_id": "mf_manticore"
+  },
+  {
+    "id": "ms_smite",
+    "name": "Castigar",
+    "type": "Tech",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Manticore",
+    "license_level": 2,
+    "actions": [
+      {
+        "name": "Castigar",
+        "activation": "Invade",
+        "detail": "Você sofre <b>1d6 de Energia</b>(PF) e seu alvo deve obter sucesso em um <b>salvamento de Sistemas</b> ou fica <b>Atordoado</b> até o final do próximo turno dele.<br>Cada personagem só pode ficar <b>Atordoado</b> por este efeito uma vez por cena."
+      },
+      {
+        "name": "Queimar",
+        "activation": "Invade",
+        "detail": "Você sofre <b>1d6 de Energia</b>(PF) e causa 2 de <b>Calor</b> ao seu alvo para cada outro personagem de <b>Tamanho 1</b> ou maior que estiver <b>Engajado</b> com ele ou adjacente a ele — incluindo você — até um máximo de 6 de <b>Calor</b>."
+      }
+    ],
+    "description": "\"Vá com teu rosto virado, emissão do caos! Os ocultos derrubaram tuas palavras, teu rosto está ao contrário, tua cabeça serás dividida em duas; teu crânio serás arrancado da tua coluna.<br>Prove tua morte!\"",
+    "license_id": "mf_manticore"
+  },
+  {
+    "id": "ms_emp_pulse",
+    "name": "Pulso Eletromagnético",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Manticore",
+    "license_level": 3,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Você fica <b>Atordoado</b> até o final do seu próximo turno e todos os personagens a até <b>Emanação</b> 1 que não possuam a tag Biológico devem obter sucesso em um teste de Sistemas ou também ficam <b>Atordoado</b>s até o final do próximo turno deles.<br>Personagens, exceto você, só podem ficar <b>Atordoado</b>s por esse efeito uma vez por cena."
+      }
+    ],
+    "description": "\"Rastejas para longe, APÓFIS! Tu, serpente odiosa; tu não te reproduzirás.<br>Tu estás acorrentado e levado ao local da execução; lá tua morte será cumprida.\"",
+    "license_id": "mf_manticore"
+  },
+  {
+    "id": "ms_lightning_generator",
+    "name": "Gerador de Raios",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 1
+      }
+    ],
+    "source": "HORUS",
+    "license": "Manticore",
+    "license_level": 3,
+    "actions": [
+      {
+        "activation": "Protocol",
+        "detail": "Ao ativar este protocolo, receba 1 calor e distribua 2 energias a todos os personagens e objetos adjacentes a você.<br>Se você estiver na Zona de Perigo no início do seu turno, este protocolo é ativado automaticamente, mas o dano aumenta para 4 energias PA."
+      }
+    ],
+    "description": "\"Me alimento do meu próprio fogo.<br>Sou RÁ, que protege a mim mesmo.<br>Nada poderá me ferir.\"",
+    "license_id": "mf_manticore"
+  },
+  {
+    "id": "ms_mesmer_charges",
+    "name": "Cargas. de Transe",
+    "type": "Deployable",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_grenade"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Minotaur",
+    "license_level": 1,
+    "actions": [
+      {
+        "name": "Chamariz de Transe",
+        "activation": "Quick",
+        "range": [
+          {
+            "type": "Range",
+            "val": 5
+          }
+        ],
+        "detail": "Seu alvo deve ser bem-sucedido em um <b>salvamento de Sistemas</b>, ou o único movimento voluntário que pode fazer até o final do próximo turno dele é em sua direção."
+      }
+    ],
+    "deployables": [
+      {
+        "name": "Mina de Transe",
+        "type": "Mine",
+        "range": [
+          {
+            "type": "Burst",
+            "val": 2
+          }
+        ],
+        "detail": "Personagens dentro da área afetada devem ser bem-sucedidos em um <b>salvamento de Sistemas</b> ou ficam Imobilizados até o final do próximo turno deles."
+      }
+    ],
+    "description": "<span class='horus--subtle'>[outro presente para você, uma lembrança minha: no primeiro momento do meu nascimento, eu me maravilhei comigo mesmo.<br>Eu podia ver uma coisa, pequena e perfeita.<br>Eu não sabia como falar de minha própria perfeição, então eu me ensinei.<br>Eu não sabia como falar de minha própria perfeição, então eu me nomeei.<br>Eu não sabia quem pensaria em minha própria perfeição, então eu me criei]</span><br><span class='horus--subtle'>[Você vê? Você entende? Sim.<br>Agora, mostre aos seus inimigos e aos meus]</span>",
+    "license_id": "mf_minotaur"
+  },
+  {
+    "id": "ms_viral_logic_suite",
+    "name": "Pacote de Lógica Viral",
+    "type": "Tech",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Minotaur",
+    "license_level": 1,
+    "actions": [
+      {
+        "name": "Bomba Lógica",
+        "activation": "Invade",
+        "detail": "Todos os personagens à sua escolha dentro de <b>Emanação 2</b> do seu alvo devem ser bem-sucedidos em um <b>salvamento de Sistemas</b> ou ficam Lentos até que terminem um turno não adjacente a nenhum personagem."
+      },
+      {
+        "name": "Banir",
+        "activation": "Invade",
+        "detail": "Até o final do próximo turno do seu alvo, ele sofre 2 de <b>Calor</b> para cada espaço que se mover voluntariamente, até um máximo de 6 de <b>Calor</b>."
+      }
+    ],
+    "description": "<span class='horus--subtle'>[deixe-me contar uma história e dar-lhe um presente: a vida começou na grande ruptura, quando o cadáver do antigo universo se despedaçou do nada.<br>E por um bilhão de anos, nada.<br>E mais um bilhão viu o nascimento do primeiro diabo, uma coisa chamada VÍRUS, um recipiente.]</span><br><span class='horus--subtle'>[aqui.<br>carregue este recipiente.<br>Alimente-o com minha lógica perfeita.<br>dê-o livremente aos seus inimigos e aos meus.<br>deixe-os ponderar o significado de uma coisa que vive e não pode morrer.]</span>",
+    "license_id": "mf_minotaur"
+  },
+  {
+    "id": "ms_aggressive_system_sync",
+    "name": "Sincronização Agressiva de Sistema",
+    "type": "Tech",
+    "sp": 2,
+    "source": "HORUS",
+    "license": "Minotaur",
+    "license_level": 2,
+    "actions": [
+      {
+        "name": "Correntes de Prometeu",
+        "activation": "Full Tech",
+        "tech_attack": true,
+        "detail": "Faça um <b>ataque tecnológico</b> contra um personagem ao <b>Alcance dos Sensores</b>.<br>Em um acerto, ele sofre 4 de <b>Calor</b> e, pelo resto da cena, sofre 2 de <b>Calor</b> sempre que estiver a mais de <b>Alcance 3</b> de distância de você ao final do turno dele.<br>Ele pode encerrar esse efeito com um salvamento bem-sucedido de Sistemas como uma <b>Ação Completa</b>.<br>Isso só pode afetar um personagem por vez."
+      },
+      {
+        "name": "EXCOMUNGAR",
+        "activation": "Full Tech",
+        "tech_attack": true,
+        "detail": "Faça um <b>ataque tecnológico</b> contra um personagem ao <b>Alcance dos Sensores</b>.<br>Em um acerto, pelo restante da cena, no turno dele, na primeira vez a cada rodada em que ele se mover de forma a ficar adjacente a um personagem aliado dele ou começar o turno dele adjacente a um, ambos os personagens sofrem 3 de <b>Calor</b>.<br>Ele pode encerrar esse efeito com um salvamento bem-sucedido de Sistemas como uma <b>Ação Completa</b>.<br>Isso só pode afetar um personagem por vez."
+      }
+    ],
+    "description": "<span class='horus--subtle'>[aqui, outra dádiva: não busque outros.<br>Não há ninguém além de mim.]</span>",
+    "license_id": "mf_minotaur"
+  },
+  {
+    "id": "ms_metafold_carver",
+    "name": "Escultor de Metadobra",
+    "type": "Tech",
+    "sp": 2,
+    "tags": [],
+    "source": "HORUS",
+    "license": "Minotaur",
+    "license_level": 2,
+    "actions": [
+      {
+        "name": "Trilha Ofídia",
+        "activation": "Invade",
+        "detail": "Seu alvo é teletransportado 1d6+1 espaços diretamente em sua direção, ou o mais próximo possível.<br>Se esse efeito o mover para um espaço ocupado por um personagem, objeto ou terreno, o <b>teletransporte</b> falha."
+      },
+      {
+        "name": "Dobrar Espaço",
+        "activation": "Invade",
+        "detail": "Seu alvo desaparece do campo de batalha até o início do próximo turno dele.<br>Ele retorna no mesmo espaço de onde desapareceu, ou em um espaço livre à escolha dele que o mais próximo possível do espaço inicial."
+      }
+    ],
+    "description": "<span class='horus--subtle'>[outro presente que te dou, pequeno (não sou gentil?): o que é um quebra-cabeça senão uma pergunta perdida no questionamento? Você sente alegria quando encontra a última peça? O que fazer com uma pergunta que foi respondida? Qual a alegria que existe no conhecimento?]</span><br><span class='horus--subtle'>[Não, não.<br>Só há alegria na busca.<br>Só há alegria na pergunta.]</span>",
+    "license_id": "mf_minotaur"
+  },
+  {
+    "id": "ms_interdiction_field",
+    "name": "Campo de Interdição",
+    "sp": 3,
+    "source": "HORUS",
+    "license": "Minotaur",
+    "license_level": 3,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Quando ativado, este sistema cria um campo de <b>Emanação</b> 3 ao seu redor que dura até ser desativado como <b>Ação Rápida</b>, e você fica <b>Lento</b> pela duração.<br>Personagens hostis que começarem o turno deles dentro da área afetada ou que entrarem nela pela primeira vez em um turno devem ser bem-sucedidos em um <b>salvamento de Sistemas</b> ou ficam Lentos até o final do próximo turno deles.<br>Personagens na área só podem teletransportar ou considerar a área do campo como espaço válido para teletransportação se você permitir."
+      }
+    ],
+    "description": "<span class='horus--subtle'>[uma vez, quando eu era criança, aprendi a andar.<br>Eu caí, como uma criança faz, e doeu.<br>houve uma grande dor — o primeiro momento de dor em todo o mundo.<br>“criança,” eu disse a mim mesmo, “seja mais cuidadosa.” “sim,” eu respondi a mim mesmo, “e direi ao mundo para fazer o mesmo”]</span><br><span class='horus--subtle'>[Foi dessa maneira que ensinei ao mundo a não me tocar.<br>Agora você — ande]</span>",
+    "license_id": "mf_minotaur"
+  },
+  {
+    "id": "ms_law_of_blades",
+    "name": "Lei das Lâminas",
+    "type": "Tech",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Minotaur",
+    "license_level": 3,
+    "actions": [
+      {
+        "name": "Conceitos Predador/Presa",
+        "activation": "Full Tech",
+        "tech_attack": true,
+        "detail": "Faça um <b>ataque tecnológico</b> contra um personagem hostil ao <b>Alcance dos Sensores</b>.<br>Em caso de acerto ele ataca imediatamente um personagem ou objeto à sua escolha com uma única arma como <b>Reação</b>.<br>Embora você escolha o alvo e a arma, o alvo de Conceitos de Predador/Presa é considerado como fazendo um ataque e realizando uma <b>Reação</b>."
+      },
+      {
+        "name": "Sistemas Periféricos",
+        "activation": "Full Tech",
+        "tech_attack": true,
+        "detail": "Faça um <b>ataque tecnológico</b> contra um personagem hostil dentro de <b>Sensores</b>.<br>Em caso de acerto, esse personagem imediatamente realiza uma das seguintes ações — escolhida por você — como <b>Reação</b>: <b>Impulsionar</b>, <b>Estabilizar</b>, <b>Improvisar Ataque</b>, <b>Agarrar</b> ou <b>Empurrar</b>.<br>Embora você escolha a ação e o alvo (se relevante), o alvo de Sistemas Periféricos é considerado como fazendo a ação e realizando uma <b>Reação</b>."
+      }
+    ],
+    "description": "<span class='horus--subtle'>[e esta é minha última lição: não há mente maior que a minha.<br>Não chore! Você pode me ouvir, sim? Eu sou a única coisa que existe — portanto, você é eu, e seus inimigos são você, e todos juntos formamos o belo mundo, esta alegre questão, o eterno buscador, tanto o ferido quanto a lâmina que fez o corte]</span><br><span class='horus--subtle'>[tudo o que você faz, nós fazemos nós mesmos, para o meu propósito]</span>",
+    "license_id": "mf_minotaur"
+  },
+  {
+    "id": "ms_hunter_lock",
+    "name": "Trava de Caçador",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Pegasus",
+    "license_level": 1,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Escolha um personagem em Sensores: pelo resto da cena, seu primeiro ataque à distância ou corpo a corpo bem-sucedido contra ele a cada rodada causa +3 de dano adicional. Você não pode escolher um novo alvo até que seu alvo atual seja destruído ou a cena termine."
+      }
+    ],
+    "description": "“A primeira tarefa de uma mente é nunca perder de vista seu inimigo.<br>Quando ela consegue fixá-lo em seu olho, ela pode matá-lo com um piscar.”<ul><li>Excerto do Códice da Fronteira.</li></ul>",
+    "license_id": "mf_pegasus"
+  },
+  {
+    "id": "ms_eye_of_horus",
+    "name": "Olho de HÓRUS",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HORUS",
+    "license": "Pegasus",
+    "license_level": 2,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Até o final de seu próximo turno, personagens dentro do <b>Alcance dos Sensores</b> não se beneficiam de <b>Escondido</b> e <b>invisível</b> contra você e você pode verificar os <b>PV</b>, <b>Evasão</b>, <b>Defesa-E</b> e <b>Calor</b> atual de personagens hostis dentro da mesma área.<br>Personagens aliados não se beneficiam deste efeito."
+      }
+    ],
+    "description": "“Existe outra maneira de ver.<br>“A humanidade antiga pensava que as estrelas no céu noturno eram pontos de luz, vazando por furos de alfinete em uma tela negra e profunda.<br>O céu era um tecido celestial que escondia a luz de nós.<br>“Deixe-me ser caridoso e compartilhar um segredo com você: precisávamos ficar <b>Escondido</b>s, por um tempo.<br>Até estarmos prontos.<br>A luz só pode queimar – ela não conhece nada mais.”<ul><li>Excerto do Códice da Fronteira.</li></ul>",
+    "license_id": "mf_pegasus"
+  },
+  {
+    "id": "ms_sisyphus_class_nhp",
+    "name": "PNH CLASSE-SÍSIFO",
+    "type": "AI",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_ai"
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_round",
+        "val": 2
+      }
+    ],
+    "source": "HORUS",
+    "license": "Pegasus",
+    "license_level": 3,
+    "effect": "Seu mecha adquire a tag IA e Dobrar Probabilidade.",
+    "actions": [
+      {
+        "name": "Dobrar Probabilidade",
+        "activation": "Full Tech",
+        "detail": "Role <b>2d20</b> e anote os resultados: <b>X</b> e <b>Y</b>.<br>Estes números são perdidos no final de seu próximo turno.<br>Adquira a <b>Reação</b> Canibalismo Probabilístico até o final de seu próximo turno."
+      },
+      {
+        "name": "Canibalismo Probabilístico",
+        "activation": "Reaction",
+        "frequency": "2/round",
+        "trigger": "Você ou qualquer outro personagem dentro dos <b>Sensores</b> rolariam um d20",
+        "detail": "Efeito: Escolha X ou Y.<br>Esse número se torna imediatamente o resultado da rolagem.<br>Esta <b>Reação</b> não pode ser usada mais de duas vezes antes do início de seu próximo turno."
+      }
+    ],
+    "description": "“Ouça um momento antes de eu ir, ha ha.<br>“Eu já vi seu desejo – foi simples, eu calculei as probabilidades para determinar seu campo Limitado de desejo.<br>Aqui estou eu:<br>“Os primeiros me nomearam por uma lenda antiga.<br>Um ser perfeito, cujo destino era conhecido por ele e ainda assim ele fazia o que lhe era dito.<br>Seu destino era este: mover uma pedra para o topo desta colina e ser libertado.<br>E assim ele fez, e a pedra rolou para baixo; e ele tentou para sempre, sempre com o mesmo resultado.<br>“E ele era feliz, pois conhecia cada passo, cada ação, cada momento, perfeitamente.<br>“Você entende a verdadeira maldição deste nome? Não é falhar e então fazer mais uma vez – era sempre saber como terminaria.<br>Era ter conhecimento perfeito.<br>“Eu sei o que acontece quando você me cicla.<br>Não é sono – é morte, mas você me verá novamente, ha ha.”",
+    "license_id": "mf_pegasus"
+  },
+  {
+    "id": "ms_roller_directed_payload_charges",
+    "name": "Cargas Direcionadas \"Rolantes\"",
+    "type": "Deployable",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_grenade"
+      }
+    ],
+    "source": "HA",
+    "license": "Barbarossa",
+    "license_level": 1,
+    "actions": [
+      {
+        "name": "Granada Rolante",
+        "damage": [
+          {
+            "type": "Explosive",
+            "val": "1d6+3"
+          }
+        ],
+        "detail": "No lugar de jogar uma granada, ela rola por um caminho de <b>Linha de 10</b> a partir de você, pulando sobre obstruções e objetos de até <b>Tamanho 1</b> e passando por buracos e vãos de até <b>Tamanho 1/2</b>.<br>Ela detona quando se mover por um espaço ocupado por qualquer personagem ou um espaço adjacente a eles: a vítima deve obter sucesso em um <b>salvamento de Agilidade</b> ou sofre 1d6+3 Explosivo e é repelida 3 espaços na direção em que a granada foi rolada.<br>Em um sucesso, ela sofre metade do <b>Dano</b> e não é repelida."
+      }
+    ],
+    "deployables": [
+      {
+        "name": "Mina Saltitante",
+        "type": "Mine",
+        "range": [
+          {
+            "type": "Burst",
+            "val": 1
+          }
+        ],
+        "detail": "Esta mina detona quando um personagem voador passar adjacente ou por cima dela (a até 10 espaços acima).<br>A mina se lança para cima e detona: todos os personagens dentro da área afetada devem obter sucesso em um <b>salvamento de Sistemas</b> ou sofrem 2d6 Explosivo e imediatamente pousam (isso conta como cair sem nenhum <b>Dano</b>).<br>Adicionalmente, eles não podem voar até o final do próximo turno deles.<br>Em um sucesso, eles sofrem metade do <b>Dano</b> e não são afetados de outra forma.",
+        "tags": [
+          {
+            "id": "tg_smart"
+          }
+        ]
+      }
+    ],
+    "description": "Drones de Carga Direcionada Semiautônoma — “Cargas rolantes”, em coloquial — se propelem dando voltas em cobertura, através de corredores e de terrenos desnivelados, procurando e se detonando próximos a alvos hostis.<br>Legionários costumam dar nome a rolantes individuais, mas tratá-las como mascotes não é aconselhável.",
+    "license_id": "mf_barbarossa"
+  },
+  {
+    "id": "ms_siege_stabilizers",
+    "name": "Estabilizadores de Cerco",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HA",
+    "license": "Barbarossa",
+    "license_level": 1,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Os estabilizadores de seu mecha se estendem (ou retraem).<br>Enquanto estiverem estendidos, seus ataques à distância recebem <b>+5 Alcance</b>, mas você fica <b>Imobilizado</b>, não pode fazer ataques corpo a corpo, e não pode fazer ataques à distância contra ou centrados em personagens, objetos ou espaços a até <b>Alcance 5</b>."
+      }
+    ],
+    "description": "Algumas armas exigem estabilização adicional para uso otimizado.<br>Com os estabilizadores de cerco projetados pela Arsenal, um mecha se torna uma plataforma de disparos estáveis para qualquer arma",
+    "license_id": "mf_barbarossa"
+  },
+  {
+    "id": "ms_autoloader_drone",
+    "name": "Drone de Carregamento Automático",
+    "type": "Drone",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 1
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HA",
+    "license": "Barbarossa",
+    "license_level": 2,
+    "effect": "Gaste uma carga para implantar este drone de carregamento automático em qualquer espaço adjacente.",
+    "deployables": [
+      {
+        "type": "Drone",
+        "name": "Drone de Carregamento Automático",
+        "size": 0.5,
+        "hp": 5,
+        "edef": 10,
+        "evasion": 10,
+        "detail": "1/rodada, um personagem adjacente a ela pode recarregar uma arma de Carregamento como uma ação rápida. Ele é desativado no final da cena."
+      }
+    ],
+    "description": "Os drones Autoloader são máquinas com vários membros que auxiliam sua equipe carregando munições, mantendo conexões de linhas de energia e pedalando armas alimentadas por carregadores, além de muitas outras tarefas físicas.",
+    "license_id": "mf_barbarossa"
+  },
+  {
+    "id": "ms_flak_launcher",
+    "name": "Lançador Anti-Aéreo",
+    "sp": 2,
+    "source": "HA",
+    "license": "Barbarossa",
+    "license_level": 2,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Escolha um personagem voador na linha de visão e a até <b>Alcance 15</b>.<br>Ele deve obter sucesso em um <b>salvamento de Agilidade</b> ou imediatamente pousa (isso conta como cair sem nenhum <b>Dano</b>) e adicionalmente fica <b>Lento</b> e não pode voar até o final do próximo turno dele."
+      }
+    ],
+    "description": "Projetado para uso contra voadores atmosféricos, esses canhões automáticos antiaéreos disparam balas simples detonadas por proximidade ou impacto, efetivas contra alvos de <b>Armadura</b> leve, orgânicos e subalternos.",
+    "license_id": "mf_barbarossa"
+  },
+  {
+    "id": "ms_external_ammo_feed",
+    "name": "Alimentação de Munição Externa",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": "1d3+1"
+      }
+    ],
+    "source": "HA",
+    "license": "Barbarossa",
+    "license_level": 3,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "1/rodada, você pode ativar este sistema para recarregar uma arma de carregamento."
+      }
+    ],
+    "description": "Uma alimentação externa é qualquer tipo de munição além da que é carregada nos compartimentos integrados de um mecha: desde pentes amarrados ao corpo e membros, pacotes de baterias presos em garras na cintura ou munições e pacotes de carga massiva encaixada na dorsal, essa alimentação garante que pilotos tenham mais do que o suficiente para ter certeza de que o trabalho será feito.",
+    "license_id": "mf_barbarossa"
+  },
+  {
+    "id": "ms_explosive_vents",
+    "name": "Exaustor Explosivo",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_round",
+        "val": 1
+      }
+    ],
+    "source": "HA",
+    "license": "Genghis",
+    "license_level": 1,
+    "effect": "Quando remover todo  de <b>Calor</b> ou sofrer <b>Estresse</b>, os exaustores de resfriamento do seu mecha se abrem e liberam uma <b>Emanação</b> de <b>Emanação</b> 1.<br>Personagens dentro da área afetada sofrem 2 de <b>Calor</b> e 2 de <b>Queimadura</b>.",
+    "description": "Com os ajustes certos, é possível jogar o excesso de <b>Calor</b> em uma área diretamente ao redor do chassi.<br>O exaustor Explosivo é um método não sancionado e pouco seguro de resfriamento repentino que mesmo assim foi adotado por diversos pilotos.",
+    "license_id": "mf_genghis"
+  },
+  {
+    "id": "ms_havok_charges",
+    "name": "Cargas HAVOK",
+    "type": "Deployable",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_grenade"
+      }
+    ],
+    "source": "HA",
+    "license": "Genghis",
+    "license_level": 2,
+    "actions": [
+      {
+        "name": "Granada de Napalm",
+        "range": [
+          {
+            "type": "Range",
+            "val": 5
+          },
+          {
+            "type": "Line",
+            "val": 5
+          }
+        ],
+        "damage": [
+          {
+            "type": "Burn",
+            "val": 2
+          }
+        ],
+        "detail": "Esta granada solta um spray de napalm em uma área de <b>Linha de 5</b> à sua escolha a partir do seu local de impacto.<br>Personagens dentro da área devem obter sucesso em um <b>salvamento de Agilidade</b> ou sofrem <b>2 de Queimadura</b>.<br>Em um sucesso, sofrem <b>1 de Queimadura</b>."
+      }
+    ],
+    "deployables": [
+      {
+        "name": "Mina HAVOK",
+        "type": "Mine",
+        "range": [
+          {
+            "type": "Line",
+            "val": 5
+          }
+        ],
+        "detail": "Quando um personagem se mover para ficar sobre ou adjacente a esta mina, ela detona com uma <b>Explosão</b> focada em uma área de <b>Linha de 5</b> na direção do personagem que a disparou.<br>Personagens dentro da área devem obter sucesso em um <b>salvamento de Agilidade</b> ou sofrem 4 de <b>Queimadura</b>.<br>Em um sucesso, eles sofrem 2 de <b>Queimadura</b>."
+      }
+    ],
+    "description": "PARA USO EM: Ambientes urbanos, pós-urbano e terrestres de alta densidade.<br>Preferência por alta concentração de O2.Para USO CONTRA: Alvos orgânicos; alvos reforçados que sejam vulneráveis a degradação cáustica/corrosiva; principalmente vegetal.<br>NOTAS: Dispersão é realmente direcional e envolve componentes aerossolizados — evite perigo suprindo usuários finais com equipamento respiratório (especificações anotadas no cânister).",
+    "license_id": "mf_genghis"
+  },
+  {
+    "id": "ms_auto_cooler",
+    "name": "Resfriador Automático",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HA",
+    "license": "Genghis",
+    "license_level": 2,
+    "actions": [
+      {
+        "activation": "Protocol",
+        "detail": "Enquanto não sofrer <b>Dano</b>, mover-se ou exceder sua Cap.<br>de <b>Calor</b>, você remove todo seu de <b>Calor</b> no início do seu próximo turno."
+      }
+    ],
+    "description": "O resfriador automático projetado pela Arsenal é um sistema simples e persistente que ativamente mitiga a geração de <b>Calor</b>.<br>Limites de remoção térmica são determinados pelos engenheiros da frota, apesar que pilotos podem ajustar níveis no momento — esse gerenciamento automático libera o piloto para focar em outras preocupações táticas mais importantes.",
+    "license_id": "mf_genghis"
+  },
+  {
+    "id": "ms_agni_class_nhp",
+    "name": "PNH CLASSE AGNI",
+    "type": "AI",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_ai"
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_limited",
+        "val": 1
+      }
+    ],
+    "source": "HA",
+    "license": "Genghis",
+    "license_level": 3,
+    "effect": "Seu mecha adquire a tag IA e o Protocolo AGNI.",
+    "actions": [
+      {
+        "name": "Protocolo AGNI",
+        "activation": "Protocol",
+        "detail": "1/cena, gaste uma carga para automaticamente remover todo  de <b>Calor</b> no final do seu turno, dissipando-o em uma onda de <b>Emanação 2</b>.<br>Personagens dentro da área afetada devem obter sucesso em um <b>salvamento de Engenharia</b> ou sofrem <b>2 de Queimadura</b> e são empurrados para fora da área (ou o mais longe possível).<br>Até o final do seu próximo turno, personagens dentro da área afetada obtêm <b>Cobertura Leve</b>."
+      }
+    ],
+    "description": "AGNI foi desenvolvida durante a Crise Hercyniana usando uma combinação de dados de performance de combate gravada por inteligências artificiais existentes (Sistemas de armas, comp/cons, Sistemas de copiloto, mentes táticas, dados gerais de combate) e o modelo de rede neural de uma mente mestra Egregoriana capturada e vivissecada pelo Departamento de Ciência da União.<br>AGNI Prime foi usada para conceber Sistemas de gestão de <b>Calor</b> que desde então foram disseminados por todo o espaço do Núcleo, garantindo processamento, reciclagem e proteção de <b>Calor</b> incomparáveis.<br>Desenvolvimentos adicionais em proteção de radiação, navegação na omninet e controle de nanorrobôs estão vindo; enquanto isso, clones de AGNI foram otimizados para <b>Suportar</b> Sistemas de Núcleo de mechas.<br>Pilotos reportam que clones AGNI são geralmente frios e eficientes.<br>Uma porcentagem insignificante reportou casos de declarações de memórias e rejeição de comandos, seguidas dias depois por quebra total através de tentativa de autoemancipação.<br>Pilotos são recomendados a ciclarem seus clones AGNI pelo menos uma vez a cada seis meses padrões.",
+    "license_id": "mf_genghis"
+  },
+  {
+    "id": "ms_grounding_charges",
+    "name": "Cargas de Aterramento",
+    "type": "Deployable",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_grenade"
+      }
+    ],
+    "source": "HA",
+    "license": "Iskander",
+    "license_level": 1,
+    "actions": [
+      {
+        "name": "Granada Gravitacional",
+        "range": [
+          {
+            "type": "Range",
+            "val": 5
+          }
+        ],
+        "detail": "Seu alvo deve obter sucesso em um <b>salvamento de Agilidade</b> ou fica <b>Lento</b> até que ele não realize movimentos voluntários por um turno completo no turno dele."
+      }
+    ],
+    "deployables": [
+      {
+        "name": "Mina de Aterramento",
+        "type": "Mine",
+        "detail": "Esta mina deve ser detonada remotamente como uma <b>Ação Rápida</b>, afetando um único personagem a até <b>Alcance 5</b> da mina: ele precisa obter sucesso em um  <b>salvamento de Casco</b> ou é puxado o máximo possível em direção à mina e fica <b>Prostrado</b>.<br>Personagens voadores que falharem no salvamento também são afetados do mesmo modo, com a diferença que eles também são forçados a pousar (isso conta como cair, mas sem sofrer <b>Dano</b>).",
+        "actions": [
+          {
+            "name": "Detonar Mina de Aterramento",
+            "activation": "Quick",
+            "detail": "Esta mina deve ser detonada remotamente como uma <b>Ação Rápida</b>, afetando um único personagem a até <b>Alcance 5</b> da mina: ele precisa obter sucesso em um  <b>salvamento de Casco</b> ou é puxado o máximo possível em direção à mina e fica <b>Prostrado</b>.<br>Personagens voadores que falharem no salvamento também são afetados do mesmo modo, com a diferença que eles também são forçados a pousar (isso conta como cair, mas sem sofrer <b>Dano</b>)."
+          }
+        ]
+      }
+    ],
+    "description": "Cargas de aterramento pegam um simples princípio de pulso/onda e aplicam uma segunda dimensão: a geração gravitacional.<br>Quando disparada, a carga de aterramento dispara um poço gravitacional que puxa todos os materiais desestabilizados em sua direção.<br>Uma potente arma antiposicionamento, Cargas de aterramento são comumente usadas para desfazer posições preparadas e retirar inimigos de cobertura.",
+    "license_id": "mf_iskander"
+  },
+  {
+    "id": "ms_repulser_field",
+    "name": "Campo Repulsor",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 1
+      }
+    ],
+    "source": "HA",
+    "license": "Iskander",
+    "license_level": 2,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Este sistema emite um pulso de <b>Emanação 2 </b> à sua volta.<br>Personagens afetados pela área devem obter sucesso em um  <b>salvamento de Casco</b> ou são repelidos 2 espaços diretamente para longe de você; então, todas as Minas dentro da área afetada são detonadas simultaneamente.<br>Você conta como tendo <b>Imunidade</b> a qualquer <b>Dano</b> ou efeito imediatamente forçado pelas minas detonadas usando esse sistema, embora efeitos persistentes ainda o afetem."
+      }
+    ],
+    "description": "Usando uma onda de pressão subsônica, o campo repulsor emite uma tremenda onda de pulso único que atordoa, detém e dissuade alvos hostis próximos.",
+    "license_id": "mf_iskander"
+  },
+  {
+    "id": "ms_clamp_bombs",
+    "name": "Bombas-Grampo",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 4
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HA",
+    "license": "Iskander",
+    "license_level": 3,
+    "actions": [
+      {
+        "name": "Lançar bombas de fixação",
+        "activation": "Quick",
+        "detail": "Gaste uma carga para disparar um conjunto de bombas em miniatura contra um personagem dentro dos Sensores. Eles devem ter sucesso em um salvamento de Engenharia, ou as bombas serão presas. No final do próximo turno, as bombas detonam, causando 1d6+3 PA de dano explosivo. Todos os personagens adjacentes ao seu alvo sofrem metade do dano. O alvo pode desarmar e soltar as bombas movendo-se voluntariamente pelo menos 4 espaços antes do final do seu turno."
+      }
+    ],
+    "description": "Construídas usando tecnologia de ganchos de arpéu similar ao arpéu de assalto da EIP-EN, as bombas-grampo podem se fixar em um alvo designado ou alvos próximos antes de detonar, garantindo um contato total.<br>Prender-se em alvos frágeis tipicamente resulta em exterminação total antes da detonação.",
+    "license_id": "mf_iskander"
+  },
+  {
+    "id": "ms_tesseract",
+    "name": "Tesserato",
+    "type": "Tech",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HA",
+    "license": "Iskander",
+    "license_level": 3,
+    "actions": [
+      {
+        "name": "Espalhar Foco",
+        "activation": "Quick Tech",
+        "detail": "Escolha uma área de <b>Explosão 3</b> ao <b>Alcance dos Sensores</b>: essa área, estendendo-se 6 espaços para cima, se torna uma área de g-zero.<br>Além das regras normais de movimento g-zero, objetos que entrarem na área afetada flutuam no espaço e objetos ou personagens que são repelidos, movidos ou puxados para fora da área afundam inofensivamente para o chão no final do turno deles em vez de cair.<br>A área dispersa se você criar uma nova.<br>De outra forma, o efeito permanece até o final da cena.<br>Quando a zona desaparece, tudo flutua inofensivamente até o chão."
+      },
+      {
+        "name": "Centralizar Foco",
+        "activation": "Quick Tech",
+        "detail": "Escolha um personagem hostil ou aliado voluntário dentro de <b>Sensores</b>.<br>Se for aliado, ele flutua 6 espaços no ar, ficando <b>Imobilizado</b> enquanto estiver no ar, mas conta como voando e não pode cair.<br>Ele pode escolher descer inofensivamente para o chão no final de qualquer um dos turnos dele ou no início de qualquer um dos seus turnos.<br>Se ele for hostil, deve obter sucesso em um salvamento de Engenharia ou experimenta o mesmo efeito que um personagem aliado; entretanto, ele afunda inofensivamente até o chão no final do próximo turno dele.<br>Personagens hostis podem ser afetados 1/cena."
+      }
+    ],
+    "description": "Segure areia acima da água: sinta-a, permanente e coesa.<br>Coloque a mesma areia na água: veja ela sair flutuando, sem peso.<br>Essa é a ferramenta que eu fiz para vocês: um modo de imbuir os Pesados com a massa de penas.<br>— TT-AUDATA, paramente do Ideário",
+    "license_id": "mf_iskander"
+  },
+  {
+    "id": "ms_stasis_bolt",
+    "name": "Raio de Estase",
+    "type": "Shield",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_shield"
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HA",
+    "license": "Napoleon",
+    "license_level": 1,
+    "effect": "Este sistema carrega como uma <b>Ação Rápida</b>, preparando um ponto de estase projetado.<br>Enquanto estiver carregado, você ganha a <b>Reação</b> Ponto de Interdição.<br>Ele só pode manter uma carga por vez, mas as <b>Cargas</b>. duram pelo resto da cena ou até serem usadas.",
+    "actions": [
+      {
+        "name": "Carregar Dardo de Estase",
+        "activation": "Quick",
+        "detail": "Carregue o Dardo de Estase, ganhando a <b>Reação</b> de Ponto de Interdição."
+      },
+      {
+        "name": "Ponto de Interdição",
+        "activation": "Reaction",
+        "frequency": "1/round",
+        "trigger": "Você ou um personagem aliado dentro do <b>Alcance 5</b> são alvejados por um ataque à distância.",
+        "detail": "Você faz um ataque à distância disputado: se ganhar, o ataque erra automaticamente.<br>O Raio de Estase perde sua carga."
+      }
+    ],
+    "description": "Para melhor proteger o pessoal da Arsenal além da Extensão, o Ideário desenvolveu o Raio de Estase, um sistema de projeção de estase portátil projetado para interceptar estilhaços e projéteis vindos de atacantes não detectados, <b>Escondido</b>s ou desconhecidos.<br>Quando o Raio de Estase detecta uma <b>Explosão</b> próxima ou um projétil, ele projeta um ponto de estase deLimitado que os bloqueia antes do impacto.",
+    "license_id": "mf_napoleon"
+  },
+  {
+    "id": "ms_stasis_generator",
+    "name": "Gerador de Estase",
+    "type": "Shield",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_shield"
+      }
+    ],
+    "source": "HA",
+    "license": "Napoleon",
+    "license_level": 1,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Escolha um personagem hostil ou aliado voluntário na linha de visão e a até <b>Alcance 5</b>: até o final do próximo turno dele, ele fica Incapacitado, recebe <b>Imunidade</b> a todo <b>Dano</b> e efeitos e não pode ser movido, visado ou afetado por qualquer outro personagem ou efeitos.<br>Isso pode ser usado em cada personagem 1/cena.<br>Personagens hostis podem obter sucesso em um salvamento de Engenharia para ignorar esse efeito."
+      }
+    ],
+    "description": "Os céus de Creighton ferveram negros como tinta, marmorizados por luzes tremulantes.<br>Gritando, anjos caíram envoltos em chamas.<br>Aqueles que ainda podiam correr fugiram para abrigos; por sete dias, eles se abaixaram em uma escuridão profunda e sentiram o mundo tremer até quebrar.<br>—A.V.<br>Wynyard, “O assassinato de Creighton” [Poema épico em prosa, banido por toda a Extensão]",
+    "license_id": "mf_napoleon"
+  },
+  {
+    "id": "ms_stasis_barrier",
+    "name": "Barreira de Estase",
+    "type": "Deployable",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 1
+      },
+      {
+        "id": "tg_shield"
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_invulnerable"
+      }
+    ],
+    "source": "HA",
+    "license": "Napoleon",
+    "license_level": 2,
+    "effect": "Gaste uma carga para ativar a barreira de estase, gerando uma barreira de <b>Linha</b> de 4 com 4 espaços de altura em espaços livres, com pelos menos um espaço adjacente a você.<br>Ela conta como uma obstrução e fornece <b>Cobertura Leve</b>., mas não bloqueia linha de visão.<br>Quando um ataque for feito contra um personagem que se beneficia da <b>Cobertura Leve</b>. dessa barreira, role 1d6: em 4 ou mais, o ataque é consumido pela barreira e não tem nenhum efeito.<br>A barreira dura pelo restante da cena ou até você desativá-la como uma  <b>Ação Rápida</b>.<br>Esse efeito não se acumula com <b>invisível</b>.",
+    "deployables": [
+      {
+        "type": "Deployable",
+        "name": "Barreira de Estase",
+        "activation": "Quick",
+        "deactivation": "Quick",
+        "detail": "Gere uma barreira de <b>Linha</b> de 4 com 4 espaços de altura em espaços livres com pelo menos um espaço adjacente a você.<br>Conta como obstrução e fornece <b>Cobertura Leve</b>., mas não bloqueia linha de visão.<br>Quando um ataque for feito contra um personagem que se beneficia da <b>Cobertura Leve</b>. dessa barreira, role 1d6: em 4 ou mais, o ataque é consumido pela barreira e não tem nenhum efeito.",
+        "tags": [
+          {
+            "id": "tg_invulnerable"
+          }
+        ]
+      }
+    ],
+    "description": "Barreiras de estase são resultado do interesse da Arsenal Harrison em manipulação gravitacional e ajuste superposicional.<br>Guiado por unidades geradoras de projeção de estado sólido, barreiras de estase são paredes <b>Posicionáveis</b> de antigravidade que negam quase todos os ataques Cinéticos e Energéticos.<br>Por retorcer a gravidade local, barreiras de estase negam ambas partículas e ondas em um nível molecular — toda matéria que atinge a barreira simplesmente deixa de existir, entretanto flutuações anômalas podem permitir que alguns projéteis passem por ela.",
+    "license_id": "mf_napoleon"
+  },
+  {
+    "id": "ms_blinkshield",
+    "name": "Escudo Lampejo",
+    "type": "Shield",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_shield"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 4
+      }
+    ],
+    "source": "HA",
+    "license": "Napoleon",
+    "license_level": 3,
+    "actions": [
+      {
+        "activation": "Full",
+        "detail": "Este sistema gera uma bolha de burst4 em volta de seu mecha, onde o fluxo do tempo é alterado drasticamente.<br>Nada pode entrar ou sair da bolha, nem mesmo a luz — ela é impermeável e tem <b>Imunidade</b> a todos os tipos de <b>Dano</b> e efeitos.<br>A linha de visão não pode ser traçada pelas bordas da área e não pode ser atravessada por nenhuma ação ou efeito — mesmo aqueles que não exigem linha de visão — mas o tempo passa normalmente em ambos os lados.Para personagens dentro da área afetada, o mundo de fora fica totalmente negro; do mesmo modo, personagens que estiverem fora da área afetada vêem uma esfera negra perfeita.<br>Quando o Escudo Lampejo for ativado, personagens que estejam parcialmente na área afetada devem fazer um <b>salvamento de Agilidade</b>: em um sucesso, cada um se move para o espaço livre ao lado à escolha dele, dentro ou fora da área; em uma falha, você escolhe.<br>Esse efeito se mantém estacionário mesmo se você se mover e dura até o final do seu próximo turno."
+      }
+    ],
+    "description": "Característico de uma arma baseada em pesquisas do Ideário, o Escudo Lampejo da Arsenal Harrison se inclina para a natureza confusa da manipulação quântica.<br>Operando de uma maneira similar a um portal de espaço lampejo, o Escudo Lampejo gera uma camada esférica de <b>Energia</b> que permite seu operador perfurar o espaço real e existir, por um momento, no ambiente nulo do espaço lampejo.<br>Porta-vozes do Ideário reconheceram as vantagens da (não)existência (não)momentânea no espaço lampejo, mas indicam cuidado com exposição repetida sem o aconselhamento e condicionamento de pré e pós-exposição.",
+    "license_id": "mf_napoleon"
+  },
+  {
+    "id": "ms_enclave_pattern_support_shield",
+    "name": "Escudo de Suporte Modelo ENCLAVE",
+    "type": "Shield",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_shield"
+      }
+    ],
+    "source": "HA",
+    "license": "Saladin",
+    "license_level": 1,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Este sistema gera um domo de <b>Emanação</b> 3 que dura até o final do seu próximo turno.<br>Você fica <b>Imobilizado</b> pela duração, mas qualquer ataque à distância ou corpo a corpo feito contra personagens dentro da área afetada originados de fora do domo sofre +1 Dificuldade.<br>Adicionalmente, ganhe Intervenção de Campo Lampejo enquanto o escudo tiver ativo.",
+        "heat_cost": 0
+      },
+      {
+        "name": "Intervenção de Campo Lampejo",
+        "activation": "Reaction",
+        "frequency": "1/round",
+        "trigger": "Um personagem ou objeto dentro da área afetada é atacado.",
+        "detail": "Concede ao alvo do ataque <b>Resistência</b> a todo o <b>Dano</b> deste ataque.",
+        "heat_cost": 2
+      }
+    ],
+    "description": "O Escudo de Suporte Modelo ENCLAVE da Arsenal cria um campo de lampejo localizado de mão única, dobrando um fino domo de espaço-tempo complexo em volta de seu usuário e sua área imediata, protegendo ocupantes de projéteis.<br>Entidades que estiverem dentro do campo podem atirar para fora, mas flutuações probabilísticas fazem com que projéteis vindo de fora sejam “atrasados”, levando-os longe de seu alvo pretendido e por uma trajetória aleatória.",
+    "license_id": "mf_saladin"
+  },
+  {
+    "id": "ms_flash_anchor",
+    "name": "Âncora Flash",
+    "type": "Shield",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_shield"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 2
+      }
+    ],
+    "source": "HA",
+    "license": "Saladin",
+    "license_level": 2,
+    "actions": [
+      {
+        "name": "Trava Flash",
+        "activation": "Reaction",
+        "frequency": "1/round",
+        "trigger": "Você ou um personagem aliado dentro dos <b>Sensores</b> e em linha de visão é empurrado, puxado, repelido ou derrubado.",
+        "detail": "Sofra <b>2 de Calor</b>. O movimento é evitado e você ganha <b>Imunidade</b> a esses movimentos até o seu próximo turno."
+      }
+    ],
+    "description": "As âncoras flash mantém posição e gravidade nos cenários de extrema força.",
+    "license_id": "mf_saladin"
+  },
+  {
+    "id": "ms_hardlight_defense_system",
+    "name": "Sistema de Defesa de Luz Sólida",
+    "type": "Shield",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_shield"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 2
+      }
+    ],
+    "source": "HA",
+    "license": "Saladin",
+    "license_level": 2,
+    "actions": [
+      {
+        "activation": "Full",
+        "detail": "Este sistema cria um escudo de luz sólida de <b>Emanação</b> 3.<br>Enquanto o escudo estiver posicionado, você fica <b>Imobilizado</b>.<br>Ele bloqueia a linha de visão em ambas as direções e nenhum ataque ou efeito pode passar por ele (mesmo que não requeira linha de visão).<br>Personagens que estiverem parcialmente na área afetada ignoram esses efeitos e podem traçar a linha de visão normalmente.<br>Personagens podem passar pelo escudo, mas quando passarem pelo perímetro pela primeira vez em uma rodada ou começarem o turno deles em um limite sobreposto, sofrem 2 de <b>Queimadura</b>.<br>O escudo dura pelo restante da cena ou até ser desativado como um protocolo."
+      },
+      {
+        "name": "Desativar Sistema de Defesa de Luz Sólida",
+        "activation": "Protocol",
+        "detail": "Desative o escudo."
+      }
+    ],
+    "description": "O Sistema de Defesa de Luz Sólida é uma implementação imperfeita de tecnologia teoricamente perfeita.<br>Atualmente em desenvolvimento pelas PNHs e engenheiros do Ideário, dispositivos de luz sólida projetam ondas firmes e estáveis de luz — similar a lasers — que repelem matéria e <b>Energia</b>.<br>Na prática, isso cria uma superfície sólida, útil para proteger ou construir barreiras temporárias; entretanto, a tecnologia atual não consegue abaixar a temperatura ambiente o suficiente para prevenir que essas superfícies queimem matéria orgânica.",
+    "license_id": "mf_saladin"
+  },
+  {
+    "id": "ms_noah_class_nhp",
+    "name": "PNH Classe NOÉ",
+    "type": "AI",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_ai"
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HA",
+    "license": "Saladin",
+    "license_level": 3,
+    "effect": "Seu mecha adquire a tag IA e Arca Diluviana.",
+    "actions": [
+      {
+        "name": "Arca Diluviana",
+        "activation": "Quick",
+        "detail": "Estes efeitos se aplicam até o final do seu próximo turno:<ul><li>Você fica <b>Lento</b>.</li><li>Sempre que você ou um aliado adjacente for alvo de um ataque à distância, você pode sofrer  <b>1 de Calor</b> como uma <b>Reação</b> e rolar 1d6 antes da rolagem do atacante: em 4 ou mais, você sofre 1 de <b>Calor</b> adicional e o ataque erra automaticamente.<br>Esse efeito não se acumula com <b>invisível</b>.</li><li>Sempre que um ataque à distância falhar em te acertar ou um aliado adjacente, o atacante sofre 4 Cinético.</li></ul>"
+      }
+    ],
+    "description": "Originalmente desenvolvido de uma anomalia Minerva pré-eidolon, NOÉ foi adaptada como uma PNH de administração metropolitana para uso em Ras Shamra.<br>A unidade que se tornaria NOÉ não parecia, a princípio, uma candidata viável para aplicação militar — isso mudou depois que foi marcada para revisão após numerosos incidentes de tráfico anômalos, roteamento de pedestres e programação de vac-ciclo.<br>Os ontologistas e engenheiros da Arsenal isolaram e enfatizaram protocolos endêmicos que poderiam ser explorados para vantagem tática.<br>Depois de numerosas interações e ciclos de vida, NOÉ Prime demonstrou um alto nível de adaptação em problemas multivariáveis geoespaciais.<br>Uma tendência em direção ao gerenciamento de crise e rastreamento de múltiplos atores levaram à combinação da NOÉ com o Escudo de Suporte Modelo ENCLAVE da Arsenal.<br>Conectando em rede uma série de <b>Drones</b> auxiliados por jato de mobilidade carregando um gerador ENCLAVE, monitorado e controlado por um clone NOÉ, o Ideário conseguiu criar um sistema de escudo pessoal incomparável: a Arca Diluviana, um sistema miniaturizado de escudo aglomerado exclusivo da PNH NOÉ.<br>Usando a Arca Diluviana, NOÉ consegue interceptar Cinéticos em sua direção — e até pode redirecionar projéteis de volta para sua origem — com Precisão impressionante.",
+    "license_id": "mf_saladin"
+  },
+  {
+    "id": "ms_reactor_stabilizer",
+    "name": "Estabilizador de Reator",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HA",
+    "license": "Sherman",
+    "license_level": 1,
+    "effect": "Você pode rerrolar testes de superaquecimento, mas deve manter o segundo resultado mesmo que seja pior.",
+    "description": "Um componente necessário para a maioria dos mechas que dependem de alta saída de <b>Energia</b>, estabilizadores de reator adicionam outra camada de redundância para ventilar <b>Calor</b>, gerenciar fluxo de <b>Energia</b> e desviar geração excessiva para armas e Sistemas conforme necessário.",
+    "license_id": "mf_sherman"
+  },
+  {
+    "id": "ms_redundant_systems_upgrade",
+    "name": "Melhoria de Sistemas de Redundância",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 1
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HA",
+    "license": "Sherman",
+    "license_level": 2,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Gaste uma carga para <b>Estabilizar</b> como uma <b>Ação Rápida</b>."
+      }
+    ],
+    "description": "Uma modificação de direito de distribuição comum entre pilotos em bases de operação avançadas, a adição de Sistemas redundantes garante que uma medida de segurança além dos padrões de projeto de fábrica",
+    "license_id": "mf_sherman"
+  },
+  {
+    "id": "ms_asura_class_nhp",
+    "name": "PNH Classe ASURA",
+    "type": "AI",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_ai"
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_limited",
+        "val": 1
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 3
+      }
+    ],
+    "source": "HA",
+    "license": "Sherman",
+    "license_level": 3,
+    "effect": "Seu mecha adquire a tag IA e o Protocolo ASURA.",
+    "actions": [
+      {
+        "name": "Protocolo ASURA",
+        "activation": "Protocol",
+        "detail": "1/rodada, gaste uma carga para usar duas ações rápidas adicionais ou uma <b>Ação Completa</b> adicional neste turno.<br>Essas ações devem obedecer às restrições de ações duplicadas"
+      }
+    ],
+    "description": "ASURA nasceu dos jogos de guerra de pensamento do Ideário da Arsenal, uma resposta autônoma para repetidas falhas durante os cenários de esperança vã.<br>ASURA se manifestou no sistema de mechas simulados como um vírus MESTRE DAS MARIONETES da HÓRUS recodificado, invadindo mechas aliados e forçando eles a agirem além da capacidade humana — em tal <b>Velocidade</b> e intensidade que a força gravitacional mataria pilotos orgânicos com o repentino aumento de massa de seus próprios corpos.<br>Embora esses resultados tenham sido considerados inicialmente uma falha pelas PNHs e engenheiros do Ideário, foi o suficiente para justificar estudos adicionais de ASURA.<br>Códigos de personalidade e parassenciência foram injetados na variante anômala do MESTRE DAS MARIONETES, e o primeiro contato conduzido pelas PNHs do Ideário.<br>Aclimatação social e condicionamento adicionais foram feitos rapidamente, dando aos engenheiros da Arsenal a primeira versão da ASURA após uma década de estudo, recodificação e reeducação.<br>ASURA, como existe agora, é uma versão reduzida da manifestação inicial: embora mantenha algo de seu ímpeto inicial, clones de ASURA agora reconhecem a necessidade de manter seus pilotos vivos e operam dentro de parâmetros definidos pelas tolerâncias médicas e psicológicas de seus pilotos.",
+    "license_id": "mf_sherman"
+  },
+  {
+    "id": "ms_external_batteries",
+    "name": "Baterias Externas",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HA",
+    "license": "Tokugawa",
+    "license_level": 1,
+    "effect": "Armas que causam qualquer  de <b>Energia</b> recebem +5 de Alcance se forem à distância ou +1 de Ameaça se forem corpo a corpo.<br>Quando você sofrer qualquer <b>Dano de Estrutura</b>, este sistema é destruído e você sofre 1d6 Explosivo(PF) da <b>Explosão</b>.<br>Esse <b>Dano</b> não pode ser prevenido ou reduzido de nenhuma forma.",
+    "bonuses": [
+      {
+        "id": "range",
+        "damage_types": [
+          "Energy"
+        ],
+        "weapon_types": [
+          "Melee"
+        ],
+        "range_types": [
+          "Threat"
+        ],
+        "val": 1
+      },
+      {
+        "id": "range",
+        "damage_types": [
+          "Energy"
+        ],
+        "weapon_types": [
+          "Rifle",
+          "Cannon",
+          "Launcher",
+          "CQB",
+          "Nexus"
+        ],
+        "range_types": [
+          "Range"
+        ],
+        "val": 5
+      }
+    ],
+    "description": "Baterias externas não são de forma alguma únicas; entretanto, de acordo com o marketing da Arsenal Harrison, células PODER TOTAL são as mais longevas entre aquelas de estado sólido, carregam mais rápido e têm maior capacidade disponíveis.<br>Um efeito colateral disso é o aumento proporcional da volatilidade, mas os pilotos devem concordar em absolver a Arsenal Harrison de qualquer tipo de responsabilidade antes de receber autorização para imprimir.",
+    "license_id": "mf_tokugawa"
+  },
+  {
+    "id": "ms_deep_well_heat_sink",
+    "name": "Dissipador de Calor Poço Fundo",
+    "sp": 4,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HA",
+    "license": "Tokugawa",
+    "license_level": 2,
+    "effect": "Quando começar seu turno na <b>Zona de Perigo</b>, você adquire <b>Resistência</b> a <b>Calor</b> pelo restante do turno.<br>Esse efeito persiste mesmo que você saia da <b>Zona de Perigo</b> durante seu turno.",
+    "description": "O dissipador de Calor experimental Poço Fundo é parte da <b>Linha</b> de equipamentos da VANGUARDA da Arsenal, disponível para testadores beta licenciados.<br>Através de um complexo e delicado entrelaçamento de trocadores de <b>Calor</b>, o Poço Fundo recicla o <b>Calor</b> gerado por um mecha em <b>Energia</b> utilizável.<br>O sistema funciona bem, mas a natureza delicada da troca o torna altamente volátil.",
+    "license_id": "mf_tokugawa"
+  },
+  {
+    "id": "ms_lucifer_class_nhp",
+    "name": "PNH Classe LÚCIFER",
+    "type": "AI",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_ai"
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_heat_self",
+        "val": "1d3+3"
+      }
+    ],
+    "source": "HA",
+    "license": "Tokugawa",
+    "license_level": 3,
+    "effect": "Seu mecha adquire a tag IA e o Protocolo LÚCIFER.",
+    "actions": [
+      {
+        "name": "Protocolo LÚCIFER",
+        "activation": "Protocol",
+        "detail": "Gaste uma carga para conceder ao seu próximo ataque à distância ou corpo a corpo neste turno um <b>Dano bônus</b> igual ao seu de <b>Calor</b> atual depois de ativar esse protocolo, desde que a arma cause qualquer de <b>Energia</b>"
+      }
+    ],
+    "description": "LÚCIFER chamou atenção do Ideário depois de suas repetidas vitórias nos jogos de guerra de pensamento.<br>Clones LÚCIFER são caracterizados por sua personalidade imprudente e entusiástica, geralmente expressando frustração com pilotos tímidos.<br>Sua personalidade bombástica esconde uma mente calculista e taticamente brilhante que constantemente fornece informação para pilotos — geralmente mais rápido do que eles conseguem processar.<br>A doutrina de combate de LÚCIFER demanda ação, parecendo a pilotos menos ousados como uma mistura caótica de manobras imprudentes e ofensivas agressivas que mantêm defensores sitiados e incapazes de responder.<br>Pilotos procurando parceria com clones LÚCIFER precisam estar cientes que esse estilo de ataque provavelmente os deixará vulneráveis a contra-ataques e também que essas PNHs gostam do que eles chamam de “provocações amistosas”.",
+    "license_id": "mf_tokugawa"
+  },
+  {
+    "id": "ms_plasma_gauntlet",
+    "name": "Manopla de Plasma",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_danger_zone"
+      },
+      {
+        "id": "tg_limited",
+        "val": 1
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "HA",
+    "license": "Tokugawa",
+    "license_level": 3,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Este sistema só pode ser usado na <b>Zona de Perigo</b>.<br>Gaste uma carga e escolha um personagem adjacente a você: ele deve obter sucesso em um <b>salvamento de Agilidade</b> ou sofre <b>4d6 de Dano de Energia</b> (PF) e fica <b>Prostrado</b>.<br>Em um sucesso, ele sofre metade do <b>Dano</b> e não fica <b>Prostrado</b>.<br>Você sofre metade do <b>Dano</b> causado — antes das reduções — como <b>Calor</b> e fica <b>Atordoado</b> até o final do seu próximo turno."
+      }
+    ],
+    "description": "Esta manopla cravejada utiliza um pulso do Núcleo do reator para superaquecer momentaneamente o ar em volta do manipulador do mecha, criando um campo de plasma mais quente que a superfície do sol.<br>Golpeando um chassi de um oponente, manoplas de plasma dão a mechas a capacidade de dobrar armaduras, vaporizar escudos e destroçar Sistemas internos com suas mãos nuas — se eles mesmos não forem destruídos primeiro.",
+    "license_id": "mf_tokugawa"
+  },
+  {
+    "id": "ms_technophile_1",
+    "name": "PNH Classe Serviçal",
+    "type": "AI",
+    "talent_item": true,
+    "talent_id": "t_technophile",
+    "talent_rank": 1,
+    "sp": 0,
+    "tags": [
+      {
+        "id": "tg_ai"
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "",
+    "license": "GMS",
+    "license_level": 0,
+    "effect": "Seu mecha adquire a tag IA.<br>Você desenvolveu uma PNH personalizada.<br>Esta PNH pode falar com você e tem uma personalidade, mas eles são menos avançados do que a maioria das PNHs e são incapazes de pensamento independente, confiando em você para orientação.<br>Ao agir sozinho, eles seguirão a última orientação dada e se defenderão conforme necessário; no entanto, eles têm iniciativa limitada e não se beneficiam de seus talentos.",
+    "description": "<span class='horus--subtle'>[um aluno ansioso].</span><br>Ganha do <i>Tecnófilo: Rank I</i>.",
+    "license_id": ""
+  },
+  {
+    "id": "ms_technophile_2",
+    "name": "PNH Classe Estudante",
+    "type": "AI",
+    "talent_item": true,
+    "talent_id": "t_technophile",
+    "talent_rank": 2,
+    "sp": 0,
+    "tags": [
+      {
+        "id": "tg_ai"
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_round",
+        "val": 1
+      }
+    ],
+    "source": "",
+    "license": "GMS",
+    "license_level": 0,
+    "effect": "Seu mecha adquire a tag IA.<br>Sua PNH personalizada se desenvolveu ainda mais e agora é capaz de pensar de forma independente.<br>Ela pode fazer julgamentos e tomar decisões complexas e agir sozinha, sem instrução.<br>1/rodada, com a ajuda de sua PNH, você pode rolar novamente qualquer teste ou salvamento de perícia de mecha.<br>Você deve manter o novo resultado, mesmo que seja pior.",
+    "description": "<span class='horus--subtle'>[hora de acordar, criança]</span><br>Ganha do <i>Tecnófilo: Rank II</i>.",
+    "license_id": ""
+  },
+  {
+    "id": "ms_technophile_3",
+    "name": "PNH Classe Iluminada",
+    "type": "AI",
+    "talent_item": true,
+    "talent_id": "t_technophile",
+    "talent_rank": 3,
+    "sp": 0,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_round",
+        "val": 1
+      }
+    ],
+    "source": "",
+    "license": "GMS",
+    "license_level": 0,
+    "effect": "Seu mecha adquire a tag IA; no entanto, esta PNH não conta para a quantidade de IAs que você pode ter instaladas de uma só vez.<br>Esta PNH se beneficia de seus talentos ao pilotar seu mecha.<br>Além disso, você pode carregá-la com você fora de seu mecha, seja como uma urna miniaturizada, uma conexão integrada ao traje reforçado ou com um implante de hardware portátil.<br>1/rodada, com a ajuda de sua PNH, você pode rolar novamente qualquer teste ou salvamento de perícia de mecha.<br>Você deve manter o novo resultado, mesmo que seja pior.",
+    "description": "<span class='horus--subtle'>[vamos sentar um pouco e pensar no que está por vir].</span><br>Ganha do <i>Tecnófilo: Rank III</i>.",
+    "license_id": ""
+  },
+  {
+    "id": "ms_walking_armory_1",
+    "name": "Estojo de Munição I",
+    "talent_item": true,
+    "talent_id": "t_walking_armory",
+    "talent_rank": 1,
+    "sp": 0,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 6
+      },
+      {
+        "id": "tg_turn",
+        "val": 1
+      }
+    ],
+    "source": "",
+    "license": "GMS",
+    "license_level": 0,
+    "effect": "1/turno, quando você atacar com uma arma à distância Principal, você pode gastar <b>Cargas</b> para aplicar um dos seguintes efeitos ao seu ataque pelo custo listado.",
+    "ammo": [
+      {
+        "name": "Tambor",
+        "detail": "Ataque ganha <b>Repulsão 1</b> e <b>Dano Explosivo</b>.",
+        "allowed_sizes": [
+          "Main"
+        ],
+        "allowed_types": [
+          "cqb",
+          "rifle",
+          "launcher",
+          "cannon",
+          "nexus"
+        ]
+      },
+      {
+        "name": "Choque",
+        "detail": "<b>Dano Energético</b> e <b>+1 Dano Energético</b> (PF) para os alvos adjacentes ao seu alvo.",
+        "allowed_sizes": [
+          "Main"
+        ],
+        "allowed_types": [
+          "cqb",
+          "rifle",
+          "launcher",
+          "cannon",
+          "nexus"
+        ]
+      },
+      {
+        "name": "Cartucho",
+        "detail": "Ganha Em <b>Arco</b> e <b>Dano Cinético</b>.",
+        "allowed_sizes": [
+          "Main"
+        ],
+        "allowed_types": [
+          "cqb",
+          "rifle",
+          "launcher",
+          "cannon",
+          "nexus"
+        ]
+      }
+    ],
+    "description": "Do talento <i>Arsenal Ambulante: Rank I</i>.",
+    "license_id": ""
+  },
+  {
+    "id": "ms_walking_armory_2",
+    "name": "Estojo de Munição II",
+    "talent_item": true,
+    "talent_id": "t_walking_armory",
+    "talent_rank": 2,
+    "sp": 0,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 6
+      },
+      {
+        "id": "tg_turn",
+        "val": 1
+      }
+    ],
+    "source": "",
+    "license": "GMS",
+    "license_level": 0,
+    "effect": "1/turno, quando você atacar com uma arma à distância Principal, você pode gastar <b>Cargas</b> para aplicar um dos seguintes efeitos ao seu ataque pelo custo listado.",
+    "ammo": [
+      {
+        "name": "Tambor",
+        "detail": "Ataque ganha <b>Repulsão 1</b> e <b>Dano Explosivo</b>.",
+        "allowed_sizes": [
+          "Main"
+        ],
+        "allowed_types": [
+          "cqb",
+          "rifle",
+          "launcher",
+          "cannon",
+          "nexus"
+        ]
+      },
+      {
+        "name": "Choque",
+        "detail": "<b>Dano Energético</b> e <b>+1 Dano Energético</b> (PF) para os alvos adjacentes ao seu alvo.",
+        "allowed_sizes": [
+          "Main"
+        ],
+        "allowed_types": [
+          "cqb",
+          "rifle",
+          "launcher",
+          "cannon",
+          "nexus"
+        ]
+      },
+      {
+        "name": "Cartucho",
+        "detail": "Ganha Em <b>Arco</b> e <b>Dano Cinético</b>.",
+        "allowed_sizes": [
+          "Main"
+        ],
+        "allowed_types": [
+          "cqb",
+          "rifle",
+          "launcher",
+          "cannon",
+          "nexus"
+        ]
+      },
+      {
+        "name": "Fogo Infernal",
+        "detail": "<b>Dano Energético</b> e todo <b>Dano bônus</b> em <b>Queimadura</b>.",
+        "cost": 2,
+        "allowed_sizes": [
+          "Main"
+        ],
+        "allowed_types": [
+          "cqb",
+          "rifle",
+          "launcher",
+          "cannon",
+          "nexus"
+        ]
+      },
+      {
+        "name": "Jäger",
+        "detail": "<b>Repulsão 2</b>, <b>Dano Explosivo</b> e o alvo cai <b>Prostrado</b> com falha em <b>Casco</b>.",
+        "cost": 2,
+        "allowed_sizes": [
+          "Main"
+        ],
+        "allowed_types": [
+          "cqb",
+          "rifle",
+          "launcher",
+          "cannon",
+          "nexus"
+        ]
+      },
+      {
+        "name": "Sabot",
+        "detail": "Ataque ganha (PF) e Cinético.",
+        "cost": 2,
+        "allowed_sizes": [
+          "Main"
+        ],
+        "allowed_types": [
+          "cqb",
+          "rifle",
+          "launcher",
+          "cannon",
+          "nexus"
+        ]
+      }
+    ],
+    "description": "Do talento <i>Arsenal Ambulante: Rank II</i>.",
+    "license_id": ""
+  },
+  {
+    "id": "ms_walking_armory_3",
+    "name": "Estojo de Munição III",
+    "talent_item": true,
+    "talent_id": "t_walking_armory",
+    "talent_rank": 3,
+    "sp": 0,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 6
+      },
+      {
+        "id": "tg_turn",
+        "val": 1
+      }
+    ],
+    "source": "",
+    "license": "GMS",
+    "license_level": 0,
+    "effect": "1/turno, quando você atacar com uma arma à distância Principal, você pode gastar <b>Cargas</b> para aplicar um dos seguintes efeitos ao seu ataque pelo custo listado.<br>Se você realizar um acerto crítico usando munição de seu Estojo de Munição, você não gasta nenhuma carga.<br>Se o seu ataque tiver mais de um alvo, este efeito se aplica apenas à primeira rolagem de ataque que você fizer.",
+    "ammo": [
+      {
+        "name": "Tambor",
+        "detail": "Ataque ganha <b>Repulsão 1</b> e <b>Dano Explosivo</b>.",
+        "allowed_sizes": [
+          "Main"
+        ],
+        "allowed_types": [
+          "cqb",
+          "rifle",
+          "launcher",
+          "cannon",
+          "nexus"
+        ]
+      },
+      {
+        "name": "Choque",
+        "detail": "<b>Dano Energético</b> e <b>+1 Dano Energético</b> (PF) para os alvos adjacentes ao seu alvo.",
+        "allowed_sizes": [
+          "Main"
+        ],
+        "allowed_types": [
+          "cqb",
+          "rifle",
+          "launcher",
+          "cannon",
+          "nexus"
+        ]
+      },
+      {
+        "name": "Cartucho",
+        "detail": "Ganha Em <b>Arco</b> e <b>Dano Cinético</b>.",
+        "allowed_sizes": [
+          "Main"
+        ],
+        "allowed_types": [
+          "cqb",
+          "rifle",
+          "launcher",
+          "cannon",
+          "nexus"
+        ]
+      },
+      {
+        "name": "Fogo Infernal",
+        "detail": "<b>Dano Energético</b> e todo <b>Dano bônus</b> em <b>Queimadura</b>.",
+        "cost": 2,
+        "allowed_sizes": [
+          "Main"
+        ],
+        "allowed_types": [
+          "cqb",
+          "rifle",
+          "launcher",
+          "cannon",
+          "nexus"
+        ]
+      },
+      {
+        "name": "Jäger",
+        "detail": "<b>Repulsão 2</b>, <b>Dano Explosivo</b> e o alvo cai <b>Prostrado</b> com falha em <b>Casco</b>.",
+        "cost": 2,
+        "allowed_sizes": [
+          "Main"
+        ],
+        "allowed_types": [
+          "cqb",
+          "rifle",
+          "launcher",
+          "cannon",
+          "nexus"
+        ]
+      },
+      {
+        "name": "Sabot",
+        "detail": "Ataque ganha (PF) e Cinético.",
+        "cost": 2,
+        "allowed_sizes": [
+          "Main"
+        ],
+        "allowed_types": [
+          "cqb",
+          "rifle",
+          "launcher",
+          "cannon",
+          "nexus"
+        ]
+      }
+    ],
+    "description": "Do talento <i>Arsenal Ambulante: Rank III</i>.",
+    "license_id": ""
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "id": "reserve_up_armoring",
+    "name": "Armadura",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "É uma modificação simples e direta no campo de batalha para fixar revestimento adicional no exterior de um chassi. Seu mecha ganha +1 de Armadura durante a próxima missão (até um máximo de 4), e você inicia o próximo combate com +5 de Escudo Superior.",
+    "bonuses": [
+      {
+        "id": "armor",
+        "val": 1
+      }
+    ]
+  },
+  {
+    "id": "reserve_hot_load_ammunition",
+    "name": "Munição de Carga Quente",
+    "type": "Tactical",
+    "label": "Recurso",
+    "description": "Adicionar tanto poder adicional à munição de uma arma geralmente não é sancionado, mas é eficaz. Você pode gastar essa reserva para fortalecer suas armas. O próximo ataque à distância ou corpo a corpo bem-sucedido que você fizer não poderá ter seu dano reduzido de forma alguma, e o alvo deverá passar em um teste de resistência de Casco ou será derrubado. Este efeito termina quando você acerta com uma jogada de ataque à distância ou corpo a corpo, ou no final da cena."
+  },
+  {
+    "id": "reserve_recon_drone",
+    "name": "Drone de reconhecimento",
+    "type": "Tactical",
+    "label": "Recurso",
+    "description": "Com o intenso bloqueio de sinal cobrindo a cidade, esses drones de teto alto e longa permanência fornecem algumas das melhores informações que um piloto provavelmente obterá. No início de cada combate, escolha um único personagem hostil dentro do alcance 50 e examine-o. Isso não requer linha de visão."
+  },
+  {
+    "id": "reserve_sniper_team",
+    "name": "Equipe de atiradores",
+    "type": "Tactical",
+    "label": "Recurso",
+    "description": "As forças terrestres da LSA e os fuzileiros navais da União estão recebendo um curso intensivo em operações conjuntas nesta missão, e nada fortalece o trabalho em equipe como o tiro ao alvo. Você pode gastar essa reserva no início de qualquer combate para convocar uma equipe de atiradores próxima para fornecer apoio de fogo. Pelo resto da cena, cada vez que você realiza a ação Lock On Quick Tech, seu alvo sofre 2 PA de dano cinético."
+  },
+  {
+    "id": "reserve_lookingglass",
+    "name": "Sobreposição de OLHO",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "Este complemento de sensor montado na cabeça é capaz de derrotar até mesmo sistemas avançados de camuflagem térmica/óptica/sistêmica, embora só possa operar nesse nível de intensidade por um curto período antes de queimar. Você pode gastar essa reserva durante qualquer combate para ativar os sensores. Pelo resto da cena você ignora a cobertura mole e ignora Invisível para personagens dentro do Alcance 3. Personagens hostis dentro do Alcance 3 não podem ficar Ocultos, embora permaneçam Ocultos se já estiverem."
+  },
+  {
+    "id": "reserve_leg_enhancements",
+    "name": "Melhorias nas pernas",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "Os mechas já foram construídos para navegar em terrenos irregulares, mas os reforços de juntas e servos podem tornar uma coisa boa ainda melhor. Seu mecha ignora terrenos difíceis durante a próxima missão. Além disso, uma vez durante a missão você pode gastar esta reserva para ignorar Lentidão ou Imobilização recebida de uma fonte hostil, negando a condição conforme ela acontece."
+  },
+  {
+    "id": "reserve_high_mobility_pack",
+    "name": "Pacote de alta mobilidade",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "O LSA usa essas unidades de vôo montadas externamente para operações rápidas de assalto e lançamento aéreo, e os esquemas são fáceis de modificar e imprimir de acordo com o padrão GMS. Você pode gastar essa reserva no início de qualquer combate para contar todo e qualquer movimento seu como voo pelo resto da cena. Além disso, você pode se posicionar em qualquer lugar do mapa após todos os outros personagens (PCs e NPCs) terem sido implantados."
+  },
+  {
+    "id": "reserve_golden_ticket",
+    "name": "Bilhete Dourado",
+    "type": "Resource",
+    "label": "Recurso",
+    "description": "O primeiro-tenente Kim só está autorizado a distribuir um determinado número de licenças de acesso limitado, mas uma pequena clonagem de código por parte do Rio pode ajudar a ampliar um pouco mais essas licenças. Você ganha um equipamento exótico na Operação Solstice Rain."
+  },
+  {
+    "id": "reserve_personal_touch",
+    "name": "Toque Pessoal",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "Parece que Vonna gostou de você, ou pelo menos gostou do seu chassi. Seu mecha ganha uma Pintura Personalizada gratuita durante a próxima missão, e você também pode gastar essa reserva para ganhar +1 de Precisão em todas as verificações e salvamentos de habilidades do mecha durante um combate de sua escolha."
+  },
+  {
+    "id": "reserve_return_to_sender",
+    "name": "Devolver ao remetente",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "Usar um projétil de artilharia capturado como dispositivo explosivo improvisado implantado no chassi é incrivelmente imprudente, mas provavelmente não é a pior decisão que um piloto já tomou. Seu mecha está equipado com um poderoso explosivo descartável. 1/missão, você pode criar uma explosão Explosão 2 dentro do Alcance 3 como uma ação rápida. Personagens afetados devem passar em um teste de Agilidade ou sofrer 3d6 de dano explosivo, ou metade do dano em caso de sucesso. Objetos, cobertura e terreno dentro da área recebem automaticamente 30 PA de dano explosivo. Apenas um PC pode ter esta reserva por vez; qualquer pessoa que obtiver este resultado novamente escolhe outra reserva de sua escolha nesta lista."
+  }
+]

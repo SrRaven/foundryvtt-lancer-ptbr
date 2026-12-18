@@ -1,0 +1,9 @@
+{
+  "name": "LANCER: Dustgrave",
+  "author": "Ralf Ziegler",
+  "description": "Dados COMP/CON para Dustgrave, um módulo de missão estruturado para Lancer, escrito e projetado por Ralf Ziegler. Inclui o IPS-N Störtebeker, SSC Viceroy, novos talentos, armas, um sistema, um bônus principal, modelos de NPC e equipamentos exóticos.",
+  "item_prefix": "dustgrave-",
+  "version": "1.4.0",
+  "image_url": "https://d2c79xe1p61csc.cloudfront.net/other/dustgravecover.jpg",
+  "website": "https://massif-press.itch.io/dustgrave"
+}

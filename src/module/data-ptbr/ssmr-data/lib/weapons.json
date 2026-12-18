@@ -1,0 +1,36 @@
+[
+  {
+    "id": "mw_empakaai_alt_blackbeard_integrated",
+    "name": "Colosso Termo-Unguis",
+    "mount": "Superheavy",
+    "type": "Melee",
+    "effect": "O COLOSSUS TERMO-UNGUIS do Empakaai pode ser usado mesmo quando estiver emperrado. <br/> Antes de rolar, você pode forçar seu alvo e qualquer personagem de sua escolha adjacente a ele a fazer um salvamento de casco ou ser puxado para o lado adjacente e automaticamente agarrado.",
+    "license_id": "",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "2d6"
+      },
+      {
+        "type": "Heat",
+        "val": 4
+      },
+      {
+        "type": "Burn",
+        "val": 3
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 4
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_heat_self",
+        "val": 2
+      }
+    ]
+  }
+]

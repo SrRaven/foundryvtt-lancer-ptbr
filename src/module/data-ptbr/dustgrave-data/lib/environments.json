@@ -1,0 +1,22 @@
+[
+  {
+    "id": "env_chokingdust",
+    "name": "Poeira sufocante",
+    "description": "As nuvens de poeira que sufocam o campo de batalha tornam a luta uma tarefa árdua. Coloque 5–6 nuvens Blast 1 espalhadas pelo campo de batalha. Personagens, pelo menos parcialmente, dentro de uma nuvem de poeira ganham cobertura suave e ficam prejudicados enquanto a ocupam."
+  },
+  {
+    "id": "env_arenahazards",
+    "name": "Perigos da Arena",
+    "description": "Para tornar as lutas mais interessantes e violentas, a arena está cheia de perigos, desde serras giratórias até pontas de pistão cruéis. Coloque quatro áreas de Explosão 1 no campo de batalha. Personagens que entram ou iniciam seu turno dentro de um desses perigos sofrem 4/5/6 de dano cinético. Eles só podem ser danificados pelos perigos 1/rodada. Os perigos da arena são indestrutíveis. 1/rodada, esses perigos podem ser alvejados com Invadir. Eles têm 14/12/16 E-Defense. Se acertar, todos os personagens adjacentes ao perigo sofrem dano como se tivessem passado por ele."
+  },
+  {
+    "id": "env_mesmertrance",
+    "name": "MesmerTrance",
+    "description": "Personagens de jogadores sem um MesmerTrance Dampener instalado são suscetíveis ao vírus MesmerTrance. No início de cada turno, personagens suscetíveis devem ter sucesso em um salvamento de Sistemas (13/11/15) ou ganhar 1 Contador de MesmerTrance. Esses contadores transmitem efeitos prejudiciais cumulativos com base no número de contadores acumulados: 1. Nenhum efeito 2. Ganhe 1 Calor e 1 Calor adicional no início de cada um dos turnos subsequentes do personagem 3. Ficar Lento 4. Ficar Prejudicado 5. Ficar Preso 6. Receber 1 dano de estresse. Personagens afetados podem se estabilizar para limpar todos os contadores de MesmerTrance."
+  },
+  {
+    "id": "env_automatedrepairstations",
+    "name": "Estações de reparo automatizadas",
+    "description": "Coloque três áreas de Explosão 1 no campo de batalha a pelo menos 5 espaços de distância uma da outra. NPCs que iniciam seu turno pelo menos parcialmente dentro dessas áreas recuperam 3/5/7 HP. Essas áreas podem ser alvejadas como se fossem objetos com 5 Evasão e 13/10/16 HP."
+  }
+]

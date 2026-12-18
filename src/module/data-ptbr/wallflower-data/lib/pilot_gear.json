@@ -1,0 +1,223 @@
+[
+  {
+    "id": "ms_exo_anti_armor_signature_weapon",
+    "name": "Arma exclusiva anti-armadura",
+    "type": "Weapon",
+    "effect": "Se um piloto levar uma arma exclusiva antiblindagem em uma missão, ele não poderá levar nenhuma outra arma de piloto.",
+    "tags": [
+      {
+        "id": "tg_ap"
+      },
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_loading"
+      },
+      {
+        "id": "tg_ordnance"
+      },
+      {
+        "id": "tg_reliable",
+        "val": 2
+      },
+      {
+        "id": "tg_exotic"
+      },
+      {
+        "id": "tg_pilot_weapon"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 15
+      }
+    ],
+    "damage": [
+      {
+        "type": "Variable",
+        "val": 5
+      }
+    ]
+  },
+  {
+    "id": "ms_exo_bahadurs_reserve",
+    "name": "Reserva de Bahadur",
+    "type": "Gear",
+    "effect": "Gaste uma carga para o seguinte efeito:<ul><li><b>Coquetel Molotov</b> (Granada, Alcance 5, Explosão 1): Os personagens afetados devem passar em um teste de Agilidade ou sofrer 2 Queimadura.</li></ul>",
+    "description": "Uma bebida espirituosa extraordinariamente potente destilada por Mir Bahadur, esta bebida alcoólica é servida a clientes exigentes e trocada por favores nas redes informais de troca da Evergreen. Desce surpreendentemente suave com notas de baunilha e especiarias e é responsável por um número verdadeiramente impressionante de ressacas e más decisões. Embora pilotar sob influência de álcool seja altamente desaconselhável, uma garrafa de boa bebida alcoólica pode ser uma bênção para o moral, bem como um valioso produto comercial. A bebida caseira de Bahadur pode até servir como desinfetante ou anestésico bruto (se eficaz), e é uma prova suficientemente elevada para fazer funcionar um gerador de biocombustível ou até mesmo ser reaproveitada num dispositivo incendiário improvisado num piscar de olhos.",
+    "actions": [
+      {
+        "name": "Coquetel Molotov",
+        "activation": "Quick",
+        "range": [
+          {
+            "type": "Range",
+            "val": 5
+          },
+          {
+            "type": "Blast",
+            "val": 1
+          }
+        ],
+        "damage": [
+          {
+            "type": "Burn",
+            "val": 2
+          }
+        ],
+        "detail": "Jogue um molotov dentro do Alcance 5. Personagens afetados dentro de uma Explosão 1 devem passar em um teste de Agilidade ou sofrer 2 Queimadura.",
+        "pilot": true
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 1
+      },
+      {
+        "id": "tg_exotic"
+      },
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "ms_exo_hercynian_rations",
+    "name": "Rações Hercínicas",
+    "type": "Gear",
+    "description": "As rações do HUC dependem fortemente de peixe, fumado ou enlatado em óleo condimentado; cogumelos secos que podem ser reconstituídos com água; pacotes selados de pão achatado ou biscoitos; macroalgas em conserva; frutas secas; arroz; aveia; e chá e café liofilizado. De certa forma, essas rações são familiares para qualquer pessoa que já tenha sobrevivido com comida militar. Em outros, são um lembrete de quão longe você está de casa.",
+    "tags": [
+      {
+        "id": "tg_exotic"
+      },
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "ms_exo_locus",
+    "name": "Local",
+    "type": "Gear",
+    "description": "<p>Para aqueles humanos que tentam cultivar uma afinidade com as Testemunhas, o processo de aprendizagem pode ser às vezes frustrante. Ao longo dos séculos, uma variedade de ferramentas e técnicas foram desenvolvidas para ajudar nisso. Uma dessas técnicas envolve o consumo de uma espécie nativa de fungo psicodélico, seco ou preparado na forma de chá. Esta substância, comumente chamada de locus, induz sentimentos de abertura, euforia, maior empatia e percepções sensoriais alteradas, incluindo alucinações leves e sinestesia. Locus não causa dependência nem tem efeitos prejudiciais a longo prazo, embora alguns usuários sintam dores de cabeça e fadiga após o uso. Dito isto, a sobredosagem pode levar a crises de “sobrecarga empática”, dissociação e episódios alucinatórios mais graves.</p><p>Em humanos, a ingestão de locus induz um estado de maior afinidade pela Testemunha, embora não garanta necessariamente uma compreensão mais profunda da sua utilização. Os efeitos duram de três a seis horas dependendo da intensidade da dose, do metabolismo do usuário e de outros fatores. Locus também tem vários outros usos terapêuticos.</p>",
+    "tags": [
+      {
+        "id": "tg_exotic"
+      },
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "ms_exo_light_carapace_armor",
+    "name": "Fato de Carapaça Leve",
+    "type": "Armor",
+    "effect": "As múltiplas camadas ablativas de quitina tratada tornam os trajes rígidos de carapaça especialmente eficazes na dispersão dos efeitos das armas de energia e, como resultado, todas essas armaduras têm resistência a danos de energia.",
+    "description": "<p>Embora a sociedade hercínica esteja longe de ser primitiva, o HUC carece da base de produção industrial avançada necessária para fabricar facilmente as grandes quantidades de materiais compósitos necessários para as armaduras modernas. Como resultado, a armadura de combate pessoal usada por rangers e outros combatentes é normalmente feita de camadas interligadas e sobrepostas de carapaça Egregoriana moldada, doada por voluntários voluntários. Com aparência distintamente insetil, o tratamento permite que a carapaça seja moldada em uma variedade de formas e estilos adequados para inúmeras especialidades ocupacionais, desde reconhecimento de longo alcance até assalto pesado. Embora muitos exemplos de armaduras de carapaça não tenham energia, os pilotos rangers e unidades de forças especiais usam trajes rígidos de carapaça criados casando as placas com vários exoesqueletos de amplificação de força e equipando-os com fontes de energia, sistemas de interface e selos ambientais atualizados.</p><p>Adquirir um traje rígido de carapaça não é uma questão simples. Esses trajes não tendem a estar disponíveis para venda em moeda ou permuta, sendo, em vez disso, transmitidos de piloto para piloto ou feitos sob medida de acordo com uma série de tradições formais. Essas tradições incluem a busca de permissão de um doador Egregoriano disposto a usar sua carapaça e a participação pessoal do usuário na confecção, um processo que pode levar semanas dependendo da complexidade do traje. Se um PC conseguir obter um desses hardsuits, você poderá representá-lo com as seguintes estatísticas.</p>",
+    "tags": [
+      {
+        "id": "tg_personal_armor"
+      }
+    ],
+    "bonuses": [
+      {
+        "id": "pilot_hp",
+        "val": 2
+      },
+      {
+        "id": "pilot_evasion",
+        "val": 10,
+        "replace": true
+      },
+      {
+        "id": "pilot_edef",
+        "val": 10,
+        "replace": true
+      },
+      {
+        "id": "pilot_speed",
+        "val": 4,
+        "replace": true
+      }
+    ]
+  },
+  {
+    "id": "ms_exo_assault_carapace_armor",
+    "name": "Fato de Carapaça de Assalto",
+    "type": "Armor",
+    "effect": "As múltiplas camadas ablativas de quitina tratada tornam os trajes rígidos de carapaça especialmente eficazes na dispersão dos efeitos das armas de energia e, como resultado, todas essas armaduras têm resistência a danos de energia.",
+    "description": "<p>Embora a sociedade hercínica esteja longe de ser primitiva, o HUC carece da base de produção industrial avançada necessária para fabricar facilmente as grandes quantidades de materiais compósitos necessários para as armaduras modernas. Como resultado, a armadura de combate pessoal usada por rangers e outros combatentes é normalmente feita de camadas interligadas e sobrepostas de carapaça Egregoriana moldada, doada por voluntários voluntários. Com aparência distintamente insetil, o tratamento permite que a carapaça seja moldada em uma variedade de formas e estilos adequados para inúmeras especialidades ocupacionais, desde reconhecimento de longo alcance até assalto pesado. Embora muitos exemplos de armaduras de carapaça não tenham energia, os pilotos rangers e unidades de forças especiais usam trajes rígidos de carapaça criados casando as placas com vários exoesqueletos de amplificação de força e equipando-os com fontes de energia, sistemas de interface e selos ambientais atualizados.</p><p>Adquirir um traje rígido de carapaça não é uma questão simples. Esses trajes não tendem a estar disponíveis para venda em moeda ou permuta, sendo, em vez disso, transmitidos de piloto para piloto ou feitos sob medida de acordo com uma série de tradições formais. Essas tradições incluem a busca de permissão de um doador Egregoriano disposto a usar sua carapaça e a participação pessoal do usuário na confecção, um processo que pode levar semanas dependendo da complexidade do traje. Se um PC conseguir obter um desses hardsuits, você poderá representá-lo com as seguintes estatísticas.</p>",
+    "tags": [
+      {
+        "id": "tg_personal_armor"
+      }
+    ],
+    "bonuses": [
+      {
+        "id": "pilot_hp",
+        "val": 2
+      },
+      {
+        "id": "pilot_armor",
+        "val": 1
+      },
+      {
+        "id": "pilot_evasion",
+        "val": 8,
+        "replace": true
+      },
+      {
+        "id": "pilot_edef",
+        "val": 8,
+        "replace": true
+      },
+      {
+        "id": "pilot_speed",
+        "val": 4,
+        "replace": true
+      }
+    ]
+  },
+  {
+    "id": "ms_exo_heavy_carapace_armor",
+    "name": "Fato de Carapaça Pesada",
+    "type": "Armor",
+    "effect": "As múltiplas camadas ablativas de quitina tratada tornam os trajes rígidos de carapaça especialmente eficazes na dispersão dos efeitos das armas de energia e, como resultado, todas essas armaduras têm resistência a danos de energia.",
+    "description": "<p>Embora a sociedade hercínica esteja longe de ser primitiva, o HUC carece da base de produção industrial avançada necessária para fabricar facilmente as grandes quantidades de materiais compósitos necessários para as armaduras modernas. Como resultado, a armadura de combate pessoal usada por rangers e outros combatentes é normalmente feita de camadas interligadas e sobrepostas de carapaça Egregoriana moldada, doada por voluntários voluntários. Com aparência distintamente insetil, o tratamento permite que a carapaça seja moldada em uma variedade de formas e estilos adequados para inúmeras especialidades ocupacionais, desde reconhecimento de longo alcance até assalto pesado. Embora muitos exemplos de armaduras de carapaça não tenham energia, os pilotos rangers e unidades de forças especiais usam trajes rígidos de carapaça criados casando as placas com vários exoesqueletos de amplificação de força e equipando-os com fontes de energia, sistemas de interface e selos ambientais atualizados.</p><p>Adquirir um traje rígido de carapaça não é uma questão simples. Esses trajes não tendem a estar disponíveis para venda em moeda ou permuta, sendo, em vez disso, transmitidos de piloto para piloto ou feitos sob medida de acordo com uma série de tradições formais. Essas tradições incluem a busca de permissão de um doador Egregoriano disposto a usar sua carapaça e a participação pessoal do usuário na confecção, um processo que pode levar semanas dependendo da complexidade do traje. Se um PC conseguir obter um desses hardsuits, você poderá representá-lo com as seguintes estatísticas.</p>",
+    "tags": [
+      {
+        "id": "tg_personal_armor"
+      }
+    ],
+    "bonuses": [
+      {
+        "id": "pilot_hp",
+        "val": 2
+      },
+      {
+        "id": "pilot_armor",
+        "val": 2
+      },
+      {
+        "id": "pilot_evasion",
+        "val": 6,
+        "replace": true
+      },
+      {
+        "id": "pilot_edef",
+        "val": 6,
+        "replace": true
+      },
+      {
+        "id": "pilot_speed",
+        "val": 3,
+        "replace": true
+      }
+    ]
+  }
+]

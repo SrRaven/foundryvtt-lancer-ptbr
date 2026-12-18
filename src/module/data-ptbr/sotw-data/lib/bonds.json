@@ -1,0 +1,383 @@
+[
+  {
+    "id": "sotw-bond-firebrand",
+    "name": "O incendiário",
+    "major_ideals": [
+      "Enfrentei desafios com carisma, iconoclastia ou dedicação.",
+      "Expressei minha herança, formação ou crenças por meio de minhas ações.",
+      "Lutei com questões relacionadas aos meus fardos ou experiência."
+    ],
+    "minor_ideals": [
+      "Desafiei com sucesso uma ideia antiga ou fundamental.",
+      "Defendi o que era certo, apesar do grande risco.",
+      "Inspirei outros a ações revolucionárias.",
+      "Lutei mesmo quando o desafio parecia intransponível."
+    ],
+    "questions": [
+      {
+        "question": "O que lhe dá seus poderes?",
+        "options": [
+          "Uma convicção ou fé inabalável.",
+          "O apoio e a solidariedade dos seus camaradas.",
+          "A memória vívida daqueles que você não conseguiu salvar."
+        ]
+      },
+      {
+        "question": "Pelo que você luta?",
+        "options": [
+          "Liberdade para os escravizados e contratados.",
+          "Justiça para os maltratados e oprimidos.",
+          "Fim da ordem estabelecida.",
+          "Um mundo melhor para quem vem depois."
+        ]
+      }
+    ],
+    "powers": [
+      {
+        "name": "Força na convicção",
+        "frequency": "1/session",
+        "description": "Quando você declara abertamente sua causa para que todos ouçam, receba +1 de PRECISÃO e efeito aumentado em seu próximo teste de perícia contra uma pessoa que o ouviu."
+      },
+      {
+        "name": "Solidariedade",
+        "description": "Quando você se esforça para ajudar um aliado com um teste de habilidade, ele adiciona +2 de PRECISÃO em vez de +1."
+      },
+      {
+        "name": "O poder da amizade",
+        "frequency": "1/session",
+        "description": "Nomeie um NPC aliado ou amigável. Contanto que seja plausível para eles fazerem isso, o NPC aparece para ajudar pelo resto da cena e o Mestre escolhe um:<ul><li>Eles sofrem danos ou custos pessoais para fazer isso.</li><li>Eles enviam outra pessoa em seu lugar.</li><li>Eles trazem problemas com eles.</li><li>Eles não vão ajudá-lo assim novamente até que você lhes faça um favor.</li></ul>"
+      },
+      {
+        "name": "Tenacidade",
+        "description": "Quando você se esforça para rolar novamente um teste de habilidade, você pode sofrer um ESTRESSE adicional. Se fizer isso, ganhe +1 de PRECISÃO."
+      },
+      {
+        "name": "Peso do mundo",
+        "frequency": "1/session",
+        "description": "Quando você encontra alguém que está preso, oprimido ou que sofreu uma grande injustiça, você pode ganhar um fardo. Até que o fardo seja curado, você ganha +1 de PRECISÃO e aumenta o efeito em todos os testes para ajudá-los ou ajudá-los."
+      },
+      {
+        "name": "Foda-se você",
+        "description": "Ao quebrar, você pode realizar uma última ação antes de perder o controle. Ganhe +1 PRECISÃO e maior efeito nesta ação."
+      },
+      {
+        "name": "Iconoclasta",
+        "description": "Você ganha maior efeito sempre que age contra uma instituição, tradição ou crença arraigada."
+      },
+      {
+        "name": "Juntos somos fortes",
+        "frequency": "1/session",
+        "description": "Quando você consegue convencer alguém a se juntar ao seu lado, cada um dos seus aliados que testemunharam a conversão elimina 1 ESTRESSE."
+      },
+      {
+        "name": "Líder inspirador",
+        "description": "Cada tempo de inatividade ao jogar para uma organização que você criou, você pode jogar um d20 adicional e escolher o maior para o resultado final."
+      },
+      {
+        "name": "Levante a bandeira",
+        "frequency": "1/session",
+        "description": "Quando você hasteia uma bandeira, exibe abertamente um emblema ou grafita de forma proeminente um símbolo ou slogan associado à sua causa, você pode tentar provocar um inimigo a agir contra você. O Mestre escolhe uma:<ul><li>A resposta deles é precipitada ou eles cometem um erro.</li><li>A resposta deles reúne mais pessoas para sua causa.</li><li>Eles não respondem imediatamente, mas você ganha maior efeito nas ações contra eles até que o façam.</li></ul>"
+      },
+      {
+        "name": "Dádiva da Rebelião",
+        "prerequisite": "Se você tiver dois ou mais poderes deste vínculo, você pode escolher um poder de qualquer outro vínculo em vez de um deste vínculo quando você ganharia um poder. Você pode fazer isso duas vezes. Se você tiver pelo menos um poder veterano, ganhe a Dádiva da Rebelião.",
+        "description": "No final de cada sessão, se conseguir descrever como alguém lutou contra a ordem estabelecida, faça-o. Dê 1 XP a alguém que participou dessa luta.",
+        "veteran": true
+      },
+      {
+        "name": "Você ouve as pessoas cantando",
+        "prerequisite": "Você só pode ganhar este poder se tiver adquirido quatro poderes deste vínculo, incluindo o Poder do Veterano.",
+        "frequency": "1/session",
+        "description": "Quando você fala para uma multidão simpática, você pode inspirá-los a agir. Nomeie uma causa ou objetivo e escolha um:<ul><li>A multidão apoia você e, durante o resto da sessão, eles lhe concedem +1 de PRECISÃO e maior efeito em todas as ações para alcançar sua causa ou objetivo enquanto estiverem com você.</li><li>A multidão é inspirada a agir e, durante o resto da sessão, tentarão alcançar sua causa ou objetivo por iniciativa própria. No final da sessão (ou quando for narrativamente apropriado), o Mestre descreve o que a multidão alcançou e as consequências de suas ações.</li></ul>",
+        "master": true
+      }
+    ]
+  },
+  {
+    "id": "sotw-bond-celebrant",
+    "name": "O celebrante",
+    "major_ideals": [
+      "Enfrentei os desafios com entusiasmo, indulgência ou mente aberta.",
+      "Expressei minha herança, formação ou crenças por meio de minhas ações.",
+      "Lutei com questões relacionadas aos meus fardos ou experiência."
+    ],
+    "minor_ideals": [
+      "Abracei algo que não entendi totalmente.",
+      "Procurei e me entreguei a experiências prazerosas.",
+      "Mostrei a alguém um lado diferente de si mesmo.",
+      "Consegui encontrar alegria em circunstâncias sombrias."
+    ],
+    "questions": [
+      {
+        "question": "O que lhe dá seus poderes?",
+        "options": [
+          "Uma educação cosmopolita entre muitas culturas diversas.",
+          "Um impulso em busca de emoção que só cresce quando alimentado.",
+          "Uma certa consciência da morte e da natureza temporária da existência."
+        ]
+      },
+      {
+        "question": "Qual é o seu maior prazer?",
+        "options": [
+          "Cozinhas únicas e comida de rua de toda a Diáspora.",
+          "A adrenalina ardente do combate.",
+          "Percepção alterada e experiências sobrenaturais.",
+          "Convencer alguém a tentar algo novo."
+        ]
+      }
+    ],
+    "powers": [
+      {
+        "name": "Desinibido",
+        "frequency": "1/session",
+        "description": "Quando você se dedica a uma atividade que lhe traz grande alegria, você ou um aliado que se juntou a você pode preencher uma parte do fardo."
+      },
+      {
+        "name": "Entusiasmo Infeccioso",
+        "frequency": "1/scene",
+        "description": "Quando você convence um aliado a tentar algo novo, ele ganha +1 de PRECISÃO e aumenta o efeito em testes de perícia relacionados a essa experiência ou atividade pelo resto da cena."
+      },
+      {
+        "name": "Partir o Pão",
+        "frequency": "1/session",
+        "description": "Ao compartilhar uma refeição ou bebida com alguém, escolha uma pessoa com quem você compartilhou e escolha uma:<ul><li>Ele elimina 1 ESTRESSE.</li><li>Você ganha +1 de PRECISÃO e aumenta o efeito nos testes sociais contra essa pessoa pelo resto da cena.</li></ul>"
+      },
+      {
+        "name": "Viva e aprenda",
+        "description": "Quando você falha em um teste de ARRISCO ou HERÓICO, o próximo teste que você fizer usando o mesmo gatilho ganha +1 de PRECISÃO."
+      },
+      {
+        "name": "O que poderia dar errado?",
+        "frequency": "2/session",
+        "description": "Quando você ou um aliado disposto faz um teste de perícia, você pode fazer esse teste ARRISCADO (ou fazer um teste RISCO HERÓICO). Se fizer isso, a pessoa que faz o teste ganha +1 de PRECISÃO e aumenta o efeito."
+      },
+      {
+        "name": "As coisas boas",
+        "frequency": "1/scene",
+        "description": "Você sempre tem um estoque pronto de bebidas alcoólicas, cigarros ou lanches saborosos, com mais do que suficiente para compartilhar. Uma vez por cena, em uma situação em que isso ajude, ganhe +1 de PRECISÃO e efeito aumentado."
+      },
+      {
+        "name": "Má influência",
+        "frequency": "1/session",
+        "description": "Você pode convencer um NPC amigável a assumir um risco contra seu melhor julgamento. Quando você faz isso, o Mestre escolhe uma:<ul><li>As consequências são graves.</li><li>Você assume as consequências.</li><li>Eles nunca farão isso novamente.</li></ul>"
+      },
+      {
+        "name": "Ligar",
+        "description": "Você geralmente sabe como conseguir coisas raras, caras ou escassas; se não, você sabe quem faz. Você sempre pode perguntar ao Mestre exatamente o que precisa ser feito para adquirir um item raro e aumentar o efeito em todas as ações para fazê-lo."
+      },
+      {
+        "name": "Amigos em lugares estranhos",
+        "frequency": "1/session",
+        "description": "Ao visitar um novo local pela primeira vez, você pode declarar que conhece alguém lá. Dê-lhes um nome e descreva como você os conhece; podem ser um antigo colega, um contato ou alguém inesperado do seu passado. Eles estarão dispostos a conversar com você e talvez até ajudá-lo - mas podem precisar de algum convencimento primeiro."
+      },
+      {
+        "name": "Cosmopolita",
+        "description": "Quando você encontrar uma nova cultura, subcultura ou sociedade, faça uma das seguintes perguntas e obtenha uma resposta verdadeira do Mestre:<ul><li>O que este grupo valoriza?</li><li>O que este grupo detesta?</li><li>Como posso me misturar melhor?</li></ul>Você ou um aliado de sua escolha recebe +1 de PRECISÃO no próximo teste de perícia para agir de acordo com a resposta."
+      },
+      {
+        "name": "Benefício da Mente Aberta",
+        "prerequisite": "Se você tiver dois ou mais poderes deste vínculo, você pode escolher um poder de qualquer outro vínculo em vez de um deste vínculo quando você ganharia um poder. Você pode fazer isso duas vezes. Se você tiver pelo menos um poder veterano, ganhe a Dádiva da Mente Aberta.",
+        "description": "No final da sessão, descreva como uma experiência mudou ou expandiu a sua visão de mundo. Dê 1 XP a alguém que compartilhou essa experiência.",
+        "veteran": true
+      },
+      {
+        "name": "A bela vida",
+        "prerequisite": "Você só pode ganhar este poder se tiver adquirido quatro poderes deste vínculo, incluindo o Poder do Veterano.",
+        "frequency": "1/session",
+        "description": "Pelo resto da cena, você ou um aliado de sua escolha pode adiar as consequências de todos os testes de perícia. Todos eles alcançam você no final da cena. Se as consequências adiadas fizerem com que você quebre uma ou mais vezes, você não será removido da cena, mas assumirá os fardos como de costume.",
+        "master": true
+      }
+    ]
+  },
+  {
+    "id": "sotw-bond-knave",
+    "name": "O Valete",
+    "major_ideals": [
+      "Enfrentei os desafios com determinação, crueldade ou ambição.",
+      "Expressei minha herança, formação ou crenças por meio de minhas ações.",
+      "Lutei com questões relacionadas aos meus fardos ou experiência."
+    ],
+    "minor_ideals": [
+      "Estabeleci uma meta impossível e a alcancei mesmo assim.",
+      "Humilhei ou rebaixei um rival.",
+      "Peguei algo importante ou insubstituível para mim.",
+      "Paguei o preço pela minha ambição."
+    ],
+    "questions": [
+      {
+        "question": "O que lhe dá seus poderes?",
+        "options": [
+          "Uma educação onde você tinha que pegar o que precisava para sobreviver.",
+          "Um mentor intransigente que lhe ensinou lições difíceis.",
+          "Um coração endurecido pela traição ou por uma grande injustiça."
+        ]
+      },
+      {
+        "question": "Do que você abriria mão para alcançar seus objetivos?",
+        "options": [
+          "Sua dignidade.",
+          "Sua segurança.",
+          "Seus princípios.",
+          "Sua reputação."
+        ]
+      }
+    ],
+    "powers": [
+      {
+        "name": "Eu farei isso sozinho",
+        "frequency": "2/session",
+        "description": "Quando um aliado falha em um teste de perícia, você mesmo pode tentar esse teste usando o mesmo gatilho. Seu aliado ainda sofre quaisquer consequências por falhar no teste."
+      },
+      {
+        "name": "Impiedoso",
+        "frequency": "1/session",
+        "description": "Quando você sofrer uma consequência, você pode escolher um NPC amigável que esteja presente na cena. Esse NPC assume as consequências e então se torna seu inimigo."
+      },
+      {
+        "name": "Baleia Branca",
+        "description": "Declare um inimigo (um grande antagonista, uma organização poderosa, um conceito abstrato). Quando você obtém uma vitória significativa sobre seu inimigo, você e cada aliado que ajudou a eliminar 1 ESTRESSE. Ao derrotar seu inimigo para sempre, você ou alguém que o ajudou ganha 1 XP. Você pode ter apenas um inimigo por vez, mas pode mudar seu inimigo durante o tempo de inatividade."
+      },
+      {
+        "name": "Atire primeiro",
+        "frequency": "1/session",
+        "description": "Quando você for enganado ou traído, descreva como você se preparou para esse cenário e é capaz de tirar vantagem disso. O Mestre escolhe uma:<ul><li>Você sofre as consequências, mas ganha +1 de PRECISÃO e efeito aumentado contra seu adversário pelo resto da cena.</li><li>Você é capaz de evitar as consequências, embora seus aliados possam não ter tanta sorte.</li><li>Você pode agir primeiro.</li></ul>"
+      },
+      {
+        "name": "Destruidor de corações",
+        "frequency": "1/session",
+        "description": "Quando você quebra algo significativo para outra pessoa (um relacionamento, um objeto, confiança conquistada com dificuldade), ganha +1 de PRECISÃO e aumenta o efeito em todos os testes contra essa pessoa pelo resto da cena."
+      },
+      {
+        "name": "Fora do meu caminho",
+        "frequency": "1/session",
+        "description": "Quando alguém bloqueia seu caminho ou impede você de conseguir o que deseja, descreva como você o enfrenta. Você ganha +1 de PRECISÃO e aumenta o efeito contra eles pelo resto da cena."
+      },
+      {
+        "name": "Do coração do inferno",
+        "description": "Quando você quebrar e for retirado de cena, escolha um NPC que esteja presente; eles também são removidos."
+      },
+      {
+        "name": "De olho no prêmio",
+        "description": "Você pode renunciar ao ESTRESSE curativo no início do seu tempo de inatividade. Se fizer isso, ganhe +1 de PRECISÃO no teste para sua ação de tempo de inatividade."
+      },
+      {
+        "name": "Onde há vontade",
+        "frequency": "1/session",
+        "description": "Quando você se deparar com um cenário impossível ou um quebra-cabeça que parece não ter solução, descreva seus esforços determinados para enfrentá-lo de qualquer maneira. O Mestre escolhe uma:<ul><li>Você descobre uma solução, mas é extremamente perigosa.</li><li>Você descobre uma solução, mas ela requer algo que você ainda não tem (uma pessoa ou objeto específico, uma informação importante, apoio ou influência).</li><li>Você confirma que é realmente impossível e elimina 2 ESTRESSE.</li></ul>"
+      },
+      {
+        "name": "Morda a bala",
+        "frequency": "2/session",
+        "description": "Quando você falha em um teste de perícia, você pode limpar 2 segmentos de qualquer um de seus fardos para jogá-lo novamente. Você deve manter o novo resultado. Seja bem-sucedido ou fracassado, você sofre quaisquer consequências do teste."
+      },
+      {
+        "name": "Dádiva do Triunfo",
+        "prerequisite": "Se você tiver dois ou mais poderes deste vínculo, você pode escolher um poder de qualquer outro vínculo em vez de um deste vínculo quando você ganharia um poder. Você pode fazer isso duas vezes. Se você tiver pelo menos um poder veterano, ganhe a Dádiva do Triunfo.",
+        "description": "No final da sessão, descreva como você conseguiu o que queria. Dê 1 XP a alguém que te ajudou.",
+        "veteran": true
+      },
+      {
+        "name": "Faça ou morra",
+        "prerequisite": "Você só pode ganhar este poder se tiver adquirido quatro poderes deste vínculo, incluindo o Poder do Veterano.",
+        "frequency": "1/session",
+        "description": "Uma vez por sessão, quando você faz um teste de perícia HERÓICA, você obtém sucesso com 10+. Se tiver sucesso, você ganha um efeito maior ao atingir seu objetivo de maneira espetacular. Se você falhar, sofrerá consequências maiores ao bater e queimar.",
+        "master": true
+      }
+    ]
+  },
+  {
+    "id": "sotw-bond-seneschal",
+    "name": "O Senescal",
+    "major_ideals": [
+      "Enfrentei desafios com honra, lealdade ou integridade.",
+      "Expressei minha herança, formação ou crenças por meio de minhas ações.",
+      "Lutei com questões relacionadas aos meus fardos ou experiência."
+    ],
+    "minor_ideals": [
+      "Poupei ou estendi graça a um oponente derrotado.",
+      "Apoiei um amigo ou aliado, apesar das terríveis consequências.",
+      "Fiz um voto solene e inquebrável.",
+      "Fiz restituição a alguém prejudicado por minhas ações."
+    ],
+    "questions": [
+      {
+        "question": "O que lhe dá seus poderes?",
+        "options": [
+          "Um código de honra pessoal rígido.",
+          "Um legado familiar que remonta a séculos.",
+          "O conhecimento do seu privilégio e um senso de responsabilidade para com os menos afortunados."
+        ]
+      },
+      {
+        "question": "Que voto você fez?",
+        "options": [
+          "Nunca permitir que um inocente sofra algum mal.",
+          "Preservar as tradições e defender os valores da sua cultura.",
+          "Para se arrepender de um erro imperdoável.",
+          "Para apoiar seus amigos e familiares, não importa o custo."
+        ]
+      }
+    ],
+    "powers": [
+      {
+        "name": "Aliado firme",
+        "frequency": "2/session",
+        "description": "Quando você se esforça para ajudar outro personagem, você não sofre ESTRESSE a menos que ele tenha sucesso. Você ainda compartilha quaisquer consequências ao ajudar."
+      },
+      {
+        "name": "Mordomia",
+        "frequency": "1/session",
+        "description": "Quando um grupo de pessoas, organização ou objeto que você lidera ou protege sofre perdas, danos ou outros danos, você pode, em vez disso, sofrer consequências (menores, típicas ou maiores) na proporção dos danos que sofreriam."
+      },
+      {
+        "name": "Minha palavra é meu vínculo",
+        "frequency": "2/session",
+        "description": "Quando você fizer uma promessa solene ou jurar que alcançará uma meta, receba 1 ESTRESSE. Quando você cumprir essa promessa ou atingir esse objetivo, elimine 2 ESTRESSE."
+      },
+      {
+        "name": "Clarim",
+        "description": "Quando você fala a verdade com pleno conhecimento e sem intenção de enganar, todos que o ouvem sabem que o que você está dizendo é verdade."
+      },
+      {
+        "name": "Responsabilidade",
+        "description": "Quando você descobre que alguém importante para você (um amigo de confiança, um membro da família, um mentor ou aluno) está em perigo, seu próximo teste de perícia para ajudá-lo nesta cena ganha +1 de PRECISÃO e efeito aumentado."
+      },
+      {
+        "name": "Sua própria recompensa",
+        "frequency": "1/session",
+        "description": "Quando você ajuda ou dá algo a outro personagem de uma forma que causa consequências para você mesmo, você pode preencher uma seção de um fardo."
+      },
+      {
+        "name": "Paciência",
+        "frequency": "1/session",
+        "description": "Quando você oferece perdão ou liberdade a um inimigo derrotado, o Mestre escolhe uma:<ul><li>Eles aceitam as consequências da derrota.</li><li>Eles escapam, jurando vingança contra você e seus aliados. Todos os aliados presentes ganham 1 XP.</li></ul>"
+      },
+      {
+        "name": "Coração de Campeão",
+        "frequency": "2/session",
+        "description": "Quando você ou um aliado fizer um teste de perícia para ajudar uma pessoa vulnerável ou impotente, ganhe +1 de PRECISÃO e efeito aumentado."
+      },
+      {
+        "name": "O melhor tipo de correção",
+        "description": "Você tem talento para lidar com instituições (governamentais, acadêmicas, militares) e navegar em suas burocracias. Ao lidar ou gerenciar grandes organizações, você entende instintivamente suas regras e sempre pode eliminar a burocracia ou conseguir uma reunião com a pessoa certa.  Em situações em que isso ajuda, ganhe +1 de PRECISÃO e efeito aumentado."
+      },
+      {
+        "name": "Arrepios",
+        "description": "Ao entrar em uma cena, você pode pegar 2 ESTRESSE para perguntar ao Mestre se alguém presente está planejando traí-lo ou enganá-lo e receber uma resposta verdadeira. Isso não diz quem ou como."
+      },
+      {
+        "name": "Dádiva da Integridade",
+        "prerequisite": "Se você tiver dois ou mais poderes deste vínculo, você pode escolher um poder de qualquer outro vínculo em vez de um deste vínculo quando você ganharia um poder. Você pode fazer isso duas vezes. Se você tiver pelo menos um poder veterano, ganhe a Dádiva da Integridade.",
+        "description": "No final da sessão, descreva como outra pessoa fez a escolha certa apesar dos custos pessoais. Dê a eles 1 XP.",
+        "veteran": true
+      },
+      {
+        "name": "Durendal, minha marca",
+        "prerequisite": "Você só pode ganhar este poder se tiver adquirido quatro poderes deste vínculo, incluindo o Poder do Veterano.",
+        "frequency": "1/session",
+        "description": "Você pode dar um nome a uma arma, navio ou outro objeto pertencente a você ou a um aliado voluntário. Uma vez por sessão, o dono do item pode invocar seu nome para obter +1 de PRECISÃO e aumentar o efeito em um teste de habilidade relevante. Se o item for perdido ou danificado sem possibilidade de reparo, o dono do item ganha um fardo.<br>Você pode nomear vários itens, mas um personagem só pode possuir um item nomeado por vez. Se adquirirem um segundo item nomeado, o primeiro perde este benefício.",
+        "master": true
+      }
+    ]
+  }
+]

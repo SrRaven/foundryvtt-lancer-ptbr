@@ -1,0 +1,745 @@
+[
+  {
+    "id": "ktb-bond-harlequin",
+    "name": "O Arlequim",
+    "major_ideals": [
+      "Enfrentei desafios com astúcia, subterfúgios ou engano.",
+      "Expressei minha herança, formação ou crenças por meio de minhas ações.",
+      "Lutei com questões relacionadas aos meus fardos ou experiência."
+    ],
+    "minor_ideals": [
+      "Lutei contra ou humilhei os poderosos.",
+      "Fingi ser outra pessoa por um tempo.",
+      "Eu encontrei uma maneira de sair de uma situação difícil.",
+      "Obtive um objeto ou informação guardado, oculto ou secreto."
+    ],
+    "questions": [
+      {
+        "question": "O que lhe dá seus poderes?",
+        "options": [
+          "Uma plataforma furtiva de alta tecnologia.",
+          "Uma capa esfarrapada cheia de bugigangas de mágico.",
+          "Anos de fraude nas ruas.",
+          "Um acordo que você fez uma vez em um sonho."
+        ]
+      },
+      {
+        "question": "Que peculiaridades estranhas você tem?",
+        "options": [
+          "Você pode alterar a cor dos olhos, a cor do cabelo e a altura em até 7 centímetros em qualquer direção.",
+          "Você não pesa quase nada se decidir não pesar. Às vezes você flutua a alguns centímetros do chão.",
+          "Você pode trocar completamente a cor, o material, o ajuste, o corte e o tipo de suas roupas ao entrar em qualquer cena."
+        ]
+      }
+    ],
+    "powers": [
+      {
+        "name": "Disfarce",
+        "description": "Você sempre pode saber se alguém está mentindo, embora não saiba a natureza exata ou a extensão da mentira."
+      },
+      {
+        "name": "Ridi Pagliacci",
+        "description": "A cada sessão, você pode invocar seus fardos uma vez cada, recebendo +1 de PRECISÃO em qualquer teste."
+      },
+      {
+        "name": "Humor da forca",
+        "description": "Se você interromper durante uma sessão, todos os outros personagens eliminam 2 ESTRESSE."
+      },
+      {
+        "name": "Mockingbird",
+        "description": "Você pode imitar vozes e sons que ouviu no último dia quase perfeitamente, concedendo às suas ações +1 de PRECISÃO e efeito aumentado quando for relevante."
+      },
+      {
+        "name": "Escorregar",
+        "frequency": "2/session",
+        "description": "Você pode desaparecer instantaneamente de vista e reaparecer em algum lugar a cerca de dez metros. Você não precisa ser capaz de ver para onde está indo."
+      },
+      {
+        "name": "Amigos rápidos",
+        "description": "Quando alguém pode ouvir e entender você, você pode torná-lo amigável por um minuto. Eles permitirão que você entre nas áreas, atestarão você, farão pequenos favores para você e assim por diante. Os testes sociais contra eles ganham +1 de PRECISÃO e efeito aumentado. Depois de um minuto, eles percebem que foram manipulados e que isso não funcionará novamente na mesma sessão. Este poder só funciona em uma pessoa por vez."
+      },
+      {
+        "name": "Florescimento espetacular",
+        "description": "Ao obter 20+ em qualquer teste de perícia, você surpreende todos os presentes com sua habilidade e ousadia. Qualquer um que esteja assistindo fica atordoado momentaneamente, concedendo +1 de PRECISÃO e efeito aumentado para a próxima ação que você ou outro PJ realizar na mesma cena."
+      },
+      {
+        "name": "Mercurial",
+        "frequency": "1/session",
+        "description": "Se ninguém mais estiver olhando, você pode mudar completamente sua aparência física, parecendo e soando como uma pessoa totalmente nova (altura, peso, constituição física, cabelo/roupas e gênero). Se isso muda você fisicamente ou é um efeito ilusório criado por truques visuais, depende de você. Se você está tentando se passar por outra pessoa, seu disfarce funciona perfeitamente, a menos que alguém conheça essa pessoa intimamente, e mesmo assim você recebe +1 de PRECISÃO em todos os testes de perícia para manter o disfarce. Você fica preso nesta forma até a próxima refeição ou bebida."
+      },
+      {
+        "name": "Exuente",
+        "description": "Quando você e seus aliados precisarem escapar imediatamente de uma situação ruim, indique sua rota de fuga e o que você está levando com você. Não é necessário nenhum teste e você sempre escapa, mas o Mestre escolhe um: <ul> <li>Você deixa algo para trás (uma arma, um amigo, uma evidência). </li> <li>Você acaba em algum lugar perigoso ou desconfortável (uma rampa de lixo, um penhasco, um bar decadente). </li> <li>Você pega algo ao sair (um parasita, perseguidores, ESTRESSE). </li> <li>Você pode desistir quando souber o custo e nomear outra rota de fuga (o Mestre pode responder de forma diferente dependendo de como você expressa as coisas).</li> </ul>"
+      },
+      {
+        "name": "Dedos rápidos",
+        "frequency": "1/session",
+        "description": "Nomeie um objeto visível próximo que você possa colocar ou carregar com uma ou ambas as mãos. No início da próxima cena, você terá posse dele. Se você roubou, a pessoa de quem você roubou descobrirá em uma hora"
+      },
+      {
+        "name": "Dádiva do Caos",
+        "prerequisite": "Se você tiver dois ou mais poderes deste vínculo, você pode escolher um poder de qualquer outro vínculo em vez de um deste vínculo quando você ganharia um poder. Você pode fazer isso duas vezes. Se você tiver pelo menos um poder veterano, ganhe a Dádiva do Caos.",
+        "description": "No final da sessão, se houve um momento ou cena particularmente engraçado ou caótico, descreva-o. Dê 1 XP a alguém que fez parte da diversão ou do caos.",
+        "veteran": true
+      },
+      {
+        "name": "Língua prateada",
+        "prerequisite": "Você só pode ganhar este poder se tiver adquirido quatro poderes deste vínculo, incluindo o Poder do Veterano.",
+        "frequency": "1/session",
+        "description": "Conte uma mentira para alguém. Se for selvagem e estranho, qualquer pessoa que ouça de todo o coração acredita nisso por um minuto. Se for simplesmente inacreditável, uma hora. Se for plausível, um dia. Se quiserem acreditar, uma semana. Eles percebem que era mentira depois que o efeito passa.",
+        "master": true
+      }
+    ]
+  },
+  {
+    "id": "ktb-bond-titan",
+    "name": "O Titã",
+    "major_ideals": [
+      "Enfrentei desafios com força, liderança ou força.",
+      "Expressei minha herança, formação ou crenças por meio de minhas ações.",
+      "Lutei com questões relacionadas aos meus fardos ou experiência."
+    ],
+    "minor_ideals": [
+      "Eu protegi alguém mais fraco do que eu.",
+      "Eu liderei pela frente.",
+      "Ganhei uma competição, amistosa ou não.",
+      "Sofri dano, culpa, penitência ou fardo por outra pessoa."
+    ],
+    "questions": [
+      {
+        "question": "O que lhe dá seus poderes?",
+        "options": [
+          "Uma voz e um coração de ferro, transmitidos pelo seu mentor.",
+          "Aumento cibernético, presente em seus membros.",
+          "Anos de treinamento, suor, sangue e disciplina."
+        ]
+      },
+      {
+        "question": "Que armas você empunha?",
+        "options": [
+          "Minha própria carne e nervos.",
+          "Uma lâmina hereditária.",
+          "Um arsenal cuidadosamente selecionado.",
+          "Um escudo grosso e pesado.",
+          "Um rifle velho e surrado."
+        ]
+      }
+    ],
+    "powers": [
+      {
+        "name": "Verdadeira coragem",
+        "description": "Na primeira vez em uma sessão você quebra devido ao estresse, você não perde o controle e ainda pode agir pelo resto da cena sem impedimentos."
+      },
+      {
+        "name": "Nada para foder",
+        "description": "Se alguém fizer com que um de seus aliados sofra Estresse na sua presença, receba +1 de Precisão em todas as ações contra essa pessoa pelo resto da sessão."
+      },
+      {
+        "name": "Nervo",
+        "description": "A primeira vez que você sentir qualquer quantidade de estresse em uma sessão, ignore-o."
+      },
+      {
+        "name": "Mandíbula de Ferro",
+        "description": "Aumente seu estresse máximo em 1"
+      },
+      {
+        "name": "Mão de martelo",
+        "description": "Quando você usa seus punhos para resolver um problema, você rola com +1 de Precisão e efeito aumentado."
+      },
+      {
+        "name": "A Parede",
+        "description": "Se você defender outra pessoa, ela não poderá suportar o estresse enquanto você ainda estiver consciente e permanecer ao alcance do braço. Em vez disso, você sofre estresse cada vez que eles sofrem estresse. Você não pode realizar nenhuma ação ou se concentrar em mais nada enquanto defende alguém."
+      },
+      {
+        "name": "Carne Absoluta",
+        "description": "Se você se concentrar e cerrar os dentes, sua força pessoal chegará ao limite do sobre-humano. Você pode sofrer 2 de Estresse e fazer um teste de habilidade para fazer um dos seguintes:<ul><li>Atravessar uma parede, porta ou chão, mesmo reforçado, com nada além de seu corpo</li><li>Levantar, empurrar ou arrastar um veículo, mecanismo ou outro peso tremendo por uma curta distância</li><li>Resistir a forças muito além do corpo humano, como ventos fortes, a força de um mecanismo ou a atração do vazio.</li></ul>Sua ação tem efeito aumentado se bem sucedido."
+      },
+      {
+        "name": "Força de Vontade",
+        "frequency": "1/session",
+        "description": "Ordene a alguém que fuja, pare e largue o que está segurando ou venha até você. Eles devem fazê-lo. Se o Mestre decidir que ele é obstinado demais para que isso funcione com ele, recupere o uso dessa habilidade e elimine 1 de Estresse."
+      },
+      {
+        "name": "Meia Luz",
+        "description": "Ao entrar em uma cena carregada ou tensa, você pode perguntar ao Mestre uma das seguintes perguntas e receber uma resposta verdadeira:<ul><li>Quem está realmente no comando aqui?</li><li>Qual ​​é o maior perigo aqui?</li></ul>Você ou um aliado de sua escolha recebe + 1 de Precisão no próximo teste de perícia agindo de acordo com a resposta."
+      },
+      {
+        "name": "Força além da força",
+        "frequency": "1/session",
+        "description": "Você pode recorrer às suas reservas internas de força de vontade para agir com incrível capacidade atlética, velocidade ou força. Pelo resto da cena, você não pode tirar menos que 10 em quaisquer testes que envolvam atividade física (por exemplo, correr, pular, escalar, combate corpo a corpo, etc.). Trate qualquer resultado de 9 ou menos como se você tivesse obtido um 10."
+      },
+      {
+        "name": "Dádiva de Ferro",
+        "prerequisite": "Se você tiver dois ou mais poderes deste vínculo, você pode escolher um poder de qualquer outro vínculo em vez de um deste vínculo quando você ganharia um poder. Você pode fazer isso duas vezes. Se você tiver pelo menos um poder veterano, ganhe a Dádiva do Ferro.",
+        "description": "No final da sessão, se alguém (inclusive você) realizou um feito extraordinário ou inspirador de atletismo, acrobacia ou força física, descreva-o. Dê a alguém que testemunhou ou participou 1 XP.",
+        "veteran": true
+      },
+      {
+        "name": "Inquebrável",
+        "prerequisite": "Você só pode ganhar este poder se tiver adquirido quatro poderes deste vínculo, incluindo o Poder do Veterano.",
+        "frequency": "1/session",
+        "description": "Pelo resto desta cena, ninguém a quem você estende sua proteção pode suportar o Estresse. Em vez disso, você sofre 1 de Estresse quando eles receberiam Estresse. Se isso fizer com que você quebre, você ganha um fardo normalmente, mas permanece na cena e não perde o controle. Para que você estenda sua proteção a alguém, essa pessoa deve permanecer ao seu alcance para falar.",
+        "master": true
+      }
+    ]
+  },
+  {
+    "id": "ktb-bond-pathfinder",
+    "name": "O Desbravador",
+    "major_ideals": [
+      "Abordei desafios com curiosidade, exploração ou compreensão.",
+      "Expressei minha herança, formação ou crenças por meio de minhas ações.",
+      "Lutei com questões relacionadas aos meus fardos ou experiência."
+    ],
+    "minor_ideals": [
+      "Cheirei, ouvi ou provei algo novo.",
+      "Aprendi uma nova habilidade ou ofício, ou ganhei um novo nível de domínio em um que já conhecia.",
+      "Conheci e conversei com um especialista.",
+      "Contemplei uma visão única, interessante ou bela."
+    ],
+    "questions": [
+      {
+        "question": "O que lhe dá o seu poder?",
+        "options": [
+          "Um mapa estelar dado a você há muito tempo por um velho amigo.",
+          "Anos passados ​​no deserto, mapeando as montanhas.",
+          "Muitos anos num cargueiro e muitos mundos passaram."
+        ]
+      },
+      {
+        "question": "Para onde você viajou em seus sonhos?",
+        "options": [
+          "A borda do mundo.",
+          "Nas profundezas do núcleo derretido de uma supernova.",
+          "Um lago negro e imóvel na floresta profunda.",
+          "Uma extensão infinita de deserto."
+        ]
+      }
+    ],
+    "powers": [
+      {
+        "name": "Ímpeto",
+        "frequency": "2/session",
+        "description": "Ao examinar uma situação, faça uma das seguintes perguntas e obtenha uma resposta verdadeira do Mestre:<ul><li>Como acho que posso contornar esse obstáculo?</li><li>Qual ​​é o caminho mais direto a seguir?</li><li>Para que lado sinto que devo seguir?</li></ul>Você ou um aliado de sua escolha recebe + 1 de Precisão no próximo teste de perícia agindo de acordo com a resposta."
+      },
+      {
+        "name": "Saddleborn",
+        "description": "Ganhe +1 de Precisão e efeito aumentado em todos os testes de perícia relacionados ao uso, direção, pilotagem e manutenção de veículos ou montarias de qualquer tipo. Isso inclui animais como cavalos."
+      },
+      {
+        "name": "Amador",
+        "description": "Ganhe +2 para uma habilidade desencadeada de sua escolha, até um máximo de +6. Você pode alterar esse bônus no final de cada tempo de inatividade."
+      },
+      {
+        "name": "Pés para cima",
+        "description": "Você pode renunciar a qualquer ação de tempo de inatividade, incluindo sua ação gratuita de Curar Fardos, para eliminar 3 de Estresse."
+      },
+      {
+        "name": "Alma Livre",
+        "description": "Você pode escapar de qualquer restrição, algema, prisão ou cela de prisão sem rolar. Ninguém pode segurar, agarrar ou conter você, a menos que você permita. Você pode optar por ocultar essa habilidade, se desejar."
+      },
+      {
+        "name": "Sorte de iniciante",
+        "description": "Quando você tenta uma atividade ou perícia que nunca experimentou antes, você ganha +1 de Precisão e efeito aumentado em testes relacionados a essa perícia pelo resto da sessão. Isso só funciona uma vez para cada atividade ou habilidade."
+      },
+      {
+        "name": "Velocidade da luz",
+        "description": "Quando você precisar ir muito, muito rápido, nomeie seu método, seu destino e diga ao GM que você está fazendo todos os esforços. Você e qualquer um de seus aliados próximos podem chegar lá mais rápido do que qualquer outra pessoa antes e podem facilmente ultrapassar qualquer um de quem você esteja fugindo ou tentando perseguir. Não role – você faz isso – mas o Mestre escolhe dois:<ul><li>Você e seus aliados estão exaustos e recebem 1 de Estresse.</li><li>Você sai do curso e acaba perto de seu destino, mas ainda não chegou lá.</li><li> Seu veículo, montaria ou meio de transporte está completamente quebrado e precisará de reparos.</li></ul>"
+      },
+      {
+        "name": "Fardos leigos",
+        "description": "Preencha um segmento de todos os fardos ao usar Heal Burdens gratuitamente. Se você estiver curando em um local diferente do último período de inatividade, marque outro segmento em qualquer carga."
+      },
+      {
+        "name": "Renascimento",
+        "description": "No início de qualquer sessão, escolha um dos seus gatilhos. Você se torna um especialista nessa habilidade. Ao rolar, role dois d20s e escolha o mais alto para o resultado final. Você deve escolher um novo gatilho a cada sessão e não pode escolher o mesmo duas vezes seguidas"
+      },
+      {
+        "name": "Sinta o ar",
+        "frequency": "1/session",
+        "description": "Você pode perguntar ao Mestre até três das seguintes coisas sobre qualquer local em que chegar e receber respostas verdadeiras:<ul><li>Quem mora aqui ou passou por aqui recentemente e onde posso encontrá-los?</li><li>Quem é dono deste lugar, ou quer ser, e onde posso falar com eles?</li><li>Que parte deste lugar as pessoas evitam e por que?</li></ul>Ganhe + 1 de Precisão e efeito aumentado em seu próximo teste agindo de acordo com as respostas.Se você perguntar apenas uma pergunta, cure 1 estresse."
+      },
+      {
+        "name": "Benefício do Viajante",
+        "prerequisite": "Se você tiver dois ou mais poderes deste vínculo, você pode escolher um poder de qualquer outro vínculo em vez de um deste vínculo quando você ganharia um poder. Você pode fazer isso duas vezes. Se você tiver pelo menos um poder veterano, ganhe a Dádiva do Viajante.",
+        "description": "No final de cada sessão, se você se inspirou nas imagens, cheiros, sons ou sensações de um determinado lugar, descreva-os. Dê 1 XP a alguém com quem você os compartilhou.",
+        "veteran": true
+      },
+      {
+        "name": "Longo caminho para casa",
+        "frequency": "1/session",
+        "prerequisite": "Você só pode ganhar este poder se tiver adquirido quatro poderes deste vínculo, incluindo o Poder do Veterano.",
+        "description": "Nomeie um local onde você esteve nos últimos três dias. Você pode voltar para lá sem rolar. O Mestre determinará o seguinte sobre a jornada até lá:<ul><li>Foi uma jornada longa ou árdua?</li><li>O local foi perigoso, defendido ou contestado?</li><li>Você estava sendo perseguido, rastreado ou caçado?</li></ul>Para cada resposta “sim”, escolha 2 de Estresse; no entanto, no início da próxima cena, você e até dez outras pessoas dispostas chegam lá em segurança. Não se preocupe em desenrolar a jornada (apenas 'corte' para a próxima cena quando chegar) e trabalhe de trás para frente para descobrir como você chegou lá.",
+        "master": true
+      }
+    ]
+  },
+  {
+    "id": "ktb-bond-builder",
+    "name": "O Construtor",
+    "major_ideals": [
+      "Abordei desafios com diplomacia, criatividade ou empatia.",
+      "Expressei minha herança, formação ou crenças por meio de minhas ações.",
+      "Lutei com questões relacionadas aos meus fardos ou experiência."
+    ],
+    "minor_ideals": [
+      "Fiz um novo amigo ou aliado.",
+      "Eu neutralizei uma situação potencialmente violenta ou carregada.",
+      "Ajudei a acalmar ou curar a dor de alguém.",
+      "Criei um novo objeto, organização ou aliança, ou consertei um que estava quebrado."
+    ],
+    "questions": [
+      {
+        "question": "O que lhe dá o seu poder?",
+        "options": [
+          "Um forte senso de comunidade devido aos anos passados ​​na estação.",
+          "O amor pela engenharia transmitido por seus pais.",
+          "Parte do seu corpo que você mesmo construiu, consertou com amor."
+        ]
+      },
+      {
+        "question": "Com o que você fala?",
+        "options": [
+          "Sua voz.",
+          "Suas mãos.",
+          "Seus olhos.",
+          "Seu coração.",
+          "Seu intestino."
+        ]
+      }
+    ],
+    "powers": [
+      {
+        "name": "Inspiração",
+        "frequency": "2/session",
+        "description": "Quando um aliado consegue ver ou ouvir você enquanto faz um teste de habilidade, você pode incentivá-lo a conceder +1 de Precisão ou efeito aumentado."
+      },
+      {
+        "name": "História Secreta",
+        "frequency": "2/session",
+        "description": "Ao examinar um objeto ou veículo próximo o suficiente para ser tocado, você pode perguntar qualquer uma das seguintes coisas ao GM e obter uma resposta honesta:<ul><li>Esta coisa está quebrada? Se sim, como pode ser consertado?</li><li>Quem tocou ou usou isso recentemente?</li><li>Onde esteve essa coisa nos últimos dias?</li></ul>Ganhe +1 de Precisão em seu próximo teste de perícia agindo com base nas respostas."
+      },
+      {
+        "name": "Desembaraçar",
+        "description": "Quando você ajuda outra pessoa a Curar Fardos, ela elimina dois segmentos extras em vez de um, e você elimina um segmento."
+      },
+      {
+        "name": "O Relojoeiro",
+        "description": "Ganhe efeito aumentado em todos os relógios do projeto e +1 de Precisão em todos os testes de habilidade para progredi-los."
+      },
+      {
+        "name": "Santuário",
+        "description": "Até que você tome uma ação violenta em uma cena, você não pode suportar mais de 1 estresse por vez devido a danos físicos causados ​​por outras pessoas."
+      },
+      {
+        "name": "Bilíngue",
+        "frequency": "1/session",
+        "description": "Durante toda a cena, você pode conversar com objetos como se fossem pessoas, tratando seu trabalho neles como uma conversa, usando gatilhos sociais e assim por diante. Falar com eles tem o mesmo efeito que trabalhar com eles. Alternativamente, você pode fazer o oposto (trabalhar em alguém como faria em um projeto, usando gatilhos mecânicos). Você pode decidir quão metafórico ou literal isso é. Ganhe efeito aumentado ao usar esta habilidade."
+      },
+      {
+        "name": "Rigger",
+        "frequency": "2/session",
+        "description": "Você pode criar uma ferramenta ou dispositivo improvisado. Nomeie a finalidade pretendida e a partir do que você o construiu (você sempre tem as peças com você). Ele fornece +1 de Precisão em qualquer teste de habilidade para esse propósito, mas na primeira vez que você usá-lo, jogue um d6 e verifique os seguintes efeitos:<ol><li>Ele explode imediatamente, a menos que você receba 1 de Estresse.</li><li>Ele derrete algo próximo em escória com um raio solto de energia, a menos que você receba 1 de Estresse.</li><li>Ele faz um barulho alto imediatamente e toda vez que é usado.</li><li>Ele parece ter mente própria e às vezes é ativado sem você.</li><li>Durante o resto da sessão, você deve permanecer perfeitamente imóvel para usá-lo.</li><li>Durante o resto da sessão, você deve alimentá-lo com peças extras, matéria-prima ou informações de seu equipamento ou do ambiente, se quiser usá-lo.</li></ol> Este item para de funcionar no final da sessão."
+      },
+      {
+        "name": "Conforto",
+        "frequency": "1/session",
+        "description": "Quando você se senta e ouve um personagem por um curto período de tempo, você pode fazer uma das seguintes perguntas ao Mestre (se ele for um NPC) ou ao seu jogador (se ele for um PC) e receber uma resposta honesta:<ul><li>O que esse personagem realmente quer?</li><li>Como posso ajudar?</li></ul>O Mestre ou jogador em questão pode passar essa informação para você secretamente, se desejar. Você ganha +1 de Precisão em seu próximo teste de perícia agindo de acordo com a resposta. Se o personagem for um PJ, ambos eliminam 1 de Estresse."
+      },
+      {
+        "name": "Flor metálica",
+        "frequency": "1/session",
+        "description": "Durante o resto desta cena, você não pode tirar menos de 10 em quaisquer testes de perícia que envolvam o uso ou compreensão de tecnologia. Trate qualquer resultado do d20 de 9 ou inferior como 10."
+      },
+      {
+        "name": "Reparador",
+        "description": "Quando você quiser consertar algo quebrado (um relacionamento, um objeto, uma aliança), dê um nome à sua abordagem. Você pode fazer isso, mas o Mestre escolhe uma ou duas coisas que você precisa:<ul><li>Reunir as partes diferentes em um só lugar.</li><li>Reunir materiais específicos ou encontrar mais tempo</li><li>Para descobrir o que está faltando.</li><li>Sentir-se confortável em não consertar totalmente.</li></ul>Quando tiver o que precisa, você pode realizar uma ação de tempo de inatividade e representar uma cena para consertar. Quando for corrigido, ganhe 1 XP."
+      },
+      {
+        "name": "Benefício da Forja",
+        "prerequisite": "Se você tiver dois ou mais poderes deste vínculo, você pode escolher um poder de qualquer outro vínculo em vez de um deste vínculo quando você ganharia um poder. Você pode fazer isso duas vezes. Se você tiver pelo menos um poder veterano, ganhe a Dádiva da Forja.",
+        "description": "No final de cada sessão, se você concluiu um projeto, mostre-o a todos. Dê 1 XP a alguém que o admira.",
+        "veteran": true
+      },
+      {
+        "name": "Teia da Criação",
+        "frequency": "1/session",
+        "prerequisite": "Você só pode ganhar este poder se tiver adquirido quatro poderes deste vínculo, incluindo o Poder do Veterano.",
+        "description": "Ao tocar uma pessoa, um objeto ou uma estrutura disposta, você pode visualizar as conexões entre eles ou ela e outros objetos, pessoas ou coisas. Você obtém informações excelentes (mas incompletas) sobre essas pessoas, objetos ou similares e como eles se relacionam. Esta informação é factual e detalhada. Você pode visualizar até três pontos de conexão antes que essa energia diminua. Por exemplo, você pode visualizar algo removido três vezes ou três coisas separadas.",
+        "master": true
+      }
+    ]
+  },
+  {
+    "id": "ktb-bond-magus",
+    "name": "O Mago",
+    "major_ideals": [
+      "Enfrentei desafios com paixão, fé ou intuição.",
+      "Expressei minha herança, formação ou crenças por meio de minhas ações.",
+      "Lutei com questões relacionadas aos meus fardos ou experiência."
+    ],
+    "minor_ideals": [
+      "Eu testemunhei algo aterrorizante, alucinante ou glorioso.",
+      "Agi de acordo com meu primeiro impulso.",
+      "Eu questionei meus próprios sentidos, crenças ou senso de identidade.",
+      "Minha intuição declarada ou pressentimento sobre algo acabou se revelando correto."
+    ],
+    "questions": [
+      {
+        "question": "O que lhe dá seus poderes?",
+        "options": [
+          "Tecnologia esotérica, implantada em seu córtex",
+          "Um pressentimento muito real para ser confortável",
+          "Uma conversa que você teve uma vez com um monólito morto há muito tempo."
+        ]
+      },
+      {
+        "question": "Sobre o que são seus pesadelos?",
+        "options": [
+          "Afundando em uma escuridão sem fim.",
+          "Fugindo de dentes, músculos e ossos.",
+          "Rostos vazios, olhando para você.",
+          "Meu próprio sangue e corpo, revoltando-se contra mim."
+        ]
+      }
+    ],
+    "powers": [
+      {
+        "name": "Visão do coração",
+        "frequency": "2/session",
+        "description": "Ao concentrar-se momentaneamente, você pode sentir o estado emocional ambiente das pessoas próximas a você. Você não precisa ser capaz de vê-los, mas o efeito fica confuso se houver mais do que algumas pessoas por perto. Obtenha +1 de Precisão e efeito aumentado em seu próximo teste, agindo de acordo com qualquer insight obtido com isso."
+      },
+      {
+        "name": "Para o limite",
+        "description": "Se você precisasse de Estresse suficiente para quebrar, jogue 1d6. Com 4+, ignore todo o Estresse que você suportaria. No 6, limpe adicionalmente 1 Estresse."
+      },
+      {
+        "name": "Olhos do Vazio",
+        "description": "Você pode ver perfeitamente bem mesmo na escuridão total, neblina ou condições climáticas adversas. Ganhe +1 de precisão e aumente o efeito em testes que dependem de levantamento ou observação do ambiente. Você pode ver até mesmo detalhes finos a até um quilômetro de distância sem ajuda."
+      },
+      {
+        "name": "Posse",
+        "frequency": "2/session",
+        "description": "Peça conselhos a uma presença sombria bem dentro de você sobre um curso de ação. O Mestre responde e você obtém +1 de Precisão ou aumenta o efeito em sua próxima ação seguindo este conselho (escolha do Mestre)."
+      },
+      {
+        "name": "Sangue Negro",
+        "description": "Você pode limpar dois segmentos de qualquer uma de suas cargas para obter +1 de Precisão em qualquer teste de perícia."
+      },
+      {
+        "name": "Rastreamento de pele",
+        "description": "Se houver alguma dúvida sobre quem atua primeiro em uma cena, é você. Você sente coceira, tique ou sensação ruim quando você ou alguém que você considera próximo está em perigo imediato."
+      },
+      {
+        "name": "Geist",
+        "description": "Quando você toca alguém pele a pele e sofre 1 de Estresse, você pode ver através dos olhos e vivenciar suas sensações e estado emocional ambiente, mesmo depois de romper o contato, embora pouco possa fazer além de observar. Eles não têm consciência e não são prejudicados pela sua presença. Isso dura até o final da cena, ou até você usar essa habilidade novamente, e enquanto você estiver concentrado nela, você não pode fazer nada exceto sentar-se em foco silencioso, caso contrário o efeito termina. Os PCs devem estar dispostos."
+      },
+      {
+        "name": "Saqueie o Vazio",
+        "frequency": "1/session",
+        "description": "Quando você ataca sozinho e entra em um lugar escuro e distante, ninguém – PC ou NPC – pode encontrá-lo e você pode fazer uma pergunta ao Mestre sobre uma situação em questão. Eles devem responder com sinceridade com “sim”, “não” ou “não está claro”. Se este é apenas um espaço mental ou um reino totalmente diferente, depende de você e de seu Mestre. Você retorna à realidade onde a deixou no início da próxima cena."
+      },
+      {
+        "name": "Instintivo",
+        "frequency": "2/session",
+        "description": "Descreva ao Mestre um curso de ação que você planeja realizar na mesma cena. Você receberá orientação do GM na forma de um sentimento verdadeiro, embora pouco claro. O Mestre pode escolher benefício (bons resultados), maldição (resultados ruins) ou caos (uma mistura de resultados bons e ruins)."
+      },
+      {
+        "name": "Revelar",
+        "frequency": "2/session",
+        "description": "Escolha alguém presente. Se você olhar diretamente para eles, poderá perguntar “o que essa pessoa teme agora?” do GM (se for um NPC) ou de seu jogador (se for um PC) e receber uma resposta honesta. Você ganha +1 de Precisão em seu próximo teste de perícia agindo de acordo com a resposta. Se um PJ responder, ele poderá eliminar 1 Estresse."
+      },
+      {
+        "name": "Dádiva da Revelação",
+        "prerequisite": "Se você tiver dois ou mais poderes deste vínculo, você pode escolher um poder de qualquer outro vínculo em vez de um deste vínculo quando você ganharia um poder. Você pode fazer isso duas vezes. Se você tiver pelo menos um poder veterano, ganhe o Benefício da Revelação.",
+        "description": "No final da sessão, se você achou uma cena perturbadora, emocionante ou aterrorizante, descreva o porquê. Dê a alguém que sentiu o mesmo 1 XP.",
+        "veteran": true
+      },
+      {
+        "name": "Perfure o portão",
+        "frequency": "1/session",
+        "prerequisite": "Você só pode ganhar este poder se tiver adquirido quatro poderes deste vínculo, incluindo o Poder do Veterano.",
+        "description": "Ao concentrar-se e permanecer imóvel, você pode testemunhar uma cena, lugar ou pessoa que já viu antes, como se estivesse fisicamente presente. Você não pode interagir com nada lá, ninguém está ciente de você e você não pode fazer nada além de observar como uma mente desapegada durante todo o tempo. Você tem todos os seus sentidos normais e o efeito dura pelo resto da cena. Para ver um lugar, você precisa ter estado lá. Para ver uma pessoa, você precisa ter visto seu rosto. A cena não precisa acontecer ao mesmo tempo (pode ser no passado ou no futuro próximo), mas se não for no presente, torna-se embaçada e indistinta e é reduzida a impressões.",
+        "master": true
+      }
+    ]
+  },
+  {
+    "id": "ktb-bond-wolf",
+    "name": "O Lobo",
+    "major_ideals": [
+      "Enfrentei os desafios com precisão, frieza ou intimidação.",
+      "Expressei minha herança, formação ou crenças por meio de minhas ações.",
+      "Lutei com questões relacionadas aos meus fardos ou experiência."
+    ],
+    "minor_ideals": [
+      "Mostrei a alguém como se faz.",
+      "Eu revelei uma verdade horrível sobre o mundo.",
+      "Minha dor ou fraqueza tornaram-se aparentes apesar dos meus esforços para escondê-las.",
+      "Consegui alguém para recuar ou recuar."
+    ],
+    "questions": [
+      {
+        "question": "O que lhe dá o seu poder?",
+        "options": [
+          "Muito tempo passado sozinho no frio, um tempo que você prefere esquecer.",
+          "Uma educação endurecida e amarga.",
+          "Uma coleção de lâminas polidas e bem usadas."
+        ]
+      },
+      {
+        "question": "O que você deve manter escondido a todo custo?",
+        "options": [
+          "As feridas e cicatrizes que te deformam.",
+          "As pessoas com quem você mais se importa.",
+          "A pessoa que você realmente é em sua essência.",
+          "O sangue do seu passado que está alcançando você."
+        ]
+      }
+    ],
+    "powers": [
+      {
+        "name": "Dê um passeio",
+        "description": "Se você sair sozinho para realizar uma tarefa, nomeie seu objetivo. Você retornará ao grupo na próxima cena com sucesso, tendo realizado fora da tela, mas o Mestre escolhe uma<ul><li>Você tem que machucar alguém inocente.</li><li>Você dá um alarme, volta com perseguidores ou inicia um relógio.</li><li>Você volta ferido, sofrendo 2 de Estresse.</li></ul>Se a tarefa for muito perigosa, difícil ou complicada para ser realizada sozinho, o Mestre lhe dirá isso quando você retornar, mas também lhe dirá exatamente o que precisa ser feito para termine. Obtenha maior efeito ao agir para concluir a tarefa."
+      },
+      {
+        "name": "Encurralado",
+        "description": "Ao quebrar, ganhe +1 de Precisão e efeito aumentado em todos os testes de habilidade para a próxima cena."
+      },
+      {
+        "name": "Cachecol",
+        "description": "Seu Estresse máximo aumenta em 1 para cada fardo que você possui atualmente."
+      },
+      {
+        "name": "Disciplina",
+        "description": "Se um aliado falhar em um teste de habilidade, vocês dois podem sofrer 1 de Estresse para que ele jogue novamente o teste imediatamente. Eles devem manter o novo resultado."
+      },
+      {
+        "name": "Aroma de sangue",
+        "description": "Se alguém ou algo estiver sangrando, ganhe +1 de Precisão e aumente o efeito em qualquer ação feita para intimidá-lo, rastreá-lo ou prejudicá-lo"
+      },
+      {
+        "name": "Atacar",
+        "frequency": "1/session",
+        "description": "Você realiza uma ação antes que qualquer NPC tenha a chance de agir, o que lhe dá uma jogada grátis. PdMs hostis não podem causar danos ou consequências a você como parte deste teste (eles são muito lentos), embora você ainda possa falhar ou sofrer outras consequências normalmente."
+      },
+      {
+        "name": "Garganta rasgada",
+        "description": "Você pode matar instantaneamente qualquer NPC ao seu alcance sem rolar, mas primeiro deve pagar o custo. O Mestre escolhe uma:<ul> <li>Você está assolado pela culpa e incapaz de usar essa habilidade novamente até a próxima sessão.</li><li>Você assume um fardo.</li></ul>"
+      },
+      {
+        "name": "Ultimato",
+        "frequency": "2/session",
+        "description": "Você olha alguém no rosto, fixa os olhos nele e diz o que precisa. Eles ou lhe dão o que você quer, agora mesmo, ou escolhem uma:<ul><li>Eles fogem do local (eles sempre fogem).</li><li>Eles agravam a situação (recorrendo à violência física, chamando reforços, aumentando as apostas, etc.).</li></ul>"
+      },
+      {
+        "name": "Não é nada",
+        "description": "No final de cada sessão, elimine 3 Estresse se você não deixou ninguém cuidar de você, ajudá-lo, curá-lo ou confortá-lo (mesmo que tentassem)."
+      },
+      {
+        "name": "Não me conte as probabilidades",
+        "description": "Ganhe +1 de Precisão em todas as ações em uma cena onde você está claramente em menor número, desarmado ou encurralado."
+      },
+      {
+        "name": "Dádiva da Presa",
+        "prerequisite": "Se você tiver dois ou mais poderes deste vínculo, você pode escolher um poder de qualquer outro vínculo em vez de um deste vínculo quando você ganharia um poder. Você pode fazer isso duas vezes. Se você tiver pelo menos um poder veterano, ganhe a Dádiva da Presa.",
+        "description": "No final da sessão, se você acha que o grupo lutou para sair de uma situação ruim, descreva-a e dê 1 XP a alguém que você acha que lutou tanto quanto você.",
+        "veteran": true
+      },
+      {
+        "name": "Pavio",
+        "frequency": "1/session",
+        "prerequisite": "Você só pode ganhar este poder se tiver adquirido quatro poderes deste vínculo, incluindo o Poder do Veterano.",
+        "description": "Esta cena ignora todo o estresse de qualquer pessoa que não seja importante o suficiente para merecer um nome e aumenta o efeito em todas as ações para evitá-lo, lutar, subjugá-lo ou intimidá-lo.",
+        "master": true
+      }
+    ]
+  },
+  {
+    "id": "ktb-bond-fool",
+    "name": "O tolo",
+    "major_ideals": [
+      "Enfrentei os desafios com perseverança, aprendizado ou pura sorte.",
+      "Expressei minha herança, formação ou crenças por meio de minhas ações.",
+      "Lutei com questões relacionadas aos meus fardos ou experiência."
+    ],
+    "minor_ideals": [
+      "Alguém me ajudou a sair de uma situação ruim.",
+      "Aprendi com minha própria vulnerabilidade ou fraqueza.",
+      "Eu me joguei em uma situação sem planejamento ou preparação.",
+      "Alguém me ensinou algo útil, reconfortante ou doloroso."
+    ],
+    "questions": [
+      {
+        "question": "O que lhe dá o seu poder?",
+        "options": [
+          "Um forte senso de aventura.",
+          "Estar sempre no lugar certo na hora certa ou no lugar errado na hora certa.",
+          "Uma recusa teimosa em desistir."
+        ]
+      },
+      {
+        "question": "Quem está torcendo por você em casa?",
+        "options": [
+          "Minha família.",
+          "Meu parceiro.",
+          "Meu avô.",
+          "Minha comunidade.",
+          "Ninguém em particular, mas tudo bem."
+        ]
+      }
+    ],
+    "powers": [
+      {
+        "name": "Resgatar",
+        "frequency": "1/session",
+        "description": "Quando você falha em um teste de habilidade, você pode deixar um personagem próximo intervir e salvá-lo. Esse personagem recebe 1 XP e pode refazer imediatamente o teste como se o estivesse fazendo, com +1 de Precisão. Eles assumem quaisquer consequências (incluindo estresse) em vez de você."
+      },
+      {
+        "name": "Saco de pancadas",
+        "description": "Quando alguém lhe causa Estresse, seus aliados ganham +1 de Precisão nas ações contra eles pelo resto da cena."
+      },
+      {
+        "name": "O Sol",
+        "frequency": "1/session",
+        "description": "Obtenha maior efeito em todas as ações pelo resto da cena."
+      },
+      {
+        "name": "A Lua",
+        "frequency": "1/session",
+        "description": "Reduza todo o Estresse sofrido em 1, até um mínimo de 1, pelo resto da cena."
+      },
+      {
+        "name": "Lançador de Vento Joyluck",
+        "frequency": "1/session",
+        "description": "Quando você lança um 20 não modificado nos dados para um teste de habilidade, você pode ter sucesso em sua tarefa e descrever como você superou totalmente as expectativas de todos (até mesmo as suas). Sua ação dura 5 segmentos em qualquer relógio relevante e você pode dar 1 XP a alguém presente."
+      },
+      {
+        "name": "Heroísmo inspirado",
+        "frequency": "1/session",
+        "description": "Uma vez por sessão, quando você obtém sucesso em um teste de perícia Heroica, todos os aliados presentes ganham 1 XP e curam 1 de Estresse."
+      },
+      {
+        "name": "Tudo incluído",
+        "description": "Quando você se esforça para ajudar outro personagem em um teste de perícia Arriscado ou Heroico, isso custa 0 de Estresse. Você ainda compartilha quaisquer consequências ao ajudar."
+      },
+      {
+        "name": "Coração dos corações",
+        "frequency": "1/session",
+        "description": "Quando você e seu grupo estiverem em uma situação difícil, você pode relembrar uma cena de seu passado ou cidade natal e descrever como sua memória daquela época o inspira no momento atual. Você pode tratar seu próximo lançamento como se tivesse obtido um 20 não modificado. Você só pode usar essa habilidade três vezes; depois disso, substitua-o por um novo poder deste vínculo."
+      },
+      {
+        "name": "Golpe de sorte",
+        "description": "Quando você falhar em um teste de perícia e sofrer Estresse, colocar-se em perigo ou cometer um erro grave, diga ao Mestre que você tropeçou em algo de sorte de sua escolha, um caminho a seguir, uma oportunidade ou um golpe de sorte. Você ou outro personagem ganha +1 de Precisão no próximo teste realizado neste golpe de sorte."
+      },
+      {
+        "name": "Aprenda pelo exemplo",
+        "frequency": "2/session",
+        "description": "No início de qualquer sessão, escolha outro personagem para ser seu mentor (se ele deseja ou não, depende dele). Duas vezes nessa sessão, você pode pedir conselhos antes de fazer um teste de perícia. Se você seguir o conselho deles, ganhe +1 de Precisão nesse teste. Se eles rejeitarem seu pedido ou lhe derem conselhos obviamente prejudiciais, receba +1 em Precisão em um teste para ações que os ignorem."
+      },
+      {
+        "name": "Benefício da Estrela",
+        "prerequisite": "Se você tiver dois ou mais poderes deste vínculo, você pode escolher um poder de qualquer outro vínculo em vez de um deste vínculo quando você ganharia um poder. Você pode fazer isso duas vezes. Se você tiver pelo menos um poder veterano, ganhe a Dádiva da Estrela.",
+        "description": "Se você ou qualquer outra pessoa teve sucesso em pelo menos um teste de perícia Heroica, descreva o que aconteceu. Dê 1 XP a outra pessoa que testemunhou isso.",
+        "veteran": true
+      },
+      {
+        "name": "O mundo",
+        "frequency": "1/session",
+        "prerequisite": "Você só pode ganhar este poder se tiver adquirido quatro poderes deste vínculo, incluindo o Poder do Veterano.",
+        "description": "Pelo resto da cena, trate qualquer resultado final de 9 ou menos em um de seus testes de perícia como 10+. Isso significa que você não pode falhar nos testes de perícia (você ainda pode sofrer consequências ao obter um resultado de 10 a 19 em testes de Arriscado ou Heroico).",
+        "master": true
+      }
+    ]
+  },
+  {
+    "id": "ktb-bond-broker",
+    "name": "O corretor",
+    "major_ideals": [
+      "Enfrentei desafios com manipulação, influência ou elegância.",
+      "Expressei minha herança, formação ou crenças por meio de minhas ações.",
+      "Lutei com questões relacionadas aos meus fardos ou experiência."
+    ],
+    "minor_ideals": [
+      "Mantive minhas mãos limpas do trabalho sujo.",
+      "Provei que era o mais qualificado para lidar com uma situação.",
+      "Alguém me achou atraente, intrigante ou assustador.",
+      "Apesar dos meus melhores esforços, saímos totalmente do plano."
+    ],
+    "questions": [
+      {
+        "question": "O que lhe dá o seu poder?",
+        "options": [
+          "Uma voz melosa.",
+          "Uma lista arquivada e organizada de dívidas devidas.",
+          "Uma educação privilegiada, usada a seu favor."
+        ]
+      },
+      {
+        "question": "O que você valoriza?",
+        "options": [
+          "Bons negócios e senso de profissionalismo.",
+          "Lealdade acima de tudo.",
+          "Segredos, quanto mais sujo melhor.",
+          "O respeito dos outros, não importa como seja conquistado."
+        ]
+      }
+    ],
+    "powers": [
+      {
+        "name": "Cosmocéfalos",
+        "frequency": "2/session",
+        "description": "Quando alguém fizer um teste de perícia, dê a ele +1 de Precisão, contando ao Mestre como você planejou, preparou ou explicou esta situação."
+      },
+      {
+        "name": "Pequeno Universo Perfeito",
+        "description": "Cada tempo de inatividade, você ou outro PC ganha uma ação extra de tempo de inatividade."
+      },
+      {
+        "name": "Pequena Consequência",
+        "frequency": "1/session",
+        "description": "Quando você assumiria a culpa, as consequências pessoais ou os danos físicos como resultado de suas ações, você pode fazer com que outro personagem disposto por perto assuma as consequências em vez de você, depois de saber quais são. Se o fizerem, eles ganham 1 XP."
+      },
+      {
+        "name": "O livro-razão",
+        "description": "A qualquer momento você pode perguntar a qualquer personagem o que ele quer de você neste momento (serviço, tempo, atenção, desculpas, ajuda, informação, um favor). Se você der a eles conforme descrito, poderá escrever o nome deles em seu livro-razão. Assim que o nome deles estiver lá, você poderá invocar o livro-razão a qualquer momento. Quando você invoca o nome de alguém no livro-razão, qualquer jogada que você fizer contra essa pessoa com um resultado de 9 ou menos será tratada como 10 pelo resto da sessão e, em seguida, perderá seu poder sobre ela."
+      },
+      {
+        "name": "Favores devidos",
+        "description": "Se um personagem próximo sofrer consequências de suas ações, você pode se oferecer para assumir essas consequências. Se eles aceitarem, você receberá um favor deles. Você pode descontar esse favor a qualquer momento para forçá-los a ajudá-lo em qualquer teste de habilidade sem gastar estresse e compartilhar as consequências, ou adiar uma decisão para você. Você só pode receber um favor de cada personagem por vez."
+      },
+      {
+        "name": "Planos de Contingência",
+        "frequency": "2/session",
+        "description": "Quando você ou outra pessoa sofre consequências como resultado de suas ações, você pode reduzir sua gravidade descrevendo como intervém, manipula ou altera o resultado de outra forma. Isto não pode eliminar totalmente as consequências, apenas reduzi-las. Qualquer Estresse sofrido é reduzido em 1, o que pode reduzi-lo para 0 Estresse."
+      },
+      {
+        "name": "Implore, peça emprestado ou roube",
+        "frequency": "1/session",
+        "description": "Quando você precisar da ferramenta certa para o trabalho (um disfarce, uma ferramenta elétrica, uma arma, moeda solta, documentos de identidade), você pode optar por tê-la agora mesmo. A ferramenta oferece +1 de precisão e maior efeito nas ações, mas foi roubada ou “emprestada” de alguém, e eles irão localizá-lo no próximo tempo de inatividade. A ferramenta para de funcionar no final da sessão ou se você usar essa habilidade novamente para obter uma nova ferramenta."
+      },
+      {
+        "name": "Imaculado",
+        "description": "Você está sempre o mais bem vestido em qualquer situação. Você nunca está despreparado para qualquer situação que envolva roupas e tem acesso a todos os tipos de uniformes, disfarces, fantasias, trajes formais e assim por diante. Em situações em que isso ajuda, ganhe +1 de Precisão e efeito aumentado."
+      },
+      {
+        "name": "Aranha",
+        "frequency": "1/session",
+        "description": "Quando precisar que algo seja feito sem envolver você ou seu grupo, você pode ligar para um de seus muitos contatos. Escolha até três das seguintes palavras para descrever como eles fazem isso para você: <b>silencioso, limpo, rápido</b>. Para cada palavra que você escolher, o Mestre escolhe uma coisa que você precisará para obter seu contato, ou então deverá a ele após a conclusão do trabalho:<ul><li>garantia</li><li>comprovante, pagamento ou garantias</li><li>extração</li></ul>Para cada palavra que você não escolher, eles não o farão dessa maneira; no entanto, eles sempre farão o trabalho. A escala do que eles precisam é concomitante com a escala do pedido que você faz a eles, o que pode tornar o pedido impossível, a menos que você o reformule."
+      },
+      {
+        "name": "Dádiva da Ordem",
+        "prerequisite": "Se você tiver dois ou mais poderes deste vínculo, você pode escolher um poder de qualquer outro vínculo em vez de um deste vínculo quando você ganharia um poder. Você pode fazer isso duas vezes. Se você tiver pelo menos um poder veterano, ganhe a Dádiva da Ordem.",
+        "description": "No final de cada sessão, se você puder descrever como tudo correu conforme o planejado, faça-o. Dê 1 XP a alguém que você acha que seguiu o plano.",
+        "veteran": true
+      },
+      {
+        "name": "Selo em Sangue",
+        "frequency": "1/session",
+        "prerequisite": "Você só pode ganhar este poder se tiver adquirido quatro ou mais poderes deste vínculo, incluindo o Poder do Veterano.",
+        "description": "Ao fazer um acordo com uma pessoa disposta, indique os termos do acordo (partes, duração e serviços prestados) e, em seguida, aperte a mão. Se você fizer isso, qualquer pessoa (inclusive você) que quebrar o acordo sofrerá uma maldição funesta. Eles rapidamente ficam mortalmente doentes. Se eles forem um NPC, estarão doentes demais para fazer qualquer coisa durante uma missão e ficarão essencialmente indefesos. Se for um PC, ele ganha um fardo de “doença mortal”.<br>Se o acordo for quebrado por uma das partes, a outra não sofre consequências e o selo é retirado, encerrando esse efeito. Caso contrário, o selo dura indefinidamente ou até que os termos do acordo sejam cumpridos.",
+        "master": true
+      }
+    ]
+  }
+]

@@ -1,10 +1,13 @@
 # LANCER para Foundry VTT — Tradução pt-BR
 
-Sistema **LANCER** (v3.1.3) para Foundry VTT v13 com a interface traduzida para português do Brasil.
+Sistema **LANCER** (v3.1.3) para Foundry VTT v13 com interface, dados de compêndio, tours e packs traduzidos para português do Brasil.
 
 - Repositório: https://github.com/SrRaven/foundryvtt-lancer-ptbr
 - Base: [Eranziel/foundryvtt-lancer](https://github.com/Eranziel/foundryvtt-lancer) v3.1.3 (GNU GPLv3)
-- Tradução da interface: 1.203 chaves em `public/lang/pt-BR.json` (paridade com `en.json`), 38 templates `.hbs`, 12 componentes `.svelte` e 67 arquivos `.ts`.
+- Interface: 1.203 chaves em `public/lang/pt-BR.json` (paridade com `en.json`), 38 templates `.hbs`, 12 componentes `.svelte` e 67 arquivos `.ts`.
+- Dados: 9 pacotes, 81 JSONs em `src/module/data-ptbr/` (1.264.045 bytes); 5.434 folhas, 4.571 localizáveis traduzidas, 0 folhas sem tradução, 0 divergências de estrutura.
+- Tours: 5 arquivos em `public/tours/`, 72 strings traduzidas.
+- Packs: 25 macros + 2 pastas em `src/packs/core_macros/` (27 YAMLs) e o diário `src/packs/lancer_info/` (4 páginas, 60 segmentos, 778 palavras).
 
 ## Instalação no Foundry VTT
 
@@ -17,7 +20,7 @@ https://github.com/SrRaven/foundryvtt-lancer-ptbr/releases/latest/download/syste
 Alternativa fixa pela release:
 
 ```
-https://github.com/SrRaven/foundryvtt-lancer-ptbr/releases/download/v3.1.3-ptbr.1/system.json
+https://github.com/SrRaven/foundryvtt-lancer-ptbr/releases/download/v3.1.3-ptbr.2/system.json
 ```
 
 Passos:
@@ -28,19 +31,28 @@ Passos:
 4. Dentro do mundo, escolha **Português (Brasil)** em **Configurar > Idioma** (configuração do cliente).
 5. Faça backup do mundo antes de trocar o sistema em um mundo existente.
 
-O pacote baixado é o zip `lancer-v3.1.3-ptbr.1.zip`, com `system.json` na raiz e o build em `dist/`.
+O pacote baixado é o zip `lancer-v3.1.3-ptbr.2.zip`, com `system.json` na raiz e o build em `dist/`.
 
 ## O que está traduzido
 
-- Interface completa: templates Handlebars, componentes Svelte, notificações, diálogos, menus, tooltips, rótulos de enums e mensagens de fluxo.
-- Arquivos de idioma: `public/lang/en.json` e `public/lang/pt-BR.json`, ambos com 1.203 chaves e os mesmos placeholders.
-- `src/system.json` registra `pt-BR` como idioma.
+- **Interface completa**: templates Handlebars, componentes Svelte, notificações, diálogos, menus, tooltips, rótulos de enums e mensagens de fluxo.
+- **Arquivos de idioma**: `public/lang/en.json` e `public/lang/pt-BR.json`, ambos com 1.203 chaves e os mesmos placeholders.
+- **Dados de compêndio**: os 9 pacotes npm (`@massif/lancer-data`, `long-rim-data`, `wallflower-data`, `ktb-data`, `osr-data`, `dustgrave-data`, `ssmr-data`, `ows-data`, `sotw-data`) foram copiados para `src/module/data-ptbr/<pacote>/lib/` e traduzidos folha a folha:
+  - 81 JSONs, 1.264.045 bytes, 5.434 folhas;
+  - 4.571 folhas localizáveis traduzidas (`name`, `description`, `effect`, `terse`, `detail`, `flavor`, `passive_name`, `active_name`, `label`, `trigger`, `on_hit`, `on_crit`, etc.);
+  - 0 folhas localizáveis sem tradução, 0 divergências de chaves/estrutura;
+  - 69 strings idênticas ao inglês por serem nomes próprios/marcas (ex.: `GMS`, `IPS-N`, nomes de mechas).
+- **Integração dos dados**: `src/module/util/lcps.ts` importa os manifests e dados de `src/module/data-ptbr/<pacote>`; `src/module/actor/lancer-actor.ts` consome os dados pt-BR; `LCPManager.svelte` aceita tanto o manifest pt-BR ("Dados do Livro Básico do Lancer") quanto manifests em inglês de LCPs externos.
+- **Tours**: `public/tours/*.json` (5 arquivos) com 72 strings de `localization` traduzidas; chaves, passos e `suggestedNextTours` preservados. Nomes de demonstração em `src/module/tours/lancer-tour.ts` traduzidos.
+- **Macros**: 25 macros e 2 pastas em `src/packs/core_macros/` com nomes, notificações, mensagens de chat e HTML de cartões traduzidos.
+- **Diário**: `src/packs/lancer_info/` traduzido ("Informações do Sistema LANCER", 4 páginas, 60 segmentos, 778 palavras), com HTML e `_id` preservados.
 
 ## Limites conhecidos
 
-- O conteúdo dos compêndios (descrições de armas, sistemas, chassis, talentos, NPCs etc.) é gerado em tempo de build a partir dos pacotes npm `@massif/lancer-data` e expansões, que permanecem em inglês. A interface em volta está em pt-BR.
-- Valores persistidos de enums em `src/module/enums.ts` e `"Ship-class"` em `src/module/models/items/mech_weapon.ts` permanecem em inglês para não quebrar dados salvos.
-- Não testado em uma instância viva do Foundry VTT; o build Vite e a validação de chaves passaram.
+- O pacote npm `@massif/lancer-data@3.1.7` não inclui as classes, características e modelos de NPC do livro básico (`npc_classes`, `npc_features`, `npc_templates` vêm vazios); o compêndio de NPCs só é populado com um LCP externo. `dustgrave` e `sotw` têm características/modelos, mas não classes.
+- Valores persistidos de enums em `src/module/enums.ts`, `"Ship-class"` em `src/module/models/items/mech_weapon.ts` e ids/chaves internas permanecem em inglês para não quebrar dados salvos e código.
+- Comentários internos de código em macros e JS não são exibidos na interface.
+- Não testado em uma instância viva do Foundry VTT; o build Vite, a validação de chaves, a validação folha a folha dos dados e a leitura dos packs compilados em LevelDB passaram.
 
 ## Compilar do código
 
@@ -51,11 +63,11 @@ npm ci --ignore-scripts
 npm run build
 ```
 
-Saída em `dist/`. O zip de release é o conteúdo de `dist/` compactado na raiz.
+Saída em `dist/`, incluindo `dist/packs/` (LevelDB compilado), `dist/tours/` e os módulos de dados pt-BR. O zip de release é o conteúdo de `dist/` compactado na raiz, com `system.json` na raiz.
 
 ## Créditos e licença
 
 - Sistema original: Eranziel e contribuidores de `Eranziel/foundryvtt-lancer`.
 - Lancer é propriedade da Massif Press; este é um trabalho de terceiros sob a Lancer Third Party License.
 - Código sob GNU GPLv3; veja `LICENSE`.
-- Tradução pt-BR da interface por SrRaven.
+- Tradução pt-BR da interface, dados, tours e packs por SrRaven.

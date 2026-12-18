@@ -1,0 +1,2109 @@
+[
+  {
+    "id": "missing_frame",
+    "license_level": 0,
+    "source": "GMS",
+    "name": "ERRO: DADOS NÃO ENCONTRADOS",
+    "mechtype": [
+      "Balanced"
+    ],
+    "y_pos": 0,
+    "description": "COMP/CON não consegue recuperar os dados necessários para fornecer este quadro. Provavelmente, isso é resultado de um pacote de conteúdo ausente ou desatualizado.",
+    "mounts": [],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 0,
+      "hp": 10,
+      "evasion": 8,
+      "edef": 8,
+      "heatcap": 6,
+      "repcap": 5,
+      "sensor_range": 10,
+      "tech_attack": 0,
+      "save": 10,
+      "speed": 4,
+      "sp": 6
+    },
+    "traits": [],
+    "core_system": {
+      "name": "ERRO: DADOS FALTANTES",
+      "active_name": "",
+      "active_effect": "",
+      "use": "Next Round",
+      "activation": "Free"
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/missing_frame.png",
+    "license_id": "missing_frame"
+  },
+  {
+    "id": "mf_standard_pattern_i_everest",
+    "license_level": 0,
+    "source": "GMS",
+    "name": "Evereste",
+    "mechtype": [
+      "Balanced"
+    ],
+    "y_pos": 25,
+    "description": "A maioria dos humanos não pensa em perguntar sobre a história da água que bebem, da terra que pisam ou do ar que respiram. E, no entanto, sem água, terra e ar, não haveria lugar para a humanidade fazer um lar.<br>Da mesma forma, o SMG-MP1 'Evereste' é muitas vezes subestimado, sua importância descartada em favor de outros Chassis mais especializados. Um mecha simples e despretensioso, definido por linhas simples, graça funcional, compatibilidade universal e robustez, o Evereste é tão fundamental para o chassi mecanizado moderno quanto o mundo natural é para a vida humana. O Evereste não é o mecha mais especializado, mas é a espinha dorsal de nosso imperativo de expansão. De seus ombros, a humanidade avança.<br>Antes da adoção oficial do nome pela SMG, 'Evereste' era um nome de uso dado ao chassi por seus pilotos. O Monte Evereste – ou Sagarmatha, ou Chomolungma, como era chamado em línguas humanas mais antigas – é a montanha mais alta do Berço, embora não seja o pico mais proeminente no espaço conhecido, nem mesmo o maior no sistema estelar do Berço, e ainda assim pilotos por toda a galáxia chamam seus MP1 por esse nome antigo. Por quê?<br>A resposta sentimental é que o nome é um lembrete do que já foi o limite da resistência humana – outrora o auge da realização humana. Alcançar o cume do Evereste era desafiar a morte e ficar no topo do mundo – o culminar de meses, até anos, de treinamento, investimento e trabalho duro. Alcançar o pico também foi um triunfo das pessoas, Sistemas e instituições por trás do indivíduo – um triunfo muitas vezes não reconhecido, ou deliberadamente apagado.<br>Sagarmatha. Chomolungma.<br>Mesmo antes da Queda, quando os cofres Massif foram construídos, alguns nomes – algumas histórias – receberam prioridade sobre outros.<br>A verdadeira história por trás do nome Evereste é provavelmente muito menos deliberada. Em algum momento, um piloto recém-formado, frustrado com as convenções de nomenclatura simples da SMG, pintou 'EVERESTE' na lateral de seu MP1. Talvez fosse um codinome, ou talvez representasse o orgulho que sentia pelo sucesso. De qualquer forma, o nome pegou: outros adotaram o nome, e ao longo de cinco séculos ele cresceu para se tornar a designação oficial não oficial do chassi MP1.<br>Pilotos veteranos podem nunca mais voltar ao Evereste depois de seguirem em frente, mas sempre se lembrarão de alcançar aquele primeiro cume – o topo da montanha onde provaram que podiam fincar sua própria bandeira no pico do mundo.<br>Sagarmatha. Chomolungma.<br>Evereste – você nunca o esquecerá.",
+    "mounts": [
+      "Main",
+      "Flex",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 0,
+      "hp": 10,
+      "evasion": 8,
+      "edef": 8,
+      "heatcap": 6,
+      "repcap": 5,
+      "sensor_range": 10,
+      "tech_attack": 0,
+      "save": 10,
+      "speed": 4,
+      "sp": 6
+    },
+    "traits": [
+      {
+        "name": "Iniciativa",
+        "description": "1/cena, o Evereste pode usar qualquer  <b>Ação Rápida</b> como uma <b>Ação Livre</b>.",
+        "use": "Encounter"
+      },
+      {
+        "name": "Peças substituíveis",
+        "description": "Enquanto descansa, o Evereste pode ser reparado a uma taxa de 1 Reparo para 1 <b>Dano de Estrutura</b>, em vez de 2 Reparos.",
+        "bonuses": [
+          {
+            "id": "cheap_struct",
+            "val": 1
+          }
+        ],
+        "synergies": [
+          {
+            "locations": [
+              "rest"
+            ],
+            "detail": "O Everest pode ser reparado a uma taxa de 1 reparo para cada 1 dano à estrutura."
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Injetor de Combustível Hiperespec",
+      "active_name": "Energize",
+      "active_effect": "Pelo resto desta cena, você ganha <b>+1 de Precisão</b> em todos os ataques, testes e salvaguardas; adicionalmente, 1/turno, você pode <b>Impulsiar</b> como uma <b>Ação Livre</b>.",
+      "use": "Encounter",
+      "activation": "Protocol",
+      "active_synergies": [
+        {
+          "locations": [
+            "active_effects",
+            "boost"
+          ],
+          "detail": "1/turno, você pode Impulsionar como uma ação livre."
+        },
+        {
+          "locations": [
+            "hull",
+            "agility",
+            "systems",
+            "engineering"
+          ],
+          "detail": "Ganhe +1 de Precisão em todos os ataques, testes e salvamentos."
+        }
+      ]
+    },
+    "other_art": [
+      {
+        "tag": "mech",
+        "src": "pre_assault_pixel.png"
+      },
+      {
+        "tag": "mech",
+        "src": "pre_hacker_pixel.png"
+      },
+      {
+        "tag": "mech",
+        "src": "pre_sniper_pixel.png"
+      },
+      {
+        "tag": "mech",
+        "src": "pre_support_pixel.png"
+      },
+      {
+        "tag": "mech",
+        "src": "pre_vanguard_pixel.png"
+      }
+    ],
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_standard_pattern_i_everest.png",
+    "license_id": "mf_standard_pattern_i_everest"
+  },
+  {
+    "id": "mf_blackbeard",
+    "license_level": 2,
+    "source": "IPS-N",
+    "name": "Barba Negra",
+    "mechtype": [
+      "Striker"
+    ],
+    "y_pos": 23,
+    "description": "O Barba Negra é a solução agressiva da EIP-EN para a pirataria: um mecha de linha de frente, de primeiro ataque, projetado para ambientes em que armas cinéticas combustíveis são inúteis, perigosas ou propensas a causar danos colaterais desnecessários. Com seu chassi distintamente fino, o Barba Negra não apenas parece rápido – ele também tem um perfil de radar reduzido. Este mecha é difícil de rastrear e ainda mais difícil de acertar.<br>A linha Barba Negra compreende duas linhas: o modelo de produção padrão EIP-EN/BB-L e o EIP-EN/BB-Sk, um protótipo de lançamento Limitado construído especificamente para abrigar as PNHs da classe SEKHMET da EIP-EN.",
+    "mounts": [
+      "Flex",
+      "Main",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 1,
+      "hp": 12,
+      "evasion": 8,
+      "edef": 6,
+      "heatcap": 4,
+      "repcap": 5,
+      "sensor_range": 5,
+      "tech_attack": -2,
+      "save": 10,
+      "speed": 5,
+      "sp": 5
+    },
+    "traits": [
+      {
+        "name": "Cabo de garra",
+        "description": "O Barba Negra pode <b>Agarrar</b> alvos dentro de <b>Alcance 5</b>. Se o <b>Agarrão</b> for bem-sucedido, o Barba Negra é imediatamente puxado para um espaço adjacente ao alvo pelo caminho mais direto. Se não houver espaços adequados, o <b>Agarrão se quebra</b> e o Barba Negra não se move.",
+        "synergies": [
+          {
+            "locations": [
+              "grapple"
+            ],
+            "detail": "O Barba Negra pode <b>Agarrar</b> alvos dentro de <b>Alcance 5</b>. Se o <b>Agarrão</b> for bem-sucedido, o Barba Negra é imediatamente puxado para um espaço adjacente ao alvo pelo caminho mais direto. Se não houver espaços adequados, o <b>Agarrão se quebra</b> e o Barba Negra não se move."
+          }
+        ]
+      },
+      {
+        "name": "Subsistema de Trava/Abate",
+        "description": "Enquanto agarra, o Barba Negra pode <b>Impulsionar</b> e usar reações.",
+        "synergies": [
+          {
+            "locations": [
+              "grapple",
+              "boost"
+            ],
+            "detail": "Enquanto agarra, o Barba Negra pode <b>Impulsionar</b> e usar reações."
+          }
+        ]
+      },
+      {
+        "name": "Reator Exposto",
+        "description": "O Barba Negra recebe <b>+1 de Dificuldade</b> nos testes e salvamentos de <b>Engenharia</b>.",
+        "synergies": [
+          {
+            "locations": [
+              "engineering",
+              "skill_check"
+            ],
+            "detail": "O Barba Negra ganha +1 de dificuldade em testes e salvamentos de ENGENHARIA."
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Arpões de Assalto",
+      "description": "O Sistema de Arpões de Assalto da marca EIP-EN é uma tecnologia líder de classe, classificada para içar, suportar e prender Chassis de tamanhos até Tamanho 4. As cabeças de arpéu são intercambiáveis e podem ser trocadas para engajamento com alvos macios ou duros – eletrificadas ou carregadas com Sistemas de codespike para incapacitação à longa distância.",
+      "active_name": "Omniarpão",
+      "active_effect": "Este sistema dispara arpões de gancho contra qualquer número de alvos dentro do <b>Alcance 5</b> e em <b>linha de visão</b>. Personagens afetados devem passar em uma <b>salvaguarda de Casco</b> ou sofrer <b>2d6 de dano Cinético</b>, ficar <b>Prostrados</b> e ser puxados para adjacente a você, ou o mais próximo possível. Eles ficam <b>Imobilizados</b> até o final do seu próximo turno. Em caso de sucesso, sofrem metade do dano e não são afetados de outra forma.",
+      "activation": "Quick"
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_blackbeard.png",
+    "license_id": "mf_blackbeard"
+  },
+  {
+    "id": "mf_drake",
+    "license_level": 2,
+    "source": "IPS-N",
+    "name": "Drake",
+    "mechtype": [
+      "Defender"
+    ],
+    "y_pos": 12,
+    "description": "O Drake, a primeira incursão da EIP-EN no design de mechas de nível militar, é a espinha dorsal de qualquer força proativa de segurança comercial ou antipirataria. Seu chassi maciço e simiesco é construído em torno de uma antepara de peça única, inclinada e reforçada para lidar com fogo contínuo e as vicissitudes de viagens no vácuo próximo a naves. O Drake é um chassi imponente, sua <b>Estrutura</b> evocando o poder da antiga infantaria blindada de uma época em que números maiores garantiam a vitória.<br>A licença de frota padrão para o Drake da EIP-EN equipa cada chassi com o canhão de assalto de fragmentos de alta <b>Velocidade</b> e alto projétil da EIP-EN para suprimir e <b>Sobrecarregar</b> alvos, e um escudo Cinético-ablativo Pesado para defesa. Modelos avançados apresentam armas e blindagem aprimoradas, incluindo o formidável Canhão de Assalto Pesado Leviatã, uma arma antimaterial de alta cadência de tiro.",
+    "mounts": [
+      "Main",
+      "Main",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 2,
+      "structure": 4,
+      "stress": 4,
+      "armor": 3,
+      "hp": 8,
+      "evasion": 6,
+      "edef": 6,
+      "heatcap": 5,
+      "repcap": 5,
+      "sensor_range": 10,
+      "tech_attack": 0,
+      "save": 10,
+      "speed": 3,
+      "sp": 5
+    },
+    "traits": [
+      {
+        "name": "Chassi Pesado",
+        "description": "O Drake não pode ser <b>empurrado</b>, <b>puxado</b>, <b>derrubado</b> (<b>Prostrado</b>) ou <b>repelido</b> por personagens menores."
+      },
+      {
+        "name": "Blindagem Antiexplosão",
+        "description": "O Drake tem <b>Resistência</b> a <b>Dano</b>, <b>Queimadura</b> e <b>Calor</b> de ataques de <b>Explosão</b>, <b>Emanação</b>, <b>Linha</b> e <b>Cone</b>."
+      },
+      {
+        "name": "Pesado",
+        "description": "O Drake recebe <b>+1 de Dificuldade</b> nos testes e <b>salvamentos de Agilidade</b>.",
+        "synergies": [
+          {
+            "locations": [
+              "agility",
+              "skill_check"
+            ],
+            "detail": "O Drake recebe <b>+1 de Dificuldade</b> nos testes e <b>salvamentos de Agilidade</b>."
+          }
+        ]
+      },
+      {
+        "name": "Guardião",
+        "description": "Personagens aliados adjacentes podem usar o Drake como <b>Cobertura Pesada</b>."
+      }
+    ],
+    "core_system": {
+      "name": "Fortaleza",
+      "active_name": "Protocolo Fortaleza",
+      "active_effect": "Você liga estabilizadores pesados e seu mecha se torna mais como uma posição fortificada do que um veículo. Quando ativado, duas seções de <b>Cobertura Pesada</b> (linha 2, <b>Tamanho 1</b>) se desdobram do seu mecha, traçadas em qualquer direção. Essas seções de cobertura têm <b>Imunidade</b> a todo <b>dano</b>.<br>Adicionalmente, os seguintes efeitos se aplicam enquanto estiver ativo:<ul><li>Você fica <b>Imobilizado</b>.</li><li>Você se beneficia de <b>Cobertura Pesada</b>, mesmo a céu aberto, e ganha <b>Imunidade a Repelir</b>, <b>Prostrado</b> e a todo movimento involuntário.</li><li>Quando você <b>Suportar</b>, você pode realizar uma <b> <b>Ação Completa</b></b> no seu próximo turno em vez de apenas uma  <b>Ação Rápida</b>.</li><li>Qualquer personagem que ganhar <b>Cobertura Pesada</b> através de você ou de suas seções de cobertura ganha <b>Imunidade a Repelir</b>, <b>Prostrado</b> e a todo movimento involuntário, além de receber os benefícios de <b>Blindagem Explosiva</b>.</li></ul>Este sistema pode ser desativado como um protocolo. Caso contrário, dura até o final da cena atual.",
+      "use": "Encounter",
+      "deactivation": "Protocol",
+      "activation": "Protocol"
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_drake.png",
+    "license_id": "mf_drake"
+  },
+  {
+    "id": "mf_lancaster",
+    "license_level": 2,
+    "source": "IPS-N",
+    "name": "Lancaster",
+    "mechtype": [
+      "Support"
+    ],
+    "y_pos": 16,
+    "description": "O Lancaster da EIP-EN é uma variante de especificação militar de um antigo chassi civil da EIP-EN para transporte e manutenção terrestre, inter/extra-casco, otimizado para uso em qualquer teatro. O Lancaster apresenta múltiplos sistemas redundantes e projetores de interação sofisticados para garantir Precisão cirúrgica ao interagir com Sistemas delicados, danificados ou intactos.<br>Pilotos de Lancaster frequentemente assumem papéis de sapadores e engenheiros no suporte da linha de frente. Às vezes ridicularizados por pilotarem o chassi antiquado por pilotos mais novos e inexperientes, os veteranos do Lancaster sabem a verdade: o Lancaster é um dos mechas mais confiáveis e bem feitos que existem, indispensável em qualquer missão séria de longo <b>Alcance</b>. Nem toda missão é vencida com balas, lasers e bombas: sem os engenheiros e seus Lannies, poucos desses pilotos exibidos voltariam para casa vivos.",
+    "mounts": [
+      "Main/Aux"
+    ],
+    "stats": {
+      "size": 2,
+      "structure": 4,
+      "stress": 4,
+      "armor": 1,
+      "hp": 6,
+      "evasion": 8,
+      "edef": 8,
+      "heatcap": 6,
+      "repcap": 10,
+      "sensor_range": 8,
+      "tech_attack": 1,
+      "save": 10,
+      "speed": 6,
+      "sp": 8
+    },
+    "traits": [
+      {
+        "name": "Isolado",
+        "description": "O Lancaster tem <b>Imunidade</b> a <b>Queimadura</b>."
+      },
+      {
+        "name": "Reparo de Combate",
+        "description": "Em combate, o Lancaster pode usar <b>4 Reparos</b> para reparar um mecha destruído como uma <b> <b>Ação Completa</b></b>, retornando-o a <b>1 de Estrutura</b>, 1 de <b>Estresse</b> e 1 PV.",
+        "actions": [
+          {
+            "name": "Reparo de Combate",
+            "activation": "Full",
+            "detail": "Use <b>4 Reparos</b> para reparar um mecha destruído como uma <b> <b>Ação Completa</b></b>, retornando-o a <b>1 de Estrutura</b>, 1 de <b>Estresse</b> e <b>1 PV</b>."
+          }
+        ]
+      },
+      {
+        "name": "Sistemas Redundantes",
+        "description": "A seu critério, outros personagens adjacentes ao Lancaster podem gastar seus <b>Reparos</b> como se fossem deles."
+      }
+    ],
+    "core_system": {
+      "name": "Drone de Acoplamento",
+      "description": "Conhecidos coloquialmente como 'Wingman', os <b>Drones</b> de acoplamento são <b>Drones</b> companheiros transportados e implantados a partir de um chassi. Recomenda-se que os pilotos não desenvolvam apegos emocionais a esses <b>Drones</b> devido à sua alta taxa de baixas.",
+      "active_name": "Supercompressor",
+      "active_effect": "Seu Drone de Acoplamento se fixa em um mecha aliado dentro do seu <b>Alcance</b>. Pelo resto da cena, você sofre <b>1 de calor</b> no início de cada um dos seus turnos, mas o seu alvo ganha <b>+1 de Precisão</b> em todos os ataques, testes e salvaguardas, além de <b>Imunidade</b> às condições <b>Prejudicado</b>, <b>Bloqueado</b>, <b>Lento</b>, <b>Dilacerado</b> e <b>Imobilizado</b> causadas por outros personagens. Este efeito termina se qualquer um dos personagens ficar <b>Atordoado</b>.<br>Enquanto este sistema estiver ativo, você não pode usar o <b>Drone de Acoplamento</b> para nenhum outro propósito.",
+      "activation": "Quick",
+      "integrated": [
+        "mw_lancaster_integrated"
+      ]
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_lancaster.png",
+    "license_id": "mf_lancaster"
+  },
+  {
+    "id": "mf_nelson",
+    "license_level": 2,
+    "source": "IPS-N",
+    "name": "Nelson",
+    "mechtype": [
+      "Striker"
+    ],
+    "y_pos": 35,
+    "description": "O Nelson da EIP-EN é a personificação mais pura da doutrina de combate a curta distância defendida por seu fabricante. Ele foi construído para brigar, prosperando quando a munição se esgota ou quando o ambiente é muito volátil para armas de fogo. Com seu <b>Tamanho</b> funcional, o Nelson pode atacar rapidamente e permanecer um alvo difícil de rastrear. Camadas de blindagem fractal-dobrada Armor-Lock com propriedades de lascamento de carbono análogas à cerâmica anulam efetivamente o impacto de projéteis recebidos, dispersando a <b>Energia</b> cinética por um <b>Casco</b> arredondado. Esta defesa nulo-k protege o piloto do trauma de impacto, permitindo eficácia de combate sustentada em cenários de alta troca de tiros.<br>O Nelson é um chassi icônico da EIP-EN, conhecido em toda a galáxia como o chassi favorito dos Albatrozes, a ordem nômade de mantenedores da paz Cosmopolitas. A distinta pintura branca, dourada e vermelha dos Albatrozes, o domínio da lança de guerra e a aparente ausência de envelhecimento devido à dilatação do tempo garantiram a eles e ao Nelson um lugar venerado na tradição da Diáspora – e um contrato de endosso perpétuo com a EIP-EN.",
+    "mounts": [
+      "Flex",
+      "Main/Aux"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 0,
+      "hp": 8,
+      "evasion": 11,
+      "edef": 7,
+      "heatcap": 6,
+      "repcap": 5,
+      "sensor_range": 5,
+      "tech_attack": 0,
+      "save": 10,
+      "speed": 5,
+      "sp": 6
+    },
+    "traits": [
+      {
+        "name": "Ímpeto",
+        "description": "1/rodada, após <b>Impulsionar</b>, o próximo ataque corpo a corpo do Nelson causa <b>+1d6 de Dano bônus</b> ao acertar.",
+        "synergies": [
+          {
+            "locations": [
+              "boost"
+            ],
+            "detail": "1/rodada, após <b>Impulsionar</b>, o próximo ataque corpo a corpo do Nelson causa <b>+1d6 de Dano bônus</b> ao acertar."
+          }
+        ]
+      },
+      {
+        "name": "Escaramuçador",
+        "description": "Depois de atacar, o Nelson pode mover-se imediatamente 1 espaço em qualquer direção, desde que não esteja Imobilizado ou Lento. Esse movimento ignora o engajamento e não provoca reações."
+      }
+    ],
+    "core_system": {
+      "name": "Motor de Ímpeto Perpétuo",
+      "description": "O Motor de Ímpeto Perpétuo da EIP-EN explora o spooling de quase-luz de nível de caça para capturar e sustentar uma carga passiva de 0,000001 ls, capaz de ser despejada nos Sistemas de impulso sob comando. Chassis equipados com este motor requerem reforço Pesado, incluindo juntas e membros fortalecidos, e a instalação de um assento de impacto k-comp para proteger o piloto de força-g e cisalhamento súbitos.",
+      "active_name": "Envolver o Drive",
+      "active_effect": "Pelo restante da cena, <b>Escaramuçador</b> permite que você se mova <b>4 espaços</b> de cada vez, em vez de <b>1 espaço</b>.",
+      "use": "Encounter",
+      "activation": "Protocol"
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_nelson.png",
+    "license_id": "mf_nelson"
+  },
+  {
+    "id": "mf_raleigh",
+    "license_level": 2,
+    "source": "IPS-N",
+    "name": "Raleigh",
+    "mechtype": [
+      "Striker"
+    ],
+    "y_pos": 12.5,
+    "description": "Vendo o esforço da SMG e do Arsenal Harrison para garantir contratos de linha de frota inteira com os estados membros da União, a EIP-EN lançou uma breve incursão no design e produção de seu próprio chassi da linha de batalha principal. Eis o Raleigh, uma estranheza estilística e de design para a EIP-EN. Projetado não como um especialista, mas como um mecha de combate a curta distância construído para um propósito específico, o Raleigh não conseguiu impressionar clientes em potencial nos testes.<br>Embora seja um favorito dos pilotos de teste devido ao seu estilo e Agilidade únicos, o Raleigh recebeu poucos pedidos de frota e, após um breve período como o carro-chefe da EIP-EN, foi discretamente retirado e substituído pelo Tortuga. Não mais oferecido como um contrato de frota, o Raleigh goza de uma popularidade silenciosa entre os pilotos que procuram um mecha de <b>Linha</b> bem equilibrado, embora de curto alcance.",
+    "mounts": [
+      "Aux/Aux",
+      "Flex",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 1,
+      "hp": 10,
+      "evasion": 8,
+      "edef": 7,
+      "heatcap": 5,
+      "repcap": 5,
+      "sensor_range": 10,
+      "tech_attack": -1,
+      "save": 10,
+      "speed": 4,
+      "sp": 5
+    },
+    "traits": [
+      {
+        "name": "Nascido para Matar",
+        "description": "No final de seu turno, se o Raleigh não tiver feito nenhum ataque ou forçado nenhum salvamento, ele pode <b>Recarregar</b> todas as armas com <b>Recarga</b> como uma <b>Ação Livre</b>."
+      },
+      {
+        "name": "Carregadores Blindados",
+        "description": "O Raleigh pode fazer ataques à distância mesmo quando estiver <b>Bloqueado</b>."
+      }
+    ],
+    "core_system": {
+      "name": "Canhão M35 \"Mjolnir\"",
+      "description": "O canhão M35 Mjolnir da EIP-EN é uma adaptação da linha de armas defensivas Vigilante da Estrela do Norte, reformulada para o combate na linha de frente. O Mjolnir é uma arma auxiliar de encaixe fixo, com múltiplos canos, que utiliza aceleração magnética para disparar projéteis de explosão aérea em seu alvo. É uma arma de impulso, ligada aos processos neurais de segunda camada do piloto com mediação de uma comp/con ou PNH; mesmo na morte, o Mjolnir de um piloto continuará a identificar e atacar alvos hostis até atingir uma falha sistêmica total. Por essa razão, o Mjolnir é frequentemente mencionado como uma \"arma morta\" — uma das muitas armas desse tipo encontradas entre pilotos mais inclinados ao CQR (combate à queima roupa).",
+      "active_name": "Deus do trovão",
+      "active_effect": "Você começa a girar seu M35 Mjolnir, começando sem munições na câmara. Pelo restante da cena, você carrega duas munições nas câmaras ao final de qualquer um dos seus turnos em que não tenha disparado o M35 Mjolnir. Ele pode conter no máximo seis munições.<br>Quando você disparar o M35 Mjolnir, todas as câmaras disparam simultaneamente, causando 4 de dano cinético por munição carregada. Se atirar quatro ou mais munições de uma vez, o ataque recebe PF e, em caso de acerto, seu alvo fica Dilacerado até o final do próximo turno dele.",
+      "activation": "Protocol",
+      "use": "Encounter",
+      "integrated": [
+        "mw_raleigh_integrated"
+      ]
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_raleigh.png",
+    "license_id": "mf_raleigh"
+  },
+  {
+    "id": "mf_tortuga",
+    "license_level": 2,
+    "source": "IPS-N",
+    "name": "Tortuga",
+    "mechtype": [
+      "Defender",
+      "Striker"
+    ],
+    "y_pos": 20,
+    "description": "O Tortuga é a linha de mechas de curto a médio alcance da EIP-EN. Concebido, testado e aperfeiçoado no vácuo do espaço profundo, o Tortuga foi feito para invadir e limpar conveses de porta-aviões, ambientes de estações hostis e as espinhas dorsais de naves capitais. Ele se destaca em ocupar espaço e encher corredores com sua massa angular, muitas vezes atuando como um aríete ambulante para equipes de abordagem e fuzileiros navais. Mas o Tortuga defende tão eficazmente quanto ataca, usando suas largas placas de blindagem braquial para se proteger e a quaisquer aliados que avancem.",
+    "mounts": [
+      "Main",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 2,
+      "structure": 4,
+      "stress": 4,
+      "armor": 2,
+      "hp": 8,
+      "evasion": 6,
+      "edef": 10,
+      "heatcap": 6,
+      "repcap": 6,
+      "sensor_range": 15,
+      "tech_attack": 1,
+      "save": 10,
+      "speed": 3,
+      "sp": 6
+    },
+    "traits": [
+      {
+        "name": "Sentinela",
+        "description": "O Tortuga recebe <b>+1 de Precisão</b> em todos os ataques feitos como reações (por exemplo, <b>Retaliar</b>)."
+      },
+      {
+        "name": "Guardião",
+        "description": "Personagens aliados adjacentes podem usar o Tortuga como <b>Cobertura Pesada</b>."
+      }
+    ],
+    "core_system": {
+      "name": "Copiloto WATCHDOG",
+      "description": "As equipes de segurança da EIP-EN não são estranhas aos perigos das ações de abordagem de nave para nave ou de nave para estação. Corredores apertados, gravidade instável, ambientes escuros, vácuo absoluto e a potencial <b>Ameaça</b> dupla de oposição orgânica e inorgânica tornam as ações de abordagem alguns dos combates estatisticamente mais mortais – de acordo com as métricas internas da EIP-EN, até mesmo o lado vencedor deve esperar pelo menos 30% de baixas. Esperando diminuir a carga cognitiva sobre os pilotos e quaisquer PNHs ou COMP/CONs instalados em seus Chassis, a EIP-EN desenvolveu o copiloto WATCHDOG. O WATCHDOG é uma partição subsenciente simples: um homúnculo-relâmpago de inteligência agregada gerado a partir de milhares de relatórios pós-ação de ações de abordagem, interrogatórios e doadores voluntários. Não é uma PNH, nem mesmo um COMP/CON, o WATCHDOG é um programa tático robusto semelhante a uma arma <b>Inteligente</b>. Dito isso, sua capacidade de operar sem ciclagem apresenta certas vantagens: a saber, esses copilotos têm alguma capacidade de aprender e fazer previsões com base na análise de seus pilotos. Os WATCHDOGs tendem a ter personalidades simples – na medida em que se pode dizer que têm uma – e são os favoritos dos pilotos que procuram uma atitude pragmática e conselhos nítidos e eficientes.<br>O sistema WATCHDOG está atualmente sob revisão por uma comissão conjunta USB/UDoJ-HR, mas ainda não foi emitida nenhuma suspensão formal da produção.",
+      "active_name": "Modo Hiper-Reflexo",
+      "active_effect": "Pelo resto desta cena:<ul><li>Se você tiver menos de <b>Ameaça 3</b> com uma arma à distância, ela aumenta para <b>3</b>.</li><li>1/rodada, você pode realizar uma Reação de <b>Retaliar</b> adicional.</li><li>Qualquer personagem que você acertar com <b>Retaliar</b> fica <b>Imobilizado</b> até o final do próximo turno dele.</li></ul>",
+      "use": "Encounter",
+      "activation": "Protocol"
+    },
+    "other_art": [
+      {
+        "tag": "mech",
+        "src": "alt_hortuga.png"
+      }
+    ],
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_tortuga.png",
+    "license_id": "mf_tortuga"
+  },
+  {
+    "id": "mf_vlad",
+    "license_level": 2,
+    "source": "IPS-N",
+    "name": "Vlad",
+    "mechtype": [
+      "Controller",
+      "Striker"
+    ],
+    "y_pos": 12.5,
+    "description": "O Vlad é a segunda iteração do modelo legado Yi-Sun-Shin da EIP-EN, que se tornou famoso pelos pilotos Albatrozes na campanha Celestine durante a queda do Segundo Comitê. Com a riqueza e qualidade dos dados gerados pelos Albatrozes naquele conflito, a EIP-EN produziu o Vlad, um sucessor espiritual do Yi-Sun-Shin, com motor e chassi aprimorados, e merecedor de uma nova designação de linha. O Vlad, como o Sun antes dele, compartilha muito de sua filosofia de design e ancestralidade com os primeiros Chassis de mineração de asteroides da EIP-EN. Muitos de seus armamentos padrão se inspiram nos esforços iniciais de mineiros engenhosos para converter ferramentas em armas antipirataria improvisadas; da mesma forma, seu chassi enfatiza a redundância, a robustez e a universalidade dos componentes, permitindo que opere com excelente autossuficiência em missões longas e/ou perigosas.<br>Pesadamente blindado, o Vlad se adequa a um papel na linha de frente, onde pode absorver o fogo de alvos perigosos enquanto prepara o tiro perfeito.",
+    "mounts": [
+      "Flex",
+      "Main",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 2,
+      "hp": 8,
+      "evasion": 8,
+      "edef": 8,
+      "heatcap": 6,
+      "repcap": 4,
+      "sensor_range": 5,
+      "tech_attack": -2,
+      "save": 11,
+      "speed": 4,
+      "sp": 5
+    },
+    "traits": [
+      {
+        "name": "Desmembramento",
+        "description": "Quando o Vlad inflige <b>Imobilizado</b> em outro personagem, o alvo também fica <b>Dilacerado</b> pela mesma duração."
+      },
+      {
+        "name": "Blindagem Pícaro",
+        "description": "Quando um personagem dentro do <b>Alcance 3</b> ataca o Vlad, o atacante primeiro sofre <b>1 de Dano Cinético</b> (PF)."
+      }
+    ],
+    "core_system": {
+      "name": "Blindagem Pícaro",
+      "description": "Principalmente uma modificação defensiva, a <b>Blindagem</b> Pícaro é eriçada de espigões de cromo-tungstênio endurecido – uma referência ao homônimo histórico do Vlad. As pontas Pícaro são estrategicamente colocadas em áreas com alta probabilidade de encontros cinéticos: manoplas, articulações de manipuladores, placas de ombro e assim por diante. A blindagem Pícaro é incomum entre os pilotos do Núcleo e é considerada uma marca de táticas subdesenvolvidas – embora aterrorizantes.",
+      "active_name": "Espinhos Atormentadores",
+      "active_effect": "Pelo resto desta cena, você ganha <b>Resistência</b> a todo dano originado dentro do <b>alcance 3</b>, e a <b>Blindagem Pícaro</b> causa <b>3 de dano cinético</b> (PF) em vez de 1.",
+      "use": "Encounter",
+      "activation": "Protocol"
+    },
+    "data_type": "frame",
+    "other_art": [
+      {
+        "tag": "mech",
+        "src": "alt_agonist.png"
+      }
+    ],
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_vlad.png",
+    "license_id": "mf_vlad"
+  },
+  {
+    "id": "mf_black_witch",
+    "license_level": 2,
+    "source": "SSC",
+    "name": "Bruxa Negra",
+    "mechtype": [
+      "Controller",
+      "Support"
+    ],
+    "y_pos": 12.5,
+    "description": "A Bruxa Negra é o modelo principal da linha de Chassis LUX-Iconic da SSC, no papel destinada a competir com o domínio do Arsenal Harrison no campo da manipulação de gravidade e eletromagnética de ponta. Utilizando as mais novas tecnologias desenvolvidas pelo Grupo de Materiais Exóticos da SSC, a Bruxa Negra é uma temível plataforma de controle de área, frequentemente utilizada em apoio a mechas mais Pesados <b>Engajados</b> em combate direto.<br>Com um perfil fino e Sistemas defensivos fortes, a Bruxa Negra é especialmente popular entre as casas mais ricas dos Baronatos Comerciais Karrakin, que frequentemente fazem múltiplos pedidos para equipar suas guardas pessoais e oficiais de companhia da casa. Ao lado dos Chassis Barônicos de produção interna, a Bruxa Negra (juntamente com outros modelos LUX-Iconic da SSC) é o chassi da SSC mais popular em todo o espaço nobre Karrakin.",
+    "mounts": [
+      "Main/Aux"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 1,
+      "hp": 6,
+      "evasion": 10,
+      "edef": 12,
+      "heatcap": 6,
+      "repcap": 3,
+      "sensor_range": 15,
+      "tech_attack": 0,
+      "save": 11,
+      "speed": 5,
+      "sp": 8
+    },
+    "traits": [
+      {
+        "name": "Campo Repulsor",
+        "description": "A Bruxa Negra tem <b>Resistência</b> a <b>Dano Cinético</b>."
+      },
+      {
+        "name": "Aparar Magnético",
+        "description": "1/rodada, como reação, você pode tentar desviar um ataque que causaria Dano Cinético a você ou a um personagem aliado adjacente. Role 1d6: em 5+, o ataque erra. Este efeito não acumula com Invisível.",
+        "actions": [
+          {
+            "name": "Aparar Magnético",
+            "activation": "Reaction",
+            "frequency": "1/round",
+            "trigger": "Um ataque a caminho que causaria <b>Dano Cinético</b> a você ou a um personagem aliado adjacente",
+            "detail": "Role 1d6: com 5+, o ataque erra. Este efeito não se acumula com <b>invisível</b>."
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Projetor de Campo Magnético",
+      "description": "Geradores de campo magnético são uma variação portátil e implantável em campo das tecnologias de defesa magnética típicas. Quando ativados, eles criam uma bolha magnética que aprisiona todos os projéteis ferrosos recebidos. A força do campo é tão grande que pode até mesmo atrair mechas para seu centro. Quando o campo é disperso ou sua bateria de estado sólido se esgota – uma característica, não uma falha – o campo sofre uma súbita implosão catastrófica, atraindo todos os projéteis capturados para um ponto no centro da bolha.",
+      "active_name": "Campo Magnético",
+      "active_effect": "Este sistema projeta um campo magnético de <b>Explosão 3</b> com pelo menos um espaço adjacente a você, causando os seguintes efeitos até o final do seu próximo turno:<ul><li>A área afetada é <b>terreno difícil</b>.</li><li>Ataques à distância que causam dano <b>Cinético</b> ou <b>Explosivo</b> não podem entrar ou sair da área afetada – os projéteis param na borda, sem causar dano. Registre cada ataque interrompido dessa forma.</li><li>Mechas e outros personagens feitos pelo menos parcialmente de metal que começarem seu turno na área afetada ou entrarem nela pela primeira vez em uma rodada devem passar em uma salvaguarda de <b>Casco</b> ou serão puxados o mais próximo possível do centro e ficarão <b>Imobilizados</b>.</li></ul>Quando o efeito termina, quaisquer ataques à distância que foram interrompidos retomam sua trajetória – em direção ao centro da área afetada. O Mestre rola os ataques contra cada personagem em seu interior, ganhando <b>+1 de Precisão</b> por ataque bloqueado (até um máximo de +6). Em caso de acerto, esses ataques causam 1d6 de dano Cinético por ataque bloqueado (até um máximo de 6d6 de dano Cinético).",
+      "activation": "Full",
+      "use": "Next Turn"
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_black_witch.png",
+    "license_id": "mf_black_witch"
+  },
+  {
+    "id": "mf_deaths_head",
+    "license_level": 2,
+    "source": "SSC",
+    "name": "Cabeça da Morte",
+    "mechtype": [
+      "Artillery"
+    ],
+    "y_pos": 40,
+    "description": "A Cabeça da Morte é a resposta da Smith-Shimano à necessidade de uma solução de chassi para combate à distância de Precisão extrema. Construída em torno de um conjunto de <b>Sensores</b> expandido e mira neurológica de última geração, o chassi é otimizado para <b>Velocidade</b> de processamento e acuidade sensorial, às custas de proteção física.",
+    "mounts": [
+      "Main/Aux",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 0,
+      "hp": 8,
+      "evasion": 10,
+      "edef": 8,
+      "heatcap": 6,
+      "repcap": 2,
+      "sensor_range": 20,
+      "tech_attack": 0,
+      "save": 10,
+      "speed": 5,
+      "sp": 6
+    },
+    "traits": [
+      {
+        "name": "Neurolink",
+        "description": "A Cabeça da Morte pode rerolar seu primeiro ataque à distância de cada rodada, mas deve manter o segundo resultado."
+      },
+      {
+        "name": "Mira Aperfeiçoada",
+        "description": "A Cabeça da Morte ganha +1 adicional em todos os rolamentos de ataque à distância.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Rifle",
+              "Cannon",
+              "Launcher",
+              "CQB",
+              "Nexus"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "A Cabeça da Morte ganha +1 adicional em todos os rolamentos de ataque à distância."
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Mira Precognitiva",
+      "description": "A precognição é o próximo passo na interação humano/IA. Usando uma ponte neural, o sistema de mira precognitiva da SSC permite que os pilotos aprendam constante e inconscientemente com os dados coletados em campo, equipando-os para ler situações antes que elas se desenvolvam. A precognição é highly experimental e os mecanismos precisos são desconhecidos até mesmo para os projetistas, então a SSC recomenda o uso Limitado e monitorado deste sistema.",
+      "active_name": "Derivação Neural",
+      "active_effect": "Pelo resto desta cena, você ganha a ação Marcado para a Morte.",
+      "active_actions": [
+        {
+          "name": "Marcar para a Morte",
+          "activation": "Full",
+          "detail": "Escolha um personagem dentro de um <b>Alcance 30</b>, mas além do <b>Alcance 5</b>, para focar; enquanto foca, você fica <b>Imobilizado</b> e não pode usar <b>reações</b>, mas causa <b>Dano bônus</b> com base no <b>Tamanho</b> da arma (Auxiliar: 1d6, Principal: 2d6, Pesada: 3d6, <b>Superpesada</b>: 4d6) em <b>acertos críticos</b> à distância contra ele, desde que ele não esteja em cobertura ou dentro do <b>Alcance 5</b>.<br>Você só pode focar em um personagem por vez. Como um <b>protocolo</b>, você pode deixar de focar em um alvo."
+        },
+        {
+          "name": "Cessar Foco",
+          "activation": "Protocol",
+          "detail": "Termine seu foco em um alvo de Marcar para a Morte."
+        }
+      ],
+      "use": "Encounter",
+      "activation": "Protocol"
+    },
+    "data_type": "frame",
+    "other_art": [
+      {
+        "tag": "mech",
+        "src": "alt_hercules.png"
+      }
+    ],
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_deaths_head.png",
+    "license_id": "mf_deaths_head"
+  },
+  {
+    "id": "mf_dusk_wing",
+    "license_level": 2,
+    "source": "SSC",
+    "name": "Asa Crepuscular",
+    "mechtype": [
+      "Controller",
+      "Support"
+    ],
+    "y_pos": 35,
+    "description": "A Asa Crepuscular originou-se como um pacote de modificação de inspiração legada para trajes AEV, destinado a equipá-los para ambientes perigosos.<br>Nos primeiros dias da exploração do espaço profundo, havia a necessidade de exoesqueletos mecanizados que não apenas amplificassem a capacidade, mas também aprimorassem a defesa cinética.<br>A Asa Crepuscular é a herdeira espiritual desses primeiros trajes de espaço profundo.<br>Rápida e pequena, ela carrega um complemento de jatos de manobrabilidade para todos os teatros que permitem um voo quase perfeito.<br>Após a expedição DHIYED, o Grupo de Materiais Exóticos isolou e traduziu cepas do paracódigo de expiração em espaço real, teleológicas e cinemáticas da entidade para uso em guerra eletrônica e de Sistemas. Dos Chassis testados para uso com tecnologias derivadas de DHIYED, a Asa Crepuscular teve o melhor desempenho. Como resultado, é frequentemente usada pelas forças de Segurança Constelar internas da SSC quando a defesa esotérica é necessária.",
+    "mounts": [
+      "Aux/Aux",
+      "Flex"
+    ],
+    "stats": {
+      "size": 0.5,
+      "structure": 4,
+      "stress": 4,
+      "armor": 0,
+      "hp": 6,
+      "evasion": 12,
+      "edef": 8,
+      "heatcap": 4,
+      "repcap": 3,
+      "sensor_range": 10,
+      "tech_attack": 1,
+      "save": 11,
+      "speed": 6,
+      "sp": 6
+    },
+    "traits": [
+      {
+        "name": "Jatos de Manobrabilidade",
+        "description": "A Asa Crepuscular pode pairar quando se move.",
+        "synergies": [
+          {
+            "locations": [
+              "move"
+            ],
+            "detail": "A Asa Crepuscular pode pairar quando se move."
+          }
+        ]
+      },
+      {
+        "name": "Manto Arlequim",
+        "description": "Durante seu turno, a Asa Crepuscular fica <b>invisível</b>; ela reaparece no final do turno.",
+        "synergies": [
+          {
+            "locations": [
+              "active_effects"
+            ],
+            "detail": "Durante seu turno, a Asa Crepuscular fica <b>invisível</b>; ela reaparece no final do turno."
+          }
+        ]
+      },
+      {
+        "name": "Frágil",
+        "description": "A Asa Crepuscular recebe <b>+1 de Dificuldade</b> nos testes e salvamentos de <b>Casco</b>.",
+        "synergies": [
+          {
+            "locations": [
+              "hull",
+              "skill_check"
+            ],
+            "detail": "A Asa Crepuscular recebe <b>+1 de Dificuldade</b> nos testes e salvamentos de <b>Casco</b>."
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Articulação DHIYED",
+      "description": "“A crença no que podíamos ver, no que podíamos tocar – no que nossos COMP/CONs nos asseguravam que estava lá, em nossa própria subjetividade e memória. A crença na realidade se tornou uma arma. Abordamos o metacofre sabendo que enfrentaríamos um inimigo desconhecido, mas abordamos com a vantagem de números e força mecânica.<br>“DHIYED nos ensinou enquanto nos matava: através de conversas de comunicação embaralhadas, através dos gritos dos moribundos, através das gargalhadas de nossos eus-espelho enquanto nos matavam. Cada assinatura falsificada, cada salto temporal, cada memético, cada não-Euclidiano – eram lições.<br>“Você entende?<br>“DHIYED o Professor. DHIYED o Monstro. Enquanto o matávamos, DHIYED nos ensinou o que temer e como enfrentá-lo.<br>“O que eu temo agora? Essa é uma boa pergunta. O que o piloto que abriu o caixão de DHIYED teme?<br>“Eu não acho que o matamos. Acho que ele quer que acredititemos que o matamos – e não consigo imaginar o que ele tem feito enquanto nos consideramos seguros.”",
+      "active_name": "Salão dos Espelhos",
+      "active_effect": "Pelo resto da cena, sempre que você iniciar um movimento único durante o seu turno (ex.: um movimento padrão, Acelerar, ou movimento concedido por talentos ou sistemas), você deixa uma cópia holográfica de si mesmo no espaço de onde partiu. Estes são objetos ilusórios de mesmo Tamanho que você, possuem Imunidade a todo dano e efeitos e não são obstruções.<br>Quando personagens hostis iniciarem seu turno, se moverem através de, ou se moverem adjacentes ao espaço ocupado por um holograma, ele detona. Eles devem ser bem-sucedidos em uma salvaguarda de Agilidade ou sofrer 1d6 de dano energético. Em um sucesso, sofrem metade do dano.<br>Você também ganha a Ação Rápida Teleporte Holográfico.",
+      "active_actions": [
+        {
+          "name": "Teleporte Holográfico",
+          "activation": "Quick",
+          "detail": "Você pode se teletransportar instantaneamente para a localização de qualquer holograma dentro do <b>Alcance 50</b> como uma  <b>Ação Rápida</b>. Ao fazer isso, todos os hologramas existentes detonam – criando explosões de <b>Emanação 1</b> que causam 1d6 de <b>Dano Energético</b> (<b>salvaguarda de Agilidade</b> para metade) – e você não pode criar nenhum novo holograma até o início de seu próximo turno."
+        }
+      ],
+      "use": "Encounter",
+      "activation": "Protocol"
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_dusk_wing.png",
+    "license_id": "mf_dusk_wing"
+  },
+  {
+    "id": "mf_metalmark",
+    "license_level": 2,
+    "source": "SSC",
+    "name": "Marco Metálico",
+    "mechtype": [
+      "Striker"
+    ],
+    "y_pos": 16,
+    "description": "O Marco Metálico é a espinha dorsal da linha de Chassis BELLA CIAO da SSC, totalmente equipado com um traje completo de projeto próprio e Engenharia premiada para garantir sua sobrevivência, letalidade e Agilidade. Sob o regime cada vez mais militarista do Segundo Comitê da União, o conselho corporativo da SSC pressionou para desenvolver as divisões de suprimentos, logística e defesa pessoal da empresa; após o surgimento dos Chassis mecanizados, a recém-criada divisão de SupLogDef da SSC foi reestruturada e reorientada para se concentrar no desenvolvimento de Chassis. As primeiras versões do Marco Metálico foram projetadas para o programa GUERREIRO DO FUTURO do Segundo Comitê: no entanto, antes que o chassi pudesse ser testado, a Crise Hercyniana saiu do controle, derrubando o Segundo Comitê.<br>O Marco Metálico foi aposentado na esteira da Crise e da reestruturação do Comitê Central da União, considerado demorado demais para ser produzido como um chassi de mercado em massa. A SSC retrabalhou o chassi, o designou para liderar sua nova <b>Linha</b> BELLA CIAO e concentrou-se em contratos de segurança exclusivos de pequeno mercado. O Marco Metálico é agora um modelo valorizado entre as forças de segurança. Sua forma reflete a herança de espaço profundo e longa patrulha da SSC, misturando elementos de design antropomórficos e aquilinos, construção robusta e múltiplos Sistemas redundantes. Abraçando totalmente sua estratégia de marketing específica para operadores, todos os modelos Marco Metálico têm como padrão um assento de piloto giratório de Couro Personalizado Smith para garantir conforto em mobilizações longas.",
+    "mounts": [
+      "Aux/Aux",
+      "Main",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 1,
+      "hp": 8,
+      "evasion": 10,
+      "edef": 6,
+      "heatcap": 5,
+      "repcap": 4,
+      "sensor_range": 10,
+      "tech_attack": 0,
+      "save": 10,
+      "speed": 5,
+      "sp": 5
+    },
+    "traits": [
+      {
+        "name": "Capa Cintilante",
+        "description": "O Marco Metálico é <b>invisível</b> enquanto se move, mas reaparece quando está parado.",
+        "synergies": [
+          {
+            "locations": [
+              "move"
+            ],
+            "detail": "O Metalmark fica invisível durante o movimento."
+          }
+        ]
+      },
+      {
+        "name": "Adaptação de Carapaça",
+        "description": "Quando o Marco Metálico está com <b>Cobertura Leve</b>, os atacantes à distância sofrem <b>+2 de Dificuldade</b> em vez de <b>+1 de Dificuldade</b>."
+      }
+    ],
+    "core_system": {
+      "name": "Capa Tática",
+      "description": "As capas táticas são tecidos reativos de trama apertada e resistente — tecnologia de alto licenciamento restrita a pilotos da Classificação Marco Metálico II ou superior. O tecido cobre aproximadamente 80% da área de superfície de um mecha, dando-lhe uma qualidade opaca quando vista através de óptica ou a olho nu. Além de seu uso como camuflagem regular, as capas táticas ativadas dobram a luz de tal maneira que torna seus usuários quase impossíveis de serem vistos.",
+      "active_name": "Capa Tática",
+      "active_effect": "Você fica <b>invisível</b> pelo restante da cena.",
+      "use": "Encounter",
+      "activation": "Protocol"
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_metalmark.png",
+    "license_id": "mf_metalmark"
+  },
+  {
+    "id": "mf_monarch",
+    "license_level": 2,
+    "source": "SSC",
+    "name": "Monarca",
+    "mechtype": [
+      "Artillery"
+    ],
+    "y_pos": 14,
+    "description": "O Monarca é a lição inovadora da SSC sobre como projetar uma plataforma rápida para a entrega de mísseis e outras munições autopropelidas. Pronto para <b>Montar</b> mísseis e Sistemas de orientação terra-terra, terra-ar, terra-órbita e para todos os teatros, o Monarca pode ser personalizado para qualquer carga útil e qualquer distância de alvo.<br>O grande <b>Tamanho</b> do Monarca muitas vezes leva os pilotos a subestimar sua Agilidade. O rigoroso requisito de design da SSC de um projetista para cada 10 impressões do Monarca é uma marca de luxo no ambiente de pós-escassez dos mundos do Núcleo da União. Essa ênfase na escassez proposital é tudo o que impede o Monarca de alcançar o domínio total do campo de batalha. O Monarca é comumente implantado em papéis mistos de <b>Linha</b> de frente e suporte de fogo, embora testes de campo de um modelo MicroMonarca de médio a curto <b>Alcance</b>, menos exigente em recursos, estejam em andamento. O Monarca faz parte da linha de Chassis de combate BELLA CIAO da SSC.",
+    "mounts": [
+      "Flex",
+      "Main",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 2,
+      "structure": 4,
+      "stress": 4,
+      "armor": 1,
+      "hp": 8,
+      "evasion": 8,
+      "edef": 8,
+      "heatcap": 6,
+      "repcap": 3,
+      "sensor_range": 15,
+      "tech_attack": 1,
+      "save": 10,
+      "speed": 5,
+      "sp": 5
+    },
+    "traits": [
+      {
+        "name": "Silos Vingadores",
+        "description": "1/rodada, em um acerto crítico com qualquer arma à distância, o Monarca pode causar <b>3 de Dano Explosivo</b> a um personagem diferente de sua escolha dentro do <b>Alcance 15</b> e na linha de visão.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Rifle",
+              "Cannon",
+              "Launcher",
+              "CQB",
+              "Nexus"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "1/rodada, em um acerto crítico com qualquer arma à distância, o Monarca pode causar <b>3 de Dano Explosivo</b> a um personagem diferente de sua escolha dentro do <b>Alcance 15</b> e na linha de visão."
+          }
+        ]
+      },
+      {
+        "name": "Carga Guiada",
+        "description": "O Monarca pode usar uma arma <b>Lançadora</b> para atacar um personagem com a condição <b>Travado em Mira</b> como se sua arma tivesse <b>Guiada</b>, mas deve consumir o <b>Travado em Mira</b> durante o ataque. Ao fazer isso, o <b>Dano</b> do ataque não pode ser reduzido de forma alguma.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Launcher"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "O Monarca pode usar uma arma <b>Lançadora</b> para atacar um personagem com a condição <b>Travado em Mira</b> como se sua arma tivesse <b>Guiada</b>, mas deve consumir o <b>Travado em Mira</b> durante o ataque. Ao fazer isso, o <b>Dano</b> do ataque não pode ser reduzido de forma alguma."
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Sistema de Mísseis de Alta Penetração SSC-30",
+      "description": "O Sistema de Mísseis de Alta Penetração SSC-30 (SSC-30 HPMS) é um sistema de entrega de micromísseis montado em mecha, capaz de um tremendo rendimento em combate. Usando o SSC-30 HPMS, o Monarca pode carregar – e entregar – sua carga útil de até 60 mísseis Vingadores miniaturizados em uma única salva.",
+      "active_name": "Punição Divina",
+      "active_effect": "Escolha qualquer número de personagens dentro do <b>Alcance 50</b>: seus alvos devem ter sucesso em um <b>salvamento de Agilidade</b> ou sofrem <b>1d6+4 de Dano Explosivo</b>. Em um sucesso, eles sofrem metade do <b>Dano</b>. Estes mísseis autoguiados podem alcançar qualquer alvo, desde que haja um caminho para fazê-lo.",
+      "activation": "Full"
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_monarch.png",
+    "license_id": "mf_monarch"
+  },
+  {
+    "id": "mf_mourning_cloak",
+    "license_level": 2,
+    "source": "SSC",
+    "name": "Manto do Luto",
+    "mechtype": [
+      "Striker"
+    ],
+    "y_pos": 62,
+    "description": "O Manto do Luto é um modelo completamente novo da linha LUX-Icônica da SSC e o mais recente especialista em combate próximo com armas corpo a corpo da fabricante. O Manto do Luto enfatiza o combate corpo a corpo de Precisão e é comumente equipado com um complemento de fios microfilamentados com blindagem projetados para agir como uma arma cortante antiarmadura.<br>Projetado pelo Grupo de Materiais Exóticos da SSC com base em dados de engajamentos iniciais contra a Ascendência Áunica no Jardim da Fronteira, o Manto do Luto combina extratos colhidos pela SSC do paracódigo DHIYED com tecnologia de Manipulação de Firmamento Áunica adaptada. O Manto do Luto fornece uma opção prestigiada e tática para situações onde o uso de armas de fogo são impraticáveis e <b>Artilharia</b> está indisponível. Como parte da linha LUX-Icônica, o Manto do Luto é um pedido popular nos Baronatos e entre várias empresas de segurança VIP de alta mana.",
+    "mounts": [
+      "Flex",
+      "Main/Aux"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 0,
+      "hp": 8,
+      "evasion": 12,
+      "edef": 6,
+      "heatcap": 4,
+      "repcap": 3,
+      "sensor_range": 15,
+      "tech_attack": 0,
+      "save": 10,
+      "speed": 5,
+      "sp": 6
+    },
+    "traits": [
+      {
+        "name": "Caçador",
+        "description": "1/rodada, o Manto do Luto pode causar <b>+1d6 de Dano bônus</b> em um acerto com um ataque corpo a corpo se seu alvo não tiver personagens adjacentes, ou se o Manto do Luto for o único personagem adjacente ao alvo.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Melee"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "1/rodada, o Manto do Luto pode causar <b>+1d6 de Dano bônus</b> em um acerto com um ataque corpo a corpo se seu alvo não tiver personagens adjacentes, ou se o Manto do Luto for o único personagem adjacente ao alvo."
+          }
+        ]
+      },
+      {
+        "name": "Componentes Bióticos",
+        "description": "O Manto do Luto recebe <b>+1 de Precisão</b> nos testes e <b>salvamentos de Agilidade</b>.",
+        "synergies": [
+          {
+            "locations": [
+              "agility",
+              "skill_check"
+            ],
+            "detail": "O Manto do Luto recebe <b>+1 de Precisão</b> nos testes e <b>salvamentos de Agilidade</b>."
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Módulo de Turbilhonamento EX",
+      "description": "Aberto apenas para pilotos altamente licenciados, o programa Turbilhonamento EX é uma inovação única da SSC. O próprio módulo Turbilhonamento EX é um propulsor de velocidade próxima à luz em miniatura capaz de transportar o usuário através do espaço lampejo com uma Precisão aceitável. A tecnologia é temperamental, no melhor dos casos: nada menor do que um mecha pode sobreviver ao <b>Estresse</b> da viagem de lampejo exposta, e a experiência é traumática tanto para o usuário quanto para qualquer pessoa nas proximidades.",
+      "active_name": "Estabilizar Singularidade",
+      "active_effect": "Pelo resta da Cena, Você se teleporta ao <b>Impulsionar</b> ou fazer um movimento padrão.",
+      "use": "Encounter",
+      "activation": "Protocol",
+      "passive_name": "Salto de Lampejo",
+      "passive_effect": "Gana a Acão Completa Salto de Lampejo.",
+      "passive_actions": [
+        {
+          "name": "Salto de Lampejo",
+          "activation": "Full",
+          "detail": "Você se teletransporta para um espaço a até <b>Alcance 3d6</b>. Você não precisa de linha de visão, mas tentativas de <b>teletransporte</b> para espaços ocupados fazem com que você permaneça estacionário e perca esta ação. Se rolar o mesmo número nos três dados, você desaparece até que seu grupo descanse, momento em que você reaparece nas proximidades."
+        }
+      ]
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_mourning_cloak.png",
+    "license_id": "mf_mourning_cloak"
+  },
+  {
+    "id": "mf_swallowtail",
+    "license_level": 2,
+    "source": "SSC",
+    "name": "Papilionídeo",
+    "mechtype": [
+      "Support"
+    ],
+    "y_pos": 30,
+    "description": "O Papilionídeo é a plataforma principal de reconhecimento de longo alcance e suporte ao fogo da Smith-Shimano, construído para realizar varreduras e fornecer suporte em ambientes hostis e voláteis. Feito para aguentar longos períodos, ele pode operar em ambientes instáveis por meses e maximizar sua capacidade de sobrevivência ajustando sua eficiência operacional dinamicamente. Cada unidade possui uma capa integrada e um conjunto de inteligências preditivas em coro que coordenam seus Sistemas de <b>Sensores</b> altamente desenvolvidos para simular e prever rapidamente desenvolvimentos táticos — às vezes, antes mesmo de ocorrerem.<br>O modelo base do Papilionídeo, o P-01, é uma das poucas linhas produzidas em massa pela SSC — o modelo de entrada da BELLA CIAO. Construído sem um campo de camuflagem e reforçado para atender aos requisitos diretos de segurança, o P-01 é especialmente popular entre os soldados comuns das forças da Segurança Constelar.",
+    "mounts": [
+      "Flex",
+      "Aux/Aux"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 0,
+      "hp": 6,
+      "evasion": 10,
+      "edef": 10,
+      "heatcap": 4,
+      "repcap": 5,
+      "sensor_range": 20,
+      "tech_attack": 1,
+      "save": 10,
+      "speed": 6,
+      "sp": 6
+    },
+    "traits": [
+      {
+        "name": "Manto Integrado",
+        "description": "Se não tiver se movido neste turno, no final do seu turno, o Papilionídeo fica <b>invisível</b>. Isso dura até que ele se mova, realize uma <b>Reação</b> ou até o início do seu próximo turno (o que ocorrer primeiro)."
+      },
+      {
+        "name": "Escaneres Proféticos",
+        "description": "1/rodada, quando o Papilionídeo aplica <b>Travado em Mira</b>, o alvo também fica <b>Dilacerado</b> até o final do próximo turno dele.",
+        "use": "Round",
+        "synergies": [
+          {
+            "locations": [
+              "lock_on"
+            ],
+            "detail": "1/rodada, quando o Papilionídeo aplica <b>Travado em Mira</b>, o alvo também fica <b>Dilacerado</b> até o final do próximo turno dele."
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Enxames SIMTAT Nuvem-Batedora",
+      "description": "Os enxames de SIMTAT Nuvem-Batedora são pacotes de microssensores em rede, lançados em cápsulas de morteiro não letais que detonam bem acima do campo de batalha. Uma vez posicionado, o enxame gera um programa de simulação tática que começa a executar ciclos de brevidade: simulações apertadas e contidas de possibilidade tática. Os resultados de probabilidade são então direcionados aos processadores em coro do Papilionídeo, que por sua vez os transmitem para o piloto e membros da equipe em rede, garantindo uma alta probabilidade de resultados bem-sucedidos.",
+      "active_name": "Interjeição Profética",
+      "active_effect": "Ganha a Reação <b>Simulação Tática</b>",
+      "active_actions": [
+        {
+          "name": "Simulação Tática",
+          "activation": "Reaction",
+          "frequency": "1/round",
+          "trigger": "Um personagem aliado em linha de visão sofre dano de outro personagem em linha de visão.",
+          "detail": "Efeito: Role 1d6. Em 4 ou mais, o ataque na verdade foi uma simulação prevista pelo seu processador — seu aliado adquire <b>Resistência</b> a todo o <b>Dano</b> causado pelo ataque e pode se teletransportar até 3 espaços, representando sua \"verdadeira\" localização. Em 3 ou menos, há uma falha — seu aliado não adquire <b>Resistência</b>, mas pode se teletransportar até 6 espaços."
+        }
+      ],
+      "use": "Encounter",
+      "activation": "Protocol"
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_swallowtail.png",
+    "license_id": "mf_swallowtail"
+  },
+  {
+    "id": "mf_balor",
+    "license_level": 2,
+    "source": "HORUS",
+    "name": "Balor",
+    "mechtype": [
+      "Striker",
+      "Defender"
+    ],
+    "y_pos": 27,
+    "description": "Como acontece com a maioria dos grupos-modelo Hórus, o Balor tem mil faces. O grupo-modelo Balor, assim como todos os grupos-modelo Hórus, não descreve uma única silhueta reconhecível, mas aponta para uma combinação de esboços que desempenham um papel no combate. Esses esboços podem ser impressos de acordo com as especificações do piloto e aplicados a uma <b>Estrutura</b> física totalmente personalizada. É importante destacar que o grupo-modelo Balor é estável apenas em plataformas grandes (Escala 2 ou superior) que sejam capazes de fornecer a saída de <b>Energia</b> bruta que ele exige — de preferência aquelas com várias redundâncias, em caso de falha catastrófica do sistema.<br>O GM Balor foi encontrado pela primeira vez durante a perseguição conjunta de Albatroz-DJ/DH ao Mandíbula — uma Empresa Livre transformada em uma entidade-enxame descentralizada — pelo Deserto de Blanca em Khayradin após o fim da Rebelião Sanjak. Foi lá que a força conjunta encontrou, engajou e, em última análise, derrotou o Mandíbula e seus Balors — e onde a CentCom da União esperava que o surto de nanolavagem pudesse ser contido. É claro que subsequentes surtos de Balor em Khayradin provaram que essa esperança foi em vão, e o grupo-modelo continua a aterrorizar os comandantes Karrakinos por todo o espaço barônico.<br>No campo de batalha, a enxurrada neurossincronizada do Balor e os nanitas de cinzamento formam um véu ondulante que pode sair de seu chassi a qualquer momento, girando em padrões enlouquecedores para formar Sistemas defensivos e ofensivos catastróficos. Um Balor em seu estado mais ativo é mantido unido por massas ondulantes semelhantes a chamas feitas de enxames de nanitas mais do que por qualquer <b>Estrutura</b> física. Isso tem o efeito de distribuir a <b>Energia</b> cinética de coerência de partículas por todo o chassi — tornando os ataques contra um Balor semelhante a 'atirar em água agitada', como escrito em um relatório pós-ação.",
+    "mounts": [
+      "Main",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 2,
+      "structure": 4,
+      "stress": 4,
+      "armor": 0,
+      "hp": 12,
+      "evasion": 6,
+      "edef": 10,
+      "heatcap": 4,
+      "repcap": 4,
+      "sensor_range": 5,
+      "tech_attack": 1,
+      "save": 10,
+      "speed": 3,
+      "sp": 6
+    },
+    "traits": [
+      {
+        "name": "Enxame Purificador",
+        "description": "O Balor causa <b>2 de Dano Cinético</b> a personagens à sua escolha que começarem o turno deles agarrados ou adjacentes a ele."
+      },
+      {
+        "name": "Regeneração",
+        "description": "No final do seu turno, o Balor recupera 1/4 do total de PV. Quando sofrer <b>Dano de Estresse</b> ou de <b>Estrutura</b>, esse efeito cessa até o final do seu próximo turno."
+      },
+      {
+        "name": "Autossustentável",
+        "description": "Quando você descansa, o Balor recupera HP total automaticamente e sem REPAROS."
+      }
+    ],
+    "core_system": {
+      "name": "Enxame Infernal",
+      "description": "Em um instante, apenas ao desejar, o piloto de um Balor pode imprimir rapidamente um manto composto por incontáveis <b>Drones</b> minúsculos: um manto de enxame infernal — escudo vivo e faca fluidodinâmica, cortando e protegendo em uma única onda cintilante. Ele se torna Mestre do Enxame, e sua vontade é obedecida por milhões.",
+      "active_name": "Frenesi do Enxame",
+      "active_effect": "Seus nanitas entram em modo hiperativo, causando os seguintes efeitos até o final da cena: aliados adjacentes e você ganham <b>Cobertura Leve</b>; Enxame Purificador causa 4 Cinético; Regeneração restaura 1/2; em <b>Dano de Estrutura</b> role 1d6, em 6 evite o <b>Dano</b> e ganhe <b>Imunidade</b> a <b>Dano</b>; você fica <b>Dilacerado</b> e não pode remover a condição pela duração.",
+      "use": "Encounter",
+      "activation": "Protocol"
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_balor.png",
+    "license_id": "mf_balor"
+  },
+  {
+    "id": "mf_goblin",
+    "license_level": 2,
+    "source": "HORUS",
+    "name": "Duende",
+    "mechtype": [
+      "Controller",
+      "Support"
+    ],
+    "y_pos": 12.5,
+    "description": "O Goblin foi o primeiro chassi identificado da Hórus e provavelmente é o chassi mais antigo antes da transição da Hórus para os grupos-modelo. Registros de transmissão rastreados até o modelo zero do Goblin indicam que o primeiro chassi vazou para a omninet em 4900u. Esse ano serve como o 'dia da fundação' assumido da Hórus para a maioria dos estudiosos e oficiais de inteligência que estudam o grupo, embora assinaturas contraditórias indiquem que 4900u é muito tarde para marcar como seu nascimento.<br>O Goblin é um mecha pequeno, pouco maior do que um traje reforçado, que depende de seu <b>Tamanho</b> reduzido e excelente manobrabilidade para proteger seu piloto. Ele possui uma malha de processamento recursivo interessante que melhora as capacidades de guerra eletrônica além dos parâmetros teóricos.<br>Mais de um século depois, os técnicos da SMG ainda estão trabalhando em Engenharia reversa do Goblin e sua malha de processamento. As investigações mais recentes sugerem que ele utiliza tecnologia compatível com inscrições hieroglíficas observadas em LRA7726235-B e corroboradas por tabuletas transmitidas pelo UIB-GÓRGONA do Metacofre XOLOTL antes do desaparecimento do cofre.",
+    "mounts": [
+      "Flex"
+    ],
+    "stats": {
+      "size": 0.5,
+      "structure": 4,
+      "stress": 4,
+      "armor": 0,
+      "hp": 6,
+      "evasion": 10,
+      "edef": 12,
+      "heatcap": 4,
+      "repcap": 2,
+      "sensor_range": 20,
+      "tech_attack": 2,
+      "save": 11,
+      "speed": 5,
+      "sp": 8
+    },
+    "traits": [
+      {
+        "name": "Código Litúrgico",
+        "description": "O Goblin recebe <b>+1 de Precisão</b> em ataques tecnológicos.",
+        "synergies": [
+          {
+            "locations": [
+              "tech_attack"
+            ],
+            "detail": "O Goblin recebe <b>+1 de Precisão</b> em ataques tecnológicos."
+          }
+        ]
+      },
+      {
+        "name": "Código Reativo",
+        "description": "1/rodada, quando for atingido por um <b>ataque tecnológico</b>, o Goblin pode realizar qualquer opção de <b>Programar Rápido</b> contra o atacante como uma <b>Reação</b>.",
+        "actions": [
+          {
+            "name": "Código Reativo",
+            "activation": "Reaction",
+            "frequency": "1/round",
+            "trigger": "Voce é atingido por um <b>ataque tecnológico</b>.",
+            "detail": "Você pode realizar qualquer opção de <b>Programar Rápido</b> contra o atacante como uma <b>Reação</b>."
+          }
+        ]
+      },
+      {
+        "name": "Frágil",
+        "description": "O Goblin sofre <b>+1 de Dificuldade</b> em testes e salvamentos de <b>Casco</b>.",
+        "synergies": [
+          {
+            "locations": [
+              "hull",
+              "skill_check"
+            ],
+            "detail": "O Goblin sofre <b>+1 de Dificuldade</b> em testes e salvamentos de <b>Casco</b>."
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Plataforma Instinto",
+      "description": "Um dos primeiros Sistemas do modelo Goblin descobertos pelos técnicos da SMG foi uma plataforma de invasão de guerra eletrônica, embora as capacidades avançadas e a arquitetura do sistema permaneçam impenetráveis. Quando instalado, o sistema manifesta uma inteligência subsenciente — designada INSTINTO — que auxilia nas tentativas de invasão contra Sistemas-alvo usando uma mistura de Sistemas físicos e sistemáticas parasimbióticas. Invasões tentadas enquanto o INSTINTO está ativo não são percebidas pelo usuário como código e roteiro, mas como um ataque à matéria orgânica. O INSTINTO mostrou capacidade de agir de forma independente, muitas vezes antecipando seu usuário, mas geralmente com o mesmo interesse. A documentação 'Leia-me' incluída em algumas manifestações do Goblin recomenda que os pilotos reiniciem os núcleos de seus mechas pelo menos uma vez por mês para evitar o despertar espontâneo, embora a maioria não dê atenção a essa advertência.",
+      "active_name": "Simbiose",
+      "active_effect": "Seu mecha retrói seus sistemas principais e se acopla a outro mecha, tornando-se mais parecido com uma pústula vestigial do que uma entidade separada. O hospedeiro deve ser um mecha aliado e voluntário que ainda não esteja hospedando outro Goblin, maior que você e adjacente a você. Enquanto estiver acoplado, você ocupa o espaço dele, move-se com ele e se beneficia de Cobertura Pesada, mas ainda pode ser atacado e tomado como alvo separadamente. Você também sofre quaisquer condições e calor sofridos pelo seu hospedeiro.<br>Seu hospedeiro pode usar seus Sistemas, E-Defesa e Ataque Tecnológico em vez dos dele. Além disso, a partir do início da próxima rodada, você não realiza mais os seus próprios turnos; em vez disso, você pode realizar duas ações rápidas ou uma <b>Ação Completa</b> em qualquer momento durante o turno do seu hospedeiro. Você não pode Sobrecarregar ou se mover, mas ainda pode realizar reações e ações livres normalmente. O turno do seu hospedeiro conta como o seu turno para o propósito de efeitos que se referem ao início ou fim do turno de um personagem.<br>Este efeito dura pelo resto da cena, até que você se desacople como uma  <b>Ação Rápida</b>, ou até que você ou seu hospedeiro fiquem Atordoados. Quando o efeito termina, você não realiza um turno até a próxima rodada.",
+      "activation": "Quick",
+      "deactivation": "Quick",
+      "use": "Encounter"
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_goblin.png",
+    "license_id": "mf_goblin"
+  },
+  {
+    "id": "mf_gorgon",
+    "license_level": 2,
+    "source": "HORUS",
+    "name": "Górgona",
+    "mechtype": [
+      "Defender"
+    ],
+    "y_pos": 5,
+    "description": "O Górgona é único entre os grupos-modelo da Hórus, pois prioriza Sistemas defensivos destinados a garantir a sobrevivência pessoal e de aliados; caso contrário, ele emprega um complemento típico de armas aterrorizantes, confusas e estranhas.<br>O Górgona normalmente possui múltiplos Sistemas de armas destinados a identificar e interceptar inimigos que se aproximam, permitindo que os pilotos projetem uma zona de controle ao seu redor e ao redor de seus aliados. O Górgona é temido por sua capacidade de expelir um perigoso 'basilisco' conhecido de histórias antigas, um <b>Cone</b> de luz projetado de dados visuais anticognitivos e hiperfractais que é mortal para seres ontológicos e sencientes.",
+    "mounts": [
+      "Flex",
+      "Main",
+      "Main"
+    ],
+    "stats": {
+      "size": 2,
+      "structure": 4,
+      "stress": 4,
+      "armor": 0,
+      "hp": 12,
+      "evasion": 8,
+      "edef": 12,
+      "heatcap": 5,
+      "repcap": 3,
+      "sensor_range": 8,
+      "tech_attack": 1,
+      "save": 12,
+      "speed": 4,
+      "sp": 6
+    },
+    "traits": [
+      {
+        "name": "Paralisia Metastática",
+        "description": "Quando uma rolagem de ataque contra o Górgona resultar em 1 ou 2, ela automaticamente erra e o atacante fica <b>Atordoado</b> até o final do próximo turno dele."
+      },
+      {
+        "name": "O Olhar",
+        "description": "O Górgona pode realizar duas reações por turno (em vez de uma)."
+      },
+      {
+        "name": "Guardião",
+        "description": "Personagens aliados adjacentes podem usar o Górgona para obter <b>Cobertura Pesada</b>."
+      }
+    ],
+    "core_system": {
+      "name": "Basilisco Hiperfractal Anticognição Direcionado",
+      "description": "O BASILISCO é uma arma memética perigosa derivada do Código Litúrgico DHIYED, traduzida para uso em engajamentos em escala de mecha. Normalmente projetados a partir de um laser de comunicações, os BASILISCOS criam padrões hiperfractais — interrupções meméticas que afetam todos os observadores sencientes, orgânicos ou não. A exposição a um basilisco normalmente causa encefalite imediata, hemorragia ocular e craniana maciça e morte — a sobrevivência é possível como uso de displays interdito-res de cabeça resistentes, mas mesmo assim dores de cabeça, náuseas e confusão por um curto período após a visualização são possíveis. A longo prazo, sobreviventes frequentemente exibem sintomas de 'flashback': paralisia momentânea, alienação corpórea e desestabilização da consciência. Hiperfractais anticognitivos são classificados como armas paracausais — devido à natureza não compreendida de seu espectro de luz visível, alguém pensaria que eles representariam um risco para o usuário, no entanto, por alguma razão, eles não o fazem.",
+      "active_name": "Expelir Basilisco",
+      "active_effect": "Você projeta um basilisco horripilante, um padrão visual de dados incrivelmente nocivo para PNHs e sistemas eletrônicos, e difícil de se olhar até para humanos. Pelo resto da cena, personagens hostis devem ser bem-sucedidos em uma salvaguarda de Sistemas antes de atacar você ou qualquer personagem aliado dentro do alcance 3. Em uma falha, eles ficam Atordoados até o fim de seu próximo turno. Cada personagem só pode ser Atordoado por este efeito uma vez por cena.",
+      "activation": "Quick",
+      "use": "Encounter"
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_gorgon.png",
+    "license_id": "mf_gorgon"
+  },
+  {
+    "id": "mf_hydra",
+    "license_level": 2,
+    "source": "HORUS",
+    "name": "Hidra",
+    "mechtype": [
+      "Striker",
+      "Controller"
+    ],
+    "y_pos": 20,
+    "description": "Como muitos dos 'Chassis' mais novos da Hórus, não existe um modelo padrão de Hidra. Em vez disso, a designação é um título dado aos Chassis que atendem às especificações do grupo de padrões Hidra – conforme descrito no Manual Universal de Avaliação de <b>Ameaça</b>s da União. A Hidra, como muitos outros mechas de grupo de padrões da Hórus, é particularmente perigosa em campo, pois sua função precisa fica oculta até que as hostilidades comecem para valer.<br>A Hidra é capaz de se desmembrar taticamente em múltiplos <b>Drones</b> controlados independentemente, um fenômeno desconcertante frequentemente utilizado com efeito mortal. Com a manifestação do grupo de padrões Balor da Hórus, o lugar da Hidra na história da Hórus é claro: um precursor do vírus Balor, a Hidra depende de seções maiores de chassi desarticulado em vez de nuvens de nanitas para sua vantagem diferenciada no campo de batalha. Apesar de sua aparência mais convencional, a Hidra representa uma <b>Ameaça</b> séria para pilotos não-Hórus, pois seus <b>Drones</b> desarticulados utilizam um complemento de poderosas armas anti-blindagem.",
+    "mounts": [
+      "Main",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 1,
+      "hp": 8,
+      "evasion": 7,
+      "edef": 10,
+      "heatcap": 5,
+      "repcap": 4,
+      "sensor_range": 10,
+      "tech_attack": 1,
+      "save": 10,
+      "speed": 5,
+      "sp": 8
+    },
+    "traits": [
+      {
+        "name": "Link de Sistema",
+        "description": "Quando implantados, os Deployables e Drones da Hydra ganham +5 HP.",
+        "bonuses": [
+          {
+            "id": "deployable_hp",
+            "val": 5
+          },
+          {
+            "id": "drone_hp",
+            "val": 5
+          }
+        ]
+      },
+      {
+        "name": "Campo Pastor",
+        "description": "<b>Drones</b>, <b>Posicionáveis</b> e objetos adjacentes à Hidra adquirem <b>Resistência</b> a todos os danos."
+      }
+    ],
+    "core_system": {
+      "name": "Desarticulação OROCHI",
+      "description": "Encontrado pela primeira vez por técnicos da União em instalações iniciais de Forecast/GALSIM após o Evento de Deimos, OROCHI foi uma manifestação inicial do que mais tarde foi chamado de fenômeno de revoada-rápida – um comportamento observado em <b>Drones</b> de colmeia autônomos e sem líder, onde unidades individuais se combinam em um único enxame e seguem umas às outras, operando sem líder no espaço físico com autonomia estranha e imprevisível; em essência, organizando-se como pássaros em um bando.<br>A manifestação original foi inicialmente pensada como os restos movidos por impulso de um transporte subalterno acidentado à deriva em microgravidade; um exame mais aprofundado provou que a manifestação original era composta por muitas centenas de subalternos desarticulados movendo-se com um padrão discernível. O enxame via a si mesmo não como uma máquina ou uma coleção de máquinas, mas como uma única mente, duplicada em várias unidades. Esta mente foi classificada como uma PNH, recebeu seu codinome atual – OROCHI – e foi remetida a Vênus para estudos adicionais. Em um momento posterior, o hardware que compunha a(s) forma(s) física(s) de OROCHI desapareceu do confinamento. A investigação está em andamento.<br><span class='horus--subtle'>[Fui eu, eu dobrei o espaço e os libertei, só achei que você deveria saber]</span>",
+      "active_name": "Implantação completa",
+      "active_effect": "Todos os quatro drones OROCHI são implantados em pontos separados dentro dos Sensores; eles permanecem ativos pelo resto da cena. Você pode recolher ou reimplantar qualquer número deles por vez.",
+      "activation": "Quick",
+      "passive_name": "Drones OROCHI",
+      "deployables": [
+        {
+          "name": "Drone OROCHI Guardião",
+          "type": "Drone",
+          "detail": "Este drone projeta um escudo. Ataques à distância contra personagens aliados adjacentes sofrem <b>+1 de Dificuldade</b>.",
+          "activation": "Free",
+          "recall": "Quick",
+          "redeploy": "Quick",
+          "size": 0.5,
+          "hp": "5 + {grit}"
+        },
+        {
+          "name": "Drone OROCHI Armadilha",
+          "type": "Drone",
+          "detail": "Como uma <b>Reação</b>, você pode forçar personagens que iniciarem o turno deles adjacentes ou se moverem para ficar adjacentes a este drone pela primeira vez em uma rodada a fazer um <b>salvamento de Agilidade</b>. Em caso de falha, eles ficam Imobilizados. Eles deixam de ficar Imobilizados somente quando o drone for destruído ou não estiver mais adjacente, ou se tiverem sucesso em um <b>salvamento de Agilidade</b> como uma  <b>Ação Rápida</b>.",
+          "activation": "Free",
+          "recall": "Quick",
+          "redeploy": "Quick",
+          "size": 0.5,
+          "hp": "5 + {grit}"
+        },
+        {
+          "name": "Drone OROCHI Dilacerador",
+          "type": "Drone",
+          "detail": "Como uma <b>Reação</b>, você pode forçar personagens que iniciarem o turno deles adjacentes ou se moverem para ficar adjacentes a este drone pela primeira vez em uma rodada a fazer um <b>salvamento de Casco</b>. Em caso de falha, eles sofrem 1 Cinético e ficam <b>Dilacerado</b>s até o final do próximo turno deles.",
+          "activation": "Free",
+          "recall": "Quick",
+          "redeploy": "Quick",
+          "size": 0.5,
+          "hp": "5 + {grit}"
+        },
+        {
+          "name": "Drone OROCHI Caçador",
+          "type": "Drone",
+          "detail": "Como <b>Reação</b>, você pode forçar personagens que iniciarem o turno deles adjacentes ou se moverem para ficar adjacentes a este drone pela primeira vez em uma rodada a fazer um <b>salvamento de Sistemas</b>. Em caso de falha, eles ficam Travados em Mira.",
+          "activation": "Free",
+          "recall": "Quick",
+          "redeploy": "Quick",
+          "size": 0.5,
+          "hp": "5 + {grit}"
+        }
+      ],
+      "passive_effect": "Seu mecha contém companheiros drone integrados e poderosos. Na criação, escolha um único Drone OROCHI para acompanhá-lo.<br>Seus drones OROCHI compartilham sua Evasão, E-Defesa e Velocidade. Eles podem se mover independentemente em seu turno, mas não podem realizar nenhuma outra ação. Se você puder voar ou se teletransportar, eles também podem.<br>Se um drone OROCHI estiver dentro dos Sensores, você pode recolhê-lo como uma  <b>Ação Rápida</b>, integrando-o ao corpo do seu mecha, onde ele não pode ser tomado como alvo. Você pode reimplantá-lo em um espaço dentro dos Sensores como uma  <b>Ação Rápida</b>.<br>Quando você descansa ou realiza um REPARO COMPLETO, pode escolher um drone diferente para acompanhá-lo; além disso, seus drones recuperam todos os PV e são reparados automaticamente se tiverem sido destruídos."
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_hydra.png",
+    "license_id": "mf_hydra"
+  },
+  {
+    "id": "mf_manticore",
+    "license_level": 2,
+    "source": "HORUS",
+    "name": "Mantícora",
+    "mechtype": [
+      "Striker"
+    ],
+    "y_pos": 49,
+    "description": "O Manual de Avaliação Universal de Ameaças identifica o grupo-modelo Mantícora como uma 'experiência na doutrina de combate \"quebra-núcleo\" da Hórus'. O GM-Mantícora é especializado em usar projetores eletromagnéticos focados para neutralizar os núcleos dos reatores inimigos sem munição convencional, enquanto também possui um conjunto de armas de <b>Energia</b> de feixe contínuo. Um Mantícora totalmente carregado é uma visão impressionante, envolto em redes de plasma com luzes brilhantes que atacam alvos próximos.<br>Se há algo que entrega um mecha GM-Mantícora, são as longas espinhas que se projetam do gerador de relâmpagos característico do GM. As espinhas atuam como Sistemas de dispersão de <b>Calor</b> para esta arma rudimentar, fornecendo um canal para a incrível quantidade de <b>Calor</b> que é gerado, sendo liberado do corpo do mecha como a projeção de um arco voltaico de curto alcance. Esse sistema não é um mecanismo de dispersão de calor perfeito e, como resultado, os Mantícoras muitas vezes podem ser identificados por um chassi coberto de metal derretido em resfriamento.<br>O Mantícora apareceu apenas recentemente na omninet, e sua eficácia em combate levou outros fabricantes galáticos a correr para encontrar uma resposta. Análises de relatórios pós-ação de pilotos que se envolveram com esse grupo-modelo no campo de batalha observam um aumento significativo em certos índices de relação sinal-ruído da omninet: recitações não originárias de passagens do Livro dos Mortos da Antiga Humanidade, mosaicos deturpados de antigas obras de arte apocalíptica e outras representações cataclísmicas, todos apontando para uma tática emergente de guerra psicológica.",
+    "mounts": [
+      "Flex",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 2,
+      "hp": 8,
+      "evasion": 6,
+      "edef": 10,
+      "heatcap": 7,
+      "repcap": 3,
+      "sensor_range": 10,
+      "tech_attack": 1,
+      "save": 10,
+      "speed": 3,
+      "sp": 6
+    },
+    "traits": [
+      {
+        "name": "Casco de Escória",
+        "description": "O Mantícora tem <b>Resistência</b> a <b>Dano de Energia</b> e <b>Dano de Queimadura</b>."
+      },
+      {
+        "name": "Sistema Instável",
+        "description": "Quando destruído, o Mantícora explode no final da sua próxima rodada como se tivesse sofrido uma fusão de reator."
+      },
+      {
+        "name": "Castigue os Inimigos da Divindade",
+        "description": "Quando descansar ou realizar um Reparo Completo, você pode colocar o Mantícora em um instável Estado de Castigo (ou retirá-lo de um). Nesse estado, o Mantícora explode imediatamente quando for destruído devido a <b>Dano</b> ou fusão de reator, vaporizando-o e matando instantaneamente você e quaisquer outros passageiros presentes. Personagens a até <b>Emanação 2</b> devem obter sucesso em um <b>salvamento de Agilidade</b> ou sofrem <b>8d6 de Dano Explosivo</b>. Em caso de sucesso, eles sofrem metade do <b>Dano</b>. Isso só acontece se você estiver fisicamente presente no Mantícora."
+      }
+    ],
+    "core_system": {
+      "name": "Exoesqueleto Energizado",
+      "description": "E RÁ Disse A Si Mesmo:<br><code class='horus'>DEIXE MEU NOME TE ENVOLVER. NÃO BUSQUE ABRIGO DAS CHAMAS OU DOS DENTES DA BESTA. CUBRA-SE COM O FOGO DE MINHAS PALAVRAS E REJEITE AOS SEUS INIMIGOS AQUELE QUE DESTRUIRIA SUA FORMA. </code>",
+      "active_name": "Destruição do Templo dos Inimigos de RÁ",
+      "active_effect": "Seu mecha crepita com energia: ganhe Resistência a calor pelo resto desta cena e um Dado de Carga – 1d6, começando em 1. Sempre que você sofrer calor ou dano energético, mesmo de si mesmo, aumente o valor do Dado de Carga em 1. Quando o Dado de Carga atingir 6, a energia absorvida descarrega em um inferno de Explosão 2. Personagens dentro da área afetada devem ser bem-sucedidos em uma salvaguarda de Engenharia ou sofrer 6d6 de dano energético Perfura-Armadura (PA). Em um sucesso, sofrem metade do dano. Objetos na área afetada são atingidos automaticamente. Uma vez descarregado, este efeito termina.",
+      "use": "Encounter",
+      "deactivation": "Free",
+      "activation": "Protocol",
+      "passive_name": "Exoesqueleto Energizado",
+      "passive_effect": "1/rodada,qunado Você sofrer Calor pode causar <b>2 de Dano de Energia</b> (PF) a um personagem a até <b>Alcance 3</b>."
+    },
+    "counters": [
+      {
+        "id": "ctr_charged_exoskeleton",
+        "name": "Carregar Dado",
+        "default_value": 1,
+        "min": 1,
+        "max": 6
+      }
+    ],
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_manticore.png",
+    "license_id": "mf_manticore"
+  },
+  {
+    "id": "mf_minotaur",
+    "license_level": 2,
+    "source": "HORUS",
+    "name": "Minotauro",
+    "mechtype": [
+      "Controller"
+    ],
+    "y_pos": 30,
+    "description": "O Minotauro foi o primeiro grupo-modelo Hórus identificado pelo Escritório de Inteligência da União. Anteriormente, os mechas Hórus eram lançados como modelos completos e identificáveis, dos quais o Goblin é o melhor e mais duradouro exemplo. Conforme a <b>Estrutura</b> organizacional descentralizada da Hórus evoluía, também evoluía sua filosofia de design. Os projetos de grupos-modelo seguiram a partir do Minotauro, um esquema concebido para trazer os Sistemas de invasão e armamento mais potentes da Hórus para o campo de batalha em um único chassi pronto para o combate.<br>Os mechas construídos de acordo com o grupo-modelo Minotauro são interditores: máquinas formidáveis destinadas a bloquear e <b>Sobrecarregar</b> os Sistemas de alvos que se movimentam rapidamente. A desmontagem feita por técnicos da União descobriu que os Minotauros contêm uma quantidade enorme de Sistemas internos, ocupando um espaço físico que deveria ser impossível por várias ordens de magnitude. O mecanismo pelo qual esses Sistemas dobrados são impressos ainda não foi identificado, mas provavelmente está relacionado ao padrão de malha recursiva característica do Goblin.",
+    "mounts": [
+      "Main/Aux"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 0,
+      "hp": 12,
+      "evasion": 8,
+      "edef": 10,
+      "heatcap": 5,
+      "repcap": 4,
+      "sensor_range": 8,
+      "tech_attack": 1,
+      "save": 11,
+      "speed": 4,
+      "sp": 8
+    },
+    "traits": [
+      {
+        "name": "Cabine Invertida",
+        "description": "Você pode <b>Montar</b> ou <b>Desmontar</b> o Minotauro pela primeira vez a cada rodada como uma <b>Ação Livre</b>. Além disso, o Minotauro não fica <b>Impedido</b> quando você <b>Ejetar</b>.",
+        "use": "Round"
+      },
+      {
+        "name": "Metadobra Interna",
+        "description": "Quando estiver dentro do Minotauro, você não pode ser ferido de forma alguma, mesmo que o Minotauro exploda ou seja destruído."
+      },
+      {
+        "name": "Labirinto Localizado",
+        "description": "Personagens hostis não podem atravessar um espaço ocupado pelo Minotauro por qualquer motivo, e sempre devem parar de se mover quando <b>Engajados</b> com ele, independentemente do <b>Tamanho</b>."
+      }
+    ],
+    "core_system": {
+      "name": "Labirinto de Metadobra",
+      "description": "\"Nenhum labirinto é mais terrível do que aquele que eu crio. Eu conheço todas as saídas e as escondo dentro desse perfeito construto. O que é a mente humana senão um programa de certa forma, um sistema que busca ordem e narrativa em uma bagunça que lhes é dada?<br>Eu organizo isso para eles. Eu. Eu organizo isso para eles e os coloco na tarefa de resolver tudo. Quando emergem, choram de alegria, pela descoberta. Eu os salvo, eu lhes mostro que eles são seus próprios redentores (e, no entanto, não sou eu igualmente culpável — igualmente merecedor de crédito?).<br>“Então, agora vá. Entre. Liberte-se. \"",
+      "active_name": "Labirinto",
+      "active_effect": "Escolha um personagem dentro dos <b>Sensores</b>: ele fica <b>Atordoado</b> enquanto você joga seus Sistemas em uma armadilha de informações metafísica tão emaranhada que ele não pode fazer nada além de tentar escapar. No final do próximo turno dele, ele deve ser bem-sucedido em um <b>salvamento de Sistemas</b> ou continuar <b>Atordoado</b>. Ele pode repetir o salvamento ao final de cada turno.",
+      "activation": "Full",
+      "passive_name": "Labirinto de Metadobra",
+      "passive_actions": [
+        {
+          "name": "Labirinto de Metadobra",
+          "activation": "Quick",
+          "detail": "Quando acertar com um <b>ataque tecnológico</b>, você pode ativar este sistema, fazendo com que o alvo fique <b>Lento</b> até o final do seu próximo turno. Se ele já estiver <b>Lento</b>, fica <b>Imobilizado</b> até o final do seu próximo turno; se já estiver <b>Imobilizado</b>, ele fica <b>Atordoado</b> até o final do seu próximo turno. Cada personagem só pode ficar <b>Atordoado</b> por esse efeito uma vez por combate, mas pode ficar <b>Lento</b> ou <b>Imobilizado</b> qualquer quantidade de vezes."
+        }
+      ]
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_minotaur.png",
+    "license_id": "mf_minotaur"
+  },
+  {
+    "id": "mf_pegasus",
+    "license_level": 2,
+    "source": "HORUS",
+    "name": "Pégaso",
+    "mechtype": [
+      "Artillery"
+    ],
+    "y_pos": 52,
+    "description": "O grupo-modelo Pégaso apareceu pela primeira vez após o início das hostilidades entre a União e a Ascendência Aúnica em Jardim da Fronteira, um setor distante do espaço distal, longe do Núcleo Galático. O surgimento desse rompante pode estar relacionado à arma característica do grupo-modelo, embora os <b>Drones</b> mensageiros de salto das forças da União não tenham relatado nenhum encontro com o GM em Jardim da Fronteira; em vez disso, o Pégaso apareceu na Costa da linha do Amanhecer, uma área do espaço colonial da Arsenal oposta ao Jardim da Fronteira.<br>O Pégaso parece atender à necessidade da Hórus por um grupo-modelo com amplas capacidades de combate Cinético: ao combinar os melhores Sistemas de mira, sub-rotinas e hardware de armas do código-base da Hórus, os coletivistas projetaram um GM que possui uma relação extremamente baixa entre identificação/tempo para eliminar (ID/TPE) em todas as situações em que armamento Cinético é viável.<br>Assim como muitos grupos-modelo Hórus, o Pégaso utiliza um sistema de arma característico: o Shabti, uma arma anticorpórea hostil que opera com total desconhecimento dos princípios mais básicos da física e da termodinâmica. Como tal, ele se qualifica inequivocamente como uma arma paracausal. A função precisa do Ushabti ainda é desconhecida para cientistas da União e da Arsenal Harrison, embora as assinaturas radiológicas e gravitacionais capturadas após o uso da arma apontem para uma relação com o Firmamento Aúnico. Estudos estão em andamento em Ras Shamra, o principal mundo de pesquisa da Arsenal, e em campos satélites em toda a Costa da linha do Amanhecer.",
+    "mounts": [
+      "Flex",
+      "Flex",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 0,
+      "hp": 8,
+      "evasion": 8,
+      "edef": 10,
+      "heatcap": 6,
+      "repcap": 3,
+      "sensor_range": 10,
+      "tech_attack": 1,
+      "save": 10,
+      "speed": 4,
+      "sp": 7
+    },
+    "traits": [
+      {
+        "name": "¿%:?EXPEL!R ARMA",
+        "description": "ARMA: ARMA"
+      },
+      {
+        "name": "A Propósito, Eu Sei de Tudo",
+        "description": "Quando for rolar o <b>Dano</b>, o Pégaso pode, em vez disso, causar o <b>Dano</b> médio com base na quantidade de dados rolados, da seguinte forma: 1d3 (2), 1d6 (4), 2d6 (7), 3d6 (11), 4d6 (14). Isso deve ser decidido antes de rolar o <b>Dano</b>."
+      }
+    ],
+    "core_system": {
+      "name": "Omniarma Ushabti",
+      "description": "\"— engraçado. Veja, agora mesmo, esta arma tecnicamente nem existe. Você está atirando neles com uma arma que não é real, mas ainda é! Não se preocupe com isso. RÁ é assim. Só, aqui, saiba que, porque ela existe em algum momento, nós a fizemos. Isso é causalidade, e a causalidade é uma —\"",
+      "active_name": "Liberte Ushabti",
+      "active_effect": "Pelo resto desta cena, você pode usar a Omniarma Ushabti 3/rodada, em vez de 1/rodada.",
+      "use": "Encounter",
+      "activation": "Protocol",
+      "passive_name": "Omniarma Ushabti",
+      "passive_effect": "[ERRO]<br>[alcance 15][1 PA de Dano Cinético]<br>A omnigun do seu mecha é uma peça de hardware experimental tão avançada que desafia a física: ela não requer uma montaria, nem tem um tipo ou tamanho de arma – o que significa que ela não pode ser modificada ou se beneficiar de seus talentos.<br>Você não pode atacar normalmente com esta arma. Em vez disso, 1/rodada, como uma ação livre durante seu turno, você pode usá-la para causar 1 PA de dano cinético a um personagem dentro do alcance 15 e da linha de visão. Isso não conta como um ataque, atinge automaticamente, ignora a cobertura, ignora a imunidade e seu dano não pode ser reduzido ou ignorado de forma alguma. Nenhuma regra neste livro ou em qualquer outro substitui esta.",
+      "passive_actions": [
+        {
+          "name": "Disparar Omniarma",
+          "activation": "Free",
+          "detail": "1/rodada, como uma <b>Ação Livre</b> durante o seu turno, você pode usá-la para causar <b>1 de Dano Cinético</b> (PF) a um personagem a até <b>Alcance 15</b> e na linha de visão. Isso não conta como um ataque, acerta automaticamente, ignora cobertura, ultrapassa <b>Imunidade</b> e seu <b>Dano</b> não pode ser reduzido ou ignorado de qualquer maneira. Nenhuma regra neste livro ou em qualquer outro substitui isso."
+        }
+      ]
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_pegasus.png",
+    "license_id": "mf_pegasus"
+  },
+  {
+    "id": "mf_barbarossa",
+    "license_level": 2,
+    "source": "HA",
+    "name": "Barbarossa",
+    "mechtype": [
+      "Artillery"
+    ],
+    "y_pos": 32,
+    "description": "O Barbarossa é o maior dos Chassis da Arsenal Harrison até hoje. Construído por ordem de Harrison II para “se impor como a imagem irrefreável de Harrison I” e levar a mais pesada das armas e equipamentos que a Arsenal pode oferecer. Com quase 13 metros de altura, o mecha é uma besta nada sútil, inspirando terror em inimigos e admiração em aliados. O Barbarossa pode encaixar armas apropriadas para enfrentar em pé de igualdade com canhoneiras e naves de sublinha com baixa tonelagem bruta. Devido ao seu <b>Tamanho</b> e baixa manobrabilidade, geralmente é empregado em conflitos de baixa gravidade onde a massa é menos problemática.<br>O Barbarossa é um alvo popular para os ensaístas da Extensão, que são conhecidos por lembrar dos inconvenientes que vem com seu <b>Tamanho</b> e, como resultado, é um perfeito substituto para seus inimigos políticos.",
+    "mounts": [
+      "Main",
+      "Main",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 3,
+      "structure": 4,
+      "stress": 4,
+      "armor": 2,
+      "hp": 10,
+      "evasion": 6,
+      "edef": 6,
+      "heatcap": 8,
+      "repcap": 4,
+      "sensor_range": 10,
+      "tech_attack": -2,
+      "save": 10,
+      "speed": 2,
+      "sp": 5
+    },
+    "traits": [
+      {
+        "name": "Chassi Pesado",
+        "description": "O Barbarossa não pode ser empurrado, puxado, <b>Prostrado</b> ou repelido por personagens menores."
+      },
+      {
+        "name": "Armadura Contra Explosão",
+        "description": "O Barbarossa tem <b>Resistência</b> a <b>Dano</b> Explosivo."
+      },
+      {
+        "name": "Colosso",
+        "description": "Personagens adjacentes podem usar o Barbarossa como <b>Cobertura Pesada</b>."
+      },
+      {
+        "name": "Pesado",
+        "description": "O Barbarossa sofre <b>+1 de Dificuldade</b> em testes e <b>salvamentos de Agilidade</b>.",
+        "synergies": [
+          {
+            "locations": [
+              "agility",
+              "skill_check"
+            ],
+            "detail": "O Barbarossa sofre <b>+1 de Dificuldade</b> em testes e <b>salvamentos de Agilidade</b>."
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Canhão do Apocalipse",
+      "description": "Diretamente do campus diurno de pesquisa e desenvolvimento da Arsenal, o LGC-04 “Canhão do Apocalipse” é uma catapulta gravitacional exponencial, um produto de teste em escala enviado para pilotos licenciados para testes de campo como parte do, em andamento, Projeto de Testes de Armas de Magnitude da Praia do Plenário.<br>Diferente das atuais armas nave a nave de carretel logarítmico curto ou longo (cinética ou energética/particular), essa nova plataforma advém da pesquisa gravitacional atual da Arsenal para carregar exponencialmente e lançar uma carga cinética para sua trajetória. Esse aumento no carregamento de <b>Energia</b> potencial e diminuição do tempo total de carga vem ao custo de estabilidade: onde o canhão de carretel logarítmico é estável e resistente a choque, a catapulta gravitacional exponencial tende a desestabilização. Por enquanto, redundâncias intrínsecas disparam quando uma desestabilização traumática eventualmente ocorre para prevenir detonação dos Sistemas, resetando qualquer processo de carga em andamento no momento do choque.<br>O sistema LGC-04 “Canhão do Apocalipse” foi diminuído consideravelmente do seu papel operacional entendido originalmente, isso é, substituir canhões de carretel espinhal de naves capitanias, para que possam trabalhar no acúmulo de dados em tempo real para serem usados em aprimoramentos do sistema antes da adoção de abordagem naval",
+      "active_name": "Trilho de carga",
+      "active_effect": "Quando ativado, você começa a carregar o Canhão do Apocalipse do Barbarossa, um sistema de arma nave-a-nave de carregamento longo incrivelmente poderoso que requer calibração de alvo. Ganhe um Dado de Apocalipse, 1d6 começando em 4. No início de cada um dos seus turnos, reduza o valor do Dado de Apocalipse em 1, até o mínimo de 1. Se você se mover (mesmo involuntariamente) ou ficar Atordoado ou<b>Bloqueado</b>, o Dado de Apocalipse é reiniciado para 4 e depois continua a contagem regressiva normalmente.<br>Se o valor do Dado de Apocalipse for de 1–3, você pode atacar em seu turno com o Canhão do Apocalipse como uma <b>Ação Completa</b>, mas não pode se mover nem realizar nenhuma outra ação no mesmo turno. Após um ataque com o Canhão do Apocalipse, o Dado de Apocalipse é reiniciado para 4. Se você chegar ao fim da cena sem usá-lo, você recupera 1 PC.<br>Ao fim da cena, perca o Dado de Apocalipse e o Canhão do Apocalipse para de carregar.",
+      "activation": "Quick",
+      "integrated": [
+        "mw_barbarossa_integrated"
+      ]
+    },
+    "counters": [
+      {
+        "id": "ctr_apocalypse_rail",
+        "name": "Apocalipse morre",
+        "default_value": 4,
+        "min": 1,
+        "max": 4
+      }
+    ],
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_barbarossa.png",
+    "license_id": "mf_barbarossa"
+  },
+  {
+    "id": "mf_genghis",
+    "license_level": 2,
+    "source": "HA",
+    "name": "Gengis",
+    "mechtype": [
+      "Striker"
+    ],
+    "y_pos": 17,
+    "description": "O chassi Gengis original marcou o alvorecer da era dos mechas; a nova <b>Linha</b> da Arsenal procura redefini-la. Das raízes de um traje reforçado da SMG, o Gengis Mk I se tornou notório por seu uso na Crise Hercyniana, a guerra de primeiro contato que iniciou a violenta deposição do Segundo Comitê. No caos administrativo e político que se seguiu, a Arsenal Harrison assegurou o projeto e adaptou-o para servir como a base de seus mechas patenteados, incluindo o Sherman e o Saladino.<br>O novo Gengis possui algumas semelhanças com o chassi de notoriedade Hercyniana, servindo em um papel similar de negação de área/eliminação de alvos frágeis; o Gengis Mk II foi colocado em <b>Linha</b> com os pilares Utópicos do Terceiro Comitê.",
+    "mounts": [
+      "Flex",
+      "Main",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 3,
+      "hp": 6,
+      "evasion": 6,
+      "edef": 8,
+      "heatcap": 10,
+      "repcap": 4,
+      "sensor_range": 5,
+      "tech_attack": -2,
+      "save": 10,
+      "speed": 3,
+      "sp": 5
+    },
+    "traits": [
+      {
+        "name": "Isolado",
+        "description": "O Gengis tem <b>Imunidade</b> a <b>Queimadura</b>."
+      },
+      {
+        "name": "Ventilação Emergencial",
+        "description": "Quando o Gengis sofrer <b>Dano de Estrutura</b>, ele remove todo o <b>Calor</b>."
+      }
+    ],
+    "core_system": {
+      "name": "Pacote de Sustentação MTB",
+      "description": "Para melhor gerenciar a tremenda demanda de energia do Gengis e acelerar rapidamente sua dispersão de <b>Calor</b>, o Ideário desenvolveu um pacote de mecanismos de gerenciamento de <b>Energia</b>. Depois de testes de campo extensivos, os pilotos descobriram que o Pacote de Sustentação MTB pode ser usado tanto como um dissipador de <b>Calor</b> quanto uma arma de negação de área.",
+      "active_name": "Expor Células de Energia",
+      "active_effect": "A próxima vez que você exceder o seu Limite de Calor nesta cena, em vez disso, você limpa todo o calor e ventila uma nuvem de matéria em chamas de Explosão 3 a partir do seu mecha.<br>Até o início do seu próximo turno, todos os personagens dentro da área afetada contam como Invisíveis para todos, exceto você, e personagens que não sejam você sofrem 2 de queimadura e 2 de calor quando iniciam seu turno na área ou entram nela pela primeira vez em uma rodada. Assim que este efeito termina, os personagens dentro da área afetada recebem <b>Cobertura Leve</b> (a qual você ignora) até o início do seu turno seguinte, momento em que a nuvem se dispersa.",
+      "activation": "Quick"
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_genghis.png",
+    "license_id": "mf_genghis"
+  },
+  {
+    "id": "mf_iskander",
+    "license_level": 2,
+    "source": "HA",
+    "name": "Iskander",
+    "mechtype": [
+      "Controller"
+    ],
+    "y_pos": 22,
+    "description": "Desenvolvido nos campos de testes do Ideário da Arsenal, o Iskander é um novo chassi especialista projetado para trazer controle de área tecgrav e capacidade de irromper plataformas mecanizadas.<br>Um chassi robusto, o Iskander emprega uma mistura de Sistemas de <b>Energia</b> cinética e causal que empodera pilotos a triunfar em um abrangente portfólio de cenários. A plataforma Iskander não possui contraparte civil: ele é pensado para ser usado como comando de <b>Linha</b> de frente e plataforma de controle, com ênfase em identificar e eliminar <b>Ameaças</b> estáticas explosivas.",
+    "mounts": [
+      "Flex",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 2,
+      "structure": 4,
+      "stress": 4,
+      "armor": 1,
+      "hp": 8,
+      "evasion": 8,
+      "edef": 10,
+      "heatcap": 7,
+      "repcap": 3,
+      "sensor_range": 15,
+      "tech_attack": 1,
+      "save": 12,
+      "speed": 3,
+      "sp": 6
+    },
+    "traits": [
+      {
+        "name": "Lançador de Assalto",
+        "description": "1/rodada, o Iskander pode arremessar uma Granada ou plantar uma Mina como se tivesse <b>Alcance 15</b>.",
+        "use": "Round"
+      },
+      {
+        "name": "Posicionadores de Minas",
+        "description": "1/rodada, quando o Iskander plantar uma Mina (incluindo usando seu traço <b>Lançador de Assalto</b>), ele pode plantar até duas outras Minas em espaços livres adjacentes à primeira mina como uma <b>Ação Livre</b>.",
+        "use": "Round"
+      },
+      {
+        "name": "Chave-Mestra",
+        "description": "O Iskander nunca aciona ou dispara Minas ou outros Sistemas baseados em proximidade a menos que ele escolha fazer isso."
+      }
+    ],
+    "core_system": {
+      "name": "Semeador de Varredura Ampla",
+      "description": "O Semeador de Varredura Ampla é um aparato patenteado desenvolvido durante a Ocupação Orrugi, quando os legionários da Arsenal lutaram contra um movimento guerrilheiro rancoroso e obstinado. Artefatos explosivos improvisados, incluindo em carros e <b>Drones</b> subalternos, eram empregados com frequência pela <b>Resistência</b>; para opor essa <b>Ameaça</b>, a Arsenal Harrison desenvolveu o Semeador para simultaneamente <b>Escanear</b>, identificar e eliminar <b>Ameaças</b> explosivas em proximidade com unidades estacionárias. A tecnologia se provou um sucesso e, com pequenos ajustes, foi adotada para instalação nos Chassis da Arsenal.<br>O Semeador de Varredura Ampla emite um <b>Cone</b> colmeia de detecção variada de luz para marcar alvos em potencial: se uma identificação positiva ocorrer, o alvo é neutralizado com um spray de flechetes opacos acelerados magneticamente. O Semeador pode também carregar minas colmeia.",
+      "active_name": "Nuvem da Morte",
+      "active_effect": "Este sistema dispara uma nuvem enorme e em expansão de microminas por todo o campo de batalha, afetando todos os personagens hostis dentro do Alcance 50. Pelo resto da cena, quando personagens hostis realizarem qualquer movimento diferente de seu movimento padrão (incluindo movimento involuntário), eles sofrem 3 de dano explosivo Perfura-Armadura (PA). Este efeito pode ser ativado qualquer número de vezes, mas apenas 1/rodada para cada personagem.",
+      "use": "Encounter",
+      "activation": "Quick"
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_iskander.png",
+    "license_id": "mf_iskander"
+  },
+  {
+    "id": "mf_napoleon",
+    "license_level": 2,
+    "source": "HA",
+    "name": "Napoleão",
+    "mechtype": [
+      "Defender",
+      "Controller"
+    ],
+    "y_pos": 21,
+    "description": "Talvez de maneira irônica graças a seu nome, o Napoleão é um chassi baixo em comparação a outros projetos da Arsenal Harrison. Seu chassi é repleto de maravilhas da Engenharia da Arsenal — tecnologia que demanda nada menos que os melhores e mais brilhantes pilotos. Apesar de sua pequena estatura, o Napoleão emprega uma das mais terríveis armas da Arsenal, o Deslocador, que manifesta rupturas precisas de via única no espaço lampejo em seus alvos.<br>Notável por sua estatura, o chassi ostenta um tremendo histórico de sucesso, com pilotos reportando uma taxa de retorno de . 800 em operações de alta taxa de mortes em ação. O Napoleão é um chassi popular entre as divisões de infiltração das legiões da Arsenal, segurança do Ideário e times de desenvolvimento do Departamento Econômico da União.",
+    "mounts": [
+      "Main/Aux"
+    ],
+    "stats": {
+      "size": 0.5,
+      "structure": 4,
+      "stress": 4,
+      "armor": 2,
+      "hp": 6,
+      "evasion": 8,
+      "edef": 8,
+      "heatcap": 8,
+      "repcap": 3,
+      "sensor_range": 5,
+      "tech_attack": 0,
+      "save": 11,
+      "speed": 4,
+      "sp": 7
+    },
+    "traits": [
+      {
+        "name": "Blindagem Pesada",
+        "description": "Em casos em que o Napoleão sofreria metade do <b>Dano</b> em um teste ou salvamento bem-sucedido, em vez disso ele reduz o <b>Dano</b> para 1."
+      },
+      {
+        "name": "Égide Rápida",
+        "description": "Quando o Napoleão <b>Suportar</b>, ele reduz o <b>Dano</b> recebido para 1, em vez de ganhar <b>Resistência</b>.",
+        "synergies": [
+          {
+            "locations": [
+              "brace"
+            ],
+            "detail": "Quando o Napoleão <b>Suportar</b>, ele reduz o <b>Dano</b> recebido para 1, em vez de ganhar <b>Resistência</b>."
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Égide Negra Verdadeira",
+      "description": "A Égide Negra Verdadeira é um avanço em blindagem pessoal desenvolvido pelo Think Tank do Arsenal. Como as outras tecnologias derivadas de PNH do Arsenal, a Égide é uma tecnologia de 'caixa-preta': seu código e funcionamento interno são altamente confidenciais, e geralmente só pode ser requisitada por pilotos de alto escalão ou posição dentro do Arsenal Harrison. Alguns pilotos Cosmopolitas descreveram a aparência da Égide como semelhante ao vazio – ou cegueira – que veem ao olhar para o espaço-lampejo. É seguro assumir que o dispositivo aproveita a tecnologia instável de campo-lampejo para manifestar uma fina bolha de espaço-lampejo dentro de parâmetros definidos. O campo-lampejo só pode manter a coerência por um breve momento, mas pode ser ligado e Desligado para criar uma cúpula total de espaço-lampejo.",
+      "active_name": "Ativar Égide",
+      "active_effect": "Um campo cintilante e completamente negro envolve rapidamente o seu mecha, cobrindo-o como uma segunda pele. Pelo resto da cena, você:<ul><li>reduz todo o dano para 1, exceto por dano que ignora redução;</li><li>ganha Imunidade a todas as ações tecnológicas, incluindo as benéficas, e quaisquer efeitos tecnológicos ou condições atuais em você se encerram;</li><li>só pode usar sistemas com a etiqueta Escudo – quaisquer outros se desativam imediatamente (sistemas que não exigem ativação não são afetados);</li><li>não pode realizar ações rápidas, ações completas ou reações, exceto por movimento padrão, Agarrar, Atropelar, Ataque Improvisado, Ativar (apenas sistemas de Escudo), Teste de Perícia e Acelerar;</li><li>não pode Sobrecarregar;</li><li>não pode usar comunicações para falar com outros personagens (pois o som não sai do escudo).</li></ul>Você ainda pode receber status e Calor, e pode ser afetado por movimento involuntário. De resto, você pode interagir normalmente com o mundo, incluindo pegar e arrastar itens, e assim por diante.",
+      "use": "Encounter",
+      "activation": "Quick"
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_napoleon.png",
+    "license_id": "mf_napoleon"
+  },
+  {
+    "id": "mf_saladin",
+    "license_level": 2,
+    "source": "HA",
+    "name": "Saladino",
+    "mechtype": [
+      "Defender"
+    ],
+    "y_pos": 17,
+    "description": "O Saladin é uma plataforma robusta e eficiente para proteção de suporte de esquadrão completo. Baseado nas primeiras versões do Genghis voltadas para a defesa, o Saladino se tornou uma lenda do Arsenal após as façanhas de Harrison I, “Fearkiller”, durante a Guerra dos Interesses.<br>Desde sua primeira iteração, o Saladino provou ser bem-sucedido em uma função defensiva e de apoio; tornou-se até um pilar entre as equipas de libertadores do Departamento de Justiça e dos Direitos Humanos da União envolvidas em missões de emancipação e de escolta de refugiados, apesar da fricção ideológica (e, muitas vezes, táctica) entre o Arsenal e o DoJ/HR. Os registos destes combates indicam que a enorme massa de Saladino por si só foi um conforto e um impulso moral para os soldados do DoJ/HR e seus pupilos, muitos dos quais se referiam aos mechas como “Big Sal”. Os pilotos Saladin com bandeira sindical muitas vezes relatam saldos nulos nas guias dos bares após compromissos em sistemas emancipados.",
+    "mounts": [
+      "Flex"
+    ],
+    "stats": {
+      "size": 2,
+      "structure": 4,
+      "stress": 4,
+      "armor": 1,
+      "hp": 12,
+      "evasion": 6,
+      "edef": 8,
+      "heatcap": 8,
+      "repcap": 4,
+      "sensor_range": 10,
+      "tech_attack": 0,
+      "save": 10,
+      "speed": 3,
+      "sp": 8
+    },
+    "traits": [
+      {
+        "name": "Chassi Reforçado",
+        "description": "O Saladino tem <b>Imunidade</b> a <b>Dilacerado</b>."
+      },
+      {
+        "name": "Guardião",
+        "description": "Personagens aliados adjacentes podem usar o Saladino como <b>Cobertura Pesada</b>."
+      },
+      {
+        "name": "Escudo de Dobra",
+        "description": "1/rodada, o Saladino pode impor <b>+1 de Dificuldade</b> a qualquer ataque contra ele ou um personagem aliado ao <b>Alcance</b> dos <b>Sensores</b> como uma <b>Reação</b> antes da rolagem ser feita.",
+        "use": "Round"
+      }
+    ],
+    "core_system": {
+      "name": "Ciclo de Táquions",
+      "description": "Desenvolvido pelo Ideário como um consórcio com a Unidade de Engenharia Estelar da EIP-Estrela do Norte, o Ciclo de Táquion usa um sistema de circuito fechado para restringir e manipular uma lança de táquions, acelerando as partículas mais rápido que a luz em torno de um broquel principal. O broquel pode ser carregado por um mecha ou encaixado diretamente, interceptando disparos direcionais. Como táquions são mais rápidos que a luz, eles são Invisíveis ao olho nu, dando ao escudo a aparência de uma grande roda raiada.",
+      "active_name": "Escudo Táquion",
+      "active_effect": "Este sistema projeta um escudo de táquions acelerados sobre um personagem aliado dentro dos Sensores. Você pode escolher um novo alvo como uma  <b>Ação Rápida</b>. Ganhe a Reação Pulso Defensivo pelo resto da cena.<br>Pulso Defensivo<br>Reação, 1/rodada<br>Gatilho: Seu alvo é atacado.<br>Efeito: Você energiza o escudo de táquions dele com um pulso de energia. Ele ganha Resistência a todo o dano do ataque e, se o ataque errar, você pode forçar o atacante a rolá-lo novamente contra um personagem ou objeto de sua escolha, verificando a linha de visão e o Alcance a partir do seu alvo em vez do atacante. Se o ataque fazia parte de uma área de efeito, o novo alvo deve estar dentro da mesma área de efeito do ataque original em seu lugar.",
+      "use": "Encounter",
+      "active_actions": [
+        {
+          "name": "Pulso Defensivo",
+          "activation": "Reaction",
+          "init": "Este sistema projeta um escudo de taquions acelerados sobre um personagem aliado dentro dos Sensores. Você pode escolher um novo alvo como uma ação rápida.",
+          "trigger": "O seu alvo é atacado.",
+          "detail": "Você fortalece o escudo de táquions do alvo com um pulso de energia. Ele ganha <b>Resistência</b> a todos os danos do ataque e, se o ataque errar, você pode forçar o atacante a rolar novamente contra um personagem ou objeto à sua escolha, checando a linha de visão e <b>Alcance</b> do seu alvo no lugar do alvo do atacante. Se o ataque era parte de um efeito em área, o novo alvo deve estar dentro da mesma área que o ataque original."
+        },
+        {
+          "name": "Redirecionar Escudo de Táquions",
+          "activation": "Quick",
+          "detail": "Mude o alvo do seu Escudo de Táquions para outro personagem aliado ao <b>Alcance</b> dos <b>Sensores</b>."
+        }
+      ],
+      "activation": "Quick"
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_saladin.png",
+    "license_id": "mf_saladin"
+  },
+  {
+    "id": "mf_sherman",
+    "license_level": 2,
+    "source": "HA",
+    "name": "Sherman",
+    "mechtype": [
+      "Striker",
+      "Artillery"
+    ],
+    "y_pos": 36,
+    "description": "O Sherman é o clássico chassi da Arsenal Harrison: qualquer estação, nação, mundo ou estado (estelar ou intraestelar) com um contrato de suprimento da frota da Arsenal emprega uma força de apoio desse tipo de mecha. O Sherman é projetado para carregar uma miríade de armamentos Energéticos de frente principal de batalha da Arsenal Harrison, com um reator robusto e versátil para apoiá-los. Depois do SMG-MP1 Evereste, o Sherman é o segundo mecha mais comum nos Sistemas do Núcleo — tão comum que a SMG começou a equipar os seus modelos de fábrica com mais defesas ablativas e dispersoras de ondas, especificamente para lidar com elementos hostis mirando Shermans.<br>No presente, o Mk I é bastante usado, com as unidades exclusivas de Mk II, em seus primeiros contratos, saindo das linhas em Ras Shamra e outros mundos de projetos especiais da Arsenal.",
+    "mounts": [
+      "Flex",
+      "Main",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 1,
+      "hp": 10,
+      "evasion": 7,
+      "edef": 8,
+      "heatcap": 8,
+      "repcap": 4,
+      "sensor_range": 10,
+      "tech_attack": -1,
+      "save": 10,
+      "speed": 3,
+      "sp": 5
+    },
+    "traits": [
+      {
+        "name": "Reator Superior",
+        "description": "O Sherman recebe <b>+1 de Precisão</b> em todos os testes e salvamentos de Engenharia.",
+        "synergies": [
+          {
+            "locations": [
+              "engineering",
+              "skill_check"
+            ],
+            "detail": "O Sherman recebe <b>+1 de Precisão</b> em todos os testes e salvamentos de Engenharia."
+          }
+        ]
+      },
+      {
+        "name": "Parada de Mathur",
+        "description": "Quando o Sherman remover todo o <b>Calor</b>, você pode escolher sofrer <b>Calor</b> igual metade da sua <b>Cap. de Calor</b>, colocando-o na <b>Zona de Perigo</b>.",
+        "use": "Free"
+      },
+      {
+        "name": "Ventilar Calor",
+        "description": "Quando você <b>Estabilizar</b> o Sherman ou ele exceder sua <b>Cap. de Calor</b>, ele obtém <b>Cobertura Leve</b> até o final do seu próximo turno."
+      }
+    ],
+    "core_system": {
+      "name": "Zona de Foco Mk IV Núcleo-Sólido",
+      "description": "O ZF4 Núcleo-SÓLIDO é uma arma de feixe de energia de dupla-origem de encaixe fixo. Alimentado por um sistema de gerador de energia de milidobras, o ZF4 tem um carregador secundário alimentado por correia de baterias de Núcleo sólido que podem ser utilizadas para <b>Sobrecarregar</b> um único feixe de impulso, estendendo o <b>Alcance</b> da arma e seu poder destrutivo.",
+      "active_name": "Protocolo COREBURN",
+      "active_effect": "Seu NÚCLEO SÓLIDO ZF4 ganha imediatamente 3 Cargas, até um máximo de 4; além disso, pelo resto desta cena, Estabilizar gera 2 Cargas em vez de 1, e todos os terrenos, objetos e posicionáveis sofrem 10 de dano energético PA por carga ao atingir.",
+      "activation": "Protocol",
+      "integrated": [
+        "mw_sherman_integrated"
+      ]
+    },
+    "other_art": [
+      {
+        "tag": "mech",
+        "src": "alt_sherman_old.png"
+      }
+    ],
+    "counters": [
+      {
+        "id": "ctr_zf4_solidcore",
+        "name": "Cargas ZF4",
+        "default_value": 1,
+        "min": 1,
+        "max": 4
+      }
+    ],
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_sherman.png",
+    "license_id": "mf_sherman"
+  },
+  {
+    "id": "mf_tokugawa",
+    "license_level": 2,
+    "source": "HA",
+    "name": "Tokugawa",
+    "mechtype": [
+      "Striker"
+    ],
+    "y_pos": 5,
+    "description": "O Tokugawa da AH é relativamente um novato no mercado, popular nos Sistemas do Núcleo para segurança, CQR e aplicações em abordagens de naves. O Tokugawa é um mecha imponente e nada sutil — uma plataforma robusta de onde seus Sistemas podem extrair a <b>Energia</b> necessária. Diferente de outros Chassis, o reator único do Tokugawa é projetado para permitir que limitações de fábrica sejam removidas com facilidade. Sabendo disso, pilotos experientes (or tolos) podem “exceder os parâmetros” do reator, aumentando sua potência e adquirindo uma geração de <b>Energia</b> incrível para suas armas.",
+    "mounts": [
+      "Flex",
+      "Main",
+      "Main"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 1,
+      "hp": 8,
+      "evasion": 8,
+      "edef": 6,
+      "heatcap": 8,
+      "repcap": 4,
+      "sensor_range": 10,
+      "tech_attack": -1,
+      "save": 11,
+      "speed": 4,
+      "sp": 6
+    },
+    "traits": [
+      {
+        "name": "SUPERAR LIMITAÇÃO",
+        "description": "Quando o Tokugawa estiver Exposto, seus ataques corpo a corpo e à distância causam <b>+3 de <b>Dano de Energia</b> bônus</b> ao acertar, todas suas armas que causariam Dano Cinético ou Explosivo causam <b>Dano de Energia</b> no lugar, armas à distância recebem +5 de <b>Alcance</b> e armas corpo a corpo recebem +1 de <b>Ameaça</b>.",
+        "synergies": [
+          {
+            "locations": [
+              "active_effects"
+            ],
+            "detail": "Quando o Tokugawa estiver Exposto, seus ataques corpo a corpo e à distância causam <b>+3 de <b>Dano de Energia</b> bônus</b> ao acertar, todas suas armas que causariam Dano Cinético ou Explosivo causam <b>Dano de Energia</b> no lugar, armas à distância recebem +5 de <b>Alcance</b> e armas corpo a corpo recebem +1 de <b>Ameaça</b>."
+          }
+        ]
+      },
+      {
+        "name": "BAINHA DE PLASMA",
+        "description": "Quando o Tokugawa estiver na <b>Zona de Perigo</b> e atacar com uma arma que causa qualquer quantidade de <b>Dano de Energia</b>, todos os danos bônus se tornam <b>Dano de Queimadura</b>."
+      }
+    ],
+    "core_system": {
+      "name": "ALIMENTADOR DE REATOR SUPERAQUECIDO",
+      "description": "Pilotos de uma certa estirpe prosperam à beira da catástrofe, arriscando glorioso sucesso ou total fracasso a cada momento. Essas pessoas audaciosas estão acostumadas com o uivo de avisos de aquecimento crítico — o canto de gorjeio das sirenes de destruição e alimentadores de reator superaquecidos. Pilotos dos Tokugawa são notórios por <b>Sobrecarregar</b> suas armas com <b>Energia</b> em excesso, forçando seu marcador de <b>Calor</b> ao máximo. Aproveitando o reator único do Tokugawa, esses pilotos despejam <b>Dano</b> e não fazem amigos no compartimento de Engenharia — assumindo que eles não se transformem em uma pilha de destroços antes de voltar da linha de frente.",
+      "active_name": "Radiância",
+      "active_effect": "Pelo resto desta cena, armas que causam qualquer <b>Dano de Energia</b> ganham +5 de alcance se forem à distância ou +2 de ameaça se forem corpo a corpo.<br>Enquanto você estiver Exposto, Superar Limitação se acumula com esses bônus para um aumento total de +10 de alcance e +3 de ameaça.",
+      "use": "Encounter",
+      "activation": "Protocol",
+      "passive_name": "Exceder os Parâmetros",
+      "passive_actions": [
+        {
+          "name": "Exceder os Parâmetros",
+          "activation": "Protocol",
+          "detail": "Você fica Exposto até o final do seu próximo turno."
+        }
+      ],
+      "active_bonuses": [
+        {
+          "id": "range",
+          "damage_types": [
+            "Energy"
+          ],
+          "range_types": [
+            "Range"
+          ],
+          "val": 5
+        },
+        {
+          "id": "range",
+          "damage_types": [
+            "Energy"
+          ],
+          "range_types": [
+            "Threat"
+          ],
+          "val": 2
+        }
+      ],
+      "active_synergies": [
+        {
+          "locations": [
+            "active_effects"
+          ],
+          "detail": "Todas as armas do seu mecha que causam qualquer Dano de Energia ganham +5 de Alcance se forem armas de longo alcance ou ganham +1 de Ameaça se forem armas brancas."
+        }
+      ]
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_tokugawa.png",
+    "license_id": "mf_tokugawa"
+  }
+]

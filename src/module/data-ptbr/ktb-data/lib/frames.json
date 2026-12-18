@@ -1,0 +1,357 @@
+[
+  {
+    "id": "mf_white_witch",
+    "source": "SSC",
+    "name": "Bruxa Branca",
+    "mechtype": [
+      "Defender"
+    ],
+    "y_pos": 28,
+    "license_level": 2,
+    "description": "<p>Mais uma prova de conceito do que um chassi de produção em linha, houve lançamentos selecionados de licenças da White Witch pelo grupo LUX-Exotic da Smith-Shimano para enclaves militares de elite, principalmente para os quadros superiores da House of Moments.</p> <p>A White Witch se baseia na plataforma estabelecida pela Black Witch; utilizando as armas e equipamentos magtech exclusivos do SSC, ele pega a Bruxa Negra e a ajusta para um foco hipersolipsista, estreitando o cone de efeito para abranger apenas a Bruxa Branca e seu piloto.</p> <p>A Bruxa Branca marca a primeira incursão do SSC em chassis de artilharia nula/manipulação ambiental. Quando ativo, todo o seu chassi se torna um canal para agitadores magtech de compostos básicos a bordo explorarem seu ambiente imediato, extraindo componentes atômicos de objetos e superfícies orgânicos e inorgânicos para aprimorar seus sistemas defensivos integrados. A Bruxa Branca reorganiza esses desenhos moleculares usando seu chassi como substrato, formando rapidamente defesas e armas substantivas a partir do “ar rarefeito”.</p> <p>Este processo tem efeitos traumáticos compreensivelmente em materiais orgânicos e inorgânicos dentro do cone de efeito imediato. </p>",
+    "mounts": [
+      "Flex",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 2,
+      "stress": 4,
+      "structure": 4,
+      "armor": 0,
+      "hp": 7,
+      "evasion": 10,
+      "edef": 6,
+      "heatcap": 4,
+      "repcap": 5,
+      "sensor_range": 5,
+      "tech_attack": 0,
+      "save": 11,
+      "speed": 6,
+      "sp": 6
+    },
+    "traits": [
+      {
+        "name": "Enraizado",
+        "description": "Enquanto este mecha estiver imobilizado, ele terá resistência a danos cinéticos e não poderá ser repelido ou derrubado. Ele pode optar por ficar imobilizado até o final do seu próximo turno como protocolo."
+      },
+      {
+        "name": "Endurecer",
+        "description": "Quando a Bruxa Branca se prepara, ela ganha escudo igual a 4 + GRIT antes de sofrer dano.",
+        "synergies": [
+          {
+            "locations": [
+              "brace"
+            ],
+            "detail": "Quando a Bruxa Branca se prepara, ela ganha escudo igual a 4 + GRIT antes de sofrer dano."
+          }
+        ]
+      },
+      {
+        "name": "Explosão de Fluido",
+        "description": "Quando um personagem aliado no Alcance 2 da Bruxa Branca sofre dano de uma fonte hostil, a Bruxa Branca pode reduzir o dano em 1 e causar 1 PA de dano cinético a si mesma."
+      },
+      {
+        "name": "Guardião",
+        "description": "Personagens aliados adjacentes podem usar este mecanismo como capa dura."
+      }
+    ],
+    "core_system": {
+      "name": "Casca Ferrorreativa",
+      "description": "\"O primeiro teste quase encerrou o programa. Materiais Exóticos é um... departamento liberal dentro do Constellation, mas até mesmo nossos executivos hesitaram em aprovar uma segunda execução. Os dados gerados pela WW_01 foram inestimáveis ​​e tínhamos certeza de que poderíamos acertar com um segundo teste - tudo o que precisávamos era o sigma em seu cone de reescrita! Os trajes ficam desconfiados quando os sistemas falham. Eles esquecem que o progresso exige sangue - às vezes literalmente - como pagamento por um avanço.\"",
+      "active_name": "Modo hiperativo",
+      "active_effect": "Pelo resto da cena, a Armadura Ferrorreativa concede +2 de Armadura a cada vez, em vez de +1, até um máximo de +12. Cada vez que sua armadura aumenta dessa forma, seu mecha causa 1 PA de dano cinético a todos os personagens em uma área de Explosão 1, pois extrai matéria-prima do ambiente. Se o seu benefício da Armadura Ferroreativa aumentar além de +12, ela explode, causando 1 PA de dano cinético em uma área de Explosão 2 ao seu redor. Todos os personagens dentro da área afetada devem ter sucesso em um teste de resistência de CASCO ou serão derrubados, então IMOBILIZADOS e DESTRUÍDOS até o final de seus próximos turnos. O benefício da Armadura Ferrorreativa é redefinido para 0, embora continue ativo e esse efeito possa ocorrer várias vezes em uma cena.",
+      "active_synergies": [
+        {
+          "locations": [
+            "armor"
+          ],
+          "detail": "Pelo resto da cena, a Armadura Ferrorreativa concede +2 de Armadura a cada vez, em vez de +1, até um máximo de +12. Cada vez que sua armadura aumenta dessa forma, seu mecha causa 1 PA de dano cinético a todos os personagens em uma área de Explosão 1, pois extrai matéria-prima do ambiente. Se o seu benefício da Armadura Ferroreativa aumentar além de +12, ela explode, causando 1 PA de dano cinético em uma área de Explosão 2 ao seu redor. Todos os personagens dentro da área afetada devem ter sucesso em um teste de resistência de CASCO ou serão derrubados, então IMOBILIZADOS e DESTRUÍDOS até o final de seus próximos turnos. O benefício da Armadura Ferrorreativa é redefinido para 0, embora continue ativo e esse efeito possa ocorrer várias vezes em uma cena."
+        }
+      ],
+      "use": "Encounter",
+      "activation": "Protocol",
+      "passive_name": "Armadura Ferrorreativa",
+      "passive_effect": "Cada vez que você sofrer dano seu ou de uma fonte hostil (mesmo que esse dano seja reduzido ou ignorado), ganhe +1 ARMADURA pelo resto desta cena após receber dano, até um máximo de +6.",
+      "passive_synergies": [
+        {
+          "locations": [
+            "armor"
+          ],
+          "detail": "Cada vez que você sofrer dano seu ou de uma fonte hostil (mesmo que esse dano seja reduzido ou ignorado), ganhe +1 ARMADURA pelo resto desta cena após receber dano, até um máximo de +6."
+        }
+      ],
+      "counters": [
+        {
+          "id": "ctr_ferroreactive_armor",
+          "name": "Armadura Ferrorreativa",
+          "default_value": 0,
+          "min": 0,
+          "max": 6
+        }
+      ]
+    },
+    "data_type": "frame",
+    "aptitude": {},
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/whitewitch.png",
+    "license_id": "mf_white_witch"
+  },
+  {
+    "id": "mf_emperor",
+    "source": "SSC",
+    "name": "Imperador",
+    "mechtype": [
+      "Support",
+      "Artillery"
+    ],
+    "y_pos": 21,
+    "license_level": 2,
+    "description": "<p>\"Em Materiais Exóticos não temos problemas: temos portas que ainda não estão abertas para nós. Um 'problema' apresenta infinitas ramificações. As portas são binárias. Abertas e fechadas. 'A tirania do problema reside na amplitude impossível das possibilidades.' Smith disse isso. Ele continuou dizendo que este é um enquadramento inútil para consertadores e amadores cuja ética é definida por instituições calcificadas e angustiantes. Então! EXMAT é focado em soluções: há não existe um problema, apenas uma porta, e a questão: podemos abri-la ou temos que derrubá-la?</p> <p>O progresso. Smith Shimano sempre foi uma questão de progresso. A serviço do progresso, é preciso aceitar a necessidade da suspensão teleológica.</p> <p>Para o Imperador, depois de Hercynia, tivemos que derrubar a porta, mas as riquezas além da porta valeram a pena. subjetividades, manifestação gestalt induzida, ponte ontológica H-PNH, lentes defensivas sobreposicionais - veja o que o aríete nos deu e me diga que você prefere decifrar um problema do que derrubar a porta e pegar todo o ouro.</p> <p>O que mais há para dizer? controle.”</p> <p>– Memorando para registros pessoais, Bala Shimano, CEO-1, Exotic Materials Group</p>",
+    "mounts": [
+      "Main"
+    ],
+    "stats": {
+      "size": 1,
+      "stress": 4,
+      "structure": 4,
+      "armor": 0,
+      "hp": 2,
+      "evasion": 10,
+      "edef": 8,
+      "heatcap": 5,
+      "repcap": 2,
+      "sensor_range": 15,
+      "tech_attack": 1,
+      "save": 11,
+      "speed": 5,
+      "sp": 7
+    },
+    "traits": [
+      {
+        "name": "Escudo Tempestuoso",
+        "description": "O HP do Imperador não é aumentado pelo GRIT de seus pilotos. Em vez disso, no início de qualquer cena, o Imperador ganha SOBRE-ESCUDO igual a 6+GRIT. Este SOBRE-ESCUDO é atualizado sempre que o Imperador sofre danos na estrutura",
+        "bonuses": [
+          {
+            "id": "hp",
+            "val": "-{grit}"
+          }
+        ],
+        "synergies": [
+          {
+            "locations": [
+              "overshield"
+            ],
+            "detail": "O HP do Imperador não é aumentado pelo GRIT de seus pilotos. Em vez disso, no início de qualquer cena, o Imperador ganha SOBRE-ESCUDO igual a 6+GRIT. Este SOBRE-ESCUDO é atualizado sempre que o Imperador sofre danos na estrutura"
+          }
+        ]
+      },
+      {
+        "name": "Vestimenta Imperial",
+        "description": "Sempre que o Imperador concede SOBRE-ESCUDO a outro personagem, ele ganha a mesma quantidade de SOBRE-ESCUDO. Se o Imperador ganhar SOBRE-ESCUDO de qualquer fonte, incluindo esta característica, ele aumenta seu SOBRE-ESCUDO atual naquela quantidade em vez de substituí-lo. Seu SOBRE-ESCUDO não pode exceder o valor concedido pelo Storm Shield.",
+        "synergies": [
+          {
+            "locations": [
+              "overshield"
+            ],
+            "detail": "Sempre que o Imperador concede SOBRE-ESCUDO a outro personagem, ele ganha a mesma quantidade de SOBRE-ESCUDO. Se o Imperador ganhar SOBRE-ESCUDO de qualquer fonte, incluindo esta característica, ele aumenta seu SOBRE-ESCUDO atual naquela quantidade em vez de substituí-lo. Seu SOBRE-ESCUDO não pode exceder o valor concedido pelo Storm Shield."
+          }
+        ]
+      },
+      {
+        "name": "Presença Soberana",
+        "description": "1/rodada, quando o Imperador ataca um personagem, ele pode condenar esse personagem, forçando-o a fazer um salvamento de ENGENHARIA. Em caso de falha, o alvo sofre +1 de dano sempre que sofrer dano até o início do próximo turno do Imperador.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon",
+              "active_effects"
+            ],
+            "detail": "1/rodada, quando o Imperador ataca um personagem, ele pode condenar esse personagem, forçando-o a fazer um salvamento de ENGENHARIA. Em caso de falha, o alvo sofre +1 de dano sempre que sofrer dano até o início do próximo turno do Imperador."
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Darian Regalia",
+      "description": "",
+      "active_name": "Ápice de Xerxes",
+      "active_effect": "Pelo resto desta cena, qualquer mecha alvo de um ataque usando o Arco Arco Maratona libera um raio após o ataque ser resolvido, atingindo um personagem de sua escolha dentro do ALCANCE 3, que pode ser o personagem de onde ele se originou. Este raio causa 2 PA de dano (sem ataque ou salvamento) ou aumenta a SOBRE-ESCUDO do alvo em +2. O mesmo personagem pode ser atingido por vários raios.",
+      "activation": "Protocol",
+      "use": "Encounter",
+      "integrated": [
+        "mw_emperor_integrated"
+      ]
+    },
+    "data_type": "frame",
+    "aptitude": {},
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/emperor.png",
+    "license_id": "mf_emperor"
+  },
+  {
+    "id": "mf_black_witch_alt_orchidea",
+    "source": "SSC",
+    "variant": "Bruxa Negra",
+    "name": "Orquídea",
+    "mechtype": [
+      "Controller",
+      "Defender"
+    ],
+    "y_pos": 35.5,
+    "license_level": 2,
+    "description": "O Orchis é a lança e o escudo das companhias domésticas e constitui a maior parte das forças combatentes no espaço Barônico. Sua onipresença não desmente sua confiabilidade e durabilidade, nem seu status icônico como o mecanismo de linha dos baronatos. Devido a uma negociação comercial com o corpro Smith-Shimano, o Orchis é compatível com o esquema de licenciamento da Bruxa Negra e pode se apropriar da maioria de seus equipamentos e armamentos. Utilizando a antiga e robusta tecnologia de bloqueio magnético, o Orchis empunha um pesado escudo Scuta, reforçado para desviar o fogo recebido. Este escudo pode ser travado no lugar e apoiado contra outro escudo de sua própria espécie, criando uma parede tesselada de força impenetrável. As paredes de escudos de oitocentos metros de comprimento da guarda do trono, estampadas com os emblemas de suas casas, são uma visão icônica e aterrorizante na história barônica. Os kuirassers dos Baronatos decoram seus Orchii com heráldicas de casas, estandartes de guerra e troféus de conflitos passados, cada um deles o avatar resplandecente com as insígnias de um guerreiro condecorado.",
+    "mounts": [
+      "Main/Aux"
+    ],
+    "stats": {
+      "size": 1,
+      "stress": 4,
+      "structure": 4,
+      "armor": 1,
+      "hp": 8,
+      "evasion": 10,
+      "edef": 10,
+      "heatcap": 6,
+      "repcap": 4,
+      "sensor_range": 10,
+      "tech_attack": -1,
+      "save": 12,
+      "speed": 5,
+      "sp": 8
+    },
+    "traits": [
+      {
+        "name": "Parry Perfeito",
+        "description": "Os Orchis e todos os personagens aliados adjacentes têm IMUNIDADE a todos os danos e efeitos de ataques perdidos.",
+        "synergies": [
+          {
+            "locations": [
+              "active_effects"
+            ],
+            "detail": "Os Orchis e todos os personagens aliados adjacentes têm IMUNIDADE a todos os danos e efeitos de ataques perdidos."
+          }
+        ]
+      },
+      {
+        "name": "Guardião",
+        "description": "Personagens aliados adjacentes podem usar o Orchis como capa dura."
+      },
+      {
+        "name": "Guarda Real",
+        "description": "Quando um mecha aliado adjacente ao Orchis se move, o Orchis também pode se mover com aquele personagem, desde que não quebre a adjacência, refletindo o movimento desse personagem. O Orchis ainda é afetado por obstruções e, entre seus turnos, só pode se mover um número total de espaços com esta habilidade igual à sua VELOCIDADE +1. Este efeito não provoca reação e não provoca reações nem obedece ao engajamento."
+      }
+    ],
+    "core_system": {
+      "name": "Hélio",
+      "description": "“O homem que tomou as rédeas do aço e se tornou maior que o homem. O humilde, o primeiro, o maior, aquele que jogou o sol na cara de seus inimigos. IA! IA! Helion!“",
+      "active_name": "Hélio",
+      "active_effect": "Você lança seu escudo com um arremesso poderoso em um mecha (aliado ou hostil) dentro do Alcance 6, fazendo um ataque especial de Ram que não pode errar e empurra o alvo 3 espaços para trás em vez de 1. Isso pode fazer com que os personagens colidam com obstruções normalmente. Esta ação é <b>Eficiente</b> e devolve 1 Poder Central ao final de qualquer cena em que for usada.",
+      "activation": "Quick",
+      "passive_name": "Águia Caçadora",
+      "passive_effect": "1/rodada quando o Orchis faz com que um personagem colida com outro obstáculo ou personagem, você pode - além de quaisquer outros efeitos - lançar o escudo scuta do seu mecha naquele personagem, causando 3 de dano cinético e tornando-o incapaz de reagir até o final do próximo turno. O escudo então retorna para você. Este efeito não requer uma ação ou reação para ser ativado.",
+      "passive_actions": [
+        {
+          "name": "Águia Caçadora",
+          "activation": "Free",
+          "frequency": "1/round",
+          "detail": "1/rodada quando o Orchis faz com que um personagem colida com outro obstáculo ou personagem, você pode - além de quaisquer outros efeitos - lançar o escudo scuta do seu mecha naquele personagem, causando 3 de dano cinético e tornando-o incapaz de reagir até o final do próximo turno. O escudo então retorna para você. Este efeito não requer uma ação ou reação para ser ativado."
+        }
+      ]
+    },
+    "data_type": "frame",
+    "aptitude": {},
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/orchis.png",
+    "license_id": "mf_black_witch"
+  },
+  {
+    "id": "mf_minotaur_alt_wraith",
+    "source": "HORUS",
+    "variant": "Minotauro",
+    "name": "Calêndula",
+    "mechtype": [
+      "Controller"
+    ],
+    "y_pos": 12.5,
+    "license_level": 2,
+    "description": "Uma assinatura do Stygos Grammaton da Ordem Xenoglossia, a Royal Karrakin Foundries Calendula é derivada do grupo de padrões Minotauro lançado pela primeira vez pela HORUS. Estranhamente, não está claro a partir dos marcadores temporais se a base de código usada para criar a Calêndula foi criada separadamente, antes do contato com a União, apesar de ser quase idêntica à base de código do Minotauro.<br>A Calêndula usa as habilidades de manipulação espacial interna do Minotauro e as inverte, permitindo que pilotos experientes do mecha cortem um \"não-espaço\" amplamente considerado pelos teóricos da União como o Firmamento Áunico. Nesta zona intersticial cinzenta e sombria, a matéria aparece como uma névoa fluida e é facilmente separada.",
+    "mounts": [
+      "Main/Aux"
+    ],
+    "stats": {
+      "size": 1,
+      "stress": 4,
+      "structure": 4,
+      "armor": 2,
+      "hp": 7,
+      "evasion": 7,
+      "edef": 10,
+      "heatcap": 6,
+      "repcap": 3,
+      "sensor_range": 8,
+      "tech_attack": 1,
+      "save": 11,
+      "speed": 4,
+      "sp": 8
+    },
+    "traits": [
+      {
+        "name": "Escultor do Destino",
+        "description": "1/rodada, quando a Calêndula atinge um personagem com um ataque técnico, ela pode criar uma casca vazia em um espaço livre dentro do ALCANCE 3 de seu alvo. Cascas vazias são objetos INTANGÍVEIS que não causam obstrução. A casca tem o mesmo TAMANHO do alvo, tem IMUNIDADE a todos os danos e efeitos e emite uma aura BURST 2 enquanto ativa, afetando personagens intangíveis e tangíveis. Personagens hostis ficam LENTOS enquanto estiverem pelo menos parcialmente na área. A Calêndula pode criar qualquer número de cascas, que se desintegram no final da cena.",
+        "synergies": [
+          {
+            "locations": [
+              "tech_attack"
+            ],
+            "detail": "1/rodada, quando a Calêndula atinge um personagem com um ataque técnico, ela pode criar uma casca vazia em um espaço livre dentro do ALCANCE 3 de seu alvo. Cascas vazias são objetos INTANGÍVEIS que não causam obstrução. A casca tem o mesmo TAMANHO do alvo, tem IMUNIDADE a todos os danos e efeitos e emite uma aura BURST 2 enquanto ativa, afetando personagens intangíveis e tangíveis. Personagens hostis ficam LENTOS enquanto estiverem pelo menos parcialmente na área. A Calêndula pode criar qualquer número de cascas, que se desintegram no final da cena."
+          }
+        ],
+        "deployables": [
+          {
+            "name": "Casca do Vazio",
+            "type": "Void Husk",
+            "activation": "Free",
+            "instances": 1,
+            "evasion": "",
+            "edef": "",
+            "hp": "",
+            "detail": "A <b>casca vazia</b> é um objeto <b>intangível</b> que não causa obstrução. A casca é do mesmo tamanho do alvo, imune a todos os danos e efeitos, e emite uma aura Burst 2 enquanto ativa, afetando personagens intangíveis e tangíveis. Personagens hostis ficam LENTOS enquanto estiverem pelo menos parcialmente na área."
+          }
+        ]
+      },
+      {
+        "name": "Lei de Grammaton",
+        "description": "Personagens hostis retardados também são destruídos enquanto estiverem dentro do alcance 3 da Calêndula."
+      },
+      {
+        "name": "Manto Grammaton",
+        "description": "Como protocolo, a Calêndula pode se tornar INTANGÍVEL até o início do seu próximo turno.",
+        "actions": [
+          {
+            "name": "Manto Grammaton",
+            "activation": "Protocol",
+            "detail": "Como protocolo, a Calêndula pode se tornar INTANGÍVEL até o início do seu próximo turno."
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Execração dos Nomes dos Mortos Indignos",
+      "description": "\"Eu inscrevo o teu nome, eu te ameaço com a segunda morte. Eu mato o teu nome, e isso eu te mato novamente na vida após a morte.\"",
+      "active_name": "Pesando corações injustos",
+      "active_effect": "Um personagem hostil e um personagem aliado, ambos dentro do Alcance 5 e da linha de visão para você ou uma casca vazia, tornam-se INTANGÍVEIS até o final do seu próximo turno. Dois personagens devem ser escolhidos para que este efeito ocorra. Esta habilidade é <b>Eficiente</b> e devolverá 1 Ponto Central no final de qualquer cena em que esta habilidade tenha sido usada.",
+      "activation": "Quick",
+      "passive_name": "Execrar",
+      "passive_effect": "Ganhe a ação Execrar Tecnologia Rápida.",
+      "passive_actions": [
+        {
+          "name": "Execrar",
+          "activation": "Quick Tech",
+          "frequency": "1/round",
+          "detail": "1/rodada Você pode mirar em outro personagem na linha de visão dentro do Alcance 3 de uma casca vazia, banindo-o para um espaço intersticial. Personagens aliados podem escolher se serão ou não afetados, e personagens hostis podem evitar ser afetados ao obter sucesso em um salvamento de SISTEMAS. Personagens banidos existem em um reino cinza sombrio, tornando-os INTANGÍVEIS.<br>Este efeito dura até que o personagem banido se mova adjacente ou comece seu turno adjacente a uma casca vazia, qualquer um dos quais os retorna ao espaço físico e limpa INTANGÍVEL."
+        }
+      ]
+    },
+    "data_type": "frame",
+    "aptitude": {},
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/calendula.png",
+    "license_id": "mf_minotaur"
+  }
+]

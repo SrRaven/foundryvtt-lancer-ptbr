@@ -1,0 +1,358 @@
+[
+  {
+    "id": "ms_madrigal_precision_rifle",
+    "name": "Rifle de Precisão Madrigal",
+    "type": "Weapon",
+    "effect": "<p><b>Requisito</b>: Armas e equipamentos com “Madrigal” no nome só podem ser equipados se o Piloto estiver usando a “Carapaça de Embarque Madrigal”.</p>",
+    "tags": [
+      {
+        "id": "tg_accurate"
+      },
+      {
+        "id": "tg_ordnance"
+      },
+      {
+        "id": "tg_exotic"
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_pilot_weapon"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 15
+      }
+    ],
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": 8
+      }
+    ]
+  },
+  {
+    "id": "ms_madrigal_shoulder_launcher",
+    "name": "Lançador de Ombro Madrigal",
+    "type": "Weapon",
+    "effect": "<p><b>Requisito</b>: Armas e equipamentos com “Madrigal” no nome só podem ser equipados se o Piloto estiver usando a “Carapaça de Embarque Madrigal”.</p>",
+    "tags": [
+      {
+        "id": "tg_arcing"
+      },
+      {
+        "id": "tg_loading"
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_sidearm"
+      },
+      {
+        "id": "tg_exotic"
+      },
+      {
+        "id": "tg_pilot_weapon"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 10
+      },
+      {
+        "type": "Blast",
+        "val": 1
+      }
+    ],
+    "damage": [
+      {
+        "type": "Explosive",
+        "val": 5
+      }
+    ]
+  },
+  {
+    "id": "ms_madrigal_boarding_shotgun",
+    "name": "Espingarda de embarque Madrigal",
+    "type": "Weapon",
+    "effect": "<p><b>Requisito</b>: Armas e equipamentos com “Madrigal” no nome só podem ser equipados se o Piloto estiver usando a “Carapaça de Embarque Madrigal”.</p>",
+    "tags": [
+      {
+        "id": "tg_ap"
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_sidearm"
+      },
+      {
+        "id": "tg_exotic"
+      },
+      {
+        "id": "tg_pilot_weapon"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 3
+      }
+    ],
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": 5
+      }
+    ]
+  },
+  {
+    "id": "ms_madrigal_power_crusher",
+    "name": "Triturador de energia Madrigal",
+    "type": "Weapon",
+    "effect": "<p><b>Requisito</b>: Armas e equipamentos com “Madrigal” no nome só podem ser equipados se o piloto estiver usando a “Carapaça de Embarque Madrigal”.</p><p><b>Ao acertar</b>: o alvo fica imobilizado e prejudicado até o final do próximo turno.</p><p>Esta arma atinge automaticamente o terreno e causa 10 PA de dano cinético.</p>",
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_sidearm"
+      },
+      {
+        "id": "tg_exotic"
+      },
+      {
+        "id": "tg_pilot_weapon"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": 6
+      }
+    ]
+  },
+  {
+    "id": "ms_madrigal_railgun",
+    "name": "Canhão elétrico Madrigal",
+    "type": "Weapon",
+    "effect": "<p><b>Requisito</b>: Armas e equipamentos com “Madrigal” no nome só podem ser equipados se o Piloto estiver usando a “Carapaça de Embarque Madrigal”.</p>",
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 4
+      },
+      {
+        "id": "tg_sidearm"
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      },
+      {
+        "id": "tg_pilot_weapon"
+      }
+    ],
+    "range": [
+      {
+        "type": "Line",
+        "val": 8
+      }
+    ],
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": 4
+      }
+    ]
+  },
+  {
+    "id": "ms_madrigal_disruptor_grenades",
+    "name": "Granada Disruptora Madrigal",
+    "type": "Gear",
+    "effect": "<p><b>Requisito</b>: Armas e equipamentos com “Madrigal” no nome só podem ser equipados se o piloto estiver usando a “Carapaça de embarque de Madrigal”.</p><p>Se o seu piloto estiver a pé, você ganha a ação rápida Disruptor Grenade.</p>",
+    "actions": [
+      {
+        "name": "Granada Disruptora",
+        "activation": "Quick",
+        "detail": "Gaste uma carga para lançar uma granada disruptora dentro do Alcance 5. Personagens dentro do Impacto 1 ficam Lentos e Prejudicados até o final do próximo turno.",
+        "pilot": true
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 3
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      },
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "ms_madrigal_jump_system",
+    "name": "Sistema de salto Madrigal",
+    "type": "Gear",
+    "effect": "<p><b>Requisito</b>: Armas e equipamentos com “Madrigal” no nome só podem ser equipados se o piloto estiver usando a “Carapaça de embarque de Madrigal”.</p><p>Se o seu piloto estiver a pé, você poderá voar quando usar Impulsionar. Você deve terminar este movimento em solo sólido ou começará a cair.</p>",
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      },
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "ms_madrigal_thermal_visor",
+    "name": "Viseira Térmica Madrigal",
+    "type": "Gear",
+    "effect": "<p><b>Requisito</b>: Armas e equipamentos com “Madrigal” no nome só podem ser equipados se o piloto estiver usando a “Carapaça de embarque de Madrigal”.</p><p>Se o seu piloto estiver a pé, seus ataques ignoram a cobertura.</p>",
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      },
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "ms_madrigal_active_camo",
+    "name": "Madrigal Camuflagem Ativa",
+    "type": "Gear",
+    "effect": "<p><b>Requisito</b>: Armas e equipamentos com “Madrigal” no nome só podem ser equipados se o piloto estiver usando a “Carapaça de Embarque Madrigal”.</p><p>Se o seu piloto estiver a pé, ataques de longo alcance originados além do Alcance 3 tratam você como tendo Cobertura Dura.</p>",
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      },
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "ms_madrigal_personal_shield",
+    "name": "Escudo Pessoal Madrigal",
+    "type": "Gear",
+    "effect": "<p><b>Requisito</b>: Armas e equipamentos com “Madrigal” no nome só podem ser equipados se o piloto estiver usando a “Carapaça de embarque de Madrigal”.</p><p>Se o seu piloto estiver a pé, você ganha a reação Blindado.</p>",
+    "actions": [
+      {
+        "name": "Blindado",
+        "activation": "Reaction",
+        "frequency": "1/round",
+        "trigger": "Você sofre dano.",
+        "detail": "Você pode gastar uma carga para ganhar Resistência a esse dano.",
+        "pilot": true
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      },
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "ms_madrigal_shock_field",
+    "name": "Campo de Choque Madrigal",
+    "type": "Gear",
+    "effect": "<p><b>Requisito</b>: Armas e equipamentos com “Madrigal” no nome só podem ser equipados se o Piloto estiver usando a “Carapaça de Embarque Madrigal”.</p><p>Se o seu piloto estiver a pé, você ganha a ação rápida do Campo de Choque.</p>",
+    "actions": [
+      {
+        "name": "Campo de Choque",
+        "activation": "Quick",
+        "detail": "Você pode causar 3 de dano de Energia a todos os personagens adjacentes a você e encerrar todas as Agarras que o afetam.",
+        "pilot": true
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      },
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "ms_madrigal_boarding_carapace_armor",
+    "name": "Carapaça de Embarque Madrigal",
+    "type": "Armor",
+    "effect": "<p>Se um piloto usar a Carapaça de Embarque Madrigal, ele não poderá levar nenhuma arma ou equipamento de piloto que não tenha “Madrigal” no nome. Armas e equipamentos Madrigal só podem ser equipados por pilotos que usam a Carapaça de Embarque Madrigal.</p><p>Enquanto estiver usando a carapaça, você só poderá desmontar ou ejetar antes que seu mecha tenha agido durante o turno (excluindo protocolos).</p><p>Se você não estiver em seu mecha e ele estiver sendo controlado por outra pessoa ou uma IA, ele só poderá realizar uma única ação rápida e movimento padrão em cada um de seus turnos. Pode realizar protocolos e reações normalmente. Quando seu mecha se prepara durante esse período, ele também perde a ação rápida restante. Esses efeitos duram até você retomar o controle como um protocolo.</p><p>A Carapaça de Embarque Madrigal conta como um dos dois sistemas de equipamento exótico que você pode ter instalado ao mesmo tempo, mas as armas e equipamentos Madrigal não.</p>",
+    "description": "A linha Madrigal de trajes rígidos de proteção pessoal, fabricado pela Cyprian Industries, representa alguns dos melhores trajes de combate disponíveis no mercado. Projetado para realizar e defender ações de abordagem, o sistema Madrigal é modular e pode ser ajustado para enfrentar diversas situações táticas. Embora inferior aos hardsuits e mechas de embarque mais pesados ​​e dedicados, como o IPS-N Caliban e o Harrison Armory Kutuzov, o Madrigal ainda possui um grau impressionante de proteção pessoal sem sacrificar a mobilidade ou a agilidade. Compacto o suficiente para ser usado na cabine de um mecha, o Madrigal está lenta mas constantemente invadindo o mercado de hardsuits para pilotos. Sua proteção, armamentos e sistemas auxiliares superiores fazem dele uma escolha atraente para lanceiros em todos os lugares.",
+    "tags": [
+      {
+        "id": "tg_exotic"
+      },
+      {
+        "id": "tg_personal_armor"
+      }
+    ],
+    "bonuses": [
+      {
+        "id": "pilot_hp",
+        "val": 3
+      },
+      {
+        "id": "pilot_armor",
+        "val": 3
+      },
+      {
+        "id": "pilot_evasion",
+        "val": "7 + {grit}",
+        "replace": true
+      },
+      {
+        "id": "pilot_edef",
+        "val": "7 + {grit}",
+        "replace": true
+      },
+      {
+        "id": "pilot_speed",
+        "val": 4,
+        "replace": true
+      }
+    ]
+  }
+]

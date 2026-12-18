@@ -1,0 +1,128 @@
+[
+  {
+    "id": "pg_personal_shielding",
+    "name": "Blindagem Cinética Pessoal",
+    "type": "Armor",
+    "effect": "Enquanto esta armadura estiver ativa, você não poderá realizar ataques à distância. Quando você for atingido por uma arma de longo alcance, reduza o dano em 1d6. Se o dano não for reduzido a zero, o escudo queima e fica inutilizável até o próximo Descanso ou Reparo Completo.",
+    "description": "Os escudos cinéticos são uma escolha comum para defesa pessoal entre os nobres Karrakin. Apesar da falta de recursos considerados vitais pela maioria dos pilotos, como aumento de força, componentes de interface mecânica e proteção contra riscos ambientais, os escudos têm algumas vantagens notáveis ​​sobre os hardsuits. Mais importante ainda, os seus conjuntos geradores são compactos e facilmente ocultos, permitindo uma utilização discreta e proporcionando proteção com impacto mínimo nas escolhas de moda do utilizador.",
+    "bonuses": [
+      {
+        "id": "pilot_hp",
+        "val": 0
+      },
+      {
+        "id": "pilot_evasion",
+        "val": 10,
+        "replace": true
+      },
+      {
+        "id": "pilot_edef",
+        "val": 10,
+        "replace": true
+      },
+      {
+        "id": "pilot_speed",
+        "val": 4,
+        "replace": true
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_shield"
+      }
+    ]
+  },
+  {
+    "id": "pg_monofilament_rapier",
+    "name": "Rapier Monofilamento",
+    "type": "Weapon",
+    "description": "Uma lâmina de monofilamento suportada em campo com design Smith-Shimano capaz de cortar armaduras, escudos e outras armas com facilidade. Essas espadas são proibidas em duelos formais, mas continuam sendo a arma preferida daqueles que valorizam a eficiência acima do decoro.",
+    "tags": [
+      {
+        "id": "tg_pilot_weapon"
+      },
+      {
+        "id": "tg_ap"
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "damage": [
+      {
+        "type": "kinetic",
+        "val": 2
+      }
+    ]
+  },
+  {
+    "id": "pg_hardlight_knives",
+    "name": "As Lâminas do Lobo",
+    "type": "Weapon",
+    "description": "Essas facas de peso estranho foram roubadas de um temido pirata. Sem treinamento adequado, eles são tão perigosos para o usuário quanto para o alvo.",
+    "tags": [
+      {
+        "id": "tg_pilot_weapon"
+      },
+      {
+        "id": "tg_sidearm"
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "damage": [
+      {
+        "type": "burn",
+        "val": 1
+      }
+    ]
+  },
+  {
+    "id": "pg_blue_blood",
+    "name": "O Sangue Azul de Pangloss",
+    "type": "Gear",
+    "description": "Um líquido medicinal lendário criado pela Ordem Xenoglossia. O Sangue Azul de Pangloss concede visões precognitivas aos seus usuários, uma habilidade que os Augurs passam a vida inteira aprendendo a usar em todo o seu potencial. O uso prolongado causa esterilidade e uma estranha coloração azulada nos lábios, língua e extremidades. O Sangue Azul de Pangloss é impossível de reproduzir sem acesso à flora específica de Begi e às técnicas secretas de destilação do Xenoglossário. A menos que um PC tenha ambos, ele só poderá ser adquirido como reserva de uso limitado (a um custo extraordinário). Aqueles que roubam ou abusam do Sangue Azul muitas vezes se tornam alvos do Stygos Grammaton.",
+    "actions": [
+      {
+        "name": "Beba Sangue Azul",
+        "activation": "Quick",
+        "detail": "Gaste uma carga para obter insights estranhos e imprevisíveis sobre o futuro. Essas visões concedem a você +1 de Precisão em todos os testes de perícia pelo resto desta cena ao agir de acordo com as informações que revelam, e podem ter efeitos adicionais a critério do Mestre.",
+        "pilot": true
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_gear"
+      },
+      {
+        "id": "tg_limited",
+        "val": 1
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ]
+  }
+]

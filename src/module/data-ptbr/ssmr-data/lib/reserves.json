@@ -1,0 +1,111 @@
+[
+  {
+    "id": "reserve_esus_eyes_occular_apparatus",
+    "name": "Aparelho ocular dos olhos de Esu",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "No início do combate você pode optar por ativar este equipamento, permitindo ignorar os status Oculto e Invisível dos personagens hostis durante o combate. Após o uso, este equipamento é destruído."
+  },
+  {
+    "id": "reserve_compulsory_scope_upgrade",
+    "name": "Atualização obrigatória do escopo",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "No início do combate você pode optar por ativar este equipamento. Sempre que você errar um ataque à distância, você ganha +1 de Precisão na sua próxima jogada de ataque à distância feita no mesmo turno. Após o uso, este equipamento é destruído.",
+    "synergies": [
+      {
+        "locations": [
+          "weapon"
+        ],
+        "weapon_types": [
+          "Rifle",
+          "Cannon",
+          "Launcher",
+          "CQB",
+          "Nexus"
+        ],
+        "weapon_sizes": [
+          "any"
+        ],
+        "detail": "Sempre que você errar um ataque à distância, você ganha +1 de Precisão na sua próxima jogada de ataque à distância feita no mesmo turno."
+      }
+    ]
+  },
+  {
+    "id": "reserve_aganju_tower",
+    "name": "Torre Aganju",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "Depois de ser atingido por um ataque à distância ou corpo a corpo, você pode optar por reduzir o dano a 0. Após o uso, este equipamento é destruído."
+  },
+  {
+    "id": "reserve_oba_liquidmetal_cloak",
+    "name": "Capa de metal líquido Oba",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "Esta capa em escala mecânica dá ao seu mecha +2 de Evasão até que este equipamento seja destruído. Ao sofrer danos na estrutura, este equipamento é destruído.",
+    "bonuses": [
+      {
+        "id": "evasion",
+        "val": 2
+      }
+    ]
+  },
+  {
+    "id": "reserve_the_backpack",
+    "name": "A mochila",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "No início do combate, você pode posicionar até quatro drones mochila em espaços livres adjacentes a você.",
+    "deployables": [
+      {
+        "name": "Drone de mochila",
+        "type": "Drone",
+        "size": 0.5,
+        "hp": 1,
+        "edef": 10,
+        "evasion": 10,
+        "detail": "Você ganha um turno adicional que só pode ser usado para operar um desses drones. Eles só podem se mover até 5 espaços por turno e, como uma ação completa, podem restaurar metade do HP de um mecha ou eliminar metade de seu calor quando adjacente. Depois que um drone de mochila usa sua ação completa, ele é imediatamente destruído e, uma vez que todos os drones de mochila são destruídos ou a missão termina, este equipamento é destruído.",
+        "actions": [
+          {
+            "name": "Reparação de drones de mochila",
+            "activation": "Full",
+            "frequency": "1/round",
+            "detail": "Escolha um mecha adjacente ao Backpack Drone. Restaure metade do HP desse mecha ou limpe metade de seu calor. Depois que um drone mochila usa essa ação completa, ele é imediatamente destruído."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "reserve_oguns_powerarm",
+    "name": "Arma de poder de Ogun",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "1/rodada, quando você Golpear ou Agarrar, você causa +1d6 de dano cinético ao acertar e Ataques Improvisados ​​causam +1d6 de dano adicional. Ao sofrer danos na estrutura, este equipamento é destruído.",
+    "synergies": [
+      {
+        "locations": [
+          "grapple",
+          "ram",
+          "improvised_attack"
+        ],
+        "detail": "1/rodada, quando você Golpear ou Agarrar, você causa +1d6 de dano cinético ao acertar e Ataques Improvisados ​​causam +1d6 de dano adicional."
+      }
+    ]
+  },
+  {
+    "id": "reserve_souled_out_class_vi_anti_materiel_rifle",
+    "name": "Rifle Anti-Material Classe VI Souled Out",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "Como uma ação completa antes de fazer qualquer coisa além de protocolos em seu turno, você pode fazer um ataque à distância com esta arma em um personagem dentro da linha de visão e Alcance 20. Ao acertar, eles sofrem 3d6 de dano cinético. Depois de disparar esta arma, jogue um d20: em 10 ou menos, sofra 1d3 de dano explosivo quando o rifle explodir e for destruído.",
+    "actions": [
+      {
+        "name": "Rifle Anti-Material Classe VI Souled Out",
+        "activation": "Full",
+        "detail": "Como uma ação completa antes de fazer qualquer coisa além de protocolos em seu turno, você pode fazer um ataque à distância com esta arma em um personagem dentro da linha de visão e Alcance 20. Ao acertar, eles sofrem 3d6 de dano cinético. Depois de disparar esta arma, jogue um d20: em 10 ou menos, sofra 1d3 de dano explosivo quando o rifle explodir e for destruído."
+      }
+    ]
+  }
+]

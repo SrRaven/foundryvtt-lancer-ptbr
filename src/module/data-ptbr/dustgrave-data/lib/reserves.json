@@ -1,0 +1,418 @@
+[
+  {
+    "id": "reserve_military_grade_jetpack",
+    "name": "Jetpack de nível militar",
+    "type": "Tactical",
+    "label": "Recurso",
+    "description": "Pode ser acoplado a qualquer hardsuit, permitindo que o usuário voe quando se move ou IMPULSIONAR."
+  },
+  {
+    "id": "reserve_incendiary_ammo_pilot_scale",
+    "name": "Munição Incendiária (Escala Piloto)",
+    "type": "Tactical",
+    "label": "Recurso",
+    "description": "Altera o tipo de dano de uma arma em escala piloto para QUEIMADURA.",
+    "synergies": [
+      {
+        "locations": [
+          "pilot_weapon"
+        ],
+        "detail": "Altera o tipo de dano de uma arma em escala piloto para QUEIMADURA."
+      }
+    ]
+  },
+  {
+    "id": "reserve_pneumatic_enhancer",
+    "name": "Intensificador Pneumático",
+    "type": "Tactical",
+    "label": "Recurso",
+    "description": "Suas armas HEAVY A/C em escala piloto ganham o seguinte: Ao acertar: o alvo é derrubado.",
+    "synergies": [
+      {
+        "locations": [
+          "pilot_weapon"
+        ],
+        "detail": "Suas armas HEAVY A/C em escala piloto ganham o seguinte: Ao acertar: o alvo é derrubado."
+      }
+    ]
+  },
+  {
+    "id": "reserve_sniper_scope",
+    "name": "Mira de atirador",
+    "type": "Tactical",
+    "label": "Recurso",
+    "description": "Suas armas exclusivas em escala piloto ganham +5 de ALCANCE.",
+    "synergies": [
+      {
+        "locations": [
+          "pilot_weapon"
+        ],
+        "detail": "Suas armas exclusivas em escala piloto ganham +5 de ALCANCE."
+      }
+    ]
+  },
+  {
+    "id": "reserve_devastator_grenades",
+    "name": "Granadas Devastadoras",
+    "type": "Tactical",
+    "label": "Recurso",
+    "description": "Suas granadas de fragmentação causam +2 de dano."
+  },
+  {
+    "id": "reserve_junker_exo_rig",
+    "name": "Junker Exo Rig",
+    "type": "Tactical",
+    "label": "Recurso",
+    "description": "Você ganha +1 PRECISÃO para JÓQUEI."
+  },
+  {
+    "id": "reserve_crash_cushions",
+    "name": "Almofadas de colisão",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "1/missão: Quando você ficar ATORDOADO, você pode ativar isso para não ficar ATORDOADO."
+  },
+  {
+    "id": "reserve_personal_cloak",
+    "name": "Capa Pessoal",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "1/missão: Como protocolo, você fica INVISÍVEL até o início do seu próximo turno.",
+    "actions": [
+      {
+        "name": "Capa Pessoal",
+        "activation": "Protocol",
+        "detail": "Torne-se INVISÍVEL até o início do seu próximo turno.",
+        "frequency": "1/mission"
+      }
+    ]
+  },
+  {
+    "id": "reserve_precision_targeting_software",
+    "name": "Software de segmentação de precisão",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "1/missão: Depois de acertar um ataque, você pode ativar isso para tornar o ataque crítico.",
+    "synergies": [
+      {
+        "locations": [
+          "weapon"
+        ],
+        "weapon_types": [
+          "any"
+        ],
+        "detail": "1/missão: Depois de acertar um ataque, você pode ativar isso para tornar o ataque crítico."
+      }
+    ]
+  },
+  {
+    "id": "reserve_frostfang_servos",
+    "name": "Servos Presas de Gelo",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "1/missão: IMPULSIONAR como uma ação livre.",
+    "actions": [
+      {
+        "name": "Servos Presas de Gelo",
+        "activation": "Free",
+        "detail": "IMPULSIONAR como uma ação livre.",
+        "frequency": "1/mission"
+      }
+    ],
+    "synergies": [
+      {
+        "locations": [
+          "boost"
+        ],
+        "detail": "1/missão: IMPULSIONAR como uma ação livre."
+      }
+    ]
+  },
+  {
+    "id": "reserve_gyro_stabilizers",
+    "name": "Estabilizadores giroscópios",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "1/missão: Como protocolo, trate todas as suas armas como se não fossem ARTILHARIA pelo resto do turno.",
+    "actions": [
+      {
+        "name": "Estabilizadores giroscópios",
+        "activation": "Protocol",
+        "detail": "Trate todas as suas armas como se não fossem ARTILHARIA pelo resto do turno.",
+        "frequency": "1/mission"
+      }
+    ],
+    "synergies": [
+      {
+        "locations": [
+          "weapon"
+        ],
+        "detail": "1/missão: Como protocolo, trate todas as suas armas como se não fossem ARTILHARIA pelo resto do turno."
+      }
+    ]
+  },
+  {
+    "id": "reserve_high_speed_loader",
+    "name": "Carregador de alta velocidade",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "1/missão: Recarregar todas as armas como uma ação livre.",
+    "actions": [
+      {
+        "name": "Carregador de alta velocidade",
+        "activation": "Free",
+        "detail": "Recarregue todas as armas como uma ação livre.",
+        "frequency": "1/mission"
+      }
+    ]
+  },
+  {
+    "id": "reserve_system_flayer",
+    "name": "Esfolador do Sistema",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "1/missão: Depois de acertar com INVADE, você pode ativar isso para lidar com +4 Heat.",
+    "synergies": [
+      {
+        "locations": [
+          "tech_attack"
+        ],
+        "detail": "1/missão: Depois de acertar com INVADE, você pode ativar isso para lidar com +4 Heat."
+      }
+    ]
+  },
+  {
+    "id": "emergency_coolant_reservoir",
+    "name": "Reservatório de refrigerante de emergência",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "1/missão: Conclua EXPOSED como uma ação livre.",
+    "actions": [
+      {
+        "name": "Reservatório de refrigerante de emergência",
+        "activation": "Free",
+        "detail": "Limpe EXPOSTO como uma ação livre.",
+        "frequency": "1/mission"
+      }
+    ]
+  },
+  {
+    "id": "reserve_ic_blinkpack",
+    "name": "Pacote de pisca-pisca IC",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "1/missão: Como protocolo, você pode se teletransportar sempre que se mover pelo resto do seu turno.",
+    "actions": [
+      {
+        "name": "Pacote de pisca-pisca IC",
+        "activation": "Protocol",
+        "detail": "Como protocolo, você pode se teletransportar sempre que se mover pelo resto do seu turno.",
+        "frequency": "1/mission"
+      }
+    ],
+    "synergies": [
+      {
+        "locations": [
+          "move"
+        ],
+        "detail": "1/missão: Como protocolo, você pode se teletransportar sempre que se mover pelo resto do seu turno."
+      }
+    ]
+  },
+  {
+    "id": "reserve_explosive_knuckles",
+    "name": "Juntas Explosivas",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "1/missão: Depois de acertar com EMPURRAR, você pode ativá-lo para causar 6 de dano explosivo.",
+    "synergies": [
+      {
+        "locations": [
+          "ram"
+        ],
+        "detail": "1/missão: Depois de acertar com EMPURRAR, você pode ativá-lo para causar 6 de dano explosivo."
+      }
+    ]
+  },
+  {
+    "id": "reserve_ultra_high_penetrator_rounds",
+    "name": "Rodadas de penetração ultra-alta",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "1/missão: Depois de acertar um ataque à distância, você pode ativar esta opção para declarar que o dano do ataque não pode ser reduzido.",
+    "synergies": [
+      {
+        "locations": [
+          "weapon"
+        ],
+        "weapon_types": [
+          "any"
+        ],
+        "detail": "1/missão: Depois de acertar um ataque à distância, você pode ativar esta opção para declarar que o dano do ataque não pode ser reduzido."
+      }
+    ]
+  },
+  {
+    "id": "reserve_run_off_energy_converter",
+    "name": "Conversor de energia de escoamento",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "1/missão: Ao usar seu CORE POWER, você pode ativá-lo para gerar uma aura de relâmpago BURST 4. Personagens hostis na área sofrem 4 de dano de energia.",
+    "synergies": [
+      {
+        "locations": [
+          "core_power"
+        ],
+        "detail": "1/missão: Ao usar seu CORE POWER, você pode ativá-lo para gerar uma aura de relâmpago BURST 4. Personagens hostis na área sofrem 4 de dano de energia."
+      }
+    ]
+  },
+  {
+    "id": "reserve_system_backup",
+    "name": "Backup do sistema",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "1/missão: Quando forçado a salvar ou verificar, você pode ativar isso para ter sucesso automaticamente.",
+    "synergies": [
+      {
+        "locations": [
+          "skill_check"
+        ],
+        "detail": "1/missão: Quando forçado a salvar ou verificar, você pode ativar isso para ter sucesso automaticamente."
+      }
+    ]
+  },
+  {
+    "id": "reserve_field_marshal_comp_con",
+    "name": "Comp/Con “Marechal de Campo”",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "1/missão: Como uma ação rápida, até dois personagens aliados dentro dos SENSORES podem realizar imediatamente uma única ação rápida como reação.",
+    "actions": [
+      {
+        "name": "Comp/Con “Marechal de Campo”",
+        "activation": "Quick",
+        "detail": "Como uma ação rápida, até dois personagens aliados dentro dos SENSORES podem realizar imediatamente uma única ação rápida como reação.",
+        "frequency": "1/mission"
+      }
+    ]
+  },
+  {
+    "id": "reserve_retractable_slab_shields",
+    "name": "Escudos de laje retráteis",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "1/missão: Como protocolo, você fica IMOBILIZADO até o início do seu próximo turno e ganha RESISTÊNCIA a todos os danos pela mesma duração.",
+    "actions": [
+      {
+        "name": "Escudos de laje retráteis",
+        "activation": "Protocol",
+        "detail": "Como protocolo, você fica IMOBILIZADO até o início do seu próximo turno e ganha RESISTÊNCIA a todos os danos pela mesma duração.",
+        "frequency": "1/mission"
+      }
+    ]
+  },
+  {
+    "id": "reserve_automated_reflex_suite",
+    "name": "Conjunto de reflexos automatizados",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "1/missão: Quando você é atingido por um ataque, você pode errar o ataque como reação.",
+    "actions": [
+      {
+        "name": "Conjunto de reflexos automatizados",
+        "activation": "Reaction",
+        "trigger": "Você é atingido por um ataque.",
+        "detail": "O ataque erra automaticamente.",
+        "frequency": "1/mission"
+      }
+    ]
+  },
+  {
+    "id": "reserve_bubble_active_personal_shield",
+    "name": "Escudo Pessoal Ativo “Bolha”",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "1/missão: Como protocolo, ganhe 4+GRIT SOBRE-ESCUDO.",
+    "actions": [
+      {
+        "name": "Escudo Pessoal Ativo “Bolha”",
+        "activation": "Protocol",
+        "detail": "Como protocolo, ganhe 4+GRIT SOBRE-ESCUDO.",
+        "frequency": "1/mission"
+      }
+    ],
+    "synergies": [
+      {
+        "locations": [
+          "overshield"
+        ],
+        "detail": "1/missão: Como protocolo, ganhe 4+GRIT SOBRE-ESCUDO."
+      }
+    ]
+  },
+  {
+    "id": "reserve_thermal_optics",
+    "name": "Óptica Térmica",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "1/missão: Como protocolo, você pode ativar esta opção para ignorar a cobertura até o final do seu turno.",
+    "actions": [
+      {
+        "name": "Óptica Térmica",
+        "activation": "Protocol",
+        "detail": "Como protocolo, você pode ativar isso para ignorar a cobertura até o final do seu turno.",
+        "frequency": "1/mission"
+      }
+    ],
+    "synergies": [
+      {
+        "locations": [
+          "weapon"
+        ],
+        "weapon_types": [
+          "any"
+        ],
+        "detail": "Como protocolo, você pode ativar isso para ignorar a cobertura até o final do seu turno."
+      }
+    ]
+  },
+  {
+    "id": "reserve_strain_resistant_actuator",
+    "name": "Atuador resistente à tensão",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "1/missão: Ao usar o SUPORTAR, você pode ativá-lo para não sofrer efeitos prejudiciais ao fazê-lo.",
+    "synergies": [
+      {
+        "locations": [
+          "brace"
+        ],
+        "detail": "1/missão: Ao usar o SUPORTAR, você pode ativá-lo para não sofrer efeitos prejudiciais ao fazê-lo."
+      }
+    ]
+  },
+  {
+    "id": "reserve_hyper_spec_fuel_canister",
+    "name": "Vasilha de Combustível Hyper-Spec",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "1/missão: Como protocolo, você pode ativar isto para ganhar +1 PRECISÃO em todos os ataques, salvamentos e testes até o início do seu próximo turno.",
+    "actions": [
+      {
+        "name": "Vasilha de Combustível Hyper-Spec",
+        "activation": "Protocol",
+        "detail": "Como protocolo, você pode ativar isso para ganhar +1 de PRECISÃO em todos os ataques, salvamentos e testes até o início do seu próximo turno.",
+        "frequency": "1/mission"
+      }
+    ],
+    "synergies": [
+      {
+        "locations": [
+          "skill_check"
+        ],
+        "detail": "1/missão: Quando forçado a salvar ou verificar, você pode ativar isso para ter sucesso automaticamente."
+      }
+    ]
+  }
+]

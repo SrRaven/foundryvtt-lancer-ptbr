@@ -1,0 +1,96 @@
+[
+  {
+    "id": "t_spaceborn",
+    "name": "Espaçonato",
+    "terse": "Melhore sua mobilidade e ganhe um conjunto EVA integrado",
+    "description": "Você é especialista em plantar os pés onde quer que os encontre – até mesmo em nada. Em lugares onde as pessoas nascidas na região têm dificuldade em manter o almoço baixo, você prospera. Qual é o caminho para cima? Você decide",
+    "ranks": [
+      {
+        "name": "Casa no Vazio",
+        "description": "Todos os seus mechas que você constrói vêm com recursos EVA integrados, o que significa que você não sofre penalidades ao operar debaixo d’água ou em ambientes de gravidade zero. Como uma ação rápida, você pode desviar energia para este componente para voar 3 espaços e receber Calor igual ao Tamanho do seu mecha + 1, embora você deva pousar no final deste movimento ou cairá.",
+        "integrated": [
+          "ms_spaceborn_1"
+        ]
+      },
+      {
+        "name": "Pernas do Mar",
+        "description": "1/rodada, quando seu mecha é movido involuntariamente pelo ataque de outro personagem ou por falhar em um salvamento forçado por outro personagem, você pode escolher a direção em que se move. Além disso, quando seu mecha passar de Pronado, você poderá se mover 2 espaços em qualquer direção como uma ação livre. Este movimento ignora o engajamento e não provoca reações"
+      },
+      {
+        "name": "Sucateiro",
+        "description": "1/rodada, quando seu mecha atinge um personagem com um ataque corpo a corpo, ele pode imediatamente dar a esse personagem +1 de Dificuldade em todos os testes ou salvamentos para evitar Empurrão, Propensão, Lentidão ou Imobilização até o final do próximo turno, incluindo quaisquer efeitos que façam parte do ataque desencadeador.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Melee"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "1/rodada, quando seu mecha atinge um personagem com um ataque corpo a corpo, ele pode imediatamente dar a esse personagem +1 de Dificuldade em todos os testes ou salvamentos para evitar Empurrão, Propensão, Lentidão ou Imobilização até o final do próximo turno, incluindo quaisquer efeitos que façam parte do ataque desencadeador."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_black_thumb",
+    "name": "Polegar Preto",
+    "terse": "Monte seu mecha para consertá-lo durante o combate",
+    "description": "Você está acostumado com a engenharia de estações – o tipo que regularmente exige rastejar por aberturas de ventilação assustadoramente apertadas, passar por canos de vapor fervendo e bater em finas placas de metal que ficam entre você e a morte certa. Depois disso, um pouco de engenharia de combate não é nada.",
+    "ranks": [
+      {
+        "name": "Carne para Metal",
+        "description": "Você trata DESMONTAR como uma ação rápida em vez de uma ação completa. Ao DESMONTAR, seu piloto ganha um escudo pessoal. Na próxima vez que seu piloto sofrer dano, reduza esse dano para 0 e o escudo se dispersará. Caso contrário, ele se dispersará no final da cena. Você só pode ter um escudo pessoal por vez, e quaisquer escudos criados substituem o último.",
+        "actions": [
+          {
+            "name": "Desmontagem do polegar preto",
+            "activation": "Quick",
+            "detail": "Desmonte conforme a ação normal de Desmontar. Ao DESMONTAR, seu piloto ganha um escudo pessoal. Na próxima vez que seu piloto sofrer dano, reduza esse dano para 0 e o escudo se dispersará. Caso contrário, ele se dispersará no final da cena. Você só pode ter um escudo pessoal por vez, e quaisquer escudos criados substituem o último.",
+            "synergy_locations": [
+              "dismount"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rodeio",
+        "description": "<p>Como protocolo, você desiste dos controles, abre a escotilha do seu mecha e sai parcialmente, iniciando um BLACK THUMB RODEO e ganhando um escudo pessoal (como acima). Durante o rodeio, seu piloto fica imune a movimentos involuntários, ocupa o espaço do seu mecha e se move quando ele se move. Isso não conta como DESMONTAR e o mecha não pode ser controlado externamente, então ele ficará inativo a menos que seja capaz de agir de forma independente (por exemplo, se tiver um PNH que recebeu controle, o que você pode fazer como parte deste protocolo). <br>Durante o rodeio, seu piloto se torna um alvo válido e pode sofrer danos normalmente. Se você perder seu escudo pessoal por qualquer motivo, você será imediatamente forçado a voltar para dentro de seu mecha, encerrando o efeito, e não poderá iniciar um rodeio novamente no turno seguinte. Você também pode encerrar um rodeio com uma ação rápida em qualquer um dos seus turnos. <br>Enquanto estiver no rodeio, seu piloto só poderá realizar as ações de <b>Extinguir</b>, <b>Reparo de Campo</b> ou <b>Ventilação da Plataforma</b> concedidas pelo Black Thumb.",
+        "actions": [
+          {
+            "name": "Rodeio do Polegar Negro",
+            "activation": "Protocol",
+            "detail": "Ganhe um <b>escudo pessoal</b> (como de Carne para Metal). Durante o rodeio, seu piloto fica imune a movimentos involuntários, ocupa o espaço do seu mecha e se move quando ele se move. Isso não conta como DESMONTAR e o mecha não pode ser controlado de fora, então ele ficará inativo, a menos que seja capaz de agir de forma independente (por exemplo, se tiver um PNH que recebeu controle, o que você pode fazer como parte deste protocolo).<br>Enquanto estiver no rodeio, seu piloto se torna um alvo válido e pode sofrer danos normalmente. Se você perder seu escudo pessoal por qualquer motivo, você será imediatamente forçado a voltar para dentro de seu mecha, encerrando o efeito, e não poderá iniciar um rodeio novamente no turno seguinte. Você também pode encerrar um rodeio com uma ação rápida em qualquer um de seus turnos.<br>Enquanto estiver no rodeio, seu piloto só pode realizar as ações <b>Extinguir</b>, <b>Reparar Campo</b> ou <b>Abrir Ventilação</b> concedidas pelo Polegar Negro."
+          },
+          {
+            "name": "Fim do Rodeio do Polegar Negro",
+            "activation": "Quick",
+            "detail": "Encerre seu atual Black Thumb Rodeo."
+          },
+          {
+            "name": "BT: Extinguir",
+            "activation": "Full",
+            "detail": "Você elimina imediatamente todas as queimaduras que afetam seu mecha e ele ganha resistência a queimaduras até o início do seu próximo turno. Condições que foram autoinfligidas não podem ser eliminadas com esta ação."
+          },
+          {
+            "name": "BT: Reparo em campo",
+            "activation": "Full",
+            "detail": "Seu mecha ganha Sobre-escudo 2 e elimina Lentidão ou Imobilização. Condições que foram autoinfligidas não podem ser eliminadas com esta ação."
+          },
+          {
+            "name": "BT: Ventiladores da plataforma",
+            "activation": "Full",
+            "detail": "Seu mecha elimina 2 Calores e elimina Prejudicado ou Atolado. Condições que foram autoinfligidas não podem ser eliminadas com esta ação."
+          }
+        ]
+      },
+      {
+        "name": "Mestre de rodeio",
+        "description": "Suas ações do Black Thumb podem ser usadas em mechas aliados adjacentes."
+      }
+    ]
+  }
+]

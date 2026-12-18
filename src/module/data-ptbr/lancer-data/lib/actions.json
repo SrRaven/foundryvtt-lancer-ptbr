@@ -1,0 +1,464 @@
+[
+  {
+    "id": "act_move",
+    "name": "Movimento",
+    "activation": "Move",
+    "terse": "Mova seu personagem até a sua Velocidade em qualquer direção.",
+    "detail": "Em seu turno, os personagens podem sempre mover uma quantidade de espaços igual à sua VELOCIDADE, além de qualquer outra ação. Isso é chamado de movimento padrão para distinguir do movimento fornecido por sistemas ou talentos.<br>Um personagem só conta como movendo se mover-se 1 ou mais espaços.<br>Personagens podem se mover para dentro de qualquer espaço adjacente, mesmo diagonalmente, desde que o espaço não esteja ocupado por uma obstrução (e que seja um para o qual normalmente poderiam se mover - por exemplo, personagens não podem mover-se direto para cima, a menos que possam voar). Existem diversos fatores que podem afetar o movimento, detalhados aqui.",
+    "pilot": true,
+    "mech": true,
+    "hide_active": true
+  },
+  {
+    "id": "act_overcharge",
+    "name": "Sobrecarregar",
+    "activation": "Free",
+    "terse": "SOBRECARREGAR permite que você realize imediatamente qualquer ação rápida de sua escolha como uma Ação Livre, mesmo uma que você já tenha feito neste turno.",
+    "detail": "Quando SOBRECARREGAR, você brevemente leva seu mecha além das especificações de fábrica para receber uma vantagem tática. Momentos de ação intensa não vão taxar muito os sistemas do mecha, mas ação constante além dos limites prescritos tem seu preço.<br>Uma vez por turno, você pode SOBRECARREGAR seu mecha, permitindo fazer qualquer ação rápida como uma ação livre – mesmo que sejam ações que já foram feitas neste turno.<br>Na primeira vez que SOBRECARREGAR, você sofre 1 de calor.<br>Na segunda vez que SOBRECARREGAR, você sofre 1d3 de calor.<br>Na terceira vez, você sofre 1d6 de calor, e toda vez após isso você sofre 1d6+4 de calor.<br>Um REPARO COMPLETO reinicia essa contagem.",
+    "synergy_locations": [
+      "overcharge"
+    ],
+    "confirm": [
+      "LIMITADOR DO REATOR DESATIVADO. AUMENTANDO AS TEMPERATURAS CENTRAIS."
+    ]
+  },
+  {
+    "id": "act_skirmish",
+    "name": "Alvejar",
+    "activation": "Quick",
+    "terse": "Ataque com uma única arma. Além do seu ataque primário, você também pode atacar com uma arma Auxiliar diferente no mesmo encaixe.",
+    "detail": "Quando você ALVEJA, você ataca com uma única arma.<br>Para ALVEJAR, escolha uma arma e um alvo válido dentro do ALCANCE (ou AMEAÇA) e então faça um ataque.<br>• Além do seu ataque primário, você também pode atacar com uma arma AUXILIAR diferente no mesmo encaixe. Essa arma não causa dano bônus.<br>• Armas SUPERPESADAS são volumosas demais para usar ao ALVEJAR, e só podem ser disparadas como parte de uma BARRAGEM."
+  },
+  {
+    "id": "act_boost",
+    "name": "Impulsionar",
+    "activation": "Quick",
+    "terse": "Faça um movimento extra de pelo menos 1 espaço, até a sua VELOCIDADE.",
+    "detail": "Quando você IMPULSIONA, você se move pelo menos 1 espaço, até a sua VELOCIDADE. Isso permite que você faça um movimento adicional, além do seu movimento padrão. Certos talentos e sistemas só podem ser usados quando você IMPULSIONA, não quando faz um movimento padrão.",
+    "synergy_locations": [
+      "boost"
+    ],
+    "confirm": [
+      "ENERGIA REDIRECIONADA."
+    ],
+    "mech": true,
+    "pilot": true
+  },
+  {
+    "id": "act_ram",
+    "name": "Empurrar",
+    "activation": "Quick",
+    "terse": "Tente derrubar ou empurrar seu alvo. Em um sucesso, o alvo fica <b>Prostrado</b> e você pode escolher empurrá-lo um espaço para trás.",
+    "detail": "Quando você EMPURRA, você faz um ataque corpo a corpo com o objetivo de derrubar ou empurrar um alvo.<br>Para EMPURRAR, faça um ataque corpo a corpo contra um personagem adjacente do mesmo TAMANHO ou menor que você. Em um sucesso, seu alvo fica PROSTRADO e você também pode escolher empurrá-lo um espaço para trás, na direção oposta a você.",
+    "synergy_locations": [
+      "ram"
+    ],
+    "confirm": [
+      "MANOBRA CONFIRMADA.",
+      "AVISO: PROXIMIDADE.",
+      "AVISO: COLISÃO IMINENTE"
+    ]
+  },
+  {
+    "id": "act_grapple",
+    "name": "Agarrar",
+    "activation": "Quick",
+    "terse": "Tente segurar seu alvo, potencialmente o imobilizando ou montando nele.",
+    "detail": "Quando você AGARRA, tenta segurar um alvo e sobrepujá-lo – desarmando, subjugando ou causando dano a ele para que não possa fazer o mesmo a você.<br>Para AGARRAR, escolha um personagem adjacente e faça um ataque corpo a corpo. Em um acerto:<br>• ambos os personagens ficam ENGAJADOS;<br>• nenhum dos personagens pode IMPULSIONAR ou usar reações pela duração do agarrão;<br>• o personagem menor fica IMOBILIZADO, mas se move quando o personagem maior se mover, espelhando seus movimentos. Se ambos os lados forem do mesmo TAMANHO, qualquer um pode fazer testes disputados de CASCO no início do seu turno: o vencedor conta como maior que o perdedor até que este teste seja repetido.<br>Um AGARRÃO termina quando:<br>• qualquer um dos personagens quebrar a adjacência, como quando empurrados por outro efeito;<br>• o atacante escolhe terminar o agarrão como uma ação livre;<br>• o defensor se libertar sendo bem-sucedido em um teste disputado de CASCO como uma  <b>Ação Rápida</b>.<br>Se um AGARRÃO envolver mais de dois personagens, as mesmas regras se aplicam, mas quando contar o TAMANHO, some o TAMANHO de todos os personagens de cada lado. Por exemplo, se dois personagens aliados de TAMANHO 1 estiverem agarrando um único inimigo de TAMANHO 2, os personagens aliados contam como TAMANHO 2 combinado e podem tentar arrastar seu inimigo.",
+    "synergy_locations": [
+      "grapple"
+    ]
+  },
+  {
+    "id": "act_quick_tech",
+    "name": "Programar Rápido",
+    "activation": "Quick",
+    "terse": "Realize ações rápidas de guerra eletrônica ou de reforço de sistemas.",
+    "detail": "Quando você usa PROGRAMAR RÁPIDO, você engaja em guerra eletrônica, contramedidas e outras ações técnicas, geralmente ajudado pelos poderosos núcleos computacionais e de simulação de um mecha.<br>Cada vez que realiza esta ação, você escolhe uma opção da lista de PROGRAMAR RÁPIDO. Todos os mechas têm acesso a essas opções, mas alguns sistemas as melhoram ou disponibilizam novas opções.<br>Diferente de outras ações rápidas, PROGRAMAR RÁPIDO pode ser usada mais de uma vez por turno; entretanto, uma opção diferente deve ser escolhida a cada vez, exceto se especificado o contrário ou concedido como uma ação livre.",
+    "ignore_used": true,
+    "synergy_locations": [
+      "quick_tech"
+    ]
+  },
+  {
+    "id": "act_bolster",
+    "name": "Reforçar",
+    "activation": "Quick Tech",
+    "terse": "Melhore os sistemas de outro personagem.",
+    "detail": "Quando você REFORÇA, usa o formidável poder de processamento de seu mecha para melhorar os sistemas de outro personagem.<br>Para REFORÇAR, escolha um personagem ao ALCANCE dos SENSORES. Ele recebe +2 de Precisão no próximo teste de perícia ou salvamento que fizer entre agora e o final do próximo turno dele. Personagens só podem se beneficiar de um REFORÇAR por vez.",
+    "synergy_locations": [
+      "bolster"
+    ],
+    "confirm": [
+      "UPLINK ESTABELECIDO.",
+      "PARALELIZANDO ALGORITMOS DE COMBATE"
+    ]
+  },
+  {
+    "id": "act_scan",
+    "name": "Escanear",
+    "activation": "Quick Tech",
+    "terse": "Realize um escaneamento profundo em um inimigo.",
+    "detail": "Quando você ESCANEA, você usa os poderosos sensores de seu mecha para realizar um escaneamento profundo em um inimigo.<br>Para ESCANEAR, escolha um personagem ou objeto ao ALCANCE dos SENSORES e na linha de visão, e então pergunte ao MJ uma das seguintes informações, que ele deve responder honestamente:<br>• Armas, sistemas e estatísticas completas (PV, VELOCIDADE, EVASÃO, ARMADURA, PERÍCIAS DE MECHA e assim por diante) de seu alvo.<br>• Uma informação sigilosa sobre o alvo, como carga ou dados confidenciais, missão atual, a identidade do piloto e assim por diante.<br>• Informação genérica ou pública sobre o alvo que pode ser retirada de bancos de informação ou registros, como o número do modelo de um mecha.<br>As informações coletadas são apenas as atuais na hora do ESCANEAMENTO – se o alvo sofrer dano depois, por exemplo, você não recebe uma atualização.",
+    "synergy_locations": [
+      "scan"
+    ],
+    "confirm": [
+      "ESTABELECENDO BLOQUEIO DE ALVO.",
+      "BLOQUEIO CONFIRMADO. SOLUÇÕES DE FOGO CALCULADAS."
+    ]
+  },
+  {
+    "id": "act_lockon",
+    "name": "Travar Mira",
+    "activation": "Quick Tech",
+    "terse": "Marque um alvo digitalmente.",
+    "detail": "Quando você TRAVA MIRA, você marca um alvo digitalmente, iluminando-o para os sistemas de mira de seus companheiros e expondo pontos fracos.<br>Para TRAVAR MIRA, escolha um personagem na linha de visão e ao ALCANCE dos SENSORES. Ele sofre a condição TRAVADO EM MIRA. Qualquer personagem que faça um ataque contra alguém TRAVADO EM MIRA pode escolher receber <b>+1 de Precisão</b> no ataque e então remover a condição TRAVADO EM MIRA depois que o ataque for resolvido. Isso é chamado de consumir TRAVADO EM MIRA.",
+    "synergy_locations": [
+      "lock_on"
+    ],
+    "confirm": [
+      "ESTABELECENDO BLOQUEIO DE ALVO.",
+      "BLOQUEIO CONFIRMADO. SOLUÇÕES DE FOGO CALCULADAS."
+    ]
+  },
+  {
+    "id": "act_invade",
+    "name": "Invadir",
+    "activation": "Quick Tech",
+    "terse": "Execute um ataque eletrônico direto contra um alvo.",
+    "detail": "Quando você INVADE, você executa um ataque eletrônico direto contra um alvo. Para INVADIR, faça um ataque tecnológico contra um personagem na linha de visão e ao ALCANCE dos SENSORES. Em um sucesso, seu alvo sofre 2 de calor e você escolhe uma das opções de INVASÃO disponíveis a você. FRAGMENTAR SINAL está disponível para todos os personagens, e opções adicionais são concedidas por certos sistemas e equipamentos com a tag INVADIR. Você também pode INVADIR personagens aliados voluntários para criar certos efeitos. Se o seu alvo for voluntário e aliado, você automaticamente é bem-sucedido, isso não conta como um ataque e o alvo não recebe nenhum calor."
+  },
+  {
+    "id": "act_inv_fragment_signal",
+    "name": "Fragmentar Sinal",
+    "activation": "Invade",
+    "terse": "Deixa um personagem IMPEDIDO e LENTO até o final do próximo turno dele.",
+    "detail": "Você transmite informações falsas, mensagens obscenas ou sinais fantasmas para o núcleo computacional do alvo. Ele fica IMPEDIDO e LENTO até o final do próximo turno dele.",
+    "confirm": [
+      "FRAGMENTAÇÃO DO SINAL EM ANDAMENTO."
+    ]
+  },
+  {
+    "id": "act_hide",
+    "name": "Esconder-se",
+    "activation": "Quick",
+    "terse": "Obscureça a posição do seu mecha, tornando-se ESCONDIDO e incapaz de ser identificado, localizado com precisão ou ser alvo direto de ataques ou ações hostis.",
+    "detail": "Ao se ESCONDER, você obscurece a posição do seu mecha para se reposicionar, evitar tiros, reparos ou emboscadas.<br>Para se ESCONDER, você não deve estar ENGAJADO e deve estar fora da linha de visão de qualquer inimigo, obscurecido por cobertura suficiente ou invisível. Se você se ESCONDER enquanto atende a um desses critérios, você ganha o status OCULTO.<br>A capa dura é suficiente para se ESCONDER, desde que seja grande o suficiente para ocultá-lo totalmente, mas a capa mole só é suficiente se você estiver completamente dentro de uma área ou zona que concede cobertura mole – muitos sistemas e talentos que concedem cobertura mole ou obscuridade simples e antiga simplesmente não fornecem o suficiente para se esconder atrás!<br>Se você for INVISÍVEL, você sempre pode se ESCONDER, independentemente da cobertura, a menos que esteja ENGAJADO.<br>A localização exata dos alvos OCULTOS não pode ser identificada e eles não podem ser alvos diretos de ataques ou ações hostis, mas ainda podem ser atingidos por ataques que afetem uma área. Embora os NPCs não consigam localizar perfeitamente um personagem OCULTO, eles ainda podem saber uma localização aproximada. Assim, um NPC pode destruir uma área com um lança-chamas, mesmo que não saiba exatamente onde um jogador ESCONDIDO está escondido.<br>Além disso, outros personagens ignoram o envolvimento com você enquanto você está ESCONDIDO – presume-se que você esteja tentando permanecer furtivo.<br>Você deixa de estar ESCONDIDO se fizer um ataque (corpo a corpo, de longo alcance ou técnico) ou se seu mecha realizar uma ação hostil (como forçar um alvo a fazer um salvamento). Usar IMPULSIONAR ou reagir com seu mecha também faz com que você perca HIDDEN. Outras ações podem ser realizadas normalmente.<br>Você também perde OCULTO imediatamente se sua cobertura desaparecer ou for destruída, ou se você perder a cobertura devido à linha de visão (por exemplo, se um mecha pular uma parede e agora puder traçar uma linha de visão ininterrupta até você). Se você estiver se escondendo enquanto estiver INVISÍVEL, você perderá OCULTO quando deixar de ser INVISÍVEL, a menos que esteja coberto.",
+    "mech": true,
+    "pilot": true,
+    "synergy_locations": [
+      "hide"
+    ],
+    "confirm": [
+      "ASSINATURA DO SENSOR OBSCURADA. COMUNICAÇÕES SOMENTE NO TIGHTBEAM. LINHAS DE VISÃO CLARAS."
+    ]
+  },
+  {
+    "id": "act_search",
+    "name": "Procurar",
+    "activation": "Quick",
+    "terse": "Procure por um alvo escondido.",
+    "detail": "Ao PESQUISAR, você tenta identificar caracteres ocultos. Para PESQUISAR em um mecha, escolha um personagem dentro de seus SENSORES que você suspeita estar ESCONDIDO e faça um teste contestado de SISTEMAS contra sua AGILIDADE.<br>Para PESQUISAR como um piloto a pé, faça um teste contestado de perícia, adicionando bônus de gatilhos normalmente. Isso pode ser usado para revelar personagens dentro do ALCANCE 5.<br>Uma vez que um personagem OCULTO for encontrado usando PESQUISA, ele imediatamente perde OCULTO e pode ser localizado novamente por qualquer personagem.",
+    "mech": true,
+    "pilot": true,
+    "synergy_locations": [
+      "search"
+    ]
+  },
+  {
+    "id": "act_activate_quick",
+    "name": "Ativar (Rápida)",
+    "activation": "Quick",
+    "terse": "Ative um sistema ou equipamento que requer uma  <b>Ação Rápida</b>.",
+    "detail": "Quando você ATIVA, você usa um sistema ou equipamento que requer uma  <b>Ação Rápida</b> ou completa. Esses sistemas têm as tags de AÇÃO RÁPIDA ou AÇÃO COMPLETA. Você pode ATIVAR quantas vezes quiser em um turno, mas não pode ATIVAR o mesmo sistema mais de uma vez, a menos que possa fazê-lo como uma ação livre.",
+    "mech": true,
+    "pilot": true
+  },
+  {
+    "id": "act_eject",
+    "name": "Ejetar",
+    "activation": "Quick",
+    "terse": "Ejete do seu mecha, voando 6 espaços na direção de sua escolha.",
+    "detail": "Você também pode EJETAR como uma  <b>Ação Rápida</b>, voando 6 espaços em uma direção à sua escolha; entretanto, este é um sistema de uso único para emergências – ele deixa seu mecha IMPEDIDO. Seu mecha permanece IMPEDIDO e você não pode EJETAR novamente até o seu próximo REPARO COMPLETO.",
+    "synergy_locations": [
+      "eject"
+    ],
+    "confirm": [
+      "PROTOCOLOS DE SEGURANÇA DESATIVADOS. MODO DE CONTROLE MANUAL SUSPENSO. PARAFUSOS EXPLOSIVOS PREPARADOS.",
+      "BOA SORTE, PILOTO."
+    ]
+  },
+  {
+    "id": "act_prepare",
+    "name": "Preparar",
+    "activation": "Quick",
+    "terse": "Prepare uma ação rápida para um gatilho específico. Até o início do seu próximo turno, quando ele for acionado, você pode realizar a ação preparada como uma reação. Sua preparação conta como realizar a ação, portanto ela segue todas as restrições usuais sobre essa ação e sobre a realização de múltiplas ações.",
+    "detail": "Quando você PREPARA, você se apronta para usar uma ação em um momento específico ou quando uma condição específica é atingida (um tiro mais vantajoso, por exemplo).<br>Como uma  <b>Ação Rápida</b>, você pode PREPARAR qualquer outra  <b>Ação Rápida</b> e especificar um acionamento. Até o início do seu próximo turno, quando houver o acionamento especificado, você pode realizar essa ação como uma Reação.<br>O acionamento para sua ação preparada deve ser formulado da seguinte forma: \"Quando X, então Y\", onde X é uma Reação, ação ou movimento realizado por um personagem hostil ou aliado e Y é sua ação. Por exemplo, \"quando um personagem aliado se mover para um espaço adjacente a mim, eu quero jogar uma granada de fumaça\" ou \"quando um personagem hostil se mover para um espaço adjacente a mim, eu quero empurrá-lo\".<br>Sua preparação conta como realizar a ação, então ela segue todas as restrições normais dessa ação e de realizar múltiplas ações. Você não pode, por exemplo, ALVEJAR e então preparar para ALVEJAR novamente; você também não pode se mover e então PREPARAR para ALVEJAR com uma arma de ARTILHARIA, que normalmente precisa ser disparada antes de se mover ou fazer qualquer outra coisa em seu turno. Adicionalmente, depois que PREPARAR uma ação, você não pode se mover ou usar quaisquer outras ações ou reações até o início do seu próximo turno ou até que sua ação tenha sido acionada (o que ocorrer primeiro).<br>Embora você não possa usar reações enquanto mantém uma ação preparada, você pode usá-las normalmente depois que ela for acionada. Você também pode desistir de sua ação preparada, permitindo que use reações normalmente. Se a condição de acionamento não acontecer, você perde sua ação preparada.<br>Quando você PREPARA, isso é visível para observadores casuais (por exemplo, você claramente mira ou prepara sistemas).",
+    "mech": true,
+    "pilot": true,
+    "synergy_locations": [
+      "prepare"
+    ],
+    "confirm": [
+      "COMANDO NA FILA, EM ESPERA."
+    ]
+  },
+  {
+    "id": "act_self_destruct",
+    "name": "Autodestruir",
+    "activation": "Quick",
+    "terse": "Como uma última cartada, configure o reator do seu mecha para entrar em estado crítico e explodir.",
+    "detail": "Quando você se AUTODESTRÓI, você sobrecarrega o reator do seu mecha em uma jogada final catastrófica quando não houver outra opção de fuga ou você julgar seu sacrifício necessário.<br>Você pode se AUTODESTRUIR como uma  <b>Ação Rápida</b>, iniciando uma fusão do reator. No final do seu próximo turno, ou no final de um dos seus turnos nas próximas duas rodadas (à sua escolha), seu mecha explode como se tivesse sofrido uma fusão do reator. A explosão aniquila seu mecha, matando qualquer um dentro dele e provocando uma explosão de EMANAÇÃO 2 que causa 4d6 de dano explosivo. Personagens pegos na explosão que forem bem-sucedidos em um salvamento de AGILIDADE sofrem metade deste dano.",
+    "synergy_locations": [
+      "self_destruct"
+    ]
+  },
+  {
+    "id": "act_shut_down",
+    "name": "Desligar",
+    "activation": "Quick",
+    "terse": "Desligue seu mecha como uma medida desesperada para encerrar ataques de sistema, recuperar o controle da IA e resfriar seu mecha. O mecha fica ATORDOADO até ser reiniciado com a ação LIGAR.",
+    "detail": "Quando você DESLIGA, seu mecha desliga completamente e entra em estado de descanso. É sempre arriscado fazer isso em campo, mas às vezes é necessário para impedir uma sobrecarga catastrófica de sistemas ou um cascateamento de PNH.<br>Você pode DESLIGAR seu mecha como uma  <b>Ação Rápida</b>. Seu mecha adquire o estado DESLIGADO, com estes efeitos:<br>• todo o calor é removido, assim como EXPOSTO;<br>• quaisquer PNHs em cascata retornam ao estado normal;<br>• quaisquer estados ou condições que estiverem afetando o mecha causados por ações tecnológicas, como TRAVADO EM MIRA, se encerram imediatamente;<br>• o mecha ganha IMUNIDADE a todas as ações tecnológicas e ataques tecnológicos, incluindo de quaisquer personagens aliados;<br>• o mecha fica ATORDOADO indefinidamente. Nada pode impedir essa condição, e ela permanece até que o mecha deixe de estar DESLIGADO.<br>A única forma de remover o estado DESLIGADO é LIGAR o mecha.",
+    "synergy_locations": [
+      "shut_down"
+    ],
+    "confirm": [
+      "ALERTA: DESLIGAMENTO DE EMERGÊNCIA",
+      "PARAR GMS/VCTRL.MANUAL",
+      "MATANDO TODOS OS PROCESSOS RESTANTES",
+      "confirmando ESTADO DO RESOLVER",
+      ">://cc.main.term",
+      ">:// _"
+    ]
+  },
+  {
+    "id": "act_reload",
+    "name": "Recarregar",
+    "activation": "Quick",
+    "terse": "Recarregue uma arma como piloto.",
+    "detail": "Quando você RECARREGA, recarrega uma Arma de Piloto que tenha a tag RECARGA, tornando-a utilizável novamente.",
+    "pilot": true,
+    "synergy_locations": [
+      "reload"
+    ]
+  },
+  {
+    "id": "act_barrage",
+    "name": "Barragem",
+    "activation": "Full",
+    "terse": "Ataque com duas armas, ou ataque com uma única arma superpesada.",
+    "detail": "Quando você usa BARRAGEM, você ataca com duas armas ou com uma arma SUPERPESADA.<br>Para usar BARRAGEM, escolha suas armas e um alvo ou alvos diferentes – dentro do alcance – e então faça um ataque com cada arma.<br>• Além dos seus ataques primários, você também pode atacar com uma arma AUXILIAR de cada um dos encaixes disparados, desde que a arma AUXILIAR ainda não tenha sido disparada nesta ação. Essas armas AUXILIARES não causam dano bônus.<br>• Armas SUPERPESADAS só podem ser disparadas como parte de uma BARRAGEM.",
+    "synergy_locations": [
+      "barrage"
+    ]
+  },
+  {
+    "id": "act_full_tech",
+    "name": "Programar Completo",
+    "activation": "Full",
+    "terse": "Escolha e realize duas opções de Programar Rápido, ou realize uma ação tecnológica completa. Se escolher duas opções de Programar Rápido, você pode escolher a mesma opção múltiplas vezes.",
+    "detail": "Quando você usa PROGRAMAR COMPLETO, você realiza múltiplas ações tecnológicas ou uma ação única e mais complexa.<br>Para usar PROGRAMAR COMPLETO, escolha duas opções de PROGRAMAR RÁPIDO ou uma opção única de sistema ou tecnológica que exija PROGRAMAR COMPLETO para ativar. Se escolher duas opções de PROGRAMAR RÁPIDO, você pode escolher a mesma opção múltiplas vezes.",
+    "synergy_locations": [
+      "full_tech"
+    ]
+  },
+  {
+    "id": "act_stabilize",
+    "name": "Estabilizar",
+    "activation": "Full",
+    "terse": "Cure e resfrie seu mecha, recarregue ou tente encerrar condições que o afetam.",
+    "detail": "Quando você ESTABILIZA, você ativa os protocolos de emergência para remover calor em excesso dos sistemas do seu mecha, reparar seu chassi onde for possível ou eliminar código hostil.<br>Para ESTABILIZAR, escolha um dos seguintes:<br>• Esfrie seu mecha, removendo todo calor e EXPOSTO.<br>• Marque 1 REPARO para restaurar todos os PV.<br>Adicionalmente, escolha um dos seguintes:<br>• Recarregue todas as armas com RECARGA.<br>• Remova qualquer queimadura que atualmente esteja afetando seu mecha.<br>• Remova uma condição que não foi causada por um dos seus próprios sistemas, talentos etc.<br>• Remova uma condição de um aliado adjacente que não foi causada por um dos sistemas, talentos etc. dele mesmo.",
+    "synergy_locations": [
+      "stabilize"
+    ]
+  },
+  {
+    "id": "act_disengage",
+    "name": "Desengajar",
+    "activation": "Full",
+    "terse": "Desengaje com segurança de uma situação perigosa. Até o final do seu turno atual, você ignora engajamentos e seu movimento não provoca reações.",
+    "detail": "Quando você DESENGAJA, você tenta sair com segurança de uma situação perigosa, fazer uma retirada firme e calculada ou confiar na agilidade do seu mecha para entrar e sair das zonas de ameaça mais rápido do que um inimigo possa atacar.<br>Até o final do seu turno atual, você ignora engajamentos e seu movimento não provoca reações.",
+    "synergy_locations": [
+      "disengage"
+    ],
+    "confirm": [
+      "DESENGATE COM SUCESSO. NOVOS VETORES DE EXTRICAÇÃO DISPONÍVEIS."
+    ]
+  },
+  {
+    "id": "act_improvised_attack",
+    "name": "Improvisar Ataque",
+    "activation": "Full",
+    "terse": "Ataque com um punho, coronha de fuzil ou arma improvisada em combate corpo a corpo.",
+    "detail": "Quando você faz um ATAQUE IMPROVISADO, você ataca com a coronha de um fuzil, punho ou outra arma corpo a corpo improvisada. Você pode usar qualquer coisa desde a coronha de uma arma a uma laje de concreto ou um pedaço de placa de chassi – a descrição do ataque cabe a você!<br>Para fazer um ATAQUE IMPROVISADO, faça um ataque corpo a corpo contra um alvo adjacente. Em um sucesso, ele sofre 1d6 de dano cinético.",
+    "synergy_locations": [
+      "improvised_attack"
+    ]
+  },
+  {
+    "id": "act_activate_full",
+    "name": "Ativar (Completa)",
+    "activation": "Full",
+    "terse": "Ative um sistema ou equipamento que requer uma <b>Ação Completa</b>.",
+    "detail": "Quando você ATIVA, você usa um sistema ou equipamento que requer uma  <b>Ação Rápida</b> ou completa. Esses sistemas têm as tags de AÇÃO RÁPIDA ou AÇÃO COMPLETA. Você pode ATIVAR quantas vezes quiser em um turno, mas não pode ATIVAR o mesmo sistema mais de uma vez, a menos que possa fazê-lo como uma ação livre.",
+    "mech": true,
+    "pilot": true,
+    "synergy_locations": [
+      "full_activation"
+    ]
+  },
+  {
+    "id": "act_boot_up",
+    "name": "Ligar",
+    "activation": "Full",
+    "terse": "Ligue seu mecha a partir do estado Desligado.",
+    "detail": "Você pode LIGAR um mecha que esteja pilotando como uma <b>Ação Completa</b>, removendo DESLIGADO e restaurando seu mecha a um estado energizado.",
+    "synergy_locations": [
+      "boot_up"
+    ],
+    "confirm": [
+      "INICIALIZAÇÃO DA UNIDADE COMPANHEIRO/CONCIERGE",
+      "Unidade GMS COMP/CON Mk XI Rev 11.4.1c",
+      "5016.8.22 Sistemas Massivos Gerais // Por favor, opere com responsabilidade",
+      "RESTAURANDO PROCESSOS EM ret.n@142::ACCORD-6",
+      "INTERFACE ON-LINE. REINICIALIZAÇÃO COM SUCESSO."
+    ]
+  },
+  {
+    "id": "act_mount",
+    "name": "Montar",
+    "activation": "Full",
+    "terse": "Suba no seu mecha.",
+    "pilot": true,
+    "detail": "Quando você MONTA, você sobe em um mecha. Montar é o termo preferido pela maioria dos pilotos. Você não \"entra\" ou \"sobe a bordo\" – você monta. Afinal, você é a cavalaria.<br>Você pode MONTAR como uma <b>Ação Completa</b>. Você precisa estar adjacente ao seu mecha para MONTAR.<br>Adicionalmente, você também pode MONTAR em mechas ou veículos aliados voluntários. Quando fizer isso, entre no mesmo espaço e então mova-se com eles."
+  },
+  {
+    "id": "act_dismount",
+    "name": "Desmontar",
+    "activation": "Full",
+    "terse": "Saia do seu mecha.",
+    "detail": "Quando você DESMONTA, você desce de um mecha. Desmontar é o termo preferido pela maioria dos pilotos.<br>Você pode DESMONTAR como uma <b>Ação Completa</b>. Quando DESMONTA, você é colocado em um espaço adjacente – se não houver espaços livres, você não pode DESMONTAR.<br>Adicionalmente, você também pode DESMONTAR de mechas ou veículos aliados voluntários nos quais tenha MONTADO.",
+    "synergy_locations": [
+      "dismount"
+    ],
+    "confirm": [
+      "FECHADURAS DESENGATADAS. MODO DE CONTROLE MANUAL SUSPENSO."
+    ]
+  },
+  {
+    "id": "act_skill_check",
+    "name": "Teste de Perícia",
+    "activation": "Full",
+    "terse": "Realize uma atividade com um objetivo claro que exigiria um teste de perícia.",
+    "detail": "Ao fazer um VERIFICAÇÃO DE PERÍCIA, você realiza uma atividade que não é coberta por outras ações, mas que tem um objetivo claro e é suficientemente complexa para exigir um teste. Os parâmetros e resultados dos VERIFICAÇÕES DE HABILIDADE são de responsabilidade do Mestre, mas eles devem estar envolvidos o suficiente para exigir uma ação completa. Se você quiser fazer algo que possa ser feito rapidamente, nenhuma ação será necessária.<br>Exemplos de VERIFICAÇÕES DE PERÍCIA:<br>• Bruja, a pé, quer abrir uma porta trancada. O Mestre pede que ela faça um VERIFICAÇÃO DE HABILIDADE e decide que Bruja pode receber um bônus de seu gatilho 'Hack or Fix'.<br>• Pan quer pular uma fenda em seu mecha que é mais larga do que ele normalmente consegue. O Mestre decide permitir que ele experimente AGILIDADE.<br>• Zaid quer levantar uma pedra pesada com seu mecha para abrir uma passagem. O Mestre decide que esta é provavelmente uma ação completa e requer um VERIFICAÇÃO DE HABILIDADE com CASCO.",
+    "mech": true,
+    "pilot": true,
+    "synergy_locations": [
+      "skill_check"
+    ]
+  },
+  {
+    "id": "act_fight",
+    "name": "Lutar",
+    "activation": "Full",
+    "terse": "Ataque com uma arma como piloto.",
+    "detail": "Quando você LUTA, você ataca (corpo a corpo ou à distância) com uma arma.<br>Para LUTAR, escolha uma arma e ataque um alvo dentro do ALCANCE ou AMEAÇA e na linha de visão como uma <b>Ação Completa</b>. Ataques à distância são afetados por cobertura e sofrem +1 de dificuldade se você estiver ENGAJADO.",
+    "pilot": true
+  },
+  {
+    "id": "act_jockey",
+    "name": "Atracar",
+    "activation": "Full",
+    "terse": "Tente atacar um mecha a pé como piloto.",
+    "detail": "Quando você ATRACAR, você ataca agressivamente um mecha inimigo enquanto está a pé. Nunca é demais enfatizar o quão imprudente e perigoso isso é.<br>Para ATRACAR, você deve estar adjacente a um mecha. Como uma ação completa, faça um teste contestado de perícia contra o mecha, usando GRIT (ou um gatilho relevante, a critério do Mestre). O mecha compete com CASCO. Se obtiver sucesso, você consegue subir no mecha, compartilhando seu espaço e se movendo com ele. O mecha pode tentar se livrar de você obtendo sucesso em outro teste de perícia contestado como uma ação completa; alternativamente, você pode pular como parte de seu movimento no seu turno.<br>Quando você obtiver sucesso no ATRACAR, escolha uma das seguintes opções:<br>• DISTRAIR: O mecha fica PREJUDICADO e LENTO até o final do próximo turno.<br>• SHRED: causa 2 de calor ao mecha rasgando a fiação, painéis e assim por diante.<br>• DANO: causa 4 de dano cinético ao mecha atacando juntas, escotilhas e assim por diante. e assim por diante.<br>Em cada um de seus turnos subsequentes, você pode continuar escolhendo entre as opções acima como ações completas, desde que não pare de manobrar (ou seja expulso).",
+    "pilot": true
+  },
+  {
+    "id": "act_brace",
+    "name": "Suportar",
+    "activation": "Reaction",
+    "terse": "Prepare seu mecha para o impacto, reduzindo o dano ao custo das ações do seu próximo turno.",
+    "detail": "Quando você se prepara, você prepara seu mecha contra o fogo recebido.<br>Suportar<br>Reação, 1/rodada<br>Gatilho: Você é atingido por um ataque e o dano foi rolado.<br>Efeito: Você conta como tendo RESISTÊNCIA a todo dano, queimadura e calor do ataque desencadeador, e até o final do seu próximo turno, todos os outros ataques contra você são feitos com dificuldade +1.<br>Devido ao estresse de se preparar, você não pode realizar reações até o No final do seu próximo turno e naquele turno, você só pode realizar uma ação rápida – você não pode SOBRECARREGAR, mover-se normalmente, realizar ações completas ou realizar ações livres."
+  },
+  {
+    "id": "act_overwatch",
+    "name": "Retaliar",
+    "activation": "Reaction",
+    "terse": "Ataque um alvo próximo que esteja tentando se mover.",
+    "detail": "Ao RETALIAR, você controla e defende o espaço ao redor do seu mecha contra incursões inimigas por meio de habilidade do piloto, reflexos ou subsistemas bem ajustados.<br>A menos que especificado de outra forma, todas as armas têm como padrão 1 AMEAÇA.<br>Retaliar<br>Reação, 1/rodada<br>Gatilho: um personagem hostil inicia qualquer movimento (incluindo REFORÇO e outras ações) dentro de uma das AMEAÇAS de uma de suas armas.<br>Efeito: Gatilho RETALIAR, usando imediatamente aquela arma para ALVEJAR contra aquele personagem como reação, antes que ele se mova.",
+    "mech": true,
+    "pilot": true
+  },
+  {
+    "id": "act_free_action",
+    "name": "Ação Livre",
+    "activation": "Free",
+    "terse": "Os personagens podem realizar qualquer número de Ações Livres em seu turno.",
+    "detail": "Ações livres geralmente são concedidas por sistemas, talentos, equipamento ou SOBRECARREGAR. Os personagens podem realizar qualquer quantidade de ações livres em seu turno, mas apenas em seu turno, e apenas aquelas concedidas a eles. Ações livres podem sempre ser usadas para fazer ações repetidas.<br>O tipo mais comum de ação livre é um PROTOCOLO, que é concedido por equipamentos e sistemas e pode ser ativado ou desativado apenas no início de um turno. Cada Protocolo só pode ser usado uma vez por turno.",
+    "hide_active": true
+  },
+  {
+    "id": "act_buy_some_time",
+    "name": "Ganhar Tempo",
+    "activation": "Downtime",
+    "terse": "Tente adiar um acerto de contas ou estender sua janela de oportunidade.",
+    "detail": "Quando você GANHA ALGUM TEMPO, você tenta evitar um acerto de contas, ampliar uma janela de oportunidade ou simplesmente ganhar algum tempo e espaço para respirar para você e seu grupo. Você pode estar tentando evitar o calor, sobreviver preso na natureza ou causar uma distração para que outro plano possa atingir seu clímax. Você pode usar essa distração ou ganhar tempo como RESERVAS para a próxima missão.<br>Descreva seu plano e role:<br>Com 9 ou menos, você só pode ganhar um pouco de tempo, e somente se medidas drásticas forem tomadas agora. Caso contrário, tudo o que você está tentando evitar o alcançará.<br>Nos dias 10 e 19, você ganha tempo suficiente, mas a situação se torna precária ou desesperadora. Da próxima vez que você obtiver esse resultado para a mesma situação, trate-o como 9 ou menos.<br>Com 20+, você ganha o tempo que precisar, até a próxima sessão de inatividade. Da próxima vez que você obtiver esse resultado para a mesma situação, trate-o como 10–19."
+  },
+  {
+    "id": "act_gather_information",
+    "name": "Coletar Informações",
+    "activation": "Downtime",
+    "terse": "Investigue, faça pesquisas ou fique de olho em algo.",
+    "detail": "Quando você COLETA INFORMAÇÕES, você mete o nariz, talvez onde ela não pertence, e investiga algo – conduzindo pesquisas, investigando um mistério, rastreando um alvo ou ficando de olho em algo. Você pode ir a uma biblioteca ou se disfarçar para aprender o que puder. Seja o que for que envolva, você está tentando COLETAR INFORMAÇÕES sobre um assunto de sua escolha. Você pode usar as informações obtidas como RESERVAS.<br>Nomeie seu assunto e método, e role:<br>Em 9 ou menos, escolha um:<br>• Você consegue o que procura, mas isso lhe causa problemas imediatamente.<br>• Você sai agora e evita problemas.<br>De 10 a 19, você encontra o que procura, mas escolhe um:<br>• Você deixa evidências claras de sua busca.<br>• Você tem que despachar alguém ou implicar alguém inocente para evitar atenção.<br>Com mais de 20 anos, você consegue o que procura sem complicações."
+  },
+  {
+    "id": "act_get_a_damn_drink",
+    "name": "Beber um Trago",
+    "activation": "Downtime",
+    "terse": "Desopilar e geralmente se meter em problemas.",
+    "detail": "Quando você toma uma bebida maldita, você desabafa, farra e geralmente se mete em problemas. Você pode estar tentando fazer conexões, coletar fofocas, construir uma reputação ou até mesmo esquecer o que aconteceu na última missão. Geralmente há problemas.<br>Declare sua intenção e faça o teste:<br>Com 9 ou menos, decida se você se divertiu ou não; de qualquer forma, você acorda em uma sarjeta em algum lugar com apenas uma coisa restante:<br>• Sua dignidade.<br>• Todos os seus bens.<br>• Sua memória.<br>Em 10–19, ganhe um como RESERVAS e perca um:<br>• Uma boa reputação.<br>• Um amigo ou contato.<br>• Um item útil ou informação.<br>• Uma oportunidade conveniente.<br>Em 20+, ganhe dois de 10 a 19 liste como RESERVAS e não perca nada.<br>Você só pode realizar esta ação onde houver realmente uma bebida para conseguir (por exemplo, em uma vila, estação, cidade ou alguma outra área povoada) ou algum outro tipo de entretenimento."
+  },
+  {
+    "id": "act_get_connected",
+    "name": "Conectar-se",
+    "activation": "Downtime",
+    "terse": "Faça conexões, peça ajuda ou mobilize apoio.",
+    "detail": "Quando você se CONECTA, você faz conexões, cobra favores, pede ajuda ou angaria apoio para um curso de ação. Você pode usar os recursos ou ajuda de seus contatos como RESERVAS para a próxima missão.<br>Nomeie seu contato e role:<br>Com 9 ou menos, seu contato irá ajudá-lo, mas você precisa fazer um favor ou cumprir uma promessa agora mesmo. Do contrário, eles não o ajudarão.<br>Nos dias 10 e 19, seu contato irá ajudá-lo, mas você terá que fazer um favor ou cumprir uma promessa depois. Se você não seguir adiante, trate esse resultado como 9 ou menos na próxima vez que obtê-lo para a mesma organização.<br>Com mais de 20 anos, seu contato irá ajudá-lo, sem compromisso. Trate esse resultado como 10–19 na próxima vez que obtê-lo para a mesma organização.<br>Para realizar essa ação, você precisa estar dentro do alcance de comunicação ou em algum lugar onde possa ter uma boa e antiga conversa cara a cara."
+  },
+  {
+    "id": "act_get_creative",
+    "name": "Criar Algo",
+    "activation": "Downtime",
+    "terse": "Ajuste algo ou tente criar algo novo.",
+    "detail": "Quando você SEJA CRIATIVO, você ajusta algo ou tenta fazer algo novo – seja um item físico ou um software. Depois de terminar, você pode usar sua nova criação como RESERVAS.<br>Descreva seu projeto e role:<br>Com 9 ou menos, você não faz nenhum progresso em seu projeto. Da próxima vez que você obtiver esse resultado para o mesmo projeto, trate-o como 10–19.<br>Nos dias 10–19, você progride em seu projeto, mas não o conclui. Você pode terminá-lo durante seu próximo tempo de inatividade sem rolar, mas escolha as duas coisas que você vai precisar:<br>• Materiais de qualidade.<br>• Conhecimento ou técnicas específicas.<br>• Ferramentas especializadas.<br>• Um bom espaço de trabalho.<br>Com mais de 20 anos, você termina seu projeto antes da próxima missão. Se for especialmente complexo, trate isso como 10 a 19, mas escolha apenas um.<br>Seu projeto não precisa ser algo da lista de equipamentos, mas geralmente não pode ser tão impactante quanto uma peça de equipamento mecânico."
+  },
+  {
+    "id": "act_get_focused",
+    "name": "Ficar Focado",
+    "activation": "Downtime",
+    "terse": "Pratique, aprenda, medite ou recorra a um mentor.",
+    "detail": "Quando você FICA FOCADO, concentra-se em aumentar suas próprias habilidades, treinamento e autoaperfeiçoamento. Você pode praticar, aprender, meditar ou recorrer a um mentor.<br>Nomeie o que deseja aprender ou melhorar (ex: um gatilho, técnica, assunto acadêmico ou idioma). O MJ dará ao seu piloto um novo gatilho +2 baseado na sua prática e treinamento. Por exemplo, o gatilho poderia ser +2 Jogar Xadrez ou +2 Dançar. Você também pode melhorar um gatilho de +2 para +4 ou de +4 para +6 ao realizar esta ação de recesso.<br>Esta ação pode ser usada para aprender coisas como pilotagem de naves, culinária, xadrez, boxe, história ou etiqueta. Geralmente deve ser uma perícia não marcial específica ou algo pessoal para o seu personagem."
+  },
+  {
+    "id": "act_get_organized",
+    "name": "Organizar-se",
+    "activation": "Downtime",
+    "terse": "Inicie, gerencie ou melhore uma organização.",
+    "detail": "Quando você SE ORGANIZA, você inicia, dirige ou melhora uma organização, negócio ou outro empreendimento.<br>Declare o propósito ou objetivo da sua organização e escolha um FOCO: militar, científico, acadêmico, criminal, humanitário, industrial, de entretenimento ou político. Começa com +2 em EFICIÊNCIA ou INFLUÊNCIA e +0 nas demais, com máximo de +6. A EFICIÊNCIA determina a eficácia com que sua organização conduz as atividades dentro de seu escopo (por exemplo, uma organização militar com alta eficiência seria boa em combate). INFLUÊNCIA é seu tamanho, alcance, riqueza e reputação.<br>Quando sua organização auxilia diretamente em uma atividade, você pode adicionar sua EFICIÊNCIA ou INFLUÊNCIA como um bônus estatístico ao seu teste de habilidade. EFICIÊNCIA é utilizada na execução de atividades relacionadas ao FOCO da sua organização. INFLUÊNCIA é usada para adquirir ativos, criar oportunidades ou influenciar a opinião pública. As vantagens obtidas com a ajuda de sua organização podem ser usadas como RESERVAS.<br>Cada tempo de inatividade após o primeiro, jogue 1d20:<br>Com 9 ou menos, escolha um ou sua organização desiste imediatamente:<br>• Sua organização perde 2 de EFICIÊNCIA e 2 de INFLUÊNCIA, até um mínimo de 0. Se ambos já estiverem em 0, você não pode escolher esta opção.<br>• Sua organização precisa pagar dívidas, fazer um movimento agressivo ou obter resgatado. Você escolhe qual deles e o GM decide como será.<br>De 10 a 19, sua organização estará estável. Ele ganha +2 de EFICIÊNCIA ou INFLUÊNCIA, até um máximo de +6.<br>Com 20+, sua organização ganha +2 de EFICIÊNCIA e +2 de INFLUÊNCIA, até um máximo de +6.<br>Você deve fazer um teste para sua organização a cada tempo de inatividade após iniciar um, mas o teste não conta como uma ação de tempo de inatividade."
+  },
+  {
+    "id": "act_power_at_a_cost",
+    "name": "Poder a um Custo",
+    "activation": "Downtime",
+    "terse": "Ganhe recompensas, oportunidades ou recursos.",
+    "detail": "Quando você busca PODER COM CUSTO, você está tentando colocar as mãos em algo.<br>Diga o que deseja. Você definitivamente pode conseguir, mas dependendo da estranheza do pedido, o Mestre escolhe um ou dois:<br>• Vai levar muito mais tempo do que você pensava.<br>• Vai ser muito arriscado.<br>• Você terá que desistir de algo ou deixar algo para trás (por exemplo, riqueza, recursos, aliados).<br>• Você vai irritar alguém ou algo importante e poderoso.<br>• As coisas estão acontecendo. para sair totalmente do plano.<br>• Você precisará de mais informações para prosseguir com segurança.<br>• Tudo vai desmoronar em breve.<br>• Você precisará de mais recursos, mas sabe onde encontrá-los.<br>• Você pode conseguir algo quase certo: uma versão menor ou menos.<br>Esta é uma maneira direta de adquirir RESERVAS, oportunidades e recursos adicionais. Você pode querer algo diretamente útil para uma missão; algo mais abstrato, como tempo, segurança, informação, aliados ou apoio; algo prático, como uma base de operações, materiais, abrigo ou alimentos; ou até mesmo algo tão simples como um maldito maço de cigarros.<br>Você também pode usar POWER AT A COST durante missões para obter efeitos semelhantes. Outras ações de tempo de inatividade geralmente não podem ser usadas durante as missões, mas seu grupo pode adaptá-las se desejar."
+  },
+  {
+    "id": "act_scrounge_and_barter",
+    "name": "Pechinchar e Barganhar",
+    "activation": "Downtime",
+    "terse": "Tente colocar as mãos em algum equipamento ou ativo.",
+    "detail": "Ao SCROUNGE AND BARTER, você tenta obter algum equipamento ou ativo dragando o ferro-velho, perseguindo rumores, negociando no mercado local ou caçando.<br>Você pode querer algum equipamento de piloto melhor, um veículo, narcóticos, mercadorias ou outros artigos diversos. Precisa ser algo físico, mas não necessariamente precisa estar na lista de equipamentos. Se você conseguir, poderá pegá-lo na próxima missão como RESERVAS.<br>Diga o que deseja e role:<br>Com 9 ou menos, você consegue o que deseja, mas escolha um:<br>• Foi roubado, provavelmente de alguém que está procurando por ele.<br>• Está degradado, velho, imundo ou com defeito.<br>• Outra pessoa o possui agora e não desistirá dele sem força ou convencimento.<br>Ativado De 10 a 19 anos, você consegue o que deseja, mas escolhe o preço que precisa pagar:<br>• Tempo.<br>• Dignidade.<br>• Reputação.<br>• Saúde, conforto e bem-estar. Com 20+, você consegue o que procura, sem problemas."
+  }
+]

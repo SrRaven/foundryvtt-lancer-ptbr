@@ -1,0 +1,473 @@
+[
+  {
+    "id": "mf_atlas",
+    "source": "SSC",
+    "name": "Atlas",
+    "mechtype": [
+      "Striker"
+    ],
+    "y_pos": 14,
+    "license_level": 2,
+    "description": "<p>Originalmente encomendado como um mecanismo de duelo pelas Casas Barônicas da Fumaça e da Ordem, o Atlas confunde a linha entre chassis mecanizado e armadura pessoal motorizada. Graças a um projeto de pesquisa de longa duração do Grupo de Materiais Exóticos do SSC, os projetistas conseguiram empregar o que há de mais moderno em tecnologia de miniaturização de reatores: o resultado foi um chassi que lembrava um macacão grande e elegante, quase colante ao corpo em alguns lugares. Embora o Atlas sacrifique a durabilidade de uma estrutura maior, seus sistemas essenciais estão tão intimamente ligados aos movimentos do usuário que oferece uma manobrabilidade incomparável.</p> <p>Embora o Atlas tenha sido inicialmente licenciado apenas para clientes Baronic, seu design vazou quando um grupo de funcionários da ExoMat perdeu um traje para uma espada Sparri em um intenso jogo de Kapkat. Apesar da tentativa inicial de recuperar o processo, o SSC cedeu, citando a grande procura dos grupos Sparri pelo acesso à licença completa. </p> <p>Considerado a estrutura guerreira perfeita para caçar a megafauna nativa de Sparr, o Atlas agora desfruta de uma reputação dupla entre os povos Sparri e a nobreza Karrakin. Para os Sparri, o Atlas – apesar da sua eficácia em combate – é altamente valorizado pelo acesso direto que os seus sistemas permitem à sua memória ancestral; As molduras Atlas em Sparr são heranças de grandes guerreiros, ligadas à família (de sangue e escolhidas) e mantidas à mão. Cada traje do Sparr traz a história de seus pilotos anteriores, tanto nas decorações quanto no aprendizado de máquina compatível com a FCA, o que permite aos caçadores de Sparri invocar quase literalmente seus ancestrais na batalha. O Atlas tornou-se tão popular entre os Sparri que eles até desenvolveram uma nova arte marcial baseada no Atlas: Jäger Kunst. </p> <p>A nobreza Karrakin, por outro lado, considera o Atlas uma máquina perfeita para o heroísmo nobre – o fato de os Sparri terem afinidade com ele apenas torna o chassi muito mais desejável entre os estudiosos Sparristas Karrakin. Geralmente decorados com discos da saga Sparri comprados, peles vastas e linhas de saga, os trajes Karrakin misturam perfis imaginados de heróis da era Annorum Passacaglia e Annorum Tyrannus com perfis de guerreiros Sparri, temerários, vastos caçadores e espadas.</p>",
+    "mounts": [
+      "Flex",
+      "Main"
+    ],
+    "stats": {
+      "size": 0.5,
+      "stress": 4,
+      "structure": 4,
+      "armor": 0,
+      "hp": 6,
+      "evasion": 12,
+      "edef": 6,
+      "heatcap": 4,
+      "repcap": 2,
+      "sensor_range": 3,
+      "tech_attack": -2,
+      "save": 10,
+      "speed": 6,
+      "sp": 5
+    },
+    "traits": [
+      {
+        "name": "Matador de Gigantes",
+        "description": "O Atlas conta como TAMANHO 1 para EMPURRAR e AGARRAR. Ele ignora o envolvimento de personagens maiores e pode mover-se e compartilhar livremente os espaços que ocupam (mesmo que sejam hostis). Embora ocupe os mesmos espaços de qualquer personagem, ganha cobertura mole, até mesmo daquele personagem.",
+        "synergies": [
+          {
+            "locations": [
+              "ram",
+              "grapple"
+            ],
+            "detail": "O Atlas conta como tamanho 1 para fins de abalroamento e luta."
+          },
+          {
+            "locations": [
+              "active_effects"
+            ],
+            "detail": "O Atlas ignora o envolvimento de actores maiores do que ele próprio, pode partilhar espaço com actores maiores (mesmo os hostis) e mover-se através dos seus espaços sem impedimentos. Ao compartilhar espaço com qualquer personagem, ele ganha cobertura mole, até mesmo daquele personagem."
+          }
+        ]
+      },
+      {
+        "name": "Jäger Dodge",
+        "description": "1/rodada, ao receber dano de um personagem maior, ganhe RESISTÊNCIA a esse dano e mova 3 espaços em qualquer direção como reação. Isso ignora o envolvimento e não provoca reações.",
+        "actions": [
+          {
+            "name": "Jäger Dodge",
+            "activation": "Reaction",
+            "trigger": "Você sofre dano de um personagem maior que você",
+            "detail": "Ganhe resistência a esse dano e mova-se 3 espaços em qualquer direção, ignorando o envolvimento e as reações."
+          }
+        ]
+      },
+      {
+        "name": "Golpe Finalizador",
+        "description": "1/rodada, causa +1d6 de dano adicional em um ataque corpo a corpo bem-sucedido contra um alvo PRONADO.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Melee"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "1/rodada, o Atlas pode causar +1d6 de dano adicional com um ataque corpo a corpo bem-sucedido contra um alvo caído."
+          }
+        ]
+      },
+      {
+        "name": "Reator Exposto",
+        "description": "O Atlas recebe +1 de dificuldade em testes e salvamentos de ENGENHARIA.",
+        "synergies": [
+          {
+            "locations": [
+              "engineering",
+              "skill_check"
+            ],
+            "detail": "O Atlas recebe +1 de dificuldade em testes e salvamentos de Engenharia."
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Assistência Ativa BLOODLINE",
+      "description": "O ATLAS estende microagulhas na musculatura e no sistema nervoso auxiliar de seu piloto, fundindo carne, máquina e a memória de todos que o usaram antes.",
+      "active_name": "Caçada Final",
+      "active_effect": "<p>Para o resto da cena, você:</p> <ul> <li>Move-se 1 espaço adicional quando você se move voluntariamente por qualquer motivo (por exemplo, movimentos padrão, REFORÇO, movimento de sistemas ou talentos).</li> <li>Beneficia-se de cobertura suave em todos os momentos, não importa onde você esteja.</li> <li>Pode se ESCONDER mesmo ao ar livre, sem precisar de cobertura.</li> </ul> <p> A única maneira de revelá-lo é por outro personagem. PESQUISE por você ou por você perder Hidden como de costume – usando IMPULSIONAR, atacando, forçando um salvamento e assim por diante. Quando ativo, 1/rodada, quando você faz um ataque corpo a corpo ou de longo alcance enquanto está ESCONDIDO, seu alvo também deve ter sucesso em um teste de resistência de CASCO ou será derrubado. Isso ocorre antes do ataque ser lançado </p>",
+      "activation": "Quick"
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_atlas.png",
+    "license_id": "mf_atlas"
+  },
+  {
+    "id": "mf_caliban",
+    "source": "IPS-N",
+    "name": "Calibã",
+    "mechtype": [
+      "Striker",
+      "Controller"
+    ],
+    "license_level": 2,
+    "y_pos": 12.5,
+    "description": "<p>O chassi Caliban é uma nova ordem popular entre as forças marítimas estelares e antipirataria. Ao contrário de muitos quadros modernos do IPS-N, o Caliban foi projetado desde o início para ser uma máquina militar. </p> <p>O Caliban é a solução do IPS-N para o Problema \"Yemanova\", mais propriamente conhecido como Problema de Substituição de Impacto. Os navios capitais, postula o problema, são incrivelmente caros, exigem uma enorme quantidade de tempo para os corpros e os estados da diáspora produzirem e manterem, e cada vez mais superados pelo armamento anti-navio. Num duelo capital convencional, uma morte bem sucedida significa a morte de milhares de pessoas e a perda de milhões de unidades de maná; isso torna muitos comandantes tímidos, encorajando-os a confiar em navios e caças sublineares para cumprir os objetivos de batalha, em vez de arriscar seus grandes navios. Esta estratégia tende a revelar-se igualmente dispendiosa: em vez de um ou mais navios de grande porte serem destruídos, significando o fim de uma batalha, os combates podem prolongar-se durante semanas, à medida que esquadrões de navios mais pequenos se envolvem dentro da lacuna de imprevisibilidade, avançando lentamente em direção à vitória. </p> <p>O IPS-N foi o primeiro a resolver o problema de Yemanova. Os projetistas do corpo identificaram a necessidade de uma arma direcionada, de subassinatura e de rápida implantação. Precisava estar bem armado e blindado, pequeno o suficiente para entrar em um navio e neutralizar eficientemente o pessoal a fim de alcançar a vitória. A IPS-N criou o Caliban para resolver esta necessidade. </p> <p>Os críticos culturais argumentam que os chassis mecanizados veneram a forma de uma humanidade particular; é um aceno inconsciente às raízes antropochauvinistas da máquina entre os principais designers e fabricantes. O Caliban não é isso. Nunca se pretendeu que fosse uma imagem do homem em grande escala, caminhando heroicamente pelo campo de batalha para atingir um propósito maior. </p> <p>Ao contrário de muitos quadros IPS-N, o Caliban não tem raízes nas primeiras tentativas de autodefesa por tripulações de cargueiros e mineiros de asteróides. Não nasceu da engenhosidade – não há nenhum legado de resiliência, heroísmo ou espírito de fronteira que esconda o propósito do seu nascimento. Não tem aplicações civis em ajuda humanitária, ajuda humanitária, construção ou agricultura; não constrói, defende ou inspira – foi concebido para resolver um problema de números num livro-razão. </p> <p>É uma ferramenta projetada para matar seres humanos muito, muito rapidamente. </p>",
+    "mounts": [
+      "Heavy"
+    ],
+    "stats": {
+      "size": 0.5,
+      "structure": 4,
+      "stress": 4,
+      "armor": 2,
+      "hp": 6,
+      "evasion": 8,
+      "edef": 8,
+      "heatcap": 5,
+      "repcap": 5,
+      "sensor_range": 3,
+      "tech_attack": -2,
+      "save": 11,
+      "speed": 3,
+      "sp": 5
+    },
+    "traits": [
+      {
+        "name": "Wrecking Ball",
+        "description": "O Caliban conta como Tamanho 3 ao infligir repulsão com qualquer ataque de Aríete, de Alcance ou Corpo a Corpo.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "any"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "O Caliban conta como tamanho 3 ao infligir repulsão de qualquer ataque à distância ou corpo a corpo."
+          }
+        ]
+      },
+      {
+        "name": "Perseguir a presa",
+        "description": "Quando o Caliban inflige REPULSÃO como parte de qualquer ação, ele pode mover um número igual de espaços em direção ao mesmo alvo pela rota mais direta possível. Esse movimento faz parte da mesma ação, ignora o engajamento e não provoca reações."
+      },
+      {
+        "name": "Bater",
+        "description": "1/rodada, quando o Caliban derruba um personagem contra uma parede, mecanismo ou outra obstrução que faria com que ele parasse de se mover, ele pode forçar seu alvo a passar em um salvamento de CASCO ou sofrer 1d6 de Dano Cinético e ficar PREJUDICIAL até o final do próximo turno."
+      },
+      {
+        "name": "Computador fraco",
+        "description": "O Caliban recebe +1 de dificuldade em todos os testes e salvamentos de SISTEMAS.",
+        "synergies": [
+          {
+            "locations": [
+              "systems",
+              "skill_check"
+            ],
+            "detail": "O Caliban recebe +1 de dificuldade em todos os salvamentos e verificações de sistema"
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Espingarda Esfoladora",
+      "description": "O “Flayer” – oficialmente o Heavy Howitzer-Shotgun 075 – é uma versão compacta e formalizada da popular espingarda de obus “Daisy Cutter” usada pela Trunk Security e outras forças marítimas estelares. Preparado para aceitar tiro, projétil ou sabot, o Esfolador sacrifica parte da força bruta do DaisyCutter em favor do controle e de uma cadência de tiro muito melhorada.",
+      "active_name": "Equipar Autoestrangulador",
+      "active_effect": "A espingarda Flayer vem pré-equipada com um estrangulamento automático montado na boca que permite ao usuário definir melhor a propagação do tiro emitido pela arma. O calor extremo de equipar o estrangulamento o torna inutilizável em pouco tempo e deve ser descartado.<br>Para o resto desta cena, a espingarda “Flayer” HHS-075 ganha o seguinte perfil:<br>CQB principal, preciso, empurrão 5<br>[Cone 3] [Ameaça 3] [1d6+2 dano cinético]",
+      "activation": "Protocol",
+      "integrated": [
+        "mw_caliban_integrated"
+      ]
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/caliban.png",
+    "license_id": "mf_caliban"
+  },
+  {
+    "id": "mf_kobold",
+    "source": "HORUS",
+    "name": "Kobold",
+    "mechtype": [
+      "Controller"
+    ],
+    "y_pos": 25,
+    "license_level": 2,
+    "description": "<p>O grupo de padrões Kobold apareceu pela primeira vez entre os Ingratos revolucionários que trabalhavam em Bo, o mundo capital da Casa da Poeira, onde se manifestou como um conjunto inteligente de hardware e software compatível com uma ampla gama de mechas de mineração e da indústria pesada. O resultado final fumegante e estremecedor da exposição ao K-PG é um caso feio: um dispositivo transformado de arado em lâmina por um poderoso código litúrgico de transformação viral que é quase impossível para os farejadores de codec convencionais capturarem a pré-impressão. </p> <p>Os mecanismos clandestinos pelos quais o Kobold é transmitido e aplicado fazem dele a máquina perfeita para combater as forças de supressão Barônicas. Os desesperados trabalhadores que imprimiram os primeiros Kobolds descobriram que eles eram eminentemente fungíveis. Quando carregado em seus exos e chassis de mineração, o código K-PG reaproveitou reatores e ferramentas industriais com efeitos mortais, transformando em arma os próprios materiais e superestruturas que o alimentavam. A rápida fusão, processamento e extrusão de matéria-prima em partículas fundidas de estado plural é perigosa – muitas vezes tão perigosa para o seu piloto quanto o produto final é para os seus alvos. </p> <p>Apesar dos perigos operacionais, os Ingratos que primeiro adotaram o K-PG surpreenderam seus supervisores Barônicos com uma série de vitórias rápidas e totais, liberando uma grande área de minas lunares de hélio-3. Embora a insurgência tenha sido eventualmente contida em Bo, ela continua, necessitando do envio da Graveborn Banner Company da House of Dust para operações de contra-insurgência além da capacidade das forças de segurança locais. </p> <p>Os ativos da HORUS na Long Rim continuam a produzir sementes liturgicode K-PG. A House of Dust contratou Mastodon para rastrear e eliminar elementos HORUS na área; enquanto isso, Harrison Armory entrou em contato com a Brigada-Legião para conter os esforços da House of Dust. </p>",
+    "mounts": [
+      "Main/Aux"
+    ],
+    "stats": {
+      "size": 0.5,
+      "stress": 4,
+      "structure": 4,
+      "armor": 1,
+      "hp": 6,
+      "evasion": 10,
+      "edef": 10,
+      "heatcap": 6,
+      "repcap": 2,
+      "sensor_range": 8,
+      "tech_attack": 1,
+      "save": 11,
+      "speed": 4,
+      "sp": 8
+    },
+    "traits": [
+      {
+        "name": "Imita Carapaça",
+        "description": "Quando o Kobold inicia seu turno adjacente a um pedaço de terreno ou cobertura dura de TAMANHO 1 ou maior, ele se torna INVISÍVEL enquanto permanecer adjacente. Deixa de ser INVISÍVEL se atacar ou sofrer danos."
+      },
+      {
+        "name": "Spray de escória",
+        "description": "1/rodada, como uma ação rápida, o Kobold pode criar um monte de polímero semifundido TAMANHO 1 em um espaço livre dentro do Alcance 3 e linha de visão. Este terreno tem 10 HP, EVASÃO 5 e concede cobertura dura.",
+        "deployables": [
+          {
+            "name": "Spray de escória",
+            "type": "Deployable",
+            "size": 1,
+            "hp": 10,
+            "evasion": 5,
+            "activation": "Quick",
+            "detail": "Este polímero semifundido confere cobertura dura."
+          }
+        ]
+      },
+      {
+        "name": "Reator Exposto",
+        "description": "O Kobold recebe +1 de dificuldade em testes e salvamentos de ENGENHARIA.",
+        "synergies": [
+          {
+            "locations": [
+              "engineering",
+              "skill_check"
+            ],
+            "detail": "O Kobold sofre +1 de dificuldade em testes e salvamentos de Engenharia."
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Terraforma",
+      "description": "Gritando e exalando vapor, o Kobold escava a terra. Momentos depois, o próprio chão se curva à vontade do piloto e o ar grita de agonia – o grito de todos os mortos Ingratos, martirizados ou levados pelos Dustmen",
+      "active_name": "Terraforma",
+      "active_effect": "Seu mecha extrusa uma enorme quantidade de polímero, criando até 10 cubos TAMANHO 1 em espaços livres dentro do Alcance 5. Esses cubos podem ser separados ou conectados e podem ser empilhados em até 5 espaços de altura. Se conectados, eles formam uma superfície contígua que pode bloquear a linha de visão. Durante o turno em que são extrudados, os cubos concedem cobertura mole e cada um possui EVASÃO 5 e 10 HP. No início do seu próximo turno, eles endurecem, cada cubo concedendo cobertura rígida e ganhando +10 HP (mas retendo qualquer dano que tenham sofrido).",
+      "activation": "Full"
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_kobold.png",
+    "license_id": "mf_kobold"
+  },
+  {
+    "id": "mf_lich",
+    "source": "HORUS",
+    "name": "Lich",
+    "mechtype": [
+      "Support"
+    ],
+    "license_level": 2,
+    "y_pos": 8,
+    "description": ">//TRANSCRIÇÃO: M.A2_Recuperado[UIB:::TERMAGANT]<br>>//TANGENT ROYAL CLEARANCE<br>>//verificando…<br>>//TRC_ACCEPTED. OPEN DOC:::Y<br>>//BEGIN:::<br>CALIGULA: Então o que é isso?<br>DOGFRIEND_68: gostaria de poder te contar, cara, acabou de aparecer no terminal. tudo em um ping – é como um maldito K ou dois EXB. tentei fazer o autofab, mas desliguei jic<br>CALIGULA: Deve ser uma piada da Ash — ela está tentando acenar para nosso equipamento novamente, não deixe imprimir.<br>DOGFRIEND_68: porra, não<br>DOGFRIEND_68: você acha que eu tenho um desejo de morte<br>CALIGULA: Sim.<br>CALIGULA: Bem, de quem é? Quem é o autor?<br>CALIGULA: Olá?<br>CALIGULA: [waiting.omif]<br>DOGFRIEND_68: uh<br>CALIGULA: Quem?<br>DOGFRIEND_68: nós<br>CALIGULA: Nós o quê?<br>DOGFRIEND_68: é do nosso terminal — nós conseguimos<br>CALIGULA: Tenho certeza que me lembraria se escrevesse Fabricação de 1-2k exabyte por mim mesmo.<br>DOGFRIEND_68: sim, exceto que esse é o nosso código, cara, o hash se alinha beaucop-sigma<br>DOGFRIEND_68: ok, também BigMama está me dizendo que não recebemos nada de entrada, o que significa que foi apenas local, mas isso é impossível, não temos tanto armazenamento<br>CALIGULA: Deixe-me ver o arquivo<br>CALIGULA: Está datado 15005U<br>DOGFRIEND_68: [lolfuk.omif]<br>CALIGULA: Há uma faixa de áudio enterrada aqui. Devo jogar?<br>DOGFRIEND_68: quero dizer não, mas foda-se, estou curioso<br>>//TRANSCRIPT ENDS",
+    "mounts": [
+      "Main/Aux"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 0,
+      "hp": 4,
+      "evasion": 8,
+      "edef": 12,
+      "heatcap": 3,
+      "repcap": 5,
+      "sensor_range": 15,
+      "tech_attack": 1,
+      "save": 11,
+      "speed": 5,
+      "sp": 8
+    },
+    "traits": [
+      {
+        "name": "Vaso da Alma",
+        "description": "No início do turno do Lich, coloque um SOUL VESSEL em sua localização atual (substituindo quaisquer marcadores anteriores). 1/rodada, como reação quando o Lich é atingido por um ataque, falha em um salvamento ou teste, ou sofre dano ou Calor de qualquer fonte (até mesmo de si mesmo), ele pode imediatamente ganhar IMUNIDADE a todos os danos, calor ou condições desse efeito. Em seguida, ele se teletransporta para o marcador ou o mais próximo possível. O Lich também pode realizar esta reação no final de qualquer turno, inclusive o seu, mas se fizer isso apenas se teletransporta e não ganha IMUNIDADE. Ele não pode reagir se estiver ATOLADO, ATORDOADO, AGARRADO ou incapaz de reagir por qualquer motivo."
+      },
+      {
+        "name": "Imortal",
+        "description": "1/cena, na rodada após o Lich ter sido destruído, ele pode retornar ao local de seu SOUL VESSEL como uma reação no final de qualquer turno. Isso conta como teletransporte; além disso, o Lich aparece com HP total, sem Calor, 1 ESTRUTURA e 1 ESTRESSE (mesmo que tivesse mais quando foi destruído). Se seu piloto morresse na mesma cena, eles também voltavam à vida. Se o Lich não realizar esta reação naquela rodada, ele permanecerá destruído e o piloto permanecerá morto."
+      }
+    ],
+    "core_system": {
+      "name": "Cronostutter",
+      "description": "“Beba profundamente e desça.”",
+      "active_name": "Hora da falha",
+      "active_effect": "<p>Você ganha a habilidade de interromper o tempo pelo resto da cena. 1/rodada, quando qualquer personagem ataca, afeta ou executa uma ação com sucesso contra outro personagem dentro de SENSORES, você pode interrompê-lo antes que ele resolva, com os seguintes efeitos:</p> <ul> <li>O personagem que executa a ação é empurrado até 3 espaços em uma direção de sua escolha, mesmo que ele tenha IMUNIDADE a movimentos involuntários</li> <li>Você se teletransporta para um dos espaços originalmente ocupados por aquele personagem, ou o mais próximo possível, não importa a distância que esteja era.</li> <li>O ataque, efeito ou ação inicial é resolvido tendo você como alvo. </li> </ul> <p>Você recebe todos os danos, condições, status e efeitos, e a ação deve ser realizada sem alterações. Por exemplo, se o efeito for teletransportar um personagem aliado para um determinado espaço, você será teletransportado para esse espaço; se o efeito foi reparar um personagem aliado, você será reparado; se o efeito fosse causar dano e REPULSÃO, você sofre o dano (usando sua ARMADURA, RESISTÊNCIA, etc.) e é repelido na mesma direção que o alvo original seria; se o efeito for infligir uma condição ou status, você recebe essa condição ou status. Iniciar esta interrupção não conta como uma reação. Os efeitos direcionados a si mesmo não podem ser interrompidos desta forma </p>",
+      "activation": "Quick"
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_lich.png",
+    "license_id": "mf_lich"
+  },
+  {
+    "id": "mf_sunzi",
+    "source": "HA",
+    "name": "Sunzi",
+    "mechtype": [
+      "Support",
+      "Controller"
+    ],
+    "license_level": 2,
+    "y_pos": 23,
+    "description": "<p>O Sunzi representa o auge da pesquisa da Harrison Armory em tecnologia de piscar como arma. Os pilotos aprovados para fabricar e testar componentes Sunzi em campo são monitorados remotamente pelo Grupo de Projetos Especiais do Armory, que desfruta de ampla latitude na coleta de dados telemétricos e biométricos. A plataforma Sunzi é considerada pela Harrison Armory ainda em desenvolvimento e ainda não disponível para contratos de frota. </p> <p>Como o chassi Napoleão do Armory antes dele, o Sunzi utiliza o substrato interdérmico de malha recursiva derivado do H-GOBLIN do Armory, permitindo montar armas e sistemas descomunais em um chassi medindo pouco mais de três metros de altura. Onde difere é em sua herança tecnológica. O Napoleão foi em grande parte o produto dos grupos internos paracausais/paralelos de pesquisa e desenvolvimento espacial do Arsenal; Há rumores de que o Sunzi é derivado de tecnologia Volador roubada e extraída. Isto pode explicar porque é que Long Rim e Dawnline Shore são os principais campos de teste para a plataforma – longe da supervisão mais directa da União, o Arsenal pode ter mais tempo para fazer o progresso que puder antes que o impulso regulamentar da União os alcance. </p> <p>De acordo com os relatórios da Union NavInt sobre o Sunzi, as emissões não protegidas da plataforma são consistentes com assinaturas conhecidas do espaço intermitente; a corroboração da inteligência de elementos secretos dentro do campus principal do programa em Ras Shamra mostra que o desenvolvimento do Sunzi foi acelerado para responder à evolução da situação em Dawnline Shore. Tanto como uma ferramenta de multiplicação de força para ajudar a presença legionária do Arsenal através da Costa, e mais especificamente para combater a mais nova arma dos Ingratos, o Objeto L (veja o Relatório UNI CORPSE GATE para mais informações). </p>",
+    "mounts": [
+      "Main/Aux"
+    ],
+    "stats": {
+      "size": 1,
+      "armor": 1,
+      "stress": 4,
+      "structure": 4,
+      "hp": 7,
+      "evasion": 7,
+      "edef": 8,
+      "heatcap": 7,
+      "repcap": 3,
+      "sensor_range": 15,
+      "tech_attack": 1,
+      "save": 11,
+      "speed": 4,
+      "sp": 7
+    },
+    "traits": [
+      {
+        "name": "Porto Seguro",
+        "description": "Quando personagens aliados dentro do alcance 50 do Sunzi se teletransportam ou são teletransportados, os espaços livres adjacentes ao Sunzi são sempre destinos finais válidos."
+      },
+      {
+        "name": "Âncora",
+        "description": "O Sunzi tem imunidade a movimentos involuntários causados ​​por outros personagens."
+      },
+      {
+        "name": "Escorregar",
+        "description": "1/rodada, o Sunzi pode teletransportar 2 espaços como uma ação livre.",
+        "actions": [
+          {
+            "name": "Escorregar",
+            "frequency": "1/Round",
+            "activation": "Free",
+            "detail": "1/rodada o Sunzi pode teletransportar 2 espaços como uma ação livre"
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Escultor de Realidade",
+      "description": "(TT_CLEARANCE_01): SÓ UM ATENÇÃO, VOCÊ VAI LER ALGUMA MERDA OBTUSA AQUI. TRANSCREVI APENAS AS PARTES ÚTEIS DO QUE OS VOLS DISSERAM. CONSULTE O VISUAL PARA SINAIS DE MÃO CORRESPONDENTES. CONSULTE OS RELATÓRIOS: NAVIO-PILOTO-PORTA",
+      "active_name": "Arte da Guerra",
+      "activation": "Free",
+      "active_effect": "Pelo resto da cena, este sistema ganha 6 cargas (você pode usar um dado para rastrear isso). Como reação no início ou no final do turno de qualquer personagem hostil ou aliado dentro dos SENSORES e da linha de visão, gaste uma carga para teletransportá-los até 3 espaços em qualquer direção, desde que terminem em um espaço livre onde possam permanecer.",
+      "passive_name": "Âncora Piscante",
+      "passive_effect": "Âncora Blink (TAMANHO 1/2, Tags: IMUNIZÁVEL, IMUNIDADE a todos os danos e efeitos, LIMITADO 3)<br>Você carrega uma única âncora intermitente que pode ser implantada como uma ação rápida. Quando qualquer personagem se teletransportar dentro de sua linha de visão, você pode forçá-lo a aparecer em um espaço livre adjacente à âncora piscante, em vez de seu destino original, desde que ele possa permanecer lá com segurança. Se o seu alvo for hostil, isso gasta uma carga.<br>Iniciar esta interrupção não conta como uma reação. Uma vez implantado, você ou qualquer personagem aliado pode pegá-lo ou largá-lo enquanto estiver adjacente a ele como uma ação rápida.",
+      "counters": [
+        {
+          "id": "ctr_art_of_war",
+          "name": "Arte da Guerra",
+          "default_value": 6,
+          "min": 0,
+          "max": 6
+        }
+      ]
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_sunzi.png",
+    "license_id": "mf_sunzi"
+  },
+  {
+    "id": "mf_zheng",
+    "source": "IPS-N",
+    "name": "Zhen",
+    "mechtype": [
+      "Striker"
+    ],
+    "license_level": 2,
+    "y_pos": 30,
+    "description": "<p>O Zheng é um novo modelo na linha IPS-N e é incomum porque seu desenvolvimento pode ser atribuído quase completamente a um único piloto mecha – Xiong Xiaoli, um mercenário Mirrorsmoke operando na Long Rim, protegendo remessas de carga pesada/com pouca tripulação para as primeiras colônias de Dawnline Shore. Relativamente desconhecida antes do incidente, a documentação do MSMC da época indica que seu comboio foi atacado pelo conglomerado pirata Tigre Branco e toda a sua companhia foi morta em combate. O diário de bordo pessoal de Xiong, recuperado postumamente, expõe o relatório do MSMC. </p> <p>Em seu diário de bordo, Xiong observou que seu chassi, um IPS-N Raleigh padrão de fábrica, foi quase totalmente destruído no caos do ataque do Tigre Branco. Libertada de seu cargueiro após colidir com um barco de choque White Tiger, Xiong conseguiu sobreviver aos 45 dias seguintes vasculhando os destroços abandonados e à deriva do MSMC-S Say No More, o cruzador de escolta ligado à colônia de abastecimento. Em menor número e caçado pelos piratas Tigre Branco que rondavam o comboio em ruínas, Xiong tomou medidas dramáticas para modificar seu Raleigh para o combate corpo-a-corpo. Nos ambientes escuros e claustrofóbicos do Say No More e nos cargueiros em ruínas amarrados a ele pelos Tigres Brancos, Xiong transformou seu chassi em uma máquina de morte cambaleante. </p> <p>Xiong provavelmente não sobreviveu ao longo noivado. Presume-se que ela tenha morrido poucos dias antes da chegada de uma patrulha de segurança de tronco IPS-N, respondendo ao sinal de socorro inicial do comboio. A Segurança do Tronco descobriu que Xiong eliminou todos os piratas do Tigre Branco designados para o comboio; seu chassi, diário de bordo e vestígios de seu corpo foram descobertos na canhoneira do White Tiger e recuperados pelo IPS-N. Graças aos seus esforços, a Trunk Security e a MSMC conseguiram caçar a gangue restante do White Tiger e eliminá-los. O IPS-N e o MSMC então se envolveram em uma longa negociação sobre os planos modificados de Raleigh, eventualmente estabelecendo uma taxa de licenciamento mista que beneficia tanto o IPS-N quanto o MSMC. O padrão resultante, o Zheng, é agora uma escolha popular entre os pilotos MSMC e Trunk Security que operam em toda a Orla. </p> <p>Xiong Xiaoli é amplamente considerado um bodhisattva em toda a Orla Longa; Os mercenários do MSMC criaram vários jogos de bebida com o seu nome, e os pilotos do MSMC com contratos de combate frequentemente competem para atingir o \"Limite Xiong\" de mais de 45 mortes confirmadas. </p>",
+    "mounts": [
+      "Main",
+      "Main",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 2,
+      "hp": 10,
+      "evasion": 9,
+      "edef": 6,
+      "heatcap": 6,
+      "repcap": 6,
+      "sensor_range": 3,
+      "tech_attack": -2,
+      "save": 10,
+      "speed": 3,
+      "sp": 5
+    },
+    "traits": [
+      {
+        "name": "Balanços Destrutivos",
+        "description": "No final do turno do Zheng, se ele fez pelo menos um ataque corpo a corpo contra um personagem hostil, a força de seus golpes cria um pedaço de terreno TAMANHO 1 que concede cobertura rígida em um espaço adjacente livre. Possui 10 HP e EVASÃO 5.",
+        "deployables": [
+          {
+            "name": "Capa de balanço destrutiva",
+            "type": "Deployable",
+            "activation": "Free",
+            "hp": 10,
+            "evasion": 5,
+            "size": 1,
+            "detail": "Este terreno concede cobertura dura"
+          }
+        ]
+      },
+      {
+        "name": "Computador fraco",
+        "description": "O Zheng recebe +1 de dificuldade em todos os salvamentos e verificações do sistema",
+        "synergies": [
+          {
+            "locations": [
+              "systems",
+              "skill_check"
+            ],
+            "detail": "O Zheng recebe +1 de dificuldade em todos os testes e salvamentos de sistemas"
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Suíte CQB tipo XIONG",
+      "description": "Sobrevivendo principalmente com rações coloniais e um suprimento de ar cada vez mais radioativo, Xiaoli retirou materiais de um navio moribundo para criar modificações que deram ao seu mecha um poder de ataque desarmado sem precedentes.",
+      "active_name": "A engenhosidade de Xiaoli",
+      "active_effect": "Pelo resto da cena, este sistema ganha 6 cargas (você pode usar um dado para rastrear isso). Gaste uma carga para usar a TENACIDADE DE XIAOLI novamente, ignorando o limite de 1/Turno. Você pode gastar qualquer número de cargas por turno. No final de cada turno, você recupera uma carga para cada alvo único (personagem, objeto ou pedaço de terreno) danificado com esta ação, até um máximo de 6.",
+      "activation": "Protocol",
+      "passive_name": "A tenacidade de Xiaoli",
+      "passive_actions": [
+        {
+          "name": "A tenacidade de Xiaoli",
+          "activation": "Free",
+          "detail": "1/turno como uma ação livre, você pode se mover até 3 espaços e então distribuir 2 Cinéticos para qualquer personagem adjacente ou 10 PA Cinéticos para um objeto ou pedaço de terreno. Este movimento estimula o engajamento e não ignora as reações.<br>Se esse dano destruir um objeto ou pedaço de terreno, ele explode, causando 1d6 Cinético a todos os personagens adjacentes, exceto você, e repelindo-os 1 espaço."
+        }
+      ],
+      "counters": [
+        {
+          "id": "ctr_xiaoli_type_cqb_suite",
+          "name": "Xiaoli morre",
+          "default_value": 6,
+          "min": 0,
+          "max": 6
+        }
+      ]
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/mf_zheng.png",
+    "license_id": "mf_zheng"
+  }
+]

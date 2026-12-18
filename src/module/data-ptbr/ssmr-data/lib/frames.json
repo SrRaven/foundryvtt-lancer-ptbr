@@ -1,0 +1,68 @@
+[
+  {
+    "id": "mf_Empakaai_alt_blackbeard",
+    "source": "IPS-N",
+    "variant": "Barba Negra",
+    "name": "Empakaai",
+    "mechtype": [
+      "Striker"
+    ],
+    "y_pos": 45,
+    "license_level": 2,
+    "description": "<i><p>“Estou pensando agora!</p><p>Em uma montanha que escalei, em um lago me aventurei;</p><p>Estou pensando agora!</p><p>Meu reflexo eu vi, horrível e irregular;</p><p>Estou pensando agora!</p><p>Em um inferno que criei, em um homem que matei;</p><p>Estou pensando agora!</p><p>Uma vitória que ele deu, gloriosa e valente</p><p>Eu estou pensando agora!</p></i><p>O Empakaai, uma maquinação do infame poeta e artesão mecânico Ololade Omatanwa, foi encontrado encharcado no inferno.</p><p>Rumores populares sussurram que na montanha mais alta e através do reflexo do lago Empakaai Ololade viu em seu reflexo, Kalunga - fogo - cinzas escuras e olhando para ele não estavam seus olhos, mas os olhos dos condenados e desolados. apertado na mão de Iku.</p><p>Enquanto as águas dançavam em ritmo, Ololade permaneceu fixo em seus pensamentos se perguntando por que o Lago Empakaai - um lugar conhecido por sua beleza insustentável, lhe mostraria uma tragédia tão visceral. estendendo-se até a extensão da visão de Ololade, diria que, quando ele descesse da mais alta das montanhas, ele gritaria as palavras “Estou pensando agora!” - “Uma vitória que deu, gloriosa e valente”.</p><p>Anos depois, uma pintura circularia pela omninet local, carinhosamente intitulada- A Descida a Klunga, era uma obra-prima e também um prenúncio de algo que só deveria ter existido na mente delirante de um cidadão solitário do SSC e renomado virtuoso.</p><p>Algum tempo depois - outro boato surgiria, um que sussurrava que o SSC enfrentou Kalunga, roubou a mão de Iku e pintou nas cores do fogo e nos matizes do cinza. Procuraram dar-lhe corpo e chamaram quem quisesse ouvir, o primeiro a atender foi o IPS-N. Eles ofereceriam uma moldura, o Barba Negra, em efígie de The Descent to Klunga e, a partir desse presente, uma parceria entre SSC e IPS-N daria origem ao Empakaai.</p><p>O Empakaai se distingue principalmente por seu reator de núcleo frio e pela manga independente superdimensionada controlada por comp/con, Iku’s Hand, que apresenta uma distribuição de peso 50/50 com o resto da moldura. A justaposição da elegância SSC e da esterilidade artística do IPS-N levou muitos a considerar a moldura uma visão horrível. Embora para Ololade seja um reflexo vivo do que ele viu no topo das montanhas mais altas e através de seu reflexo no Lago Empakaai.</p>",
+    "mounts": [
+      "Heavy",
+      "Flex"
+    ],
+    "stats": {
+      "size": 1,
+      "stress": 4,
+      "structure": 4,
+      "armor": 2,
+      "hp": 10,
+      "evasion": 7,
+      "edef": 6,
+      "heatcap": 6,
+      "repcap": 4,
+      "sensor_range": 5,
+      "tech_attack": -2,
+      "save": 10,
+      "speed": 4,
+      "sp": 5
+    },
+    "traits": [
+      {
+        "name": "Poder Insustentável",
+        "description": "1/volta. o Empakaai pode fazer um teste de Casco ou salvá-lo forçado +1 na dificuldade."
+      },
+      {
+        "name": "Força Indomável",
+        "description": "O Empakaai ganha RESISTÊNCIA a danos e CALOR causados ​​pelos personagens que ele está ABRAÇANDO."
+      }
+    ],
+    "core_system": {
+      "name": "A Descida ao Kalunga",
+      "description": "<i><p>Na montanha esculpida de Ololade Omotanwa, uma mensagem está inscrita sob os limitadores de frio da Mão de Iku.</p><p>“Eu lhe dou uma montanha.</p><p> Colinas ondulantes, saídas curvilíneas, uma espinha quebrada e uma coroa envidraçada em torres volumosas. Que isso seja um tratado para seus inimigos. Sua promessa é que seus olhos testemunharão a beleza que é As mãos de Iku antes de descerem para Kalunga Inferno, fogo e cinzas escuras, juntas queimarão cavidades nas almas.</p><p>Eu te presenteio com minha montanha.”</p></i>",
+      "active_name": "Âncoras de Medula",
+      "use": "Mission",
+      "active_effect": "Para o resto da cena, enquanto você está Agarrando, você conta como 1 Tamanho maior que o tamanho combinado de todos os alvos que você está Agarrando no momento. Além disso, você ganha estes benefícios pelo resto da cena:",
+      "active_actions": [
+        {
+          "name": "Mão de Iku",
+          "activation": "Free",
+          "detail": "Depois de acertar um personagem com sucesso com um ataque de arma corpo a corpo, o Empakaai pode Agarrar o alvo como uma ação livre. Se obtiver sucesso, o alvo é puxado para um local adjacente a você e Agarrado."
+        },
+        {
+          "name": "Infusor Catalítico",
+          "activation": "Free",
+          "detail": "No final do turno do Empakaai, ele causa [seu Calor atual] em dano de energia PA a um personagem de sua escolha contra o qual ele está Agarrado. Ele também pode optar por dividir esse total entre quaisquer personagens que esteja lutando no momento."
+        }
+      ],
+      "activation": "Protocol",
+      "integrated": [
+        "mw_empakaai_alt_blackbeard_integrated"
+      ]
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/empakaai.png"
+  }
+]

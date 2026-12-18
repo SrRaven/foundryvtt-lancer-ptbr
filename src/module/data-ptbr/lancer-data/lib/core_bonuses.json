@@ -1,0 +1,395 @@
+[
+  {
+    "id": "missing_corebonus",
+    "name": "ERRO: DADOS NÃO ENCONTRADOS",
+    "source": "",
+    "effect": "DADOS DE BÔNUS PRINCIPAIS FALTANDO",
+    "description": "COMP/CON não consegue recuperar os dados necessários para fornecer este bônus principal. Provavelmente, isso é resultado de um pacote de conteúdo ausente ou desatualizado."
+  },
+  {
+    "id": "cb_auto_stabilizing_hardpoints",
+    "name": "Pontos de Fixação Autoestabilizantes",
+    "source": "GMS",
+    "effect": "Escolha um encaixe. As armas anexadas a ele recebem <b>+1 de Precisão</b>.",
+    "description": "Usando o melhor em absorção de choque e tecnologia de estabilização, você pode manter a precisão em tiros por períodos mais longos e sustentados.",
+    "mounted_effect": "Ataques feitos com armas desta montaria podem ser feitos com +1 PRECISÃO."
+  },
+  {
+    "id": "cb_overpower_caliber",
+    "name": "Calibre Poderoso",
+    "source": "GMS",
+    "effect": "Escolha uma arma. 1/rodada, quando acertar com um ataque, você pode fazer com que ele cause <b>+1d6 de Dano bônus</b>.",
+    "description": "Em vez da opção padronizada, você requisita múltiplos cartuchos de munição \"quente\" — projéteis do mesmo calibre, mas com um grau mais alto de acelerante.",
+    "mounted_effect": "Uma arma equipada neste encaixe causa <b>+1d6 de Dano bônus</b> 1/rodada ao acertar."
+  },
+  {
+    "id": "cb_improved_armament",
+    "name": "Armamento Melhorado",
+    "source": "GMS",
+    "effect": "Se o seu mecha tiver menos de três montarias (excluindo montagens integradas), ele ganhará uma montaria flexível adicional.",
+    "description": "Ao redirecionar a energia e fortalecer os sistemas, você pode encaixar armas adicionais além das recomendações de fábrica."
+  },
+  {
+    "id": "cb_integrated_weapon",
+    "name": "Arma Integrada",
+    "source": "GMS",
+    "effect": "Seu mecha adquire um novo encaixe integrado com capacidade para uma arma Auxiliar. Essa arma pode ser disparada 1/rodada como uma <b>Ação Livre</b> quando você disparar qualquer outra arma do seu mecha. Ela não pode ser modificada.",
+    "description": "Os espaços vazios no chassi do seu mecha — dentro dos punhos, placas peitorais, qualquer lugar onde haja espaço — estão preenchidos com armas integradas, prontas para disparar por reflexo."
+  },
+  {
+    "id": "cb_mount_retrofitting",
+    "name": "Reforma de Encaixe",
+    "source": "GMS",
+    "effect": "Substitua um encaixe por um encaixe Principal/Auxiliar.",
+    "description": "Ao refabricar certos componentes e pontos de fixação em seu chassi para uma distribuição mais eficiente, você pode aumentar o poder de fogo do seu mecha.",
+    "mounted_effect": "Este encaixe foi substituído por um Encaixe Principal/Auxiliar."
+  },
+  {
+    "id": "cb_universal_compatibility",
+    "name": "Compatibilidade Universal",
+    "source": "GMS",
+    "effect": "Sempre que gastar <b>PN</b> para ativar um <b>Sistema de Núcleo</b>, você também pode realizar uma <b>Ação Livre</b> para restaurar todos os <b>PV</b>, resfriar todo o <b>Calor</b> e rolar 1d20: em um 20, recupere 1 PN.",
+    "description": "O Evereste está em todo lugar: assim como as peças que você precisa para um reparo em campo."
+  },
+  {
+    "id": "cb_briareos_frame",
+    "name": "Chassi Briáreos",
+    "source": "IPS-N",
+    "effect": "Enquanto seu mecha não tiver mais do que <b>1 de Estrutura</b>, você adquire <b>Resistência a todo tipo de Dano</b>. Quando é reduzido a 0 <b>PV</b> e <b>0 de Estrutura</b>, ele não é destruído: em vez disso, você deve fazer um teste de <b>Dano de Estrutura</b> sempre que sofrer dano. Enquanto estiver nesse estado, seu mecha não pode recuperar <b>PV</b> até que você descanse ou execute um Reparo Completo, momento em que seu mecha pode ser reparado normalmente.",
+    "description": "O Briáreos é o mais novo lançamento na linha EIP-EN de atualizações de chassis quase à prova de falhas: modelos projetados para maximizar a usabilidade de um mecha antes de uma falha catastrófica ou da necessidade de uma reimpressão. O modelo Briáreos aumenta a resiliência dos componentes inorgânicos, complementando a estrutura com um chassi superleve com camadas entrelaçadas da icônica Malha Golias da EIP-EN."
+  },
+  {
+    "id": "cb_fomorian_frame",
+    "name": "Chassi Fomoriano",
+    "source": "IPS-N",
+    "effect": "Aumente o Tamanho do seu mecha em um incremento (por exemplo, de 1/2 para 1, 1 para 2 ou 2 para 3) até um máximo de Tamanho 3. Você não pode ser <b>Prostrado</B>, puxado ou repelido por personagens menores, independentemente de qual sistema ou arma cause o efeito.",
+    "description": "O Fomoriano é uma versão aprimorada do modelo padrão da EIP-EN que foi adaptado para atender às necessidades dos cosmopolitas de longa distância que procuram estabilidade aprimorada e proteção robusta contra impactos, tanto no nível micro quanto no macro.",
+    "bonuses": [
+      {
+        "id": "size",
+        "val": 1
+      }
+    ]
+  },
+  {
+    "id": "cb_gyges_frame",
+    "name": "Chassi Giges",
+    "source": "IPS-N",
+    "effect": "Você recebe <b>+1 de Precisão</b> em todos os testes e salvamentos de <b>Casco</b> e <b>+1 de Ameaça</b> com todas as armas corpo a corpo.",
+    "description": "Um mecha construído na estrutura Giges é projetado para combate — aprimorado com estabilizadores finamente ajustados e uma robusta composição de software e hardware de mira.",
+    "bonuses": [
+      {
+        "id": "range",
+        "weapon_types": [
+          "Melee"
+        ],
+        "range_types": [
+          "Threat"
+        ],
+        "val": 1
+      }
+    ],
+    "synergies": [
+      {
+        "locations": [
+          "hull"
+        ],
+        "detail": "+1 de precisão em todas as verificações e salvamentos de casco"
+      }
+    ]
+  },
+  {
+    "id": "cb_reinforced_frame",
+    "name": "Chassi Reforçado",
+    "source": "IPS-N",
+    "effect": "Você adquire <b>+5 PV</b>.",
+    "description": "A adição de sistemas redundantes de absorção de choque aumenta a capacidade de sobrevivência dos pilotos em combate, voo e situações industriais.",
+    "bonuses": [
+      {
+        "id": "hp",
+        "val": 5
+      }
+    ]
+  },
+  {
+    "id": "cb_sloped_plating",
+    "name": "Placas Inclinadas",
+    "source": "IPS-N",
+    "effect": "Você adquire <b>+1 de Armadura</b>, até o máximo de (+4).",
+    "description": "Uma escolha comum entre pilotos com as licenças adequadas, a fabricação de armaduras integradas da EIP-EN reduz significativamente os espaços na cobertura externa.",
+    "bonuses": [
+      {
+        "id": "armor",
+        "val": 1
+      }
+    ]
+  },
+  {
+    "id": "cb_titanomachy_mesh",
+    "name": "Titanomáquia",
+    "source": "IPS-N",
+    "effect": "1/rodada, quando <b>Empurrar</b> ou <b>Agarrar</b> um mecha com sucesso, você pode <b>Empurrar</b> ou <b>Agarrar</b> novamente como uma <b>Ação Livre</b>. Além disso, quando você repelir os alvos com ataques corpo a corpo, você os repele 1 espaço adicional.",
+    "description": "Uma sobreposição dupla de Malha Golias nos principais pontos de estresse e especificações reforçadas em toda a linha melhoram muito a funcionalidade básica de qualquer mecha.",
+    "synergies": [
+      {
+        "locations": [
+          "ram",
+          "grapple"
+        ],
+        "detail": "1/rodada, quando você <b>Empurrar</b> ou <b>Agarrar</b> um mecha com sucesso, você pode <b>Empurrar</b> ou <b>Agarrar</b> novamente como uma <b>Ação Livre</b>."
+      }
+    ]
+  },
+  {
+    "id": "cb_all_theater_movement_suite",
+    "name": "Conjunto para Movimento em Qualquer Situação",
+    "source": "SSC",
+    "effect": "Você pode optar por contar todo o seu movimento como voo; no entanto, você sofre <b>1 de Calor</b> no final de cada um dos seus turnos em que voar dessa maneira.",
+    "description": "Uma modificação popular, o CMQS adiciona jatos de pulso poderosos que melhoram dramaticamente a mobilidade do mecha em qualquer situação.",
+    "synergies": [
+      {
+        "locations": [
+          "move"
+        ],
+        "detail": "Você pode optar por contar todo o seu movimento como voo; no entanto, você sofre <b>1 de Calor</b> no final de cada um dos seus turnos em que voar dessa maneira."
+      }
+    ]
+  },
+  {
+    "id": "cb_full_subjectivity_sync",
+    "name": "Sincronização Total da Subjetividade",
+    "source": "SSC",
+    "effect": "Você adquire <b>+2 de Evasão</b>.",
+    "description": "Ao criar uma ponte ontológica estável de mão dupla, a SSC eliminou a necessidade de que os pilotos dependam apenas de controles físicos para pilotar seus mechas. Usando uma sincronização completa de subjetividade, os pilotos percebem seu mecha como seu próprio corpo e o controlam através de impulsos neurais; a sensibilidade de retorno somatossensorial também é traduzida para o piloto, portanto, é aconselhável cautela, apesar dos padrões de amortecimento de nocicepção embutidos no sistema.",
+    "bonuses": [
+      {
+        "id": "evasion",
+        "val": 2
+      }
+    ]
+  },
+  {
+    "id": "cb_ghostweave",
+    "name": "Malha Fantasma",
+    "source": "SSC",
+    "effect": "Durante o seu turno, você fica <b>Invisível</b>. Se não fizer nenhuma ação no seu turno além do seu movimento padrão, <b>Esconder-se</b> e <b>Impulsionar</b>, você permanece <b>Invisível</b> até o início do seu próximo turno. Você deixa de estar <b>Invisível</b> imediatamente quando realizar uma Reação.",
+    "description": "Uma versão ampliada dos mesmos sistemas encontrados na Panóplia Mythimna da SSC, a Malha Fantasma é um aplique patenteado usado para melhorar a camuflagem do mecha em todos os ambientes."
+  },
+  {
+    "id": "cb_integrated_nerveweave",
+    "name": "Malha Neural Integrada",
+    "source": "SSC",
+    "effect": "Você pode se mover 2 espaços adicionais quando <b>Impulsionar</b>.",
+    "description": "A malha neural integrada combina várias tecnologias para conceder agilidade total no campo de batalha, garantindo que os pilotos nunca sejam deixados para trás.",
+    "synergies": [
+      {
+        "locations": [
+          "move",
+          "boost"
+        ],
+        "detail": "Você pode se mover 2 espaços adicionais quando <b>Impulsionar</b>."
+      }
+    ]
+  },
+  {
+    "id": "cb_kai_bioplating",
+    "name": "Bioblindagem Kai",
+    "source": "SSC",
+    "effect": "Você ganha +1 de Precisão em todos os testes e salvamentos de Agilidade; além disso, você sobe e nada em velocidade normal, ignora terrenos difíceis e, ao fazer um movimento padrão, pode pular horizontalmente até sua velocidade máxima e até metade de sua velocidade (em qualquer combinação).",
+    "description": "Adaptado da fauna local do sistema de origem da SSC, a Bioblindagem Kai adiciona uma camada lamelar de revestimento isolado, ancorado e quitinoso sobre pontos-chave do mecha. Essencialmente uma alternativa mais barata e viável ao metal vivo, a bioblindagem permite um movimento mais rápido através de terrenos difíceis de navegar.",
+    "synergies": [
+      {
+        "locations": [
+          "agility"
+        ],
+        "detail": "+1 de Precisão em todos os testes e salvamentos de Agilidade"
+      },
+      {
+        "locations": [
+          "move"
+        ],
+        "detail": "Você sobe e nada em velocidade normal, ignora terrenos difíceis e, ao fazer um movimento padrão, pode saltar horizontalmente até sua Velocidade máxima e até metade de sua Velocidade (em qualquer combinação)."
+      }
+    ]
+  },
+  {
+    "id": "cb_neurolink_targeting",
+    "name": "Mira por Link Neural",
+    "source": "SSC",
+    "effect": "Suas armas à distância recebem <b>+3 de Alcance</b>.",
+    "description": "Para reduzir ainda mais a lacuna de informações entre piloto e máquina e complementar sua tecnologia de sincronização total de subjetividade, a SSC desenvolveu o link neural, uma ponte ontológica estável, não invasiva e de transferência limitada. A mira por link neural é um aprimoramento simples que ajuda os pilotos a sentir — em vez de pensar — quando se envolvem em combate à distância, permitindo uma expressão mais natural da habilidade do piloto.",
+    "bonuses": [
+      {
+        "id": "range",
+        "range_types": [
+          "Range"
+        ],
+        "val": 3
+      }
+    ]
+  },
+  {
+    "id": "cb_the_lesson_of_disbelief",
+    "name": "A Lição da Descrença",
+    "source": "HORUS",
+    "effect": "Você recebe <b>+1 de Precisão</b> em testes e salvamentos de <b>Sistemas</b> e <b>+2 em Defesa-E</b>.",
+    "description": "Pesquise na omninet, aprofunde-se nos arquivos. Encontre a Eneida, encontre a era da Titanomaquia. Coma, absorva, reflita. Conte-me agora sobre os Hecatônquiros, os de cem mãos. Eles desferiram o golpe contra Cronos — Saturno — ou atacaram os Olimpianos? Em quem você acredita? Quem impediu a Besta de contar sua própria história? E por quê? – “Lição Um”, As Seis Lições de Kilo Nueve.",
+    "bonuses": [
+      {
+        "id": "edef",
+        "val": 2
+      }
+    ],
+    "synergies": [
+      {
+        "locations": [
+          "systems"
+        ],
+        "detail": "+1 Precisão ativada em verificações e salvamentos de sistemas"
+      }
+    ]
+  },
+  {
+    "id": "cb_the_lesson_of_the_open_door",
+    "name": "A Lição da Porta Aberta",
+    "source": "HORUS",
+    "effect": "Seu Valor de Salvamento aumenta em +2; além disso, 1/rodada, quando um personagem falhar em um salvamento contra você, ele sofre <b>2 de Calor</b>.",
+    "description": "Há um corpo e um poço profundo, e ambos se chamam Tártaro. Uma vez ele abrigou reis, titãs e mitos. Agora, os portões que o mantinham aprisionado estão abertos e o Tártaro está livre. Aqui está a terrível pergunta: quem o abriu e por quê? – “Lição Dois”, As Seis Lições de Kilo Nueve.",
+    "bonuses": [
+      {
+        "id": "save",
+        "val": 2
+      }
+    ]
+  },
+  {
+    "id": "cb_the_lesson_of_the_held_image",
+    "name": "A Lição da Imagem Retida",
+    "source": "HORUS",
+    "effect": "1/rodada, como uma Reação no início do turno de um personagem aliado, você pode usar uma ação tecnológica para <b>Travar Mira</b> em um personagem na linha de visão e ao Alcance dos Sensores.",
+    "description": "Feche os olhos. Mantenha a imagem do seu inimigo em sua mente; imagine-a em todas as luzes e de todos os ângulos. Em sua mente, ela se tornou uma versão mais perfeita. Esmague-a em sua mente e mate a coisa perfeita. Abra os olhos. – “Lição Três”, As Seis Lições de Kilo Nueve.",
+    "actions": [
+      {
+        "name": "A Lição da Imagem Retida",
+        "activation": "Reaction",
+        "frequency": "1/round",
+        "trigger": "Qualquer aliado inicia o turno dele.",
+        "detail": "Realize uma ação tecnológica de <b>Travar Mira</b> contra qualquer personagem na linha de visão e ao <b>Alcance</b> dos <b>Sensores</b>."
+      }
+    ]
+  },
+  {
+    "id": "cb_the_lesson_of_thinking_tomorrows_thought",
+    "name": "A Lição do Pensar o Pensamento do Amanhã",
+    "source": "HORUS",
+    "effect": "Quando você acertar com um ataque tecnológico, seu próximo ataque corpo a corpo contra o mesmo alvo recebe <b>+1 de Precisão</b>, e seu Dano não pode ser reduzido de nenhuma forma.",
+    "description": "Deixe-me dar-lhe esta lição: a existência corpórea é uma que deve terminar na morte. A existência incorpórea é uma que [deve] acabar em [cascata? você realmente acredita nisso?]. Digo-lhe novamente, se você pode imaginar, já está [feito] e você já deu o golpe final. – “Lição Quatro”, As Seis Lições de Kilo Nueve.",
+    "synergies": [
+      {
+        "locations": [
+          "tech_attack"
+        ],
+        "detail": "Quando você acertar com um ataque tecnológico, seu próximo ataque corpo a corpo contra o mesmo alvo recebe <b>+1 de Precisão</b>, e seu Dano não pode ser reduzido de nenhuma forma."
+      }
+    ]
+  },
+  {
+    "id": "cb_the_lesson_of_transubstantiation",
+    "name": "A Lição da Transubstanciação",
+    "source": "HORUS",
+    "effect": "Sempre que sofrer <b>Dano de Estrutura</b>, você desaparece em um espaço não existente e deixa de ser um alvo válido. Você reaparece no mesmo espaço no início do seu próximo turno. Se esse espaço estiver ocupado, você reaparece no espaço livre mais próximo (escolhido por você).",
+    "description": "Por meio da repetição do estado de êxtase, você pode ver o rosto de Deus. Fale até que sua língua seque e se transforme em pó, e seu corpo se torne nada. Quando você não é nada e o vento o leva, você está em todas as coisas, jamais a ser destruído, apenas dividido, até o fim dos tempos. – “Lição Cinco”, As Seis Lições de Kilo Nueve."
+  },
+  {
+    "id": "cb_the_lesson_of_shaping",
+    "name": "A Lição da Formação",
+    "source": "HORUS",
+    "effect": "Você pode instalar uma IA adicional em seu mecha. Se uma entrar em cascata (ou se tornar desacorrentada narrativamente), a outra impede que ela assuma o controle do seu mecha. Você só perde o controle do seu mecha se ambos os sistemas ou equipamentos marcados como IA entrarem em cascata.",
+    "description": "Um pequeno presente, a ser ponderado até ser compreendido: abandone o martelo e a espada, o canhão e o raio. Nenhuma arma formada contra mim aterrissará um golpe verdadeiro, pois eu vi todos os fins e não há mais nada além de mim. Trilhões de trilhões de anos-luz em todas as direções, e através de tudo isso, apenas [nós? quem sabe. ego é um assassino do pensamento. melhor chamar seus amigos. melhor enfrentar a noite juntos. até mais tarde, amor.] – “Lição Seis”, As Seis Lições de Kilo Nueve.",
+    "bonuses": [
+      {
+        "id": "ai_cap",
+        "val": 1
+      }
+    ]
+  },
+  {
+    "id": "cb_adaptive_reactor",
+    "name": "Reator Adaptativo",
+    "source": "HA",
+    "effect": "Quando <b>Estabilizar</b> e escolher resfriar seu mecha, você pode gastar <b>2 de Reparo</b> para remover <b>1 de Dano de Estresse</b>.",
+    "description": "Todos os chassis da Arsenal são projetados com múltiplos sistemas redundantes, mas clientes VIP e cidadãos de alto nível possuem acesso a um catálogo especial. Com dezenas de opções para reatores superdimensionados, é fácil garantir que um mecha possa continuar funcionando indefinidamente."
+  },
+  {
+    "id": "cb_armory_sculpted_chassis",
+    "name": "Chassi Esculpido pela Arsenal",
+    "source": "HA",
+    "effect": "Você recebe <b>+1 de Precisão</b> em todos os testes e salvamentos de <b>Engenharia</b>. Quando <b>Sobrecarregar</b>, você obtém <b>Cobertura Leve</b> até o início do seu próximo turno.",
+    "description": "Qualquer um pode imprimir um chassi padrão, dependendo de uma seção de código genérico para mantê-lo vivo. O piloto sagaz, por outro lado, aceita apenas o melhor: um chassi projetado, testado e refinado por um dos melhores mestres fabricantes da Arsenal.",
+    "synergies": [
+      {
+        "locations": [
+          "engineering"
+        ],
+        "detail": "Ganhe +1 de Precisão em todos os testes e salvamentos de Engenharia."
+      },
+      {
+        "locations": [
+          "overcharge"
+        ],
+        "detail": "Ganhe cobertura suave até o início do seu próximo turno."
+      }
+    ]
+  },
+  {
+    "id": "cb_heatfall_coolant_system",
+    "name": "Sistema de Resfriamento Derruba Calor",
+    "source": "HA",
+    "effect": "O seu custo de <b>Sobrecarregar</b> nunca passa de 1d6 de Calor.",
+    "description": "O Sistema de Resfriamento Derruba Calor vem integrado com um núcleo de reator estabilizado; unidos, esse combo é garantia de manter um mecha frio em qualquer ambiente.",
+    "bonuses": [
+      {
+        "id": "overcharge",
+        "val": [
+          "1",
+          "1d3",
+          "1d6",
+          "1d6"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cb_integrated_ammo_feeds",
+    "name": "Carregadores de Munição Integrados",
+    "source": "HA",
+    "effect": "Todos os sistemas Limitados e armas com Limitado adquirem duas cargas adicionais.",
+    "description": "Ao simplificar e integrar todos os módulos de carga de artilharia, os especialistas da Arsenal Harrison podem melhorar muito o tempo mínimo até o alvo dos mechas. Como um bônus adicional, essas melhorias geralmente resultam em uma maior capacidade de carga, permitindo aos pilotos levarem mais artilharia do que as especificações de projeto sugerem.",
+    "bonuses": [
+      {
+        "id": "limited_bonus",
+        "val": 2
+      }
+    ]
+  },
+  {
+    "id": "cb_stasis_shielding",
+    "name": "Proteção de Estase",
+    "source": "HA",
+    "effect": "Sempre que sofrer <b>Dano de Estresse</b>, você adquire <b>Resistência</b> a todo Dano até o início do seu próximo turno.",
+    "description": "Um exercício de Ideário para estender a estase além das capacidades de utilização civil, a proteção de estase da Arsenal Harrison ativamente identifica sistemas inorgânicos criticamente estressados e os cobre em estase “seguradora” não modulada, prevenindo degradação adicional por um tempo limitado até que reparos possam ser feitos."
+  },
+  {
+    "id": "cb_superior_by_design",
+    "name": "Superior por Design",
+    "source": "HA",
+    "effect": "Você adquire Imunidade a <b>Impedido</b> e <b>+2 de Cap. de Calor</b>.",
+    "description": "Até os chassis de entrada da Arsenal almejam superar a concorrência. Graças aos incríveis recursos que eles possuem à sua disposição, a Arsenal Harrison pode superar quase qualquer fabricante ou engenheiro de butique menor em projeto e produção. Onde a resistência é encontrada, a resposta é simples: compre-os ou elimine-os. Os clientes valorosos da Arsenal se beneficiam dessa filosofia de “Superior por Design”, então por que deveriam se preocupar?",
+    "bonuses": [
+      {
+        "id": "heatcap",
+        "val": 2
+      }
+    ]
+  }
+]

@@ -1,4 +1,4 @@
-name: Ruin Tokens
+name: Tokens de Ruína
 type: script
 flags:
   core: {}
@@ -10,22 +10,22 @@ command: |-
     let actorItems = game.actors.filter(x => x.id === token.document.actorId)[0].items;
     for (let item of actorItems.entries()) {
       if (item[1].type === "npc_class" && item[1].system.role === "biological") {
-        console.log(`${token.name} is biological.`);
+        console.log(`${token.name} é biológico.`);
         return true;
       } else {
-        console.log(`${token.name} is not biological.`);
+        console.log(`${token.name} não é biológico.`);
         return false;
       }
     }
   }
 
   if (canvas.tokens.controlled.length === 0) {
-    ui.notifications.error("Please select one or more tokens.");
+    ui.notifications.error("Selecione um ou mais tokens.");
     return;
   }
   canvas.tokens.controlled.forEach(async t => {
     if (isBiological(t)) {
-      ui.notifications.info(`${t.name} is biological. Skipping.`);
+      ui.notifications.info(`${t.name} é biológico. Ignorando.`);
       return;
     }
     // CONFIG BELOW:
@@ -58,15 +58,15 @@ command: |-
         let rand = Math.floor(Math.random() * numImages);
         imgString = wreckFileList[rand];
       } catch (error) {
-        ui.notifications.warn(`${error}. Skipping image replacement.`);
+        ui.notifications.warn(`${error}. Ignorando substituição da imagem.`);
       }
     } else {
       ui.notifications.warn(
-        `Missing size path configuration for Size ${size} for ${t.name}. Skipping image replacement.`
+        `Configuração de caminho de tamanho ausente para o Tamanho ${size} de ${t.name}. Ignorando substituição da imagem.`
       );
     }
 
-    console.log(`Picked ${imgString} for ${t.name}`);
+    console.log(`Escolhido ${imgString} para ${t.name}`);
 
     let data = [
       {

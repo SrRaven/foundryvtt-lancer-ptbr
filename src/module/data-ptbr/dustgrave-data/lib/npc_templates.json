@@ -1,0 +1,63 @@
+[
+  {
+    "id": "npct_horror",
+    "name": "Horror",
+    "description": "Horrores artificiais além da compreensão humana. De mechas híbridos de biossintetizadores e escolas de gestalt de enxames de nanites a fantasmas de táquions com mudança de fase. Um horror pode assumir muitas formas, mas aqueles que são forçados a enfrentá-lo em combate sempre o reconhecerão pelo que ele é.",
+    "base_features": [
+      "npcf_mutations_horror"
+    ],
+    "optional_features": [
+      "npcf_abomination_horror",
+      "npcf_disruptor_whip_horror",
+      "npcf_quadruped_horror",
+      "npcf_superfluous_extremeties_horror",
+      "npcf_terrifying_horror",
+      "npcf_abhorrent_redundancies_horror",
+      "npcf_assimilaiton_maw_horror",
+      "npcf_phase_shift_generator_horror",
+      "npcf_artificial_horror"
+    ],
+    "power": 50
+  },
+  {
+    "id": "npct_industrial_mech",
+    "name": "Industrial",
+    "description": "As máquinas civis construídas para mineração e construção são muito mais numerosas na galáxia do que aquelas construídas especificamente para combate. Apesar de suas deficiências óbvias, aqueles com poucas alternativas muitas vezes pilotarão esses chassis em batalha, transformando ferramentas destinadas a criar em ferramentas usadas para destruir.",
+    "base_features": [
+      "npcf_construction_tools_industrial_mech",
+      "npcf_civilian_machine_industrial_mech",
+      "npcf_bulky_construction_industrial_mech"
+    ],
+    "optional_features": [
+      "npcf_rock_drill_industrial_mech",
+      "npcf_fusion_cutter_industrial_mech",
+      "npcf_rivet_cannon_industrial_mech",
+      "npcf_buzzsaw_industrial_mech",
+      "npcf_wrecker_industrial_mech",
+      "npcf_industrial_clamps_industrial_mech"
+    ],
+    "power": 50
+  },
+  {
+    "id": "npct_commando_spec_op",
+    "name": "Operação de especificação",
+    "description": "Indivíduos habilmente treinados e equipados que muitas vezes se mobilizam em equipes para aumentar ainda mais seu potencial letal. Aqueles que acabam no lado errado de tal equipa de ataque devem ter extrema cautela.",
+    "base_features": [
+      "npcf_operatives_spec_op",
+      "npcf_active_camo_spec_op",
+      "npcf_deadly_precision_spec_op",
+      "npcf_coordinated_carnage_spec_op"
+    ],
+    "optional_features": [
+      "npcf_full_spectrum_sensor_suite_spec_op",
+      "npcf_automated_battlefield_awareness_node_spec_op",
+      "npcf_serrated_machete_spec_op",
+      "npcf_special_munitions_spec_op",
+      "npcf_bulwark_mods_spec_op",
+      "npcf_gyrojet_cannon_spec_op",
+      "npcf_burst_jets_spec_op",
+      "npcf_null_perception_coating_spec_op"
+    ],
+    "power": 50
+  }
+]

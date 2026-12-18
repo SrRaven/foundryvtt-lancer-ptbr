@@ -1,0 +1,9 @@
+{
+  "name": "Operação Cicatriz de Inverno",
+  "author": "Massif Press",
+  "description": "A Operação Winter Scar é um módulo de missão estruturado para Lancer, escrito e desenhado por Kai Tave como uma continuação da Operação Solstice Rain, continuando a narrativa ali estabelecida inicialmente. É recomendado ter jogado a Operação Solstice Rain antes deste módulo, mas não é necessário. Este módulo leva personagens do nível de licença 2 ao LL4 em duas missões, colocando os pilotos agora experientes contra o poder das Forças Armadas da Soberania de Vestan. Desde chassis de combate avançados até tanques de batalha principais, a Soberania não irá parar diante de nada em seus esforços para empurrar os pilotos da Força-Tarefa Indigo e seus aliados da resistência Vestan para trás, enquanto a ameaça do TARTARUS paira no alto. Agradecimentos especiais à Nasajin, que construiu e manteve a versão prévia deste LCP.",
+  "item_prefix": "winterscar",
+  "version": "1.0.0",
+  "image_url": "https://d2c79xe1p61csc.cloudfront.net/other/ows-cover.jpg",
+  "website": "https://massif-press.itch.io/winter-scar"
+}

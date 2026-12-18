@@ -1,0 +1,73 @@
+[
+  {
+    "id": "mf_chomolungma",
+    "source": "GMS",
+    "license_level": 0,
+    "name": "Chomolungma",
+    "mechtype": [
+      "Controller",
+      "Support"
+    ],
+    "description": "<p>Embora a percepção pública do GMS possa ser a de um fabricante impassível e conservador, a Union dedica recursos substanciais à investigação e desenvolvimento de novos armamentos e avanços tecnológicos, a fim de manter ou exceder a paridade com actores de nível galáctico, como Harrison Armory ou os Baronatos Comerciais de Karrakin. Em desenvolvimento pela Agência de Pesquisa Especial de Projetos Avançados da Union em conjunto com a General Massive Systems, o Chomolungma é uma estrutura mais nova e tecnologicamente avançada usando o design padrão GMS Padrão I como base.</p><p>O Chomolungma é um chassi especializado, trocando a capacidade de montagem de ponto rígido de arma para sensores adicionais, matrizes de comunicação/transmissão e sistemas avançados de guerra eletrônica GMS, incluindo pacotes de software de intrusão sistêmica de última geração e hiperprocessadores de trama recursiva. À luz dos conflitos recentes, a Union começou a aumentar a distribuição de licenças Chomolungma entre unidades regulares e auxiliares para acompanhar os desenvolvimentos evolutivos nas táticas e tecnologias do campo de batalha.</p>",
+    "mounts": [
+      "Main/Aux",
+      "Flex"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 0,
+      "hp": 10,
+      "evasion": 8,
+      "edef": 10,
+      "heatcap": 6,
+      "repcap": 4,
+      "sensor_range": 15,
+      "tech_attack": 1,
+      "save": 11,
+      "speed": 4,
+      "sp": 7
+    },
+    "traits": [
+      {
+        "name": "Brilho",
+        "description": "1/cena, o Chomolungma pode realizar qualquer ação de Tecnologia Rápida como uma ação livre, e então pode Reforçar ou Travar como uma ação livre."
+      },
+      {
+        "name": "Sifão de dados",
+        "description": "Sempre que o Chomolungma faz um ataque técnico contra um personagem hostil, ele também pode fazer uma varredura automática nele."
+      },
+      {
+        "name": "Partes Substituíveis",
+        "description": "Enquanto descansa, o Chomolungma pode ser reparado a uma taxa de 1 Reparo para cada 1 dano à estrutura, em vez de 2 Reparos."
+      }
+    ],
+    "core_system": {
+      "name": "Pacote de intrusão avançado",
+      "active_name": "Pulso de código de área ampla",
+      "active_effect": "Escolha qualquer número de personagens hostis dentro dos Sensores e faça um ataque especial com a tecnologia Invade contra eles, ignorando o Invisível e a linha de visão. Ao acertar, aplique os efeitos de Invadir normalmente, escolhendo opções para cada alvo. Ao errar, os alvos ficam Prejudicados até o final do próximo turno.",
+      "activation": "Full",
+      "passive_name": "Pacote de intrusão avançado",
+      "passive_effect": "Adquira as seguintes opções para <b>Invadir</b>:",
+      "passive_actions": [
+        {
+          "name": "Bloqueio de controle de equilíbrio",
+          "activation": "Invade",
+          "detail": "Empurre seu alvo 2 espaços em qualquer direção e deixe-o caído. Se já estiverem caídos, ficarão imobilizados até o final do próximo turno. Você só pode imobilizar cada personagem desta forma em 1/cena.",
+          "cost": 0,
+          "tech_attack": true
+        },
+        {
+          "name": "Triturador de sistema",
+          "activation": "Invade",
+          "detail": "Seu alvo sofre 2 baterias adicionais, totalizando 4 baterias. Se esta invasão fizer com que eles excedam seu limite de calor, eles também sofrerão 4 queimaduras. Isso só pode ser usado 1/cena em cada personagem.",
+          "cost": 0,
+          "tech_attack": true
+        }
+      ]
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/nodata.png",
+    "y_pos": 0
+  }
+]

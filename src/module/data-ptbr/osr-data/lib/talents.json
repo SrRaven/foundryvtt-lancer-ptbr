@@ -1,0 +1,66 @@
+[
+  {
+    "id": "t_demolitionist",
+    "name": "Demolicionista",
+    "terse": "Melhore suas granadas e minas para voar mais longe e acertar com mais força",
+    "description": "Explosivos e guerra andam juntos como álcool e más decisões. O poder de uma bomba na palma da sua mão é um grande equalizador, e uma ou duas cargas bem posicionadas derrubaram até mesmo a mais poderosa das fortificações. Esqueça as balas com nomes gravados, os pacotes que você entrega saem com o endereço “A quem possa interessar” e você tem muito o que fazer.",
+    "ranks": [
+      {
+        "name": "Fragmentar e limpar",
+        "description": "Ao usar uma Granada, você pode escolher um personagem na área afetada para ignorar seus efeitos. Além disso, no final de cada cena, você restaura 1 carga para cada sistema Limitado com a etiqueta Mina para cada Mina não detonada que você implantou naquele sistema."
+      },
+      {
+        "name": "Quarterback",
+        "description": "Suas granadas ganham +3 de alcance e você pode plantar minas até o alcance 3 (ou adicionar +3 de alcance a elas, se houver). Além disso, você não precisa de linha de visão para granadas e minas, desde que seja possível traçar um caminho até o alvo."
+      },
+      {
+        "name": "Fogo no buraco",
+        "description": "<p>Suas cargas explosivas foram aprimoradas com cargas personalizadas. 1/rodada, você pode escolher uma das seguintes opções:</p> <ul> <li>Quando você lança uma Granada, até três personagens dentro do Alcance 3 do espaço alvo sofrem 2 de dano explosivo e são repelidos 1 espaço na direção de sua escolha por estilhaços explosivos.</li> <li>Quando um personagem falha em um teste de resistência contra uma de suas Minas, ele sofre +1d6 de dano explosivo adicional. Se a mina normalmente não causar dano quando detonada, forçando um salvamento ou não, um personagem na área afetada sofre 1d6 de dano explosivo.</li> </ul>"
+      }
+    ]
+  },
+  {
+    "id": "t_sysop",
+    "name": "Sysop",
+    "terse": "Melhore seu Bolster para proteger seus aliados de ataques sistêmicos",
+    "description": "A guerra sistêmica moderna é uma bagunça imunda de code-worms, bombas lógicas e vírus adaptativos, para não falar de todos os detritos físicos que cobrem o campo de batalha, e você é o responsável por manter as coisas limpas. Operador de sistema ou otimizador de sistema, formatando barreiras de software ou ajustando servos, seu comando de programas de diagnóstico e substituições de hardware de nível profundo fornecem todas as ferramentas necessárias para expandir os limites de sua equipe além das especificações do fabricante com precisão cirúrgica e ordenada.",
+    "ranks": [
+      {
+        "name": "Inoculação",
+        "description": "Quando você reforça um personagem aliado, a Precisão adicional que ele ganha dura até o próximo teste de habilidade ou salvamento.",
+        "synergies": [
+          {
+            "locations": [
+              "bolster"
+            ],
+            "detail": "Quando você reforça um personagem aliado, a Precisão adicional que ele ganha dura até o próximo teste de habilidade ou salvamento."
+          }
+        ]
+      },
+      {
+        "name": "Firewall",
+        "description": "Quando você reforça um personagem aliado, os ataques técnicos contra ele recebem +1 de dificuldade até o final do próximo turno.",
+        "synergies": [
+          {
+            "locations": [
+              "bolster"
+            ],
+            "detail": "Quando você reforça um personagem aliado, os ataques técnicos contra ele recebem +1 de dificuldade até o final do próximo turno."
+          }
+        ]
+      },
+      {
+        "name": "Contramedidas Agressivas",
+        "description": "1/rodada, quando você reforça um aliado, você induz um ciclo especial em seu reator. Eles reduzem a próxima quantidade de calor que receberiam de um personagem hostil para 0, e esse personagem recebe 2 calores e fica Prejudicado até o final do próximo turno. Este efeito não acumula e dura até ser ativado.",
+        "synergies": [
+          {
+            "locations": [
+              "bolster"
+            ],
+            "detail": "1/rodada, ao reforçar um personagem aliado, você induz um ciclo especial em seu reator. Eles reduzem a próxima quantidade de calor que receberiam de um personagem hostil para 0, e esse personagem recebe 2 calores e fica Prejudicado até o final do próximo turno. Este efeito não acumula e dura até ser ativado."
+          }
+        ]
+      }
+    ]
+  }
+]

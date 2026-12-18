@@ -1,0 +1,41 @@
+[
+  {
+    "id": "mf_orator",
+    "name": "Orador",
+    "icon": "ORATOR",
+    "terse": "O poder de suas palavras é inegável e pode incapacitar seus oponentes mais rapidamente do que qualquer arma.",
+    "description": "Só o tolo vê a guerra como um meio e um fim; você sabe que a integridade de qualquer ser humano é muito mais fácil de penetrar do que o revestimento externo do casco de um chassi. Então deixe os tolos serem tolos e fale a sua verdade. Diga-lhes que os deuses que eles adoram têm uma morte tranquila; diga-lhes que o maná que eles cobiçam convida ao desânimo, e as vozes que eles seguem não levam a lugar nenhum. Eles ouvirão você – isso é inegável – e ao fazê-lo começarão até a questionar os motivos das mãos que usam para segurar e dos pés que usam para andar. Seu poder é o do orador, e nos próximos anos suas histórias pintarão a guerra como uma lembrança passada.",
+    "ranks": [
+      {
+        "name": "Retórica convincente",
+        "description": "Obtenha a reação <b>Retórica convincente</b>.",
+        "actions": [
+          {
+            "name": "Retórica convincente",
+            "activation": "Reaction",
+            "frequency": "1/round",
+            "trigger": "Você ou um personagem aliado realiza a ação Scan Quick Tech contra um personagem hostil.",
+            "detail": "Você abre um canal de comunicação isolado com seu alvo e ele fica prejudicado. Isso dura até que eles tenham sucesso em um teste de Sistemas no final do turno. Eles não podem eliminar Prejudicado de nenhuma outra maneira. Usar esta reação novamente em um novo personagem encerra a condição Prejudicado mais cedo."
+          }
+        ]
+      },
+      {
+        "name": "Voz da Razão",
+        "description": "<div>Você inicia o combate com 1 dado de Orador – um d6 – representando seu poder de fala. No final do seu turno, quando você não atacar ou forçar nenhum salvamento de personagens hostis naquele turno, você ganha +1 Dado de Orador até um máximo de 3 Dados de Orador. Eles duram até serem gastos ou a cena atual terminar.</div> <div>1/rodada como uma ação livre, você pode gastar Dados do Orador para um dos seguintes efeitos, desde que você possa se comunicar com seu alvo</div> <ul> <li><strong>Encorajar (1 Dado):</strong> Um aliado na linha de visão pode fazer um teste de sistemas contra quaisquer condições não auto-infligidas que o afetem, usando o Dado do Orador com precisão, encerrando essa condição em um teste bem-sucedido.</li> <li><strong>Investigar (2 Dados):</strong> Escolha um personagem hostil na linha de visão. Na próxima vez que você ou um personagem aliado fizer um ataque contra eles, o resultado será rolado duas vezes, considerando o resultado mais alto como final.</li> <li><strong>Lançar Dúvida (2 Dados):</strong> Escolha um personagem hostil na linha de visão. Eles não podem se beneficiar ou ser alvo dos sistemas ou características de seus aliados até o final do próximo turno.</li> </ul>",
+        "counters": [
+          {
+            "id": "ctr_voice_of_reason",
+            "name": "Morre Orador",
+            "default_value": 1,
+            "min": 1,
+            "max": 3
+          }
+        ]
+      },
+      {
+        "name": "A Marcha dos Dez Mil",
+        "description": "<p>Comece o combate com +1 dado de orador adicional. Além disso, ganhe uma opção adicional para Voz da Razão</p> <ul> <li><strong>Desmoralizar (3 Dados):</strong> Escolha um personagem hostil na linha de visão. Eles não podem se mover, atacar, forçar salvamentos ou realizar ações tecnológicas até o final do próximo turno. Eles então ganham imunidade a esse efeito até o final da cena.</li>"
+      }
+    ]
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "id": "mw_xc_br_battle_rifle",
+    "name": "Rifle de Batalha XC-BR",
+    "source": "EXOTIC",
+    "license": "",
+    "license_level": 0,
+    "description": "O rifle de assalto GMS MC-AR atualmente em uso nas forças da União e além é um projeto testado pelo tempo e confiável. Em vez de tentar substituí-lo completamente, o Comitê de Logística de Defesa do CentComm lançou um apelo por um sistema suplementar de rifle de batalha padronizado que possa operar ao lado do MC-AR em esquadrões mistos, ou como um sistema de armas primário para enfrentar oposição fortemente blindada em distâncias mais longas do que o rifle térmico MC-TR. O XC-BR usa um design avançado de propelente eletroquímico sem caixa, capaz de disparar projéteis de maior calibre e destruir armaduras, minimizando o recuo junto com um sistema de mira dinâmica integrado, embora a arma ainda seja afetada por problemas de calor intermitentes que podem afetar adversamente o desempenho.</p>",
+    "effect": "Você pode atacar personagens com a condição Lock On usando esta arma como se ela tivesse Alcance 15.",
+    "on_attack": "",
+    "on_hit": "",
+    "on_crit": "Seu alvo ganha Bloqueio.",
+    "mount": "Main",
+    "type": "Rifle",
+    "cost": 1,
+    "barrage": true,
+    "skirmish": true,
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 10
+      }
+    ],
+    "sp": 0,
+    "tags": [
+      {
+        "id": "tg_ap"
+      },
+      {
+        "id": "tg_overkill"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ]
+  },
+  {
+    "id": "mw_xc_dpm_predator_nexus",
+    "name": "Nexus Predador XC-DPM",
+    "source": "EXOTIC",
+    "license": "",
+    "license_level": 0,
+    "description": "<p>Uma das armas Nexus mais avançadas da GMS atualmente em testes de campo, o projeto XC-DPM Predator é o descendente direto do programa anterior MC-DHK Hunter-Killer, ele próprio uma joint venture entre a Agência de Pesquisa Especial de Projetos Avançados e os engenheiros da GMS. O Predator Nexus se beneficia de uma atualização abrangente de mira e autonomia, incorporando o design de arma inteligente MD+ “Muse Drive”. A heurística deste sistema, embora declarada Turing-Null, exibe capacidades de aquisição de alvos surpreendentemente avançadas, mesmo quando confrontadas com contramedidas ativas que poderiam de outra forma confundir as plataformas tradicionais de armas inteligentes.</p>",
+    "effect": "Ataques com esta arma ignoram Invisível.",
+    "on_attack": "",
+    "on_hit": "",
+    "on_crit": "",
+    "mount": "Main",
+    "type": "Nexus",
+    "cost": 1,
+    "barrage": true,
+    "skirmish": true,
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 10
+      }
+    ],
+    "sp": 0,
+    "tags": [
+      {
+        "id": "tg_accurate"
+      },
+      {
+        "id": "tg_smart"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ]
+  }
+]

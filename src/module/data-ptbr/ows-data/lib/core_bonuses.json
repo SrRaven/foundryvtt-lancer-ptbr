@@ -1,0 +1,9 @@
+[
+  {
+    "id": "cb_order_of_leander",
+    "name": "Ordem de Leandro",
+    "source": "GMS",
+    "effect": "1/cena, você pode adicionar +1 de Precisão a qualquer ataque, teste ou salvamento feito por você ou por um personagem aliado dentro do Alcance 10, adicionando +1 de Precisão adicional para cada dano estrutural que você tiver; personagens aliados que recebem este bônus também ganham Grit+4 Sobre-escudo. Se você sofrer dano estrutural durante a cena depois que essa habilidade for gasta, você poderá usá-la uma segunda vez.<br><br>Este bônus principal conta como uma peça de equipamento exótico.",
+    "description": "A Ordem de Leander é uma comenda da Aliança dos Estados Leandric dada àqueles que demonstraram \"caráter exemplar, coragem e determinação sob grandes adversidades\". Embora seja principalmente uma citação militar, existe precedente para que ela seja concedida também a civis, com uma série de figuras históricas notáveis ​​que a conquistaram por esforços durante desastres naturais, missões de busca e resgate e crises médicas. Na história estabelecida da Cressidium, ninguém de qualquer outro mundo jamais ganhou este prêmio, mas, quer você venha de além das estrelas ou não, por seu serviço em defesa tanto da LSA quanto da Cressidium, você conquistou o direito de usá-lo com orgulho."
+  }
+]

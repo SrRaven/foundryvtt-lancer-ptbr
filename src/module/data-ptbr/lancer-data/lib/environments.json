@@ -1,0 +1,102 @@
+[
+  {
+    "id": "env_dangerousflorafauna",
+    "name": "Flora ou Fauna Perigosa",
+    "description": "Uma proporção anormalmente grande da vida animal ou vegetal deste planeta é perigosa; parte da flora e fauna pode ser predatória, particularmente hostil, ou até mesmo de <b>Tamanho</b> titânico. Use o tipo de PNJ Monstruosidade para gerar encontros com a vida selvagem. A flora hostil pode aparecer no campo de batalha como personagens imóveis com <b>Tamanho 1</b>–2, 5 PV e <b>Evasão</b> 10; alvos que se movem adjacentes a eles devem ter sucesso em um <b>salvamento de Casco</b> ou <b>sofrem 3 de Dano Cinético</b> e ficam Imobilizados até que a flora seja destruída, pois ela os prende com seiva pegajosa, teias, um poço ou algo semelhante."
+  },
+  {
+    "id": "env_extremecold",
+    "name": "Frio Extremo",
+    "description": "As culturas locais se adaptaram ao clima congelante, mas mechas e pilotos congelam rapidamente sem uma fonte de <b>Calor</b> próxima. Mechas que não se movem ou IMPULSIONAM em seu turno ficam Imobilizados no final do turno. Isso dura até que eles se libertem com um <b>salvamento de Casco</b> bem-sucedido como uma  <b>Ação Rápida</b>. Além disso, todos os mechas adquirem <b>Resistência</b> a <b>Calor</b>."
+  },
+  {
+    "id": "env_extremeheat",
+    "name": "Calor Extremo",
+    "description": "A sociedade recuou principalmente para o subsolo para escapar da atmosfera escaldante deste mundo. Todo o <b>Calor</b> infligido (ao usuário ou a outros) por Sistemas ou armas é aumentado em +1."
+  },
+  {
+    "id": "env_thinatmosphere",
+    "name": "Atmosfera Rarefeita",
+    "description": "Todos os personagens adquirem <b>Resistência</b> a <b>Dano</b> Explosivo."
+  },
+  {
+    "id": "env_extremesun",
+    "name": "Sol Extremo",
+    "description": "Personagens sofrem <b>1d6 de Calor</b> sempre que não estão na sombra no final de um turno."
+  },
+  {
+    "id": "env_corrosiveatmosphere",
+    "name": "Atmosfera Corrosiva",
+    "description": "A atmosfera densa deste mundo corrói a blindagem. Todas as armas recebem a tag PF (Perfurante)."
+  },
+  {
+    "id": "env_particulatestorms",
+    "name": "Tempestades de Partículas",
+    "description": "Este planeta é varrido por tempestades brutais e abrasivas de areia, rocha ou metal. Durante as tempestades, os mechas sempre têm <b>Cobertura Leve</b>.. Pilotos que saem de seus mechas <b>sofrem 1 de Dano Cinético</b> (PF) a cada turno que estão do lado de fora."
+  },
+  {
+    "id": "env_electricalstorms",
+    "name": "Tempestades Elétricas",
+    "description": "Este planeta é varrido por tempestades elétricas anormalmente fortes. Durante as tempestades, escolha um personagem aleatoriamente no final de cada rodada: ele deve ter sucesso em um salvamento de ENGENHARIA com <b>+1 de Dificuldade</b> por nível de <b>Tamanho</b> ou ficará <b>Atordoado</b> até o final de seu próximo turno por um raio."
+  },
+  {
+    "id": "env_disruptivestorms",
+    "name": "Tempestades Disruptivas",
+    "description": "As tempestades neste planeta são tão carregadas que os Sistemas eletrônicos não conseguem funcionar. Todas as ações tecnológicas, ataques e testes e salvamentos de Sistemas recebem <b>+1 de Dificuldade</b>."
+  },
+  {
+    "id": "env_dangeroustorms",
+    "name": "Tempestades Perigosas",
+    "description": "Tempestades de fogo, meteoros, chuva ácida, gelo ou outras partículas destrutivas varrem este planeta. Durante as tempestades, todos os personagens <b>sofrem 2 de Dano</b> Energético (PF) no final de seus turnos, a menos que estejam adjacentes a um objeto que conceda <b>Cobertura Pesada</b>."
+  },
+  {
+    "id": "env_oceanworld",
+    "name": "Mundo Oceânico",
+    "description": "Menos de cinco por cento da superfície deste mundo se eleva acima do oceano. Mechas afundam até o fundo e se movem como se estivessem em <b>terreno difícil</b>, a menos que estejam voando ou tenham um Módulo AEV. Mechas podem andar (lentamente) no fundo e geralmente são capazes de funcionar em ambientes de pressão extremamente alta."
+  },
+  {
+    "id": "env_earthquakes",
+    "name": "Terremotos",
+    "description": "Este mundo é regularmente abalado por terremotos. Durante os terremotos, role 1d6 no final de cada rodada: com 1, todos os mechas devem ter sucesso em um <b>salvamento de Casco</b> ou serão derrubados (Prostrados), a menos que estejam voando."
+  },
+  {
+    "id": "env_moltenworld",
+    "name": "Mundo Derretido",
+    "description": "Partes da crosta deste mundo se projetam através da superfície em chuvas e poças de rocha líquida. Quando personagens se movem para áreas de rocha derretida ou lava pela primeira vez em seu turno ou começam seu turno lá, eles <b>sofrem 5 de Dano</b> Energético (PF) e 3 de <b>Calor</b>."
+  },
+  {
+    "id": "env_primordealworld",
+    "name": "Mundo Primordial",
+    "description": "Este mundo é uma sopa borbulhante de lama e gases semi-orgânicos. Humanos devem usar aparelhos de respiração ou trajes selados fora de seus mechas para sobreviver à atmosfera tóxica, e a lama fervente cria numerosas áreas de <b>terreno difícil</b> e perigoso."
+  },
+  {
+    "id": "env_lowgravity",
+    "name": "Baixa Gravidade",
+    "description": "Mechas contam como voando quando IMPULSIONAM, mas devem pousar após se moverem. Personagens nunca sofrem <b>Dano</b> de queda."
+  },
+  {
+    "id": "env_highgravity",
+    "name": "Alta Gravidade",
+    "description": "Mechas não podem <b>Impulsionar</b> e ficam Imobilizados sempre que ficariam Lentos."
+  },
+  {
+    "id": "env_tombworld",
+    "name": "Mundo Tumba",
+    "description": "Este mundo tem níveis extremamente altos de radiação ambiente, possivelmente devido a uma guerra nuclear, degradação atmosférica ou algo mais sinistro. Fora dos mechas, humanos sem proteção ambiental diminuem temporariamente seus PV máximos em 1 por hora de exposição. Se chegarem a 0 PV desta forma, morrem. Eles podem recuperar seus PV máximos realizando um Reparo COMPLETO em um ambiente seguro."
+  },
+  {
+    "id": "env_spireworld",
+    "name": "Mundo de Pináculos",
+    "description": "Em vez de uma superfície, este mundo é composto por inúmeras ilhas ou pináculos flutuantes, cada um suspenso em um substrato gasoso e mantido no ar por força magnética. Talvez a crosta tenha sido estilhaçada por uma superarma ou desastre natural. A maior parte da massa de terra restante está desconectada, embora algumas ilhas sejam grandes o suficiente para abrigar cidades. Os Sistemas de navegação são quase inúteis aqui."
+  },
+  {
+    "id": "env_sinkingworld",
+    "name": "Mundo Movediço",
+    "description": "A superfície deste mundo é coberta por areia fina ou lama espessa. Mechas que se movem 1 espaço ou less durante seu turno ficam Lentos. Mechas Lentos que se movem 1 espaço ou menos são Imobilizados e começam a afundar, eventualmente sendo completamente engolidos. Este efeito dura até que um mecha afetado (ou um adjacente a ele) tenha sucesso em um <b>salvamento de Casco</b> como uma <b>Ação Completa</b>."
+  },
+  {
+    "id": "env_holyworld",
+    "name": "Mundo Sagrado",
+    "description": "Este mundo é belo e carece de características especialmente perigosas, mas a população local o considera sacrossanto. Danificar qualquer objeto natural – rochas, árvores e pastagens imaculadas, por exemplo – atrai a ira dos residentes."
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "pg_Psionic_Piston",
+    "name": "Pistão Psiônico",
+    "type": "Gear",
+    "effect": "</i></p><p>1/missão, quando você faz contato visual com um personagem ao alcance do braço, você pode conversar telepaticamente e compartilhar sua consciência com ele com total clareza, transmitindo sua subjetividade racional e emocional. Este dispositivo torna-se efetivamente uma ponte entre mentes sem a ajuda de laços neurais convencionais baseados em comunicações. Este efeito persiste enquanto todos os personagens vinculados permanecerem próximos uns dos outros.</p><p>Ao usar este dispositivo, jogue um d20. Se você obtiver 5 ou menos, ganhe uma peculiaridade de personalidade para o restante da missão, determinada por você e seu Mestre, à medida que memórias do usuário anterior da ferramenta inundam sua mente.</p>",
+    "description": "<i><p>\"Carregue-me, por favor, carregue-me - sua alma e mente, oh, tão deliciosamente linda. Duas vezes enchi sua tigela para jantarmos. Carregue-me, por favor, carregue-me - minha alma e mente.\" [OUVIR]. Percorra o caminho comigo e veja nossos passos se misturarem. [ANDAR]. Os vincos na mão da sua avó – tão dobrados e perfeitos, prensados ​​e firmes. [CLINCH]. Ah, então ela arou aquelas terras, diligente e severamente. [BALANÇO]. Mulher com propósito gracioso, veja o que fizemos. [PAR]. Solo escarlate, semeado em tons carmesim. [RELEASE].”</p><p>– uma música e sugestão de uma mente para outra</i></p><p>O pistão psiônico é uma joia octogonal vibrante usada logo acima da glabela e incrustada no lobo frontal do usuário. Uma ferramenta para supervisão e compreensão criada por um consórcio de mentes há muito enterradas com intenções silenciosas. Poucos pistões existem hoje. Menos ainda continuam a unir mentes. Aqueles que o fazem, o fazem sem testemunhas. Instrumentos sem mãe nem pai eles não buscam mais parceria com pessoas dispostas e ambiciosas. Faça-lhes um favor e arrume um bolso para a presença deles.</p>",
+    "tags": [
+      {
+        "id": "tg_exotic"
+      },
+      {
+        "id": "tg_gear"
+      }
+    ]
+  }
+]

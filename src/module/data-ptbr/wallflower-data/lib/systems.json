@@ -1,0 +1,363 @@
+[
+  {
+    "id": "ms_pebcac",
+    "name": "PEBCAC",
+    "type": "Tech",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Kidd",
+    "license_level": 1,
+    "actions": [
+      {
+        "activation": "Quick Tech",
+        "detail": "<p>: Um personagem mecânico aliado dentro da linha de visão e SENSORES reinicia rapidamente no nível do sistema. Isso encerra todos os efeitos causados ​​por ações tecnológicas, interrompe cascatas de PNH e dá imunidade ao alvo a todas as ações tecnológicas – hostis e aliadas – exceto esta até o final do próximo turno. Isso não pode ser usado em personagens Atolados.</p> <p>Além disso, jogue 1d6 para determinar um efeito colateral da tabela abaixo. Esses efeitos ocorrem imediatamente e não contam como ação ou reação. Qualquer movimento que eles causem é involuntário.</p> <ol> <li>Seu alvo fica ATOLADO até o final do próximo turno.</li> <li>Seu alvo se move até sua VELOCIDADE na direção escolhida pelo Mestre.</li> <li>Seu alvo imediatamente se move até 3 espaços em direção ao personagem mais próximo (aliado ou hostil) e executa um ATAQUE IMPROVISADO contra ele. Se nenhum personagem estiver ao alcance, ele apenas se move.</li> <li>Seu alvo cai PRONADO e sofre 2 de Dano Cinético.</li> <li>Seu alvo libera 1d6 de Calor e causa a quantidade resfriada como dano de energia a todos os personagens adjacentes.</li> <li>Seu alvo realiza imediatamente a ação ESTABILIZAR e pode escolher o que fazer.</li> </ol>"
+      }
+    ],
+    "description": "Quando existe o problema entre a cadeira e o chassi, são necessárias soluções agressivas. Esta solução bastante rápida é um antigo programa de reinicialização em nível de sistema que é frequentemente usado por mineradores de asteróides que lidam com hardware antigo.",
+    "data_type": "system",
+    "aptitude": {},
+    "license_id": "mf_kidd"
+  },
+  {
+    "id": "ms_omnibus_plate",
+    "name": "Placa Omnibus",
+    "type": "Deployable",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Kidd",
+    "license_level": 2,
+    "effect": "Gaste uma carga para implantar uma placa omnibus em um espaço dentro do Alcance 5.",
+    "deployables": [
+      {
+        "name": "Placa Omnibus",
+        "type": "Deployable",
+        "activation": "Quick",
+        "instances": 1,
+        "size": 1,
+        "hp": 10,
+        "evasion": 5,
+        "detail": "A placa não pode ser movida, é plana e não bloqueia o movimento. É grande o suficiente para acomodar um único DRONE de TAMANHO 1 ou menor ou INSTALÁVEL por vez. DRONES e IMPLANTÁVEIS colocados na placa ganham RESISTÊNCIA a todos os danos e ganham +1 ao tamanho de qualquer efeito de EXPLOSÃO ou EXPLOSÃO que eles gerarem. Além disso, qualquer um de seus efeitos que exija adjacência agora pode ser ativado dentro do Alcance 2."
+      }
+    ],
+    "description": "A Northstar Branch Robotics retornou às suas raízes com o Omnibus Plate, criando um catalisador simples e implantável para usuários do Nexus da linha de frente. Projetadas com a adaptação em mente, as Omnibus Plates podem ser fixadas com segurança a qualquer drone ou sistema implantável, aumentando a eficácia desse sistema em todos os aspectos do emprego.",
+    "data_type": "system",
+    "aptitude": {},
+    "license_id": "mf_kidd"
+  },
+  {
+    "id": "ms_field_approved_brass_ignorant_modifications",
+    "name": "Modificações ignorantes de latão aprovadas em campo",
+    "type": "Tech",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Kidd",
+    "license_level": 2,
+    "actions": [
+      {
+        "activation": "Quick Tech",
+        "detail": "<p>Escolha um personagem mecânico aliado dentro da linha de visão e SENSORES. Você liga suas armas. Quando eles fazem uma jogada de ataque à distância ou corpo a corpo:</p> <ul> <li>o dano do ataque não pode ser reduzido de forma alguma</li> <li>o chute ao disparar a arma o empurra para trás 1 espaço em qualquer direção após o ataque</li> <li><strong>Ao acertar:</strong> o alvo deve ter sucesso em um teste de resistência de CASCO ou será derrubado.</li> </ul> <p>Este efeito termina quando seu alvo acerta com sucesso com uma jogada de ataque à distância ou corpo a corpo ou em o final da cena.</p>"
+      }
+    ],
+    "description": "Como está implícito no nome, as modificações FABI são modificações ad hoc no campo de batalha que, embora tecnicamente estejam bem fora do envelope aprovado de funcionalidade e segurança, são, no entanto, populares entre os pilotos veteranos. Os mods FABI tendem a ser de natureza temporária: remoção de reguladores de joule com código de correção rápida, rodadas cinéticas “quentes” preparadas em campo e assim por diante.",
+    "data_type": "system",
+    "aptitude": {},
+    "license_id": "mf_kidd"
+  },
+  {
+    "id": "ms_forge_2_subaltern_squad",
+    "name": "Esquadrão Subalterno FORGE-2",
+    "type": "Deployable",
+    "sp": 4,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 6
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Kidd",
+    "license_level": 3,
+    "effect": "<p>1/rodada, gaste uma carga para implantar uma equipe de subalternos do FORGE-2 para começar a trabalhar em um dos seguintes projetos em um espaço livre dentro da linha de visão e alcance 5.</p> <p>O projeto é um objeto imóvel que é concluído no início do seu próximo turno, ganhando +10 HP (máximo e atual). Ele será cancelado se for destruído.</p> <p>Os subalternos não são tratados como entidades separadas e não podem ser alvos. Eles retornam para você se o projeto for destruído, cancelado ou concluído, não importa onde você esteja.</p> <p>Se você SOBRECARREGAR para usar este sistema novamente, ele pode ignorar o limite de 1/rodada, mas o segundo projeto deve ser colocado adjacente ao primeiro.</p>",
+    "deployables": [
+      {
+        "type": "Project",
+        "name": "Localização",
+        "activation": "Quick",
+        "instances": 1,
+        "cost": 1,
+        "size": 1,
+        "hp": 5,
+        "detail": "Quando finalizado, este posicionamento elevado tem TAMANHO 1 e 3 espaços de altura. O terço superior é uma plataforma blindada que pode acomodar personagens até um TAMANHO combinado 1 (o restante é de metal sólido ou plástico). As fendas de tiro permitem a linha de visão tanto para dentro quanto para fora da posição, mas fornecem aos personagens cobertura dura de todas as direções. Os personagens podem entrar ou sair da posição a partir de qualquer espaço adjacente como uma ação rápida. Ao entrar, eles passam para a plataforma blindada. Personagens e DESENVOLVEIS podem ficar no telhado plano da estrutura, mas não ganham cobertura."
+      },
+      {
+        "type": "Project",
+        "name": "Espuma de armadilha",
+        "activation": "Quick",
+        "instances": 1,
+        "cost": 1,
+        "size": 1,
+        "hp": 5,
+        "detail": "Quando concluído, este projeto pulveriza espuma continuamente ao seu redor, criando uma área Burst 2 de terreno difícil. Destruí-lo remove o efeito."
+      },
+      {
+        "type": "Project",
+        "name": "Estação de amortecimento",
+        "activation": "Quick",
+        "instances": 1,
+        "cost": 1,
+        "size": 1,
+        "hp": 5,
+        "detail": "Quando concluída, esta estação de reparos gera um campo Burst 1 dentro do qual os personagens aliados ganham IMUNIDADE para queimar e limpar qualquer queimadura que os afete no momento."
+      },
+      {
+        "type": "Project",
+        "name": "Pacote de Armadura",
+        "activation": "Quick",
+        "instances": 1,
+        "cost": 1,
+        "size": 1,
+        "hp": 5,
+        "detail": "Quando terminar, este pacote se prende ao próximo personagem aliado que se move adjacente a ele e se funde nele. O projeto é destruído, mas eles ganham +1 ARMADURA pelo resto da cena. Isso poderia colocá-los temporariamente acima do limite máximo da armadura."
+      }
+    ],
+    "description": "A linha de subalternos FORGE representa a principal linha de humanóides robóticos autônomos da linha de frente da IPS-N. Produzidos por sua divisão de robótica, Northstar Branch Robotics, os subalternos FORGE-2 são os mais novos modelos de engenharia de combate da IPS-N, construídos para escala e função do usuário.",
+    "data_type": "system",
+    "aptitude": {},
+    "license_id": "mf_kidd"
+  },
+  {
+    "id": "ms_smokestack_heatsink",
+    "name": "Dissipador de calor SMOKESTACK",
+    "type": "Deployable",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Kidd",
+    "license_level": 3,
+    "deployables": [
+      {
+        "name": "Dissipador de calor SMOKESTACK",
+        "type": "Pylon",
+        "activation": "Quick",
+        "instances": 1,
+        "size": 0.5,
+        "hp": 5,
+        "evasion": 10,
+        "edef": 10,
+        "heat": 6,
+        "detail": "Gaste uma carga para implantar um poste que absorva calor em uma área do Burst 2 ao seu redor. Ele absorve qualquer calor causado aos personagens, pelo menos parcialmente dentro da área afetada, de qualquer fonte (antes das reduções, incluindo RESISTÊNCIA). Assim que o poste tiver absorvido 6 Calor, ele explode. Personagens dentro da área afetada devem ter sucesso em um teste de AGILIDADE ou sofrerão 1d6+3 de Dano de Energia PA. Se obtiver sucesso, eles sofrem metade do dano. Objetos e DEPLOYABLES são atingidos automaticamente. Qualquer excesso de calor absorvido pelo poste como parte da mesma ação ou efeito que causou sua explosão se dispersa sem efeito."
+      }
+    ],
+    "description": "O dissipador de calor SMOKESTACK do IPS-N Kidd representa o que há de mais moderno em sistemas de dispersão de calor do IPS-N para chassis e outros veículos e embarcações movidos a CORE. Utilizando axiomática proprietária, o sistema SMOKESTACK estabelece (por meio de um poste implantável) um orifício localizado, menor e estável em um estado ômega, permitindo aos usuários – para um certo valor de troca termodinâmica – resfriar o excesso de dívida de calor, depositando-o nesse mesmo estado. Assim que o SMOKESTACK atinge a capacidade – um recurso codificado – ele detona, tornando o sistema uma arma tão eficaz quanto um dissipador de calor.",
+    "data_type": "system",
+    "aptitude": {},
+    "license_id": "mf_kidd"
+  },
+  {
+    "id": "ms_exo_snapdragon_launcher",
+    "name": "Lançador de mísseis guiados anti-chassi Snapdragon",
+    "type": "System",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_exotic"
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_quick_action"
+      }
+    ],
+    "source": "EXOTIC",
+    "effect": "<p>1/missão, o lançador de mísseis guiados anti-chassi \"Snapdragon\" pode ser usado para fazer um ataque à distância com o seguinte perfil:</p><p>Lançador Pesado, Confiável 4, Buscando <br> Alcance 15, 2d6 + 2 Dano Explosivo</p>",
+    "description": "<ol> <li>Verifique todas as travas de segurança.</li> <li>Estenda o tubo de lançamento. A porta do míssil deve abrir automaticamente (se a porta não abrir, o lançador não disparará).</li> <li>Ative o telêmetro, adquira o alvo. Aguarde o tom positivo e a confirmação visual de que o alvo foi adquirido (TGT OK).</li> <li>Verifique a área de backblast. Distância mínima segura de 100 metros. AVISO: a explosão representa sério risco de ferimentos para pessoas desprotegidas.</li> <li>Incêndio.</li> </ol>",
+    "data_type": "system",
+    "aptitude": {},
+    "license_id": ""
+  },
+  {
+    "id": "ms_exo_cynosure",
+    "name": "Cynosure",
+    "type": "Tech",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "source": "EXOTIC",
+    "actions": [
+      {
+        "name": "Ordenação Celestial",
+        "activation": "Quick Tech",
+        "detail": "Cada personagem no campo de batalha se move involuntariamente 1 espaço na direção de sua escolha, ignorando o combate e sem provocar reações. Todos eles devem se mover na mesma direção."
+      },
+      {
+        "name": "Perseguição Ininterrupta",
+        "activation": "Quick Tech",
+        "detail": "Um personagem hostil dentro da linha de visão e SENSORES deve ter sucesso em um salvamento de SISTEMAS ou ficará hipnotizado. Escolha outro personagem visível. Qualquer movimento voluntário que o personagem hipnotizado faça deve ser em direção ao personagem escolhido pela rota mais direta possível. Este efeito termina quando o personagem hipnotizado inicia ou termina seu turno adjacente a qualquer outro personagem, caso contrário dura até o final do combate."
+      }
+    ],
+    "description": "Este programa fala, calmamente, de vingança, de ordenamento das coisas, de uma marcha de lâminas erguidas contra o sol.",
+    "license_id": ""
+  },
+  {
+    "id": "ms_exo_opportunity",
+    "name": "Oportunidade",
+    "type": "AI",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_ai"
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "source": "EXOTIC",
+    "actions": [
+      {
+        "name": "Bater",
+        "activation": "Quick Tech",
+        "detail": "<p>Opportunity empresta seu extraordinário poder de processamento e sua ajuda precisa (embora exigente), otimizando os sistemas de um aliado para um estado mais “organizado”.</p> <p>Escolha um personagem mecânico aliado dentro da linha de visão e SENSORES para se beneficiar da otimização do Opportunity. Eles ganham imunidade ao calor de outros personagens, +1 de Precisão em todos os testes e salvamentos de SISTEMAS, e os atacantes ganham +1 de Dificuldade em ataques técnicos contra eles.</p> <p>Este efeito termina imediatamente quando você executa esta ação novamente, ou quando o personagem afetado “faz uma bagunça nas coisas” fazendo uma jogada de ataque, forçando um salvamento ou realizando qualquer outra ação que possa afetar um personagem hostil.</p>"
+      }
+    ],
+    "description": "",
+    "license_id": ""
+  },
+  {
+    "id": "ms_exo_markeys_fusebox",
+    "name": "Caixa de fusíveis de Markey",
+    "type": "Deployable",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "source": "EXOTIC",
+    "deployables": [
+      {
+        "name": "Caixa de fusíveis de Markey",
+        "type": "Mine",
+        "activation": "Quick",
+        "size": 0.5,
+        "hp": 10,
+        "edef": 5,
+        "evasion": 5,
+        "heatcap": 10,
+        "range": [
+          {
+            "type": "Burst",
+            "val": 3
+          }
+        ],
+        "detail": "Gaste uma carga para definir uma carga explosiva em um espaço adjacente livre. Arma-se no final do round; uma vez armado, ele explode se sofrer algum dano ou calor. Personagens dentro do Burst 3 devem ter sucesso em um teste de AGILIDADE ou sofrerão 2d6 de dano Explosivo e serão empurrados para fora da área afetada, ou o mais longe possível. Se obtiver sucesso, eles ainda serão empurrados, mas sofrerão metade do dano."
+      }
+    ],
+    "description": "",
+    "license_id": ""
+  },
+  {
+    "id": "ms_exo_carapace_cladding",
+    "name": "Revestimento de Carapaça",
+    "type": "System",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Limpe imediatamente todas as queimaduras do seu mecha."
+      }
+    ],
+    "source": "EXOTIC",
+    "effect": "Gaste uma carga para eliminar imediatamente todas as queimaduras do seu mecha. Além disso, sempre que você usar SUPORTAR, você também poderá gastar uma carga para reduzir a 0 todo o Burn causado pelo ataque.",
+    "description": "Embora seja suficiente para armaduras pessoais, a quitina Egregoriana por si só não é robusta o suficiente para resistir a ataques de armas mais pesadas, nem pode ser facilmente coletada em quantidades suficientes para equipar totalmente um chassi. Independentemente disso, muitos rangers ainda utilizam aprimoramentos defensivos secundários baseados em carapaças ancorados em sistemas críticos como uma camada adicional de proteção ablativa, principalmente contra munições incendiárias ou cáusticas/corrosivas que, de outra forma, poderiam resistir à supressão convencional.",
+    "license_id": ""
+  },
+  {
+    "id": "ms_exo_fragment_beggar_one",
+    "name": "Fragmento do Mendigo Um",
+    "type": "Tech",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "source": "EXOTIC",
+    "effect": "<p>1/cena, você pode realizar uma das seguintes ações Full Tech:</p>",
+    "actions": [
+      {
+        "name": "Sussurro de Cascata",
+        "activation": "Full Tech",
+        "detail": "Escolha um personagem hostil em SENSORES. Eles devem atacar imediatamente um personagem ou objeto diferente de sua escolha dentro de seu ALCANCE e linha de visão com uma única arma como reação, ou ficar ATOLADOS até o final do próximo turno."
+      },
+      {
+        "name": "Uma navalha chamada Qualia",
+        "activation": "Full Tech",
+        "detail": "<p>Escolha um personagem hostil em SENSORS. Até o final do próximo turno:</p> <ul> <li>Eles devem usar seu movimento padrão para se mover em sua direção pela rota mais direta possível</li> <li>Enquanto você estiver dentro do ALCANCE e da linha de visão de seus ataques, eles consideram você o único alvo válido para ataques.</li> </ul>."
+      }
+    ],
+    "description": "Este artefato, recuperado após o término do Beggar One (designado provisoriamente como /obj/00001), exibe uma série de propriedades incomuns. Embora tangível e presumivelmente quimicamente estável, a sua composição monocristalina não corresponde a nenhum elemento conhecido e emite um nível constante e mensurável de radiação gama através de um processo desconhecido. Varreduras profundas de ressonância magnética indicam a presença de quantidades significativas de dados compactados armazenados no objeto, embora não mostrem sinais de inteligência autodirigida em qualquer nível quantificável. Seu propósito exato, se houver, ainda não foi determinado.",
+    "license_id": ""
+  }
+]

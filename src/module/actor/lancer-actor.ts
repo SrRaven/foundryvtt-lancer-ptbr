@@ -26,7 +26,7 @@ import { FullRepairFlow } from "../flows/full-repair";
 import { StatRollFlow } from "../flows/stat";
 import { OverchargeFlow } from "../flows/overcharge";
 import { NPCRechargeFlow } from "../flows/npc";
-import * as lancer_data from "@massif/lancer-data";
+import * as lancer_data from "../data-ptbr/lancer-data";
 import { StabilizeFlow } from "../flows/stabilize";
 import { rollEvalSync, tokenScrollText, type TokenScrollTextOptions } from "../util/misc";
 import { BurnFlow } from "../flows/burn";

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "t_empath",
+    "name": "Empata",
+    "terse": "Ganhe habilidades que garantem resultados de dados garantidos aos seus aliados",
+    "description": "<p><i>Sua passagem por Hercynia sempre foi marcada por uma espécie de… busca. Uma conexão com o planeta, com algo vivo lá. Você percebe melhor à noite, quando está quieto: seu nome, ou um sussurro que fala algo mais profundo e verdadeiro, falado na voz de outra pessoa. Você não sente nenhum medo quando ouve isso. Você se sente completo. Demora algum tempo para descer o poço, mas uma manhã você acorda decidido.</p><p>Tempo para encontrar o falante distante.</i></p><p>Se seu personagem nasceu fora do mundo e veio para Hercynia sem saber nada sobre os Egregorianos, Testemunhas ou qualquer história do planeta, ou se você nasceu em Evergreen ou em uma das cidades do HUC, seu personagem pode ser um empata. Um empata é alguém que consegue não apenas registrar quando o Testemunho está sendo compartilhado, mas também começa a entendê-lo e, com algum treinamento, até mesmo adicionar sua própria subjetividade a ele.</p><p>A mera exposição a Hercynia é suficiente para um personagem se tornar um empata. Ninguém “nasce” empata – é um processo aprendido, não herdado. Embora, como todas as habilidades, algumas pessoas achem isso mais fácil do que outras, qualquer pessoa pode aprender a compreender o Testemunho. Normalmente, os empatas humanos se relacionam com os Egregorianos – há muitos exemplos disso nas Cidades Unidas. Raramente, os empatas conseguem formar laços com outros humanos – um processo que é tão raro e maravilhoso para os Egregorianos quanto para os humanos que o passam, e que também sugere que uma extensão humana da Testemunha pode ser latente e possível com a exploração.</p>",
+    "ranks": [
+      {
+        "name": "Precognição Simpática",
+        "description": "Sua capacidade de sentir as subjetividades dos outros lhe concede uma habilidade incrível de prever as ações de seus aliados, guiando-os com sua influência.",
+        "actions": [
+          {
+            "name": "Precognição Simpática",
+            "activation": "Reaction",
+            "frequency": "1/scene",
+            "trigger": "Um personagem aliado na linha de visão faz um teste de perícia, ataca ou salva.",
+            "detail": "Esse personagem pode optar por não rolar, em vez disso tratar seu teste, ataque ou salvamento como se tivesse obtido um 10 no d20."
+          }
+        ]
+      },
+      {
+        "name": "Dobre-se à vontade",
+        "description": "1/cena quando um personagem aliado na linha de visão faz um teste de estrutura ou superaquecimento, ele pode rolar duas vezes e escolher qualquer um dos resultados."
+      },
+      {
+        "name": "Subjetividade Compartilhada",
+        "description": "1/cena como uma ação rápida, você pode utilizar profundas reservas de força de vontade para conceder consciência extraordinária a um personagem aliado na linha de visão. Seu mecha fica imediatamente ATORDOADO até o início do seu próximo turno e sua percepção se funde quase completamente com a do outro personagem. Até o final do próximo turno, sempre que o personagem fizer um ataque, teste ou teste de resistência, ele pode escolher rolar normalmente ou tratar o ataque, teste ou teste como se tivesse obtido um 10 no d20. Eles devem decidir antes de rolar.",
+        "actions": [
+          {
+            "name": "Subjetividade Compartilhada",
+            "activation": "Quick",
+            "frequency": "1/scene",
+            "detail": "Seu mecha fica imediatamente ATORDOADO até o início do seu próximo turno e sua percepção se funde quase completamente com a do outro personagem. Até o final do próximo turno, sempre que o personagem fizer um ataque, teste ou teste de resistência, ele pode escolher rolar normalmente ou tratar o ataque, teste ou teste como se tivesse obtido um 10 no d20. Eles devem decidir antes de rolar."
+          }
+        ]
+      }
+    ]
+  }
+]

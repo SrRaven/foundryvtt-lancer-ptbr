@@ -82,7 +82,7 @@ export class LancerLcpTour extends LancerTour {
       const lcp_tribute: ContentSummary = {
         item_prefix: "",
         author: "No Man",
-        name: "Demo LCP",
+        name: "LCP de Demonstração",
         version: "1.0.0",
         bonds: 1,
         gear: 1,
@@ -119,7 +119,7 @@ export class LancerPilotTour extends LancerTour {
     if (!this.actor) {
       this.actor = new LancerActor({
         _id: "TOUR0PILOT000000",
-        name: "Test Pilot",
+        name: "Piloto de Teste",
         type: EntryType.PILOT,
         system: { callsign: get_player_data()[0].name, hp: { value: 6 } },
       });
@@ -153,18 +153,18 @@ export class LancerNPCTour extends LancerTour {
     if (!this.npc) {
       this.npc = new LancerActor({
         _id: "TOUR000000000000",
-        name: "Test NPC",
+        name: "PNJ de Teste",
         type: EntryType.NPC,
         items: [
           {
             _id: "0000000000000000",
-            name: "Test Class",
+            name: "Classe de Teste",
             type: EntryType.NPC_CLASS,
             system: { role: "TEST", flavor: "", tactics: "", base_features: [], optional_features: [] },
           },
           {
             _id: "0000000000000001",
-            name: "Test Template",
+            name: "Modelo de Teste",
             type: EntryType.NPC_TEMPLATE,
           },
         ],
@@ -209,7 +209,7 @@ export class LancerSlidingHudTour extends LancerTour {
           type: EntryType.NPC,
           items: [
             {
-              name: "Test Weapon",
+              name: "Arma de Teste",
               type: EntryType.NPC_FEATURE,
               img: "systems/lancer/assets/icons/generic_item.svg",
               system: {
@@ -271,13 +271,13 @@ export class LancerCombatTour extends LancerTour {
       combatants: [
         ...get_player_data(),
         {
-          name: "Assault (1)",
+          name: "Assalto (1)",
           img: `./systems/${game.system.id}/assets/retrograde-minis/Retrograde-Minis-Corpro-ASSAULT.png` as const,
           [`flags.${game.system.id}.tour` as const]: true,
           ["system.disposition"]: -1,
         },
         {
-          name: "Ultra Berserker (1)",
+          name: "Berserker Ultra (1)",
           img: `./systems/${game.system.id}/assets/retrograde-minis/Retrograde-Minis-Corpro-BERSERKER.png` as const,
           initiative: 10, // Force sort order
           [`flags.${game.system.id}.tour` as const]: "ultra",
@@ -285,7 +285,7 @@ export class LancerCombatTour extends LancerTour {
           ["system.disposition"]: -1,
         },
         {
-          name: "Support (1)",
+          name: "Suporte (1)",
           img: `./systems/${game.system.id}/assets/retrograde-minis/Retrograde-Minis-Corpro-SUPPORT.png` as const,
           [`flags.${game.system.id}.tour` as const]: true,
           ["system.disposition"]: -1,

@@ -1,0 +1,95 @@
+[
+  {
+    "id": "t_prospector",
+    "name": "Prospector",
+    "description": "Algumas pessoas não têm medo de sujar as mãos. Você é um desses indivíduos e também não tem medo de sujar as mãos do seu mecha. Depois de equipá-lo com todos os tipos de equipamentos de mineração industrial, seu mecha agora é capaz de mover grandes quantidades de sujeira em um período muito curto de tempo, permitindo que ele e seus aliados se redistribuam rapidamente usando rotas subterrâneas.",
+    "ranks": [
+      {
+        "name": "Faça uma reivindicação",
+        "description": "Túnel: Ao fazer um túnel, remova o personagem do campo de batalha e imediatamente coloque-o em um espaço livre e válido. Isso é considerado mover 1 espaço e desencadeia Reações. <br>Ganhe a ação rápida “Criar entrada” que você pode usar em 1/Cena. <br>Enquanto estiver completamente dentro de uma Entrada, você e personagens aliados ganham a Reação de “Reposição Subterrânea” durante seus próprios turnos.",
+        "actions": [
+          {
+            "name": "Criar entrada",
+            "activation": "Quick",
+            "detail": "1/Cena Enquanto estiver em solo sólido, você pode criar uma entrada de Explosão 1 ao seu redor como uma Ação Rápida. Você pode então criar um túnel para qualquer lugar a até 5 espaços de distância, onde criará outra entrada Burst 1. As entradas permanecem em jogo até o final da cena. Terreno e seções de terreno que se sobrepõem a uma entrada sofrem 20 PA de dano explosivo. Além disso, você não pode realizar Reações até o final do turno atual."
+          },
+          {
+            "name": "Reposição Subterrânea",
+            "activation": "Reaction",
+            "frequency": "1/round",
+            "trigger": "Durante o seu turno, você está completamente dentro de uma Entrada.",
+            "detail": "Você imediatamente entra em túnel, encerrando o movimento completamente dentro de uma entrada diferente criada pelo mesmo personagem da primeira."
+          }
+        ]
+      },
+      {
+        "name": "Febre do Ouro",
+        "description": "Personagens hostis dentro da área quando uma Entrada é criada devem ter sucesso em um teste de resistência de Casco ou serão derrubados. <br>Além disso, depois de usar “Criar Entrada”, personagens aliados completamente dentro de sua Entrada inicial podem usar “Reposição Subterrânea” mesmo que não seja o turno deles."
+      },
+      {
+        "name": "Mãe Lode",
+        "description": "“Criar Entrada” se torna 1/Rodada e você pode usá-lo uma vez adicional a cada Cena.  Todas as entradas que você cria são conectadas para fins de tunelamento."
+      }
+    ],
+    "icon_url": "https://i.imgur.com/tkXq4rz.png"
+  },
+  {
+    "id": "t_iconoclast",
+    "name": "Iconoclasta",
+    "description": "Você adquiriu um PNH ou ele adquiriu você? Juntos, vocês se propuseram a alcançar a grandeza e ultrapassar limites. Vocês dois estão juntos nisso e serão capazes de realizar coisas fantásticas. Talvez você não esteja ciente dos riscos; talvez você opte deliberadamente por ignorá-los. O poder que você pode adquirir com a ajuda de seu companheiro é, entretanto, inegável. E com tanto poder, quem impedirá vocês dois de quebrar alguns tabus?",
+    "ranks": [
+      {
+        "name": "Transgressão",
+        "description": "Você pode optar por equipar seu mecha com um sistema PNH instável.",
+        "special_equipment": [
+          "ms_iconoclast"
+        ]
+      },
+      {
+        "name": "Transmutação",
+        "description": "Depois de realizar qualquer ação concedida a você por um PNH, excluindo entregar o controle de seu mecha ao PNH como protocolo, você pode executar imediatamente a ação livre de TRANSMUTING SPARK. Cada PNH só pode desencadear esta ação 1/rodada.",
+        "actions": [
+          {
+            "name": "Centelha Transmutadora",
+            "activation": "Free",
+            "detail": "Projete um arco elétrico da LINHA 3 como uma ação livre. Personagens de sua escolha na LINHA sofrem 2 PA de dano de energia."
+          }
+        ]
+      },
+      {
+        "name": "Transcensão",
+        "description": "Ganhe um Dado de Transcendência, um d3 começando em 3. Quando você usar “Centelha de Transmutação”, reduza o dado em 1. Se o dado estiver em 1 quando você usar “Centelha de Transmutação”, você pode entrar imediatamente em um estado transcendente e redefinir o Dado de Transcendência para 3. Isso tem os seguintes efeitos até o final do seu próximo turno: <br><ul><li>Seu Dado de Transcendência não pode diminuir.</li><li>“Centelha Memética” ganha +4 de dano e +5 de alcance.</li><li>A menos que esteja voando ou escalando, você é forçado a pairar permanentemente exatamente 1 espaço acima de qualquer superfície o tempo todo.</li><li>Você ganha imunidade a movimentos involuntários.</li></ul><br>Sempre que você entra em cascata e perde o controle de seu mecha, você entra em um estado transcendente durante a duração. Os PNHs em cascata têm acesso aos benefícios deste Talento. Seu Dado de Transcendência é reiniciado no final da Cena."
+      }
+    ],
+    "icon_url": "https://i.imgur.com/R0vZWwL.png"
+  },
+  {
+    "id": "t_field_analyst",
+    "name": "Analista de Campo",
+    "description": "Você sempre foi perspicaz, capaz de analisar o fluxo da batalha e criar estratégias na hora. Você é o cérebro nos bastidores, ajudando seus aliados na batalha de várias maneiras. Desde cutucadas sutis em seus camaradas ao apontar suas armas até o desenvolvimento de soluções de tiro avançadas ou padrões evasivos personalizados. Com o seu apoio, qualquer batalha em que seus aliados se encontrem certamente terminará em sucesso.",
+    "ranks": [
+      {
+        "name": "Inteligência Tática",
+        "description": "Sempre que um personagem aliado na linha de visão erra um ataque, você sabe por quanto ele errou. Além disso, você ganha a reação “Inteligência Superior”.",
+        "actions": [
+          {
+            "name": "Inteligência Superior",
+            "activation": "Reaction",
+            "frequency": "2/round",
+            "trigger": "Um personagem aliado em Linha de Visão fez uma jogada de ataque.",
+            "detail": "Você pode adicionar 1 à jogada de ataque. Isso pode fazer com que um ataque acerte ou acerte criticamente. Cada jogada de ataque só pode ser afetada desta forma uma vez."
+          }
+        ]
+      },
+      {
+        "name": "Tratamento de informações",
+        "description": "Ganhe um dado de inteligência, um d6 começando em 1. <br>No final do seu turno, se você não realizou nenhuma ação que afetou um personagem hostil durante esse turno além de Scan, seu dado de inteligência aumenta em 2 até um máximo de 6. <br>Sempre que você usar Inteligência Superior, você pode aumentar a jogada de ataque pelo valor do seu dado de inteligência em vez de 1. Depois disso, ele é redefinido para 1. <br> Seu dado de inteligência é reiniciado no final de cada cena."
+      },
+      {
+        "name": "Interferência Ativa",
+        "description": "Sempre que um personagem hostil na linha de visão acerta um ataque, você sabe o que ele rolou. <br>Você também pode usar “Inteligência Superior” quando um personagem hostil em Linha de Visão tiver rolado uma Jogada de Ataque. Em vez de adicionar algo à jogada de ataque, você subtrai dela da mesma maneira. Cada jogada de ataque só pode ser afetada desta forma uma vez."
+      }
+    ],
+    "icon_url": "https://i.imgur.com/YMwpX9P.png"
+  }
+]

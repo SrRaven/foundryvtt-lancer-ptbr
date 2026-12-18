@@ -1,0 +1,188 @@
+[
+  {
+    "id": "mf_störtebeker",
+    "variant": "Raleigh",
+    "license_id": "mf_raleigh",
+    "license_level": 2,
+    "source": "IPS-N",
+    "name": "Störtebeker",
+    "mechtype": [
+      "Striker"
+    ],
+    "y_pos": 42,
+    "description": "Após o fracasso comercial do Raleigh, vários terceiros tiveram a oportunidade de comprar os direitos de desenvolvimento da licença, enquanto a IPS-N procurava recuperar os custos iniciais. Uma das empresas que se viu nesta posição, a Anton Industries, passou por tempos difíceis depois do desaparecimento do seu CEO em circunstâncias misteriosas, o que levou à queda das ações. <br>Em busca de um golpe de sorte e aproveitando a oportunidade, a Anton Industries começou a trabalhar no que seria o último quadro a ser desenvolvido com seu nome. Baseando as modificações no Raleigh em um de seus próprios mechas – o Hades Mk3 – a Anton Industries rapidamente desenvolveu a estrutura em uma plataforma de armas combinadas capaz, enfatizando velocidade e rápida implantação. Em vez do Mjolnir integrado de Raleigh, uma arma demasiado pesada para a nova abordagem doutrinária, o chassis modificado ostenta um reservatório interno de nanites TRUESILVER, um produto patenteado de cal capaz de aumentar o poder destrutivo de uma arma numa base de ataque a ataque. <br>O mecanismo resultante foi nomeado “Störtebeker” em homenagem a uma antiga lenda do Cradle em um ataque de humor negro em relação à posição nada ideal da empresa. A moldura, tal como o seu homónimo, acabou por significar a ruína para a empresa, apesar do seu relativo sucesso. <br>Ganhando popularidade rapidamente entre mercenários, unidades de operações secretas e caçadores de recompensas, o Störtebeker se tornou a armação preferida para aqueles que exigem velocidade e capacidade de manobra de uma base IPS-N, mas que preferem um componente sólido de longo alcance ao foco dedicado de combate corpo a corpo do Nelson. <br>A própria IPS-N, interessada na Störtebeker, acabou decidindo comprar a empresa menor e, indiferente aos outros projetos e subsidiárias da Anton Industries, canibalizou a empresa na sua totalidade. Assim, o Störtebeker, agora totalmente licenciado como uma variante de quadro Raleigh sob o rótulo IPS-N, permanece como um testemunho da destruição de uma empresa e de como, por vezes, alguém pode ter um bom desempenho e fracassar por causa disso.",
+    "mounts": [
+      "Flex",
+      "Flex",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 1,
+      "hp": 8,
+      "evasion": 10,
+      "edef": 7,
+      "heatcap": 5,
+      "repcap": 5,
+      "sensor_range": 8,
+      "tech_attack": 0,
+      "save": 10,
+      "speed": 5,
+      "sp": 5
+    },
+    "traits": [
+      {
+        "name": "Recarga Dinâmica",
+        "description": "As armas não auxiliares do Störtebeker ganham os seguintes efeitos: Ganho de <br><ul><li><b>Armas corpo a corpo</b>: “Em caso de acerto crítico: Recarregue todas as armas de longo alcance não usadas para atacar neste turno.”</li><li><b>Ganho de armas de longo alcance</b>: “Em caso de acerto crítico: Recarregue todas as armas corpo a corpo não usadas para atacar neste turno.”</li></ul>",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Rifle",
+              "Cannon",
+              "Launcher",
+              "CQB",
+              "Nexus"
+            ],
+            "weapon_sizes": [
+              "Main",
+              "Heavy",
+              "Superheavy"
+            ],
+            "detail": "Em caso de acerto crítico: recarregue todas as armas brancas não usadas para atacar neste turno."
+          },
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Melee"
+            ],
+            "weapon_sizes": [
+              "Main",
+              "Heavy",
+              "Superheavy"
+            ],
+            "detail": "Em caso de acerto crítico: recarregue todas as armas de longo alcance não usadas para atacar neste turno."
+          }
+        ]
+      },
+      {
+        "name": "Prata verdadeira",
+        "description": "1/Cena, após acertar com uma arma, o Störtebeker pode aplicar um dos seguintes efeitos dependendo do tipo da arma. <br><ul><li><b>Arma que não carrega:</b> O acerto é tratado como um acerto crítico. O dano resultante não é rolado duas vezes.</li><li><b>Carregar arma:</b> O dano resultante não pode ser reduzido.</li></ul>",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "any"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "1/Cena, após acertar com uma arma, o Störtebeker pode aplicar um dos seguintes efeitos dependendo do tipo da arma. <br><ul><li><b>Arma que não carrega:</b> O acerto é tratado como um acerto crítico. O dano resultante não é rolado duas vezes.</li><li><b>Carregar arma:</b> O dano resultante não pode ser reduzido.</li></ul>"
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Armamento Truesilver",
+      "description": "O Projeto TRUESILVER foi uma tentativa de melhorar as capacidades destrutivas das nanomáquinas de cal. Os nanites hiperespecializados se manifestam como um revestimento prateado espelhado que pode se espalhar tanto sobre munições quanto sobre armas brancas. Este revestimento confere aos armamentos uma aparência marcante e é a fonte do nome exclusivo do sistema. Assim aprimoradas, as armas podem fornecer uma carga útil destrutiva de nanites que agrava exponencialmente qualquer dano causado pelo ataque inicial, corroendo um alvo por dentro. <br>Os nanites TRUESILVER são impressos internamente e mantidos em um reservatório protegido especializado antes de serem alimentados nos sistemas de armas de um mecha. Lentos para serem reabastecidos pelas impressoras internas do quadro, os pilotos devem gerenciar seu uso com cuidado.",
+      "active_name": "Arsenal Truesilver",
+      "active_effect": "Você pode usar seu traço Truesilver mais três vezes nesta cena.",
+      "activation": "Protocol",
+      "passive_name": "Doutrina Hopkins",
+      "passive_effect": "Você só pode realizar esta ação se tiver realizado a ação de combate neste turno. Escolha um dos seguintes efeitos:",
+      "passive_actions": [
+        {
+          "name": "Reprise",
+          "activation": "Quick",
+          "detail": "Lute com uma arma que foi recarregada via DYNAMIC RELOAD neste turno."
+        },
+        {
+          "name": "Renovação",
+          "activation": "Quick",
+          "detail": "Todas as armas não utilizadas para atacar neste turno são recarregadas no final do turno."
+        }
+      ],
+      "use": "Encounter"
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/Stortebeker.png"
+  },
+  {
+    "id": "mf_micro_monarch",
+    "variant": "Monarca",
+    "license_id": "mf_monarch",
+    "license_level": 2,
+    "source": "SSC",
+    "name": "Vice-rei",
+    "mechtype": [
+      "Striker"
+    ],
+    "y_pos": 11.5,
+    "description": "Um desdobramento da linha Bella Ciao da SSC, o Viceroy é o resultado de rigorosos testes de campo em busca de uma versão mais acessível de seu irmão maior, o sempre onipresente Monarch. Originalmente desenvolvido sob o nome de “MicroMonarch”, o quadro reduzido é, no entanto, uma força a ser reconhecida e ostenta a engenharia de alta qualidade esperada de todos os mechas SSC. Enquanto o Monarch se concentra no poder de fogo devastador de longo alcance, o Viceroy é mais parecido com um lutador de curto alcance, usando seus sofisticados conjuntos de alvos de quase ameaça para manejar os lançadores de seu irmão com precisão mortal. <br>Equipado com uma versão reduzida do sistema de mísseis de alta penetração SSC-30 do próprio Monarch, o Viceroy é mais do que capaz de saturar uma área ao seu redor com ogivas relativamente pequenas, mas de alto rendimento, apontadas com grande precisão. <br>Isso, juntamente com um pacote de salto explosivo integrado e de uso único, transforma o Viceroy em um potente soldado de choque com capacidades devastadoras de primeiro ataque. Este papel é apoiado por sua capacidade de evitar qualquer dano autoinfligido potencial de qualquer manobra de “choque e pavor”, graças à sua avançada blindagem resistente a explosões. <br>Desde o seu recente lançamento oficial, o Viceroy tornou-se – pelos padrões do SSC – uma estrutura acessível que agora está sendo amplamente implementada em vários associados e subsidiárias do SSC. Programado para ser aprovado para produção em massa, prevê-se que o Viceroy se tornará um mecha “soldado” da linha de frente para rivalizar com nomes como Sherman, de Harrison Armory.",
+    "mounts": [
+      "Aux/Aux",
+      "Flex",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 1,
+      "hp": 8,
+      "evasion": 8,
+      "edef": 8,
+      "heatcap": 6,
+      "repcap": 4,
+      "sensor_range": 10,
+      "tech_attack": 0,
+      "save": 11,
+      "speed": 5,
+      "sp": 5
+    },
+    "traits": [
+      {
+        "name": "Processador de direcionamento de quase ameaças",
+        "description": "O Viceroy trata suas armas LAUNCHER como se também fossem armas CQB com THREAT 3.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Launcher"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "Esta arma é tratada como se também fosse uma arma CQB com THREAT 3."
+          }
+        ]
+      },
+      {
+        "name": "Lançadores Omnidirecionais Vigilante",
+        "description": "1/Rodada, em um acerto crítico contra um personagem, o Vice-Rei pode causar imediatamente 2 de dano Explosivo a todos os personagens de sua escolha dentro do Alcance 3 de si mesmo e empurrá-los para trás 1 espaço."
+      },
+      {
+        "name": "Armadura Contra Explosão",
+        "description": "O vice-rei tem resistência a danos explosivos."
+      }
+    ],
+    "core_system": {
+      "name": "Tubos de mísseis assistidos por Tengu SSC-41",
+      "description": "Ao redlincar seus lançadores Vigilante integrados, o Viceroy pode lançar um devastador bombardeio de saturação em seu entorno próximo. Resistindo ao ataque graças ao seu exterior resistente a explosões, o Viceroy pode utilizar esta salva, quando combinada com o sistema miniaturizado de salto de rajada única Tengu, para uma variedade de táticas avançadas de campo de batalha. Isso permite que ele desfera um ataque alfa quase imparável ou faça uma saída dramática. “Chuva do Céu” é uma técnica que causa medo em qualquer um que enfrente um piloto Viceroy em combate.",
+      "active_name": "Chuva do Céu",
+      "active_effect": "Centralize um enxame de mísseis Burst 3 em você. Personagens hostis na área devem ter sucesso em um teste de resistência de Casco ou sofrerão 1d6+3 de dano Explosivo e serão derrubados. Em um teste bem-sucedido, eles sofrem metade do dano e permanecem em pé. Você pode consumir o Lock On de um personagem afetado para fazê-lo falhar automaticamente no salvamento. <br>Antes ou depois de realizar esta ação, você pode voar até sua velocidade, ignorando o envolvimento e as reações. Você deve terminar este movimento em solo sólido ou começar a cair.",
+      "use": "Encounter",
+      "activation": "Quick"
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/Viceroy.png"
+  }
+]

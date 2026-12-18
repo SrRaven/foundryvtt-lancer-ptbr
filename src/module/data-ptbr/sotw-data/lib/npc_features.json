@@ -1,0 +1,23 @@
+[
+  {
+    "id": "npcf_void_rend",
+    "name": "ANULAR RENDIMENTO",
+    "origin": {
+      "type": "",
+      "name": "",
+      "base": false
+    },
+    "locked": false,
+    "type": "System",
+    "effect": "Este sistema cria um rasgo na realidade em um espaço livre adjacente que dura até o final da cena. O rasgo não é um objeto ou personagem, não fornece obstrução e não pode ser interagido de forma alguma.<br><br>Personagens que entram em um espaço ocupado por um rasgo podem optar por deixar o espaço real e entrar em um reino estranho, cinza e intersticial, no qual não podem mais ver ou interagir com o mundo real. Personagens que deixam o espaço real dessa maneira são totalmente removidos do campo de batalha e não podem retornar pelo restante da cena.",
+    "tags": [
+      {
+        "id": "tg_full_action"
+      },
+      {
+        "id": "tg_recharge",
+        "val": 6
+      }
+    ]
+  }
+]

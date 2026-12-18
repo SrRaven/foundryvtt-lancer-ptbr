@@ -59,35 +59,35 @@
   "suggestedNextTours": [],
   "localization": {
     "lancer.tour.combat": {
-      "title": "Combat Tracker",
-      "description": "Using the customized LANCER combat tracker",
+      "title": "Monitor de Combate",
+      "description": "Usando o monitor de combate personalizado do LANCER",
       "combatTab": {
-        "title": "LANCER Combat Tracker",
-        "content": "LANCER provides a customized combat tracker with some differences from the default foundry tracker"
+        "title": "Monitor de Combate do LANCER",
+        "content": "O LANCER fornece um monitor de combate personalizado com algumas diferenças em relação ao monitor padrão do Foundry"
       },
       "turnOrder": {
-        "title": "Turn Order",
-        "content": "Because LANCER does not use a fixed turn order, combatants are instead displayed grouped by their side. Players and allies are listed first, then neutral, then enemies. Additionally, the current combatant is listed first and any combatants with no turns remaining for the round are listed last."
+        "title": "Ordem de Turno",
+        "content": "Como o LANCER não usa uma ordem de turno fixa, os combatentes são exibidos agrupados por lado. PJs e aliados aparecem primeiro, depois os neutros e, por fim, os inimigos. Além disso, o combatente atual aparece primeiro e os combatentes sem turnos restantes na rodada aparecem por último."
       },
       "activateButton": {
-        "title": "Activation Button",
-        "content": "To start the turn for a combatant, click the activation button. Combatants with multiple activations (turns) will have a button for each activation."
+        "title": "Botão de Ativação",
+        "content": "Para iniciar o turno de um combatente, clique no botão de ativação. Combatentes com várias ativações (turnos) terão um botão para cada ativação."
       },
       "endTurn": {
-        "title": "Ending Turns",
-        "content": "Turns can be ended by clicking the Deactivate Button for the current combatant, or by simply starting the turn of a different combatant."
+        "title": "Encerrando Turnos",
+        "content": "Os turnos podem ser encerrados clicando no Botão de Desativação do combatente atual ou simplesmente iniciando o turno de outro combatente."
       },
       "combatControls": {
-        "title": "Combat Controls",
-        "content": "The next and previous turn buttons have been removed. Advancing the round will reset activations for all combatants."
+        "title": "Controles de Combate",
+        "content": "Os botões de próximo turno e turno anterior foram removidos. Avançar a rodada redefinirá as ativações de todos os combatentes."
       },
       "resetActivations": {
-        "title": "Reset Activations",
-        "content": "The Reset Initiative button will reset the activations for all combatants without needing to change the round. Activations can be reset for individual combatants from their context menu."
+        "title": "Redefinir Ativações",
+        "content": "O botão Redefinir Iniciativa redefinirá as ativações de todos os combatentes sem precisar mudar a rodada. As ativações também podem ser redefinidas individualmente pelo menu de contexto de cada combatente."
       },
       "combatSettings": {
-        "title": "Combat Settings",
-        "content": "The settings menu has been customized to allow configuring LANCER specific options."
+        "title": "Configurações de Combate",
+        "content": "O menu de configurações foi personalizado para permitir configurar opções específicas do LANCER."
       }
     }
   }

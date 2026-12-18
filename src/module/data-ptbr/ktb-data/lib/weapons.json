@@ -1,0 +1,247 @@
+[
+  {
+    "id": "mw_ferrofluid_lance",
+    "name": "Lança de Ferrofluido",
+    "mount": "Main",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 2
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_round",
+        "val": 1
+      }
+    ],
+    "source": "SSC",
+    "license": "White Witch",
+    "license_level": 1,
+    "on_hit": "1/rodada, você pode forçar um personagem atingido por esta arma a fazer um salvamento de casco. Em caso de falha, você e seu alvo ficam Imobilizados e não podem ser movidos de forma alguma. Enquanto durar, o alvo sempre considera você dentro do alcance para ataques corpo a corpo. Em qualquer turno subsequente, você pode encerrar este efeito como um protocolo, derrubando seu alvo 4 espaços em qualquer direção, ou seu alvo pode encerrá-lo acertando você com sucesso com um ataque à distância ou corpo a corpo. Esta condição não pode ser removida de outra forma.",
+    "actions": [
+      {
+        "name": "Lança de Ferrofluido",
+        "activation": "Protocol",
+        "frequency": "1/round",
+        "detail": "Acabe com o efeito de imobilização da Lança de Ferrofluido em você e no seu alvo para empurrá-los 4 espaços em qualquer direção."
+      }
+    ],
+    "description": "\"Dizer que podemos puxar esta agulha do 'ar rarefeito' é a frase mais adequada, mas não é precisa. Não totalmente. Não existe ar rarefeito, não da maneira como se diz quando usam essa frase. 'Espaço atômico agradável' - isso é o que 'ar rarefeito' realmente é. Um lugar onde se poderia - se pudéssemos - unir utilidade a partir de massa particulada inútil com um pensamento. Com um estalar de dedos. Aqui, observe isto -\"",
+    "data_type": "weapon",
+    "aptitude": {},
+    "license_id": "mf_white_witch"
+  },
+  {
+    "id": "mw_retort_loop",
+    "name": "Loop de retorta",
+    "mount": "Heavy",
+    "type": "Cannon",
+    "profiles": [
+      {
+        "name": "0 cobranças",
+        "on_attack": "Quando disparada, a arma causa 1d6 de dano cinético adicional por carga, até um máximo de 3 cargas. Uma vez disparadas, as cargas chegam a 0, acertando ou errando. Eles também chegam a 0 se você sofrer danos estruturais ou de estresse.",
+        "range": [
+          {
+            "type": "Range",
+            "val": 10
+          }
+        ],
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "3"
+          }
+        ]
+      },
+      {
+        "name": "1 Carga",
+        "on_attack": "Quando disparada, a arma causa 1d6 de dano cinético adicional por carga, até um máximo de 3 cargas. Uma vez disparadas, as cargas chegam a 0, acertando ou errando. Eles também chegam a 0 se você sofrer danos estruturais ou de estresse.",
+        "range": [
+          {
+            "type": "Range",
+            "val": 10
+          }
+        ],
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "1d6+3"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_reliable",
+            "val": 2
+          },
+          {
+            "id": "tg_knockback",
+            "val": 1
+          }
+        ]
+      },
+      {
+        "name": "2 Cargas",
+        "on_attack": "Quando disparada, a arma causa 1d6 de dano cinético adicional por carga, até um máximo de 3 cargas. Uma vez disparadas, as cargas chegam a 0, acertando ou errando. Eles também chegam a 0 se você sofrer danos estruturais ou de estresse.",
+        "range": [
+          {
+            "type": "Range",
+            "val": 10
+          }
+        ],
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "2d6+3"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_reliable",
+            "val": 4
+          },
+          {
+            "id": "tg_knockback",
+            "val": 2
+          }
+        ]
+      },
+      {
+        "name": "3 Cargas",
+        "on_attack": "Quando disparada, a arma causa 1d6 de dano cinético adicional por carga, até um máximo de 3 cargas. Uma vez disparadas, as cargas chegam a 0, acertando ou errando. Eles também chegam a 0 se você sofrer danos estruturais ou de estresse.",
+        "range": [
+          {
+            "type": "Range",
+            "val": 10
+          }
+        ],
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "3d6+3"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_reliable",
+            "val": 6
+          },
+          {
+            "id": "tg_knockback",
+            "val": 3
+          }
+        ]
+      }
+    ],
+    "source": "SSC",
+    "license": "White Witch",
+    "license_level": 3,
+    "effect": "Sempre que você sofrer dano de uma fonte hostil, você pode optar por armazenar uma carga nesta arma. Ele dispara com +1d6 de dano cinético adicional, Confiável 2 e Repulsão 1 para cada carga armazenada, até um máximo de 3 cargas. Uma vez disparado, ele elimina todas as cargas, acertadas ou erradas.",
+    "description": "“No final das contas, tenho que voltar à essência do que fizemos, o código que deciframos quando finalmente descobrimos o NO/EM. A partir de um simples prompt, criamos um mecanismo terrível. Estou mais orgulhoso do que fizemos do que qualquer coisa em que já trabalhei antes, mas nunca deveria ver a luz do dia. Trabalhar com Visual me convenceu disso: é trabalho deles traduzir nosso trabalho para vendas, e eles não conseguiram. Se o tradutor não consegue entender o texto... então quem são eles para reescrevê-lo? Quem é o leitor tentar acessá-lo? Concluo meu resumo com isto: naftalina há caminhos menos terríveis que podemos percorrer.",
+    "counters": [
+      {
+        "id": "ctr_mw_retort_loop",
+        "name": "Loop de retorta",
+        "min": 0,
+        "max": 3
+      }
+    ],
+    "data_type": "weapon",
+    "aptitude": {},
+    "license_id": "mf_white_witch"
+  },
+  {
+    "id": "mw_bolt_nexus",
+    "name": "Parafuso Nexus",
+    "mount": "Main",
+    "type": "Nexus",
+    "tags": [
+      {
+        "id": "tg_smart"
+      }
+    ],
+    "profiles": [
+      {
+        "name": "Padrão",
+        "on_hit": "Uma vez que esta arma atinja um personagem, ela ganha o perfil Alvo Adquirido contra aquele personagem somente até você atacar um novo personagem com esta arma.",
+        "damage": [
+          {
+            "type": "Energy",
+            "val": 1
+          }
+        ],
+        "range": [
+          {
+            "type": "Range",
+            "val": 10
+          }
+        ]
+      },
+      {
+        "name": "Alvo adquirido",
+        "on_hit": "",
+        "damage": [
+          {
+            "type": "Energy",
+            "val": 4
+          }
+        ],
+        "range": [
+          {
+            "type": "Range",
+            "val": 20
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_seeking"
+          },
+          {
+            "id": "tg_reliable",
+            "val": 4
+          }
+        ]
+      }
+    ],
+    "source": "SSC",
+    "license": "Emperor",
+    "license_level": 1,
+    "description": "\"Mas eles O negaram. Então o Senhor deles derrubou sobre eles a destruição por seus pecados, e não temeu retribuição, pois Ele era o Senhor e está acima de qualquer reprovação. Se você pensa o contrário, tire os olhos.\"<br>— Testemunhado pela Ferromemética de Ciro 2.14",
+    "data_type": "weapon",
+    "aptitude": {},
+    "license_id": "mf_emperor"
+  },
+  {
+    "id": "mw_emperor_integrated",
+    "name": "Arco Arco Maratona",
+    "mount": "Main",
+    "type": "Launcher",
+    "on_attack": "Personagens aliados pegos na área não são atacados, mas em vez disso têm qualquer Sobre-escudo sobrecarregado, aumentando-o em +4, mas limpando todo o Sobre-escudo no final do próximo turno. Se eles não tiverem Escudo Superior, eles ganham Escudo Superior 2.",
+    "range": [
+      {
+        "type": "Line",
+        "val": 15
+      }
+    ],
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d6"
+      }
+    ],
+    "description": "\"Arma de Convergência Subjetiva Direcionada, Padrão 3. Ou, como Visual a chama, o 'Arco Maratona'. Suponho que seja um nome melhor. Imponente. Impreciso, mas Visual nunca foi preciso. O Arco força o realinhamento ao longo de um plano de superposição, desestabilizando alvos sem o hash pineal correto, ao mesmo tempo em que transmite lentes simpáticas àqueles com o hash correto; uma 'arma' simples que emula o corretivo/imperativo de uma Supermente empurre.”",
+    "tags": [
+      {
+        "id": "tg_ap"
+      }
+    ],
+    "license_id": ""
+  }
+]

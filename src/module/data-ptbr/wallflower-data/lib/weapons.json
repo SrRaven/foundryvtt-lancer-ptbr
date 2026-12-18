@@ -1,0 +1,195 @@
+[
+  {
+    "id": "mw_blackspot_targeting_laser",
+    "name": "Laser de mira de ponto negro",
+    "mount": "Main",
+    "type": "Rifle",
+    "sp": 1,
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d3+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 15
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "IPS-N",
+    "license": "Kidd",
+    "license_level": 1,
+    "on_hit": "Armas e sistemas DRONE, SEEKING e NEXUS ganham +1 de Precisão para atacar o alvo até o final do próximo turno.",
+    "on_crit": "O alvo também recebe Lock On.",
+    "description": "“Quem me avisou a mancha negra no dia em que pousamos e começamos esta dança?” – Ilha do Tesouro (1883)",
+    "data_type": "weapon",
+    "license_id": "mf_kidd"
+  },
+  {
+    "id": "mw_tokugawa_alt_enkidu_integrated",
+    "name": "Garras de Plasma",
+    "mount": "Auxiliary",
+    "type": "Melee",
+    "range": [
+      {
+        "type": "Threat",
+        "val": 3
+      }
+    ],
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d3+2"
+      }
+    ],
+    "effect": "",
+    "description": "Essas garras derretidas são longos cílios de plasma em forma de chicote que o Enkidu pode estender ou retrair. Eles só podem ser usados ​​na ZONA DE PERIGO.",
+    "tags": [
+      {
+        "id": "tg_ap"
+      },
+      {
+        "id": "tg_danger_zone"
+      },
+      {
+        "id": "tg_reliable",
+        "val": 2
+      }
+    ],
+    "license_id": ""
+  },
+  {
+    "id": "mw_exo_plasma_maul",
+    "name": "Martelo de Plasma",
+    "mount": "Heavy",
+    "source": "EXOTIC",
+    "type": "Melee",
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "3d6"
+      }
+    ],
+    "effect": "Esta arma não precisa ser recarregada em caso de erro.",
+    "description": "Popular entre as milícias coloniais, o martelo de plasma é um dispositivo pesado, mas simples. Os capacitores de plasma magnético de alta densidade têm uma ampla gama de aplicações, desde armazenamento de energia até construção e defesa. No caso do martelo de plasma, eles são montados em fileiras ao longo de um cabo reforçado e configurados para descarregar ao entrar em contato, tornando-a uma arma devastadora de curta distância, limitada apenas pela necessidade de recarga entre os ataques. Os primeiros modelos apresentavam bancos de capacitores ejetáveis, mas as versões contemporâneas são projetadas para extrair energia diretamente do reator do chassi.",
+    "tags": [
+      {
+        "id": "tg_loading"
+      },
+      {
+        "id": "tg_overkill"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "license_id": ""
+  },
+  {
+    "id": "mw_exo_sting_heavy_anti_armor_rifle",
+    "name": "Rifle anti-blindado pesado “Sting”",
+    "mount": "Superheavy",
+    "source": "EXOTIC",
+    "type": "Rifle",
+    "range": [
+      {
+        "type": "Range",
+        "val": 20
+      }
+    ],
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "4d6"
+      }
+    ],
+    "on_attack": "Se você consumir LOCK ON, seu ataque ignora a cobertura.",
+    "on_hit": "Crie um caminho da Linha 5 a partir (mas não incluindo) do seu alvo, continuando na mesma direção do ataque. Personagens neste caminho sofrem 5 de Dano Cinético.",
+    "description": "Um rifle anti-material/anti-blindagem de chassi obsoleto que remonta à Crise Hercínica, este projeto específico não é distribuído há centenas de anos, mas continua sendo usado entre as forças hercínicas contemporâneas. Mais volumoso e mais pesado do que o atual rifle anti-material GMS T-3, este modelo em particular carece de muitos dos refinamentos incorporados em modelos posteriores e deve ser empregado com um observador dedicado para fornecer dados de mira. Mesmo assim, seus projéteis pesados ​​e de alta velocidade permanecem extremamente eficazes para derrotar armaduras e defesas estáticas em alcances extremos.",
+    "tags": [
+      {
+        "id": "tg_loading"
+      },
+      {
+        "id": "tg_ordnance"
+      },
+      {
+        "id": "tg_reliable",
+        "val": 5
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "license_id": ""
+  },
+  {
+    "id": "mw_exo_steelpunch_heavy_needlebeam",
+    "name": "Trave de Agulha Pesada “Steelpunch”",
+    "source": "EXOTIC",
+    "mount": "Heavy",
+    "type": "Rifle",
+    "range": [
+      {
+        "type": "Range",
+        "val": 15
+      }
+    ],
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "4"
+      }
+    ],
+    "effect": "Esta arma causa +1d6 de dano adicional contra alvos com pelo menos 1 Armadura.",
+    "description": "O “steelpunch”, como é carinhosamente conhecido, é uma arma de energia dirigida de feixe duplo desenvolvida pelos engenheiros do HUC para uso contra os cascos fortemente reforçados de chassis remanescentes e outros alvos endurecidos. Os primeiros modelos foram derivados de lasers de levantamento mineral da era do Segundo Comitê. Um feixe inicial vaporiza a camada externa do alvo e o brilho do plasma é instantaneamente analisado quanto à densidade do material e composição estrutural, após o que o feixe agulha dispara um feixe pulsado focado e de alta intensidade, ajustado para derrotar armaduras pesadas. No entanto, o desempenho contra alvos mais suaves é significativamente reduzido, pois a ablação excessiva do material interrompe o feixe secundário antes que um efeito ideal possa ser alcançado.",
+    "tags": [
+      {
+        "id": "tg_ap"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "license_id": ""
+  },
+  {
+    "id": "mw_exo_brood_siblings_molt",
+    "name": "Muda do irmão da ninhada",
+    "source": "EXOTIC",
+    "mount": "Main",
+    "type": "Melee",
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6+1"
+      }
+    ],
+    "effect": "1/rodada, esta arma causa +1d6 de dano adicional a personagens que estão DESTRUÍDOS ou ATORDOADOS.",
+    "description": "Adeus, velho [amigo/amor]",
+    "tags": [
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "license_id": ""
+  }
+]

@@ -1,0 +1,1640 @@
+[
+  {
+    "id": "t_ace",
+    "name": "Ás",
+    "icon": "ACE",
+    "terse": "Melhore seus Sistemas de voo para reposicionamento rápido e mobilidade extrema.",
+    "description": "Todo piloto se gaba de suas habilidades; ocasionalmente, alguns até têm reputação para apoiá-las. Harmonious Domesticity é um desses pilotos. Como um ás, ele não está apenas classificado entre os pilotos mais qualificados, mas também entre os maiores lancers.<br>Seja você um novato talentoso ou um veterano calejado, você é um desses ases. Suas habilidades como piloto são notórias o suficiente para que seu codinome seja conhecido em todo o sistema.",
+    "ranks": [
+      {
+        "name": "Acrobacias",
+        "description": "Ao voar, você obtém os seguintes benefícios:<ul><li>Você faz todos os testes e <b>salvamentos de Agilidade</b> com <b>+1 de Precisão</b>.</li><li>Sempre que um ataque o errar, você pode voar até 2 espaços em qualquer direção como uma <b>Reação</b>.</li></ul>",
+        "synergies": [
+          {
+            "locations": [
+              "agility, active_effects"
+            ],
+            "detail": "Faça todos os testes e salvamentos de Agilidade com +1 de Precisão."
+          }
+        ],
+        "actions": [
+          {
+            "name": "Acrobacias",
+            "activation": "Reaction",
+            "trigger": "Sempre que um ataque erra você.",
+            "detail": "Você pode voar até 2 espaços em qualquer direção."
+          }
+        ]
+      },
+      {
+        "name": "Pós-combustão",
+        "description": "Quando <b>Impulsionar</b> enquanto voa, você pode se mover 1d6 espaços adicionais, mas sofre <b>Calor</b> igual à metade desse valor.",
+        "synergies": [
+          {
+            "locations": [
+              "boost"
+            ],
+            "detail": "Quando <b>Impulsionar</b> enquanto voa, você pode se mover 1d6 espaços adicionais, mas sofre <b>Calor</b> igual à metade desse valor."
+          }
+        ]
+      },
+      {
+        "name": "Supersônico",
+        "description": "Como uma <b>Ação Rápida</b> no seu turno, você pode girar seus propulsores. Se terminar seu turno voando, você pode indicar um personagem na linha de visão e dentro de um <b>Alcance</b> igual à sua <b>Velocidade</b> e ganhar a <b>Reação</b> Supersônico.",
+        "actions": [
+          {
+            "name": "Girar Propulsores",
+            "activation": "Quick",
+            "detail": "No início do seu turno, você pode girar os propulsores. Se terminar o turno voando, você pode indicar um personagem na linha de visão e dentro de um <b>Alcance</b> igual à sua <b>Velocidade</b> e ganhar a <b>Reação</b> Supersônico."
+          },
+          {
+            "name": "Supersônico",
+            "activation": "Reaction",
+            "frequency": "1/round",
+            "init": "Requer ativação da ação rápida <b>Spin Up Thrusters</b> no seu turno. Se você terminar seu turno voando, você pode nomear um personagem dentro de um Alcance igual à sua Velocidade e dentro da linha de visão, você pode usar esta reação.",
+            "trigger": "O turno do seu alvo termina.",
+            "detail": "Você voa para um espaço livre e adjacente a ele. Deve haver um caminho para fazê-lo, mas você pode se mover mesmo que o personagem nomeado não esteja mais dentro do seu alcance de movimento ou linha de visão. Isso ignora engajamento e não provoca reações."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_bonded",
+    "name": "Vínculo",
+    "icon": "BONDED",
+    "terse": "Crie um vínculo com um parceiro e proteja-o de danos.",
+    "description": "A galáxia é um lugar perigoso e todos deveriam ter um amigo para protegê-los. Felizmente, você encontrou o seu. Talvez vocês tenham se alistado juntos ou tenham sido os únicos sobreviventes de um combate sangrento. Talvez vocês não tenham começado como amigos, ou talvez tenham sido criados para <b>Lutar</b> um ao lado do outro — seja qual for a sua amizade, quando chega a hora da descida para desembarcar, não há ninguém melhor que você gostaria de ter ao seu lado. Sozinho, você é mortal; juntos, vocês são uma força da natureza.",
+    "ranks": [
+      {
+        "name": "Sou Eu Quem Você Procura",
+        "description": "Quando selecionar este talento, escolha outro piloto (de preferência um PJ, mas PNJs são permitidos se o MJ estiver de acordo) para ser seu Vínculo. Qualquer <b>Teste de Perícia</b> de mecha e salvamentos feitos pelos dois personagens enquanto vocês estiverem adjacentes recebem <b>+1 de Precisão</b>. Se ambos os personagens tiverem esse talento, isso aumenta para +2 de Precisão, mas personagens adicionais com esse talento não podem aumentá-lo ainda mais.<br>Entre as missões, você pode substituir seu Vínculo por um com outro personagem, mas somente se o seu relacionamento com ele tiver mudado.",
+        "synergies": [
+          {
+            "locations": [
+              "skill_check, active_effects"
+            ],
+            "detail": "Qualquer <b>Teste de Perícia</b> de mecha e salvamentos feitos pelos dois personagens enquanto vocês estiverem adjacentes recebem <b>+1 de Precisão</b>. Se ambos os personagens tiverem esse talento, isso aumenta para +2 de Precisão, mas personagens adicionais com esse talento não podem aumentá-lo ainda mais."
+          }
+        ]
+      },
+      {
+        "name": "Dança do Sol",
+        "description": "Você ganha a seguinte <b>Reação</b>:<ul><li>Interceder (<b>Reação</b>, 1/rodada): Você está adjacente ao seu <b>Vínculo</b> (piloto ou mecha) e ele sofre <b>Dano</b> de uma fonte na sua linha de visão. Efeito: Você pode sofrer o <b>Dano</b> no lugar dele.</li></ul>",
+        "actions": [
+          {
+            "name": "Interceder",
+            "activation": "Reaction",
+            "frequency": "1/round",
+            "trigger": "Você está adjacente ao seu <b>Vínculo</b> (piloto ou mecha) e ele sofre <b>Dano</b> de uma fonte na sua linha de visão.",
+            "detail": "Você pode sofrer o <b>Dano</b> no lugar dele."
+          }
+        ]
+      },
+      {
+        "name": "Me Dê Cobertura!",
+        "description": "Se um personagem na sua linha de visão tentar atacar seu <b>Vínculo</b>, você pode gastar seu <b>Retaliar</b> para <b>Ameaçar</b> o atacante, forçando-o a escolher um alvo diferente ou atacar de qualquer maneira: se ele atacar um alvo diferente, seu <b>Retaliar</b> é gasto sem efeito; se ele escolher atacar de qualquer maneira, você pode atacá-lo imediatamente com <b>Retaliar</b>, desde que esteja dentro do seu <b>Alcance</b> e na linha de visão. Esse ataque se resolve antes do ataque acionador.",
+        "synergies": [
+          {
+            "locations": [
+              "overwatch, active_effects"
+            ],
+            "detail": "Se um personagem na sua linha de visão tentar atacar seu <b>Vínculo</b>, você pode gastar seu <b>Retaliar</b> para <b>Ameaçar</b> o atacante, forçando-o a escolher um alvo diferente ou atacar de qualquer maneira: se ele atacar um alvo diferente, seu <b>Retaliar</b> é gasto sem efeito; se ele escolher atacar de qualquer maneira, você pode atacá-lo imediatamente com <b>Retaliar</b>, desde que esteja dentro do seu <b>Alcance</b> e na linha de visão. Esse ataque se resolve antes do ataque acionador."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_brawler",
+    "name": "Lutador",
+    "icon": "BRAWLER",
+    "terse": "Melhore a eficácia de Ataques Improvisados e Agarrões.",
+    "description": "Bem de perto e corpo a corpo. A forma como a batalha foi travada desde o início dos tempos, depois esquecida com a primeira centelha de pólvora. Tempest Gloire é uma piloto que prefere os métodos antigos: corpo a corpo, sem armas, apenas a força de sua máquina contra a força de todas as outras. Você e ela sabem que a vitória mais doce é encontrada no ápice de uma dança tão antiga quanto a própria guerra, com o primeiro truque conhecido pela humanidade: um soco na cara do inimigo.",
+    "ranks": [
+      {
+        "name": "Segurar e Travar",
+        "description": "Você recebe <b>+1 de Precisão</b> em todos os ataques corpo a corpo contra alvos que você esteja usando <b>Agarrar</b>.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Melee"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "Ganhe +1 de Precisão em todos os ataques corpo a corpo contra alvos que você está Agarrando."
+          }
+        ]
+      },
+      {
+        "name": "Marreta",
+        "description": "Quando <b>Improvisar Ataque</b>, essa ação recebe <b>Repulsão 2</b> e causa <b>2d6+2 de Dano Cinético</b>.",
+        "synergies": [
+          {
+            "locations": [
+              "improvised_attack"
+            ],
+            "detail": "Quando <b>Improvisar Ataque</b>, essa ação recebe <b>Repulsão 2</b> e causa <b>2d6+2 de Dano Cinético</b>."
+          }
+        ]
+      },
+      {
+        "name": "Golpe Nocauteador",
+        "description": "Ganhe um Dado de Lutador — 1d6 — que começa em 6. Sempre que você <b>Agarrar</b>, <b>Empurrar</b> ou <b>Improvisar Ataque</b>, diminua o valor do Dado de Lutador em 1. Quando o Dado de Lutador atingir 1, você pode redefini-lo para 6 e, como uma <b>Ação Completa</b>, fazer um golpe nocauteador contra um personagem adjacente. Ele deve obter sucesso em um <b>salvamento de Casco</b>, ou sofre <b>2d6+2 de Dano Cinético</b> e fica <b>Atordoado</b> até o final do próximo turno dele. O valor do seu Dado de Lutador persiste entre as cenas, mas é redefinido para 6 quando você descansar ou fizer um <b>Reparo Completo</b>.",
+        "synergies": [
+          {
+            "locations": [
+              "grapple",
+              "ram",
+              "improvised_attack"
+            ],
+            "detail": "Diminua o valor do seu Dado de Lutador em 1."
+          }
+        ],
+        "actions": [
+          {
+            "name": "Golpe Nocauteador",
+            "activation": "Full",
+            "detail": "Como uma <b>Ação Completa</b>, redefine seu Dado de Lutador para 6 e faça um golpe nocauteador contra um personagem adjacente. Ele deve obter sucesso em um <b>salvamento de Casco</b>, ou sofre <b>2d6+2 de Dano Cinético</b> e fica <b>Atordoado</b> até o final do próximo turno dele. (Disponível apenas quando o Dado de Lutador for 1)"
+          }
+        ],
+        "counters": [
+          {
+            "id": "ctr_brawler",
+            "name": "Dado de Brigão",
+            "default_value": 6,
+            "min": 1,
+            "max": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_brutal",
+    "name": "Brutal",
+    "icon": "BRUTAL",
+    "terse": "Melhore seus <b>acertos críticos</b>, com bônus extras para 20s naturais.",
+    "description": "Tanto no ringue de treinamento quanto no combate de verdade, Aubrey Deckard só conhece uma maneira de lutar: a mais rápida e caótica possível. Quando os outros se esforçam, ela se esforça mais; quando a ordem é eliminar o inimigo, ela o causa prejuízos. Isso não é uma dança, não é um jogo, é uma guerra, e os lancers brutais pretendem acabar com ela. Se isso significa se tornar um monstro, então que assim seja: os mortos podem odiar do túmulo.",
+    "ranks": [
+      {
+        "name": "Predador",
+        "description": "Quando você rola um 20 em um dado para qualquer ataque (às vezes chamado de “20 natural”) e for um acerto crítico, você causa o máximo de <b>Dano</b> e <b>Dano</b> adicional possível.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "detail": "Cause o máximo de dano possível ao fazer uma jogada de ataque de 20 e acertar um acerto crítico."
+          }
+        ]
+      },
+      {
+        "name": "Separar o Rebanho",
+        "description": "Seus <b>acertos críticos</b> recebem <b>Repulsão 1</b>.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "detail": "Inflija Repulsão 1 em um acerto crítico."
+          }
+        ]
+      },
+      {
+        "name": "Implacável",
+        "description": "Quando fizer uma rolagem de ataque e errar, sua próxima rolagem de ataque recebe <b>+1 de Precisão</b>. Esse efeito se acumula e persiste até você acertar.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "detail": "Se errar, sua próxima jogada de ataque ganha +1 de Precisão. Este efeito acumula e persiste até você acertar."
+          }
+        ],
+        "counters": [
+          {
+            "id": "ctr_brutal",
+            "name": "Morto Brutal",
+            "default_value": 0,
+            "min": 0,
+            "max": 100
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_crack_shot",
+    "name": "Tiro Exímio",
+    "icon": "CRACK SHOT",
+    "terse": "Firme sua mira para ganhar Precisão, <b>Dano bônus</b> e aplicar debuffs.",
+    "description": "Graças à tecnologia moderna, qualquer um pode acertar qualquer coisa hoje em dia. Assistência de mira. Armas <b>Inteligentes</b>. IAs sussurrando nos ouvidos das pessoas, movendo suas mãos, apertando o gatilho para elas: fazendo tudo, menos levando o crédito pela morte. Mas Strymon Bulis é diferente. Ele descobriu que atingir um alvo é tão fácil quanto olhar para ele, dentro e fora de seu mecha. Ele não precisa de assistência de mira; nenhuma IA é necessária. Tudo o que ele precisa é de uma mira limpa, um cartucho cheio e um alvo para apontar…",
+    "ranks": [
+      {
+        "name": "Estável, Firme",
+        "description": "Como um protocolo, você pode firmar sua mira. Se fizer isso, você fica <b>Imobilizado</b> até o início do seu próximo turno, mas recebe <b>+1 de Precisão</b> em todos os ataques que fizer com Fuzis.",
+        "actions": [
+          {
+            "name": "Firmar Mira",
+            "activation": "Protocol",
+            "detail": "Fique <b>Imobilizado</b> até o início do seu próximo turno, mas receba <b>+1 de Precisão</b> em todos os ataques que fizer com Fuzis."
+          }
+        ],
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Rifle"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "Receba <b>+1 de Precisão</b> em todos os ataques que fizer com esta arma se tiver usado o protocolo <b>Firmar Mira</b> neste turno."
+          }
+        ]
+      },
+      {
+        "name": "Focar",
+        "description": "1/rodada, enquanto firmar sua mira e fizer um ataque à distância com um Fuzil, você pode tentar atingir um ponto fraco: sofra <b>+1 de Dificuldade</b> na rolagem de ataque e cause <b>+1d6 de Dano bônus</b> em um acerto crítico.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Rifle"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "1/rodada, enquanto firmar sua mira e fizer um ataque à distância com esta arma, você pode tentar atingir um ponto fraco: sofra <b>+1 de Dificuldade</b> na rolagem de ataque e cause <b>+1d6 de Dano bônus</b> em um acerto crítico."
+          }
+        ]
+      },
+      {
+        "name": "Olha Isso",
+        "description": "1/rodada, quando você obtiver um acerto crítico com um Fuzil enquanto firmar sua mira, seu alvo deve obter sucesso em um <b>salvamento de Casco</b> ou você pode escolher um efeito adicional para seu ataque:<ul><li>Acerto na Cabeça: Ele só tem linha de visão para os espaços adjacentes até o final do próximo turno dele.</li><li>Acerto na Perna: Ele fica <b>Imobilizado</b> até o final do próximo turno dele.</li><li>Acerto no Corpo: Ele fica <b>Prostrado</b>.</li></ul>",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Rifle"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "1/rodada, quando você obtiver um acerto crítico com esta arma enquanto firmar sua mira, seu alvo deve obter sucesso em um <b>salvamento de Casco</b> ou você pode escolher um efeito adicional: Acerto na Cabeça (visão limitada), Acerto na Perna ( <b>Imobilizado</b>) ou Acerto no Corpo ( <b>Prostrado</b>)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_centimane",
+    "name": "Centimano",
+    "icon": "CENTIMANE",
+    "terse": "Aplique debuffs e controle inimigos com <b>acertos críticos</b> de armas Nexo.",
+    "description": "Após o ataque à Baía do Tártaro, uma fonte anônima identificou agentes do Serviço de Inteligência Real Karrakina como os culpados. Os Baronatos rapidamente divulgaram uma declaração de negação, que nunca foi contestada com evidências concretas. Rumores de imagens brutas do ataque não foram comprovados. A raiva da Reação pública, o terror pela destruição da estação se acalmou.<br>O cadáver da Baia do Tártaro foi desviado de sua órbita estável, direcionado para a estrela mais próxima.<br>Um mês depois, a omninet local do Baronato foi inundada com imagens anteriormente suprimidas do ataque à estação, confirmando os rumores: agentes dos baronatos liberaram o enxame de cinzamento na Baía do Tártaro. Outros vazamentos de dados por agentes ingratos indicaram a existência de um equipamento secreto da inteligência dos baronatos: o Centimano, As Cem Mãos.",
+    "ranks": [
+      {
+        "name": "Dez Mil Dentes",
+        "description": "1/rodada, quando você obtiver um acerto crítico com um Nexo, seu alvo deve obter sucesso em um <b>salvamento de Sistemas</b> ou fica <b>Impedido</b> e <b>Lento</b> até o final do próximo turno dele.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Nexus"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "1/rodada, quando você obtiver um acerto crítico com esta arma, seu alvo deve obter sucesso em um <b>salvamento de Sistemas</b> ou fica <b>Impedido</b> e <b>Lento</b> até o final do próximo turno dele."
+          }
+        ]
+      },
+      {
+        "name": "Expor Fraqueza",
+        "description": "Quando consumir <b>Travado em Mira</b> como parte de um ataque com um Nexo ou Drone e obtiver um acerto crítico, seu alvo fica <b>Dilacerado</b> até o início do seu próximo turno.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon",
+              "system"
+            ],
+            "weapon_types": [
+              "Nexus"
+            ],
+            "system_types": [
+              "Drone"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "Quando consumir <b>Travado em Mira</b> como parte de um ataque com esta arma e obtiver um acerto crítico, seu alvo fica <b>Dilacerado</b> até o início de seu próximo turno."
+          }
+        ]
+      },
+      {
+        "name": "Maré de Supressão",
+        "description": "Isto substitui Dez Mil Dentes.<br>1/rodada, quando você obtiver um acerto crítico com um Nexo, seu alvo deve obter sucesso em um <b>salvamento de Sistemas</b> ou você pode escolher um efeito adicional para seu ataque, que dura até o final do próximo turno dele:<ul><li>Enxame Atormentador: O alvo fica <b>Impedido</b> e <b>Lento</b>.</li><li>Enxame Cegante: O alvo só tem linha de visão para quadrados adjacentes a ele.</li><li>Enxame Virulento: O alvo fica <b>Dilacerado</b>. Quaisquer personagens adjacentes a ele também devem obter sucesso em um <b>salvamento de Sistemas</b> ou também ficam <b>Dilacerado</b>s.</li><li>Enxame Restritivo: O alvo sofre 1 de <b>Queimadura</b> sempre que realizar uma ação ou <b>Reação</b>.</li></ul>",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Nexus"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "Isto substitui DEZ MIL DENTES.<br>1/rodada, quando você obtiver um acerto crítico com esta arma, seu alvo deve obter sucesso em um <b>salvamento de Sistemas</b> ou você pode escolher um efeito adicional para seu ataque, que dura até o final do próximo turno dele:<ul><li>ENXAME ATORMENTADOR: O alvo fica <b>Impedido</b> e <b>Lento</b>.</li><li>ENXAME CEGANTE: O alvo só tem linha de visão para quadrados adjacentes a ele.</li><li>ENXAME VIRULENTO: O alvo fica <b>Dilacerado</b>. Quaisquer personagens adjacentes a ele também devem obter sucesso em um <b>salvamento de Sistemas</b> ou também ficam <b>Dilacerado</b>s.</li><li>ENXAME RESTRITIVO: O alvo sofre 1 de <b>Queimadura</b> sempre que realizar uma ação ou <b>Reação</b>.</li></ul>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_combined_arms",
+    "name": "Armas Combinadas",
+    "icon": "COMBINED ARMS",
+    "terse": "Torne-se mais eficaz ao usar armas de Longo <b>Alcance</b> e Corpo a Corpo em combate próximo.",
+    "description": "A verdadeira força em combate não vem de dominar a lâmina ou a arma, mas de saber como usar ambas. Através de tempo e treinamento, Leika McGraff juntou as artes do combate corpo a corpo e à distância em uma única combinação mortal. Não importa o inimigo, Leika é uma <b>Ameaça</b> fatal; não importa a arma, Leika domina o seu uso.",
+    "ranks": [
+      {
+        "name": "Escudo de Lâminas",
+        "description": "Enquanto estiver <b>Engajado</b>, você e quaisquer aliados adjacentes a você contam como tendo <b>Cobertura Leve</b>",
+        "synergies": [
+          {
+            "locations": [
+              "active_effects",
+              "disengage"
+            ],
+            "weapon_types": [
+              "any"
+            ],
+            "detail": "Enquanto estiver <b>Engajado</b>, você e quaisquer aliados adjacentes a você contam como tendo <b>Cobertura Leve</b>"
+          }
+        ]
+      },
+      {
+        "name": "Treinado em CQR",
+        "description": "Você não sofre <b>Dificuldade</b> por estar <b>Engajado</b>.",
+        "synergies": [
+          {
+            "locations": [
+              "active_effects",
+              "disengage"
+            ],
+            "weapon_types": [
+              "any"
+            ],
+            "detail": "Você não sofre <b>Dificuldade</b> por estar <b>Engajado</b>."
+          }
+        ]
+      },
+      {
+        "name": "Tempestade de Violência",
+        "description": "Sempre que acertar um personagem com um ataque corpo a corpo, você recebe <b>+1 de Precisão</b> em seu próximo ataque à distância contra ele; e, sempre que atingir um personagem com um ataque à distância, você recebe <b>+1 de Precisão</b> em seu próximo ataque corpo a corpo contra ele. Esse efeito não se acumula.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "detail": "Sempre que acertar um personagem com um ataque corpo a corpo, você recebe <b>+1 de Precisão</b> em seu próximo ataque à distância contra ele; e, sempre que atingir um personagem com um ataque à distância, você recebe <b>+1 de Precisão</b> em seu próximo ataque corpo a corpo contra ele. Esse efeito não se acumula."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_duelist",
+    "name": "Duelista",
+    "icon": "DUELIST",
+    "terse": "Melhore seus ataques Corpo a Corpo Principais e ganhe Dados de Espadachim quando acertar.",
+    "description": "Pode haver uma elegância na maneira como um mecha se move, uma vivacidade que o eleva além da simples força da máquina e do canhão. A diferença está nas ferramentas. Ethan \"Orion\" Miller empunha armas feitas por artesãos, fabricantes de boutiques, linhas especializadas das cinco grandes montadoras, lâminas que remontam a uma época em que o combate era rápido, mas justo, uma época em que habilidade significava mais do que atingir um tiro certeiro. Com uma lâmina, lança, picareta, machado ou martelo na mão, Orion escreve histórias antigas de novo.",
+    "ranks": [
+      {
+        "name": "Guerrilheiro",
+        "description": "Receba <b>+1 de Precisão</b> no primeiro ataque corpo a corpo que você fizer com uma arma Principal Corpo a Corpo no seu turno.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Melee"
+            ],
+            "weapon_sizes": [
+              "Main"
+            ],
+            "detail": "Receba <b>+1 de Precisão</b> no primeiro ataque corpo a corpo que você fizer com uma arma Principal Corpo a Corpo no seu turno."
+          }
+        ]
+      },
+      {
+        "name": "Espadachim",
+        "description": "1/rodada, quando você acertar com uma arma Principal Corpo a Corpo, você recebe 1 Dado de Espadachim — 1d6 — até um máximo de 3 Dados de Espadachim. Eles duram até serem gastos ou quando a cena atual terminar. Você pode gastar Dados de Espadachim a uma taxa de 1 para 1 para o seguinte:<ul><li>Aparar: Como uma <b>Reação</b> quando for atingido por um ataque corpo a corpo, você adquire <b>Resistência</b> a todos tipo de <b>Dano</b>, <b>Calor</b> e <b>Queimadura</b> causados pelo ataque.</li><li>Defletir: Como uma <b>Reação</b>, ao ser atingido por um ataque à distância, você pode rolar qualquer quantidade de Dados de Espadachim, gastando-os: se rolar 5+ em qualquer um desses dados, você adquire <b>Resistência</b> a todo tipo de <b>Dano</b>, <b>Calor</b> e <b>Queimadura</b> causado pelo ataque.</li><li>Fintar: Como uma <b>Ação Livre</b>, escolha um personagem adjacente: ao se mover, você ignora o engajamento e não provoca reações de seu alvo até o início do seu próximo turno.</li><li>Derrubar: Como uma  <b>Ação Rápida</b>, escolha um personagem adjacente: ele deve obter sucesso em um <b>salvamento de Agilidade</b> ou fica <b>Prostrado</b>. Seja qual for o resultado, até o final do seu turno atual, você pode passar livremente pelo espaço dele, embora não possa terminar seu turno no espaço dele.</li></ul>",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Melee"
+            ],
+            "weapon_sizes": [
+              "Main"
+            ],
+            "detail": "1/rodada, ao acertar com uma arma Principal Corpo a Corpo, ganhe 1 Dado de Espadachim."
+          }
+        ],
+        "actions": [
+          {
+            "name": "Desviar",
+            "activation": "Reaction",
+            "trigger": "Você é atingido por um ataque corpo a corpo",
+            "detail": "Gaste 1 Dado de Espadachim. Você adquire <b>Resistência</b> a todos os danos, <b>Calor</b> e <b>Queimadura</b> causados pelo ataque."
+          },
+          {
+            "name": "Desviar",
+            "activation": "Reaction",
+            "trigger": "Você é atingido por um ataque à distância",
+            "detail": "Você pode rolar qualquer número de Dados de Espadachim, gastando-os: se rolar 5+ em qualquer um desses dados, você adquire <b>Resistência</b> a todos os danos, <b>Calor</b> e <b>Queimadura</b> causados pelo ataque."
+          },
+          {
+            "name": "Finta",
+            "activation": "Free",
+            "detail": "Gaste 1 Dado de Espadachim. Escolha um personagem adjacente: ao se mover, você ignora o engajamento e não provoca reações de seu alvo até o início do seu próximo turno."
+          },
+          {
+            "name": "Viagem",
+            "activation": "Quick",
+            "detail": "Gaste 1 Dado de Espadachim. Escolha um personagem adjacente: ele deve obter sucesso em um <b>salvamento de Agilidade</b> ou fica <b>Prostrado</b>. Seja qual for o resultado, você pode passar livremente pelo espaço dele até o final do seu turno atual, embora não possa terminar seu turno no espaço dele."
+          }
+        ],
+        "counters": [
+          {
+            "id": "ctr_duelist",
+            "name": "Dados de Espadachim",
+            "default_value": 0,
+            "min": 0,
+            "max": 3
+          }
+        ]
+      },
+      {
+        "name": "Imparável",
+        "description": "1/rodada, quando acertar com um ataque corpo a corpo no seu turno, você pode gastar um Dado de Espadachim para <b>Agarrar</b> ou <b>Empurrar</b> seu alvo como uma <b>Ação Livre</b> imediatamente após o ataque ser resolvido.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Melee"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "1/rodada, ao acertar com esta arma em seu turno, você pode gastar um Dado de Espadachim para imediatamente <b>Agarrar</b> ou <b>Empurrar</b> seu alvo como uma <b>Ação Livre</b> após a resolução do ataque."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_drone_commander",
+    "name": "Comandante de Drone",
+    "icon": "DRONE COMMANDER",
+    "terse": "Melhore e capacite seus Sistemas de Drones para ajudar aliados e ferir inimigos.",
+    "description": "Para um piloto recém-saído da formação, manter um enxame de drones na linha é como tentar carregar água com uma rede. Se eles parecem ter vontade própria, é porque têm, e não são tão inteligentes assim. A frustração inicial de Clymene Kanalakos foi suficiente para fazê-la praticar, e a prática compensa. Agora, seu enxame obedece quase antes que ela ordene — um avanço preocupante, mas útil. O enxame é dela.",
+    "ranks": [
+      {
+        "name": "Pastor",
+        "description": "Os Sistemas do seu Drone adquirem +5 PV. Como um <b>Protocolo</b>, você pode mover um Drone que você controla e que esteja dentro de <b>Sensores</b> por até 4 espaços.",
+        "synergies": [
+          {
+            "locations": [
+              "system"
+            ],
+            "system_types": [
+              "Drone"
+            ],
+            "detail": "Este sistema de drone adquire +5 PV. Como um <b>Protocolo</b>, você pode mover um drone que você controla e que esteja dentro de <b>Sensores</b> por até 4 espaços."
+          }
+        ],
+        "actions": [
+          {
+            "name": "Pastor",
+            "activation": "Protocol",
+            "detail": "Como um <b>Protocolo</b>, você pode mover um drone que você controla e que esteja dentro de <b>Sensores</b> por até 4 espaços."
+          }
+        ],
+        "bonuses": [
+          {
+            "id": "drone_hp",
+            "val": 5
+          }
+        ]
+      },
+      {
+        "name": "Enxame Energizado",
+        "description": "1/rodada, quando você fizer um ataque que consome a condição <b>Travado em Mira</b>, seus <b>Drones</b> imediatamente emitem um pulso violento de <b>Energia</b>. Todos os personagens à sua escolha dentro de uma área de <b>Emanação</b> 1 centrada em cada um de seus <b>Drones</b> sofrem <b>1d6 de Dano</b> Energético. Cada personagem só pode ser afetado pelo pulso de um drone, mesmo que as áreas se sobreponham.",
+        "synergies": [
+          {
+            "locations": [
+              "system"
+            ],
+            "system_types": [
+              "Drone"
+            ],
+            "detail": "1/rodada, quando você fizer um ataque que consome a condição <b>Travado em Mira</b>, seus <b>Drones</b> imediatamente emitem um pulso violento de <b>Energia</b>. Todos os personagens à sua escolha dentro de uma área de <b>Emanação</b> 1 centrada em cada um de seus <b>Drones</b> sofrem <b>1d6 de Dano</b> Energético. Cada personagem só pode ser afetado pelo pulso de um drone, mesmo que as áreas se sobreponham."
+          }
+        ]
+      },
+      {
+        "name": "Revigorar",
+        "description": "Como uma <b>Ação Rápida</b>, você pode enviar um pulso de energia para um personagem aliado (incluindo <b>Drones</b>) dentro de <b>Alcance 3</b>, desenhando uma <b>Linha</b> até ele. Você pode estender o pulso de seu alvo para outro personagem aliado, estendendo a <b>Linha</b> até ele, desde que estejam dentro de <b>Alcance 3</b>, e você pode continuar estendendo o pulso (e a <b>Linha</b>) assim, desde que não mire o mesmo personagem duas vezes. Personagens aliados que forem usados como alvos de pulso ou estiverem no caminho da <b>Linha</b> recebem <b>Blindagem 4</b>; personagens hostis no caminho da <b>Linha</b> <b>sofrem 2 de Dano Energético</b> em vez disso.",
+        "actions": [
+          {
+            "name": "Revigorar",
+            "activation": "Quick",
+            "detail": "Como uma <b>Ação Rápida</b>, envie um pulso de energia para um personagem aliado (incluindo <b>Drones</b>) dentro de <b>Alcance 3</b>, desenhando uma <b>Linha</b> até ele. Você pode estender o pulso de seu alvo para outro personagem aliado, estendendo a <b>Linha</b> até ele, desde que estejam dentro de <b>Alcance 3</b>, e você pode continuar estendendo o pulso (e a <b>Linha</b>) assim, desde que não mire o mesmo personagem duas vezes. Personagens aliados que forem usados como alvos de pulso ou estiverem no caminho da <b>Linha</b> recebem <b>Blindagem 4</b>; personagens hostis no caminho da <b>Linha</b> <b>sofrem 2 de Dano Energético</b> em vez disso."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_engineer",
+    "name": "Engenheiro",
+    "icon": "ENGINEER",
+    "terse": "Crie uma arma experimental para o seu mecha que você pode modificar e aprimorar.",
+    "description": "Pilotos são pessoas criativas e motivadas, mas Mesa Rownett é um caso excepcional demais, diriam alguns. Em seu tempo livre, ele conseguiu reunir sucata suficiente, materiais requisitados e espaço de oficina para aplicar um pouco de engenhosidade antiquada ao seu mecha, transformando-o em uma máquina formidável que sua aparência externa não deixa transparecer.",
+    "ranks": [
+      {
+        "name": "Protótipo",
+        "description": "Ao realizar um Reparo Completo, você pode, com algumas tentativas e erros, instalar um protótipo de sistema de armas em seu mecha. Você pode escolher características para seu protótipo de arma com base no seguinte perfil sempre que realizar um Reparo Completo, sempre rolando novamente 1d6+2 para determinar o valor de Limitado:<br>Protótipo de Arma<br>Principal [Corpo a Corpo, CQR, Fuzil, Canhão, Lançador, Nexo], Limitado [1d6+2], Exagerado [<b>Ameaça</b> 1 ou <b>Alcance 10</b>] [1d6+2 Cinético, explosivo ou Energético]<br>Esta arma é um protótipo experimental, personalizado de acordo com as suas necessidades específicas.<br>Ao instalar ou durante um Reparo Completo, você pode escolher um novo tipo de arma, tipo de <b>Dano</b> e <b>Ameaça</b> 1 (armas do tipo corpo a corpo) ou <b>Alcance 10</b> (todos os outros tipos). Além disso, sempre que executar um Reparo Completo, role novamente 1d6+2 para determinar os usos de Limitado desta arma.<br>Esta arma conta como um encaixe integrado e não requer um encaixe.",
+        "integrated": [
+          "mw_prototype_1"
+        ],
+        "exclusive": true
+      },
+      {
+        "name": "Revisão",
+        "description": "Você pode ajustar os componentes essenciais do seu protótipo de arma para aumentar sua eficácia. Ao realizar um Reparo Completo, escolha dois:<ul><li>Ótica Ajustada: Seu protótipo de arma sempre recebe <b>+1 de Precisão</b> nos ataques.</li><li>Computador Ajustado: Seu protótipo de arma é <b>Inteligente</b>.</li><li>Proteção do Reator Removida: Sempre que atacar com sua arma protótipo, você pode escolher, ao custo de 2 de <b>Calor</b>, atacar com uma das seguintes opções, dependendo do tipo de arma:<ul><li>Arma à Distância: <b>Cone</b> 3, <b>Linha</b> 5 ou [<b>Explosão</b> 1, <b>Alcance 10</b>].</li><li>Arma Corpo a Corpo: <b>Emanação</b> 1.</li></ul></li></ul>",
+        "integrated": [
+          "mw_prototype_2"
+        ],
+        "exclusive": true
+      },
+      {
+        "name": "Rascunho Final",
+        "description": "Seu protótipo de arma agora é Limitado 2d6 e causa <b>1d6+4 de Dano</b>.",
+        "integrated": [
+          "mw_prototype_3"
+        ],
+        "exclusive": true
+      }
+    ]
+  },
+  {
+    "id": "t_executioner",
+    "name": "Carrasco",
+    "icon": "EXECUTIONER",
+    "terse": "Melhore os ataques Corpo a Corpo Pesados e Superpesados com mais oportunidades de causar <b>Dano</b>.",
+    "description": "No campo de batalha, não há fim mais honroso do que uma morte limpa em combate. Machado ou malho na mão, Maxine Wolf garante que seus inimigos sejam abençoados com essa honra. Ninguém vive para sempre e ela garante isso.",
+    "ranks": [
+      {
+        "name": "Corte Oscilante",
+        "description": "1/rodada, quando acertar com uma arma corpo a corpo <b>Pesada</b> ou <b>Superpesada</b>, como uma <b>Ação Livre</b>, você pode fazer outro ataque corpo a corpo com a mesma arma contra um personagem diferente na linha de visão e dentro da <b>Ameaça</b>. Esse ataque causa metade do <b>Dano</b>, se for bem-sucedido.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Melee"
+            ],
+            "weapon_sizes": [
+              "Heavy",
+              "Superheavy"
+            ],
+            "detail": "1/rodada, ao acertar com esta arma, você pode fazer outro ataque corpo a corpo com esta mesma arma como uma <b>Ação Livre</b> contra um personagem diferente dentro da <b>Ameaça</b> e na linha de visão. Este ataque causa metade do <b>Dano</b>, se for bem-sucedido."
+          }
+        ]
+      },
+      {
+        "name": "Golpe em Arco Ampliado",
+        "description": "Na primeira vez em uma rodada que você realizar um acerto crítico com uma arma corpo a corpo <b>Pesada</b> ou <b>Superpesada</b>, você causa <b>3 de Dano Cinético</b> a todos os personagens e objetos à sua escolha que estiverem dentro da <b>Ameaça</b>, exceto aquele que você acabou de atacar.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Melee"
+            ],
+            "weapon_sizes": [
+              "Heavy",
+              "Superheavy"
+            ],
+            "detail": "Na primeira vez em uma rodada que você realizar um acerto crítico com esta ou qualquer outra arma corpo a corpo <b>Pesada</b> ou <b>Superpesada</b> equipada, você causa <b>3 de Dano Cinético</b> a todos os personagens e objetos à sua escolha que estiverem dentro da <b>Ameaça</b>, exceto aquele que você acabou de atacar."
+          }
+        ]
+      },
+      {
+        "name": "Sem Escapatória",
+        "description": "1/rodada, quando errar um ataque corpo a corpo, você o rola novamente contra um alvo diferente dentro da <b>Ameaça</b> e linha de visão.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Melee"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "1/rodada, quando errar um ataque corpo a corpo, você o rola novamente contra um alvo diferente dentro da <b>Ameaça</b> e linha de visão."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_exemplar",
+    "name": "Exemplar",
+    "icon": "EXEMPLAR",
+    "terse": "Desafie seus inimigos, forçando-os a <b>Lutar</b> com você em vez de seus aliados.",
+    "description": "A farda de Eamon Metrias é famosa, sua voz atrevida, suas armas polidas para brilhar. Como o defensor das Nove Esferas, seu treinamento com certas ordens marciais deu a ele o poder de perseguir e impedir até mesmo o mais poderoso dos inimigos. Eamon é um exemplar das Esferas, por palavras e por ação.",
+    "ranks": [
+      {
+        "name": "Desafio Honroso",
+        "description": "Na primeira vez em seu turno que atacar um personagem hostil dentro de <b>Alcance 3</b>, acertando ou errando, você pode impor a ele a Marca do Exemplar como uma <b>Ação Livre</b>. Só é possível ter uma Marca do Exemplar ativa por vez; colocar uma marca em qualquer personagem substitui qualquer marca já existente.<br>O personagem fica com a Marca do Exemplar até o início do seu próximo turno, e enquanto estiver com ela, você tem a seguinte <b>Reação</b>:<ul><li>Ajuda Valorosa (<b>Reação</b>, 1/rodada): Um aliado ataca um personagem que está com a sua Marca do Exemplar e erra. Efeito: O aliado pode rolar novamente o ataque. Ele deve usar o segundo resultado, mesmo que seja pior.</li></ul>",
+        "actions": [
+          {
+            "name": "Ajuda Valorosa",
+            "activation": "Reaction",
+            "frequency": "1/round",
+            "init": "Requer que um personagem hostil tenha recebido sua Marca do Exemplar",
+            "trigger": "Ally ataca seu alvo e erra.",
+            "detail": "O aliado pode rolar novamente o ataque. Ele deve usar o segundo resultado, mesmo que seja pior."
+          }
+        ]
+      },
+      {
+        "name": "Punição",
+        "description": "1/rodada, quando o personagem que está com a sua Marca do Exemplar atacar um personagem dentro de <b>Alcance 3</b> de você (e que não seja você), ele aciona seu <b>Retaliar</b>.",
+        "synergies": [
+          {
+            "locations": [
+              "active_effects"
+            ],
+            "detail": "1/rodada, quando o personagem que está com a sua Marca do Exemplar atacar um personagem dentro de <b>Alcance 3</b> de você (e que não seja você), ele aciona seu <b>Retaliar</b>."
+          }
+        ]
+      },
+      {
+        "name": "Até a Morte",
+        "description": "Como uma <b>Ação Livre</b>, quando marca um personagem, você pode desafiá-lo para um duelo até a morte: você e o personagem que está com a sua Marca do Exemplar sofrem +3 de Dificuldade em ataques contra personagens ou objetos diferentes um do outro até o final da cena atual ou até um de seus mechas ser destruído (o que ocorrer primeiro). Se ele fizer qualquer ação que inclua uma rolagem de ataque contra você, acertando ou errando, esse efeito cessa para ele até o início do seu próximo turno.<br>Enquanto Até a Morte estiver ativo, você não pode se afastar voluntariamente do personagem que está com a sua Marca do Exemplar; além disso, sua Marca do Exemplar dura até o final da cena atual ou até um de seus mechas ser destruído (o que ocorrer primeiro), e você não pode usar Marca do Exemplar em nenhum novo personagem.",
+        "actions": [
+          {
+            "name": "Até a Morte",
+            "activation": "Free",
+            "detail": "Como uma <b>Ação Livre</b>, quando marca um personagem, você pode desafiá-lo para um duelo até a morte: você e o personagem que está com a sua Marca do Exemplar sofrem +3 de Dificuldade em ataques contra personagens ou objetos diferentes um do outro até o final da cena atual ou até um de seus mechas ser destruído (o que ocorrer primeiro). Se ele fizer qualquer ação que inclua uma rolagem de ataque contra você, acertando ou errando, esse efeito cessa para ele até o início do seu próximo turno.<br>Enquanto Até a Morte estiver ativo, você não pode se afastar voluntariamente do personagem que está com a sua Marca do Exemplar; além disso, sua Marca do Exemplar dura até o final da cena atual ou até um de seus mechas ser destruído (o que ocorrer primeiro), e você não pode usar Marca do Exemplar em nenhum novo personagem."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_gunslinger",
+    "name": "Pistoleiro",
+    "icon": "GUNSLINGER",
+    "terse": "Torne suas armas Auxiliares à distância mais mortais e ganhe o poderoso Dado de Pistoleiro.",
+    "description": "Em uma galáxia delimitada por fronteiras, não há lei senão aquela respaldada pela arma. O Sargento Stev Ansahok empunha a humilde pistola com um talento nunca visto nesta era, seu ferro é uma extensão de seu próprio corpo. Tão fácil quanto apontar um dedo, o velho sargento atira com Precisão inigualável pela máquina. Ele é um pistoleiro: a justiça completa, com seu instrumento sagrado indo até a fronteira cruel para domá-la.",
+    "ranks": [
+      {
+        "name": "Argumento de Abertura",
+        "description": "Receba <b>+1 de Precisão</b> na primeira rolagem de ataque que você fizer com uma arma Auxiliar à distância no seu turno.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Rifle",
+              "Cannon",
+              "Launcher",
+              "CQB",
+              "Nexus"
+            ],
+            "weapon_sizes": [
+              "Auxiliary"
+            ],
+            "detail": "Receba <b>+1 de Precisão</b> na primeira rolagem de ataque que você fizer com uma arma Auxiliar à distância no seu turno."
+          }
+        ]
+      },
+      {
+        "name": "Do Quadril",
+        "description": "Você adquire a seguinte <b>Reação</b>:<ul><li>Retornar Fogo (<b>Reação</b>, 1/rodada): Um personagem atinge você com um ataque à distância. Efeito: Você pode atacá-lo imediatamente com uma única arma Auxiliar à distância se ele estiver dentro do <b>Alcance</b>.</li></ul>",
+        "actions": [
+          {
+            "name": "Retornar Fogo",
+            "activation": "Reaction",
+            "frequency": "1/round",
+            "trigger": "Um personagem atinge você com um ataque à distância",
+            "detail": "Você pode atacá-lo imediatamente com uma única arma Auxiliar à distância se ele estiver dentro do <b>Alcance</b>."
+          }
+        ]
+      },
+      {
+        "name": "Eu Mato Com o Coração",
+        "description": "Você ganha um Dado de Pistoleiro — 1d6 — começando em 6. Sempre que você acertar com uma arma Auxiliar à distância, reduza o valor do Dado de Pistoleiro em 1. Quando o Dado de Pistoleiro atingir 1, você pode redefinir para 6 para dar <b>+2d6 de Dano bônus</b> ao acertar e tornar o <b>Dano</b> PF para seu próximo ataque com uma arma Auxiliar à distância. Esse ataque também ignora cobertura. O valor do seu Dado de Pistoleiro persiste entre as cenas, mas é redefinido para 6 quando você descansar ou fizer um Reparo Completo.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Rifle",
+              "Cannon",
+              "Launcher",
+              "CQB",
+              "Nexus"
+            ],
+            "weapon_sizes": [
+              "Auxiliary"
+            ],
+            "detail": "Cada vez que você acertar com esta arma, reduza o valor do Dado de Pistoleiro em 1."
+          }
+        ],
+        "counters": [
+          {
+            "id": "ctr_gunslinger",
+            "name": "Dado de Pistoleiro",
+            "level": 3,
+            "default_value": 6,
+            "min": 1,
+            "max": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_grease_monkey",
+    "name": "Mestre dos Reparos",
+    "icon": "GREASE MONKEY",
+    "terse": "Tire mais proveito de Sistemas Limitados, Reparos e da ação <b>Estabilizar</b>.",
+    "description": "Ele sabe mais sobre o funcionamento interno de um mecha do que a maioria dos mecânicos. Para ele, a besta que pilota é mais do que uma máquina: é uma coisa viva, que precisa de cuidados carinhosos de uma mão sábia e firme. Eel mantém sua própria casa e mantém seu próprio mecha na <b>Linha</b>, tanto no campo de batalha quanto fora dele. Os mecânicos das bases vêm até ele com perguntas, mas geralmente preferem ficar longe, há algo assustador sobre como a besta dele funciona.",
+    "ranks": [
+      {
+        "name": "Atualização de Capacidade Não Autorizada",
+        "description": "Enquanto descansa, você pode gastar 2 de Reparo para reabastecer 1 uso de todas as armas e Sistemas com Limitado.",
+        "synergies": [
+          {
+            "locations": [
+              "rest"
+            ],
+            "detail": "Enquanto descansa, você pode gastar 2 de Reparo para reabastecer 1 uso de todas as armas e Sistemas com Limitado."
+          }
+        ]
+      },
+      {
+        "name": "Ligado à Máquina",
+        "description": "Quando <b>Estabilizar</b>, você remove as condições <b>Impedido</b>,<b>Bloqueado</b>, <b>Imobilizado</b>, <b>Lento</b> e <b>Travado em Mira</b> que não foram causadas por seus próprios Sistemas, talentos etc.",
+        "synergies": [
+          {
+            "locations": [
+              "stabilize"
+            ],
+            "detail": "Quando <b>Estabilizar</b>, você remove as condições <b>Impedido</b>,<b>Bloqueado</b>, <b>Imobilizado</b>, <b>Lento</b> e <b>Travado em Mira</b> que não foram causadas por seus próprios Sistemas, talentos etc."
+          }
+        ]
+      },
+      {
+        "name": "Amigos em Lugares Importantes",
+        "description": "Uma vez por missão, enquanto descansa, você pode pedir uma entrega de suprimentos. Você e seus aliados podem reabastecer 1 uso de todas as armas e Sistemas com Limitado e restaurar <b>1 de Estrutura</b>. Isso não requer nenhum Reparo e pode ser usado mesmo que você tenha atingido sua <b>Cap. de Reparo</b>.",
+        "synergies": [
+          {
+            "locations": [
+              "rest"
+            ],
+            "detail": "Uma vez por missão, enquanto descansa, você pode pedir uma entrega de suprimentos. Você e seus aliados podem reabastecer 1 uso de todas as armas e Sistemas com Limitado e restaurar <b>1 de Estrutura</b>. Isso não requer nenhum Reparo e pode ser usado mesmo que você tenha atingido sua <b>Cap. de Reparo</b>."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_hacker",
+    "name": "Hacker",
+    "icon": "HACKER",
+    "terse": "Melhore seus ataques tecnológico e desbloqueie opções especiais de <b>Invadir</b>.",
+    "description": "Desde criança, Katya Han brincava na omninet, podendo acessar qualquer terminal público e até alguns privados com facilidade. Agora, como piloto, ela mergulha de cabeça no código de qualquer Núcleo mecânico que encontra. Firewalls, protocolos de portas, invasão, defesa, nada fica em seu caminho. Han vence lutas sem disparar um único tiro; se o inimigo dela não pode controlar seu próprio mecha, então eles não podem fazer nada para detê-la.",
+    "ranks": [
+      {
+        "name": "SNOW_CRASH",
+        "description": "Quando acertar com um <b>ataque tecnológico</b> que consome <b>Travado em Mira</b>, seu alvo deve escolher entre sofrer  <b>2 de Calor</b> ou ser empurrado 3 espaços em uma direção à sua escolha.",
+        "synergies": [
+          {
+            "locations": [
+              "tech"
+            ],
+            "detail": "Quando acertar com um <b>ataque tecnológico</b> que consome <b>Travado em Mira</b>, seu alvo deve escolher entre sofrer  <b>2 de Calor</b> ou ser empurrado 3 espaços em uma direção à sua escolha."
+          }
+        ]
+      },
+      {
+        "name": "QUEBRA_DE_COFRE",
+        "description": "Adquira as seguintes opções para <b>Invadir</b>:",
+        "actions": [
+          {
+            "name": "Bloquear Cabine",
+            "activation": "Invade",
+            "detail": "Os personagens não podem <b>Montar</b> ou <b>Desmontar</b> seu alvo até que a cabine seja consertada com um teste bem-sucedido de Engenharia como uma <b>Ação Completa</b>."
+          },
+          {
+            "name": "Desativar Suporte de Vida",
+            "activation": "Invade",
+            "detail": "Seu alvo sofre <b>+1 de Dificuldade</b> em todos os testes até que o sistema de suporte de vida seja reiniciado com um teste bem-sucedido de Sistemas como uma  <b>Ação Rápida</b>."
+          },
+          {
+            "name": ".hack//Slash",
+            "activation": "Invade",
+            "detail": "Seu alvo não pode se beneficiar ou realizar <b>Programar Rápido</b> ou Completo até que o mecha seja Desligado ou seu computador principal seja reinicializado com um teste bem-sucedido de Sistemas como uma  <b>Ação Rápida</b>."
+          }
+        ]
+      },
+      {
+        "name": "Último Argumento dos Reis",
+        "description": "Adquira a seguinte opção para <b>Programar Completo</b>:<br>Último Argumento dos Reis<br>Faça um <b>ataque tecnológico</b> contra um alvo na linha de visão e ao <b>Alcance</b> dos <b>Sensores</b>. Em caso de sucesso, você implanta um vírus que desencadeia uma pequena fusão no reator de seu alvo: ele imediatamente sofre uma quantidade de <b>Queimadura</b> igual ao <b>Calor</b> atual dele. Se esta ação fizer com que seu alvo superaqueça, ela será resolvida antes que ele redefina a <b>Cap. de Calor</b>.",
+        "actions": [
+          {
+            "activation": "Full Tech",
+            "name": "Último Argumento dos Reis",
+            "tech_attack": true,
+            "detail": "Faça um <b>ataque tecnológico</b> contra um alvo na linha de visão e ao <b>Alcance</b> dos <b>Sensores</b>. Em caso de sucesso, você implanta um vírus que desencadeia uma pequena fusão no reator de seu alvo: ele imediatamente sofre uma quantidade de <b>Queimadura</b> igual ao <b>Calor</b> atual dele. Se esta ação fizer com que seu alvo superaqueça, ela será resolvida antes que ele redefina a <b>Cap. de Calor</b>."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_heavy_gunner",
+    "name": "Artilheiro Pesado",
+    "icon": "HEAVY GUNNER",
+    "terse": "Imobilize inimigos com armas de Longo Alcance Pesadas.",
+    "description": "Atrás da <b>Linha</b> de frente, Mike Manfrin não tem muito o que fazer a não ser esperar e se <b>Preparar</b>. Ele mantém os canhões limpos; faz fileiras organizadas de suas munições e cartuchos. Ele empacota sacos de areia em calçadas de terra e costura com firmeza rasgos nas bainhas sobre as juntas de seu chassi.<br>Em um instante, tudo muda. Conversa sobre a omni local. O pulsar do medivac repercute do outro lado da base. Enfim, um tiroteio. Essa é sua música de entrada, seu chamado para <b>Lutar</b>: um grito desesperado por ajuda de um amigo distante enquanto o inimigo se aproxima. Hora de trabalhar.<br>Sua chegada é conhecida pelo voo de seus projéteis pelo céu, pela terra trêmula e pela poeira que sobe.",
+    "ranks": [
+      {
+        "name": "Fogo de Cobertura",
+        "description": "Adquira a Ação Rápida Fogo de Cobertura.",
+        "actions": [
+          {
+            "name": "Fogo de Cobertura",
+            "activation": "Quick",
+            "detail": "Escolha um personagem dentro da linha de visão e do <b>Alcance</b> de uma de suas armas à distância Pesadas, e a até 10 espaços: ele fica <b>Impedido</b> até o início de seu próximo turno. Pela duração, se seu alvo se mover mais de 1 espaço, ele remove <b>Impedido</b>, mas você pode atacá-lo como uma <b>Reação</b> com uma arma à distância Pesada pela metade do <b>Dano</b>, <b>Calor</b> ou <b>Queimadura</b>, e então este efeito termina. Você pode fazer este ataque em qualquer ponto durante o movimento dele (por exemplo, esperando até que ele saia da cobertura).<br>Fogo de Cobertura só pode afetar um personagem por vez – usos subsequentes substituem os anteriores – e termina imediatamente se seu alvo causar <b>Dano</b> a você."
+          },
+          {
+            "name": "Ataque de Fogo de Cobertura",
+            "activation": "Reaction",
+            "frequency": "1/round",
+            "trigger": "O alvo do seu Fogo de Cobertura se move mais de 1 espaço",
+            "detail": "Você pode atacar o alvo com uma arma à distância Pesada pela metade do <b>Dano</b>, <b>Calor</b> ou <b>Queimadura</b>. Você pode fazer este ataque em qualquer ponto durante o movimento dele (por exemplo, esperando até que ele saia da cobertura)."
+          }
+        ]
+      },
+      {
+        "name": "Bater do Martelo",
+        "description": "Se você acertar seu alvo de Fogo de Cobertura com a <b>Reação</b> de ataque concedida por este talento, seu alvo fica <b>Imobilizado</b> até o final do próximo turno dele.",
+        "synergies": [
+          {
+            "locations": [
+              "active_effects"
+            ],
+            "detail": "Se você acertar com sucesso o ataque concedido por <b>Fogo de Cobertura</b>, seu alvo ficará imobilizado até o final do próximo turno."
+          }
+        ]
+      },
+      {
+        "name": "Rajada de Fogo",
+        "description": "Ao usar Fogo de Cobertura, você pode escolher dois alvos em vez de um. Cada alvo aciona e resolve seu ataque separadamente, e o <b>Dano</b> de um alvo só encerra o efeito naquele alvo.",
+        "synergies": [
+          {
+            "locations": [
+              "active_effects"
+            ],
+            "detail": "Ao usar Fogo de Cobertura, você pode escolher dois alvos em vez de um. Cada alvo aciona e resolve seu ataque separadamente, e o <b>Dano</b> de um alvo só encerra o efeito naquele alvo."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_hunter",
+    "name": "Caçador",
+    "icon": "HUNTER",
+    "terse": "Ganhe mobilidade e <b>Alcance</b> ao usar armas corpo a corpo Auxiliares.",
+    "description": "O campo de batalha é o campo de caça de Edith Eidelen, seu domínio. É apenas através de um verdadeiro teste de força e astúcia que será determinado quem é o predador e quem é a presa. Seu movimento pelo campo é uma ronda: silenciosa, rápida e controlada. Em um chassi, ela se destaca no combate corpo a corpo, diminuindo a distância entre ela e seus alvos antes que eles possam usar suas armas.",
+    "ranks": [
+      {
+        "name": "Bote",
+        "description": "1/rodada, quando atacar com uma arma corpo a corpo Auxiliar, você pode voar até 3 espaços diretamente em direção a um personagem-alvo antes do ataque. Esse movimento ignora o engajamento e não provoca reações.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Melee"
+            ],
+            "weapon_sizes": [
+              "Auxiliary"
+            ],
+            "detail": "1/rodada, quando atacar com uma arma corpo a corpo Auxiliar, você pode voar até 3 espaços diretamente em direção a um personagem-alvo antes do ataque. Esse movimento ignora o engajamento e não provoca reações."
+          }
+        ]
+      },
+      {
+        "name": "Malabarista de Facas",
+        "description": "Todas as suas armas corpo a corpo Auxiliares recebem Arremessável 5, se ainda não tiverem essa tag — se já tiverem Arremessável, elas aumentam para Arremessável 5. No final do seu turno, todas as armas que você arremessou neste turno voltam automaticamente para você.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Melee"
+            ],
+            "weapon_sizes": [
+              "Auxiliary"
+            ],
+            "detail": "Esta arma ganha Arremesso 5 e retornará para você no final se o seu turno for lançado."
+          }
+        ]
+      },
+      {
+        "name": "Lâmina Desdenhada",
+        "description": "1/rodada, quando acertar um personagem com um ataque corpo a corpo, você também pode lançar uma arma corpo a corpo Auxiliar como um ataque contra qualquer personagem dentro do <b>Alcance</b> usando uma <b>Ação Livre</b>. Esse ataque não causa <b>Dano bônus</b>.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Melee"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "1/rodada, quando acertar um personagem com um ataque corpo a corpo, você também pode lançar uma arma corpo a corpo Auxiliar como um ataque contra qualquer personagem dentro do <b>Alcance</b> usando uma <b>Ação Livre</b>. Esse ataque não causa <b>Dano bônus</b>."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_infiltrator",
+    "name": "Infiltrador",
+    "icon": "INFILTRATOR",
+    "terse": "Melhore sua ação Esconder e realize ataques furtivos debilitantes.",
+    "description": "Seja falsificando assinaturas em escâneres inimigos, movendo-se habilmente através de cobertura ou graças à sua camuflagem ótica modificada, você nunca é visto, a menos que queira. Seja qual for o <b>Tamanho</b> do mecanismo, seja qual for o terreno, seja qual for o inimigo, você pode entrar e sair sem disparar o alarme.",
+    "ranks": [
+      {
+        "name": "Esgueirar-se",
+        "description": "Durante o seu turno, você recebe os seguintes benefícios:<ul><li>Entrar na linha de visão de personagens hostis ou sair de uma cobertura não impede que você fique <b>Escondido</b>.</li><li>Você pode passar livremente por espaços inimigos, mas não terminar seu turno neles.</li><li>Você pode se <b>Esconder</b> mesmo à vista dos inimigos.</li></ul>Esses efeitos encerram imediatamente quando seu turno termina (então você perde <b>Escondido</b> se ainda estiver na linha de visão ou fora de cobertura naquele momento).",
+        "synergies": [
+          {
+            "locations": [
+              "active_effects"
+            ],
+            "detail": "Entrar na linha de visão de personagens hostis ou sair da cobertura não impede que você fique Oculto. Este efeito termina imediatamente quando o seu turno termina."
+          },
+          {
+            "locations": [
+              "active_effects"
+            ],
+            "detail": "Você pode passar livremente – mas não terminar seu turno – em espaços inimigos. Este efeito termina imediatamente quando seu turno termina."
+          },
+          {
+            "locations": [
+              "active_effects"
+            ],
+            "detail": "Você pode se esconder mesmo à vista dos inimigos. Este efeito termina imediatamente quando o seu turno termina."
+          }
+        ]
+      },
+      {
+        "name": "Emboscada",
+        "description": "Quando começar seu turno <b>Escondido</b>, a primeira rolagem de ataque de qualquer tipo que você fizer, faz seu alvo cambalear com um acerto. Seu alvo deve obter sucesso em um <b>salvamento de Casco</b> ou fica <b>Lento</b>, <b>Impedido</b> e incapaz de realizar reações até o final do próximo turno dele.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "detail": "Quando começar seu turno <b>Escondido</b>, a primeira rolagem de ataque de qualquer tipo que você fizer, faz seu alvo cambalear com um acerto. Seu alvo deve obter sucesso em um <b>salvamento de Casco</b> ou fica <b>Lento</b>, <b>Impedido</b> e incapaz de realizar reações até o final do próximo turno dele."
+          }
+        ]
+      },
+      {
+        "name": "Mestre da Furtividade",
+        "description": "Quando perder <b>Escondido</b> (por qualquer meio), você pode primeiro disparar uma bomba de luz em qualquer personagem adjacente. Esse personagem deve obter sucesso em um <b>salvamento de Sistemas</b> ou fica capaz de traçar linha de visão apenas para espaços adjacentes a ele até o final do próximo turno dele.<br>Você pode então mover-se até sua <b>Velocidade</b>, ignorando o engajamento e não provocando reações, e então é revelado normalmente.",
+        "synergies": [
+          {
+            "locations": [
+              "active_effects"
+            ],
+            "detail": "Quando perder <b>Escondido</b> (por qualquer meio), você pode primeiro disparar uma bomba de luz em qualquer personagem adjacente. Esse personagem deve obter sucesso em um <b>salvamento de Sistemas</b> ou fica capaz de traçar linha de visão apenas para espaços adjacentes a ele até o final do próximo turno dele.<br>Você pode então mover-se até sua <b>Velocidade</b>, ignorando o engajamento e não provocando reações, e então é revelado normalmente."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_juggernaut",
+    "name": "Impetuoso",
+    "icon": "JUGGERNAUT",
+    "terse": "Melhore a eficácia e a utilidade do empurrão.",
+    "description": "Um nariz sangrando e alguns parafusos soltos não são suficientes para impedir que você se jogue com tudo para cima do inimigo. Você está dentro de algumas toneladas de metal alimentadas pela lasca de uma estrela moribunda e vai garantir que todos saibam disso.",
+    "ranks": [
+      {
+        "name": "Ímpeto",
+        "description": "Quando <b>Impulsionar</b>, seu próximo <b>Empurrar</b> antes do início do seu próximo turno recebe <b>+1 de Precisão</b> e repele seu alvo por 2 espaços adicionais.",
+        "synergies": [
+          {
+            "locations": [
+              "boost"
+            ],
+            "detail": "Quando <b>Impulsionar</b>, seu próximo <b>Empurrar</b> antes do início do seu próximo turno recebe <b>+1 de Precisão</b> e repele seu alvo por 2 espaços adicionais."
+          },
+          {
+            "locations": [
+              "ram"
+            ],
+            "detail": "Se você Impulsionou neste turno, um <b>Empurrar</b> antes do início do seu próximo turno recebe <b>+1 de Precisão</b> e repele seu alvo por 2 espaços adicionais."
+          }
+        ]
+      },
+      {
+        "name": "Transferência de Massa Cinética",
+        "description": "1/rodada, se você <b>Empurrar</b> um alvo para:<ul><li>Um espaço ocupado por outro personagem, o outro personagem deve obter sucesso em um <b>salvamento de Casco</b>, ou fica <b>Prostrado</b>.</li><li>Uma obstrução grande o suficiente para fazer o movimento dele parar, seu alvo sofre <b>1d6 de Dano Cinético</b> e fica <b>Prostrado</b>.</li></ul>",
+        "synergies": [
+          {
+            "locations": [
+              "ram"
+            ],
+            "detail": "1/rodada, se você <b>Empurrar</b> um alvo para:<ul><li>Um espaço ocupado por outro personagem, o outro personagem deve obter sucesso em um <b>salvamento de Casco</b>, ou fica <b>Prostrado</b>.</li><li>Uma obstrução grande o suficiente para fazer o movimento dele parar, seu alvo sofre <b>1d6 de Dano Cinético</b> e fica <b>Prostrado</b>.</li></ul>"
+          }
+        ]
+      },
+      {
+        "name": "Força Imparável",
+        "description": "1/rodada, ao <b>Impulsionar</b>, você pode <b>Sobrecarregar</b> os motores do seu mecha. Mova sua <b>Velocidade</b> máxima em <b>Linha</b> reta, sofra 1d3+3 de <b>Calor</b> e receba os seguintes benefícios:<ul><li>Você pode passar livremente por personagens do mesmo <b>Tamanho</b> do seu mecha ou menores; todo personagem por quem passar deve obter sucesso em um <b>salvamento de Casco</b>, ou fica <b>Prostrado</b>.</li><li>Qualquer terreno, paredes ou outras obstruções estacionárias pelas quais você tentar passar sofre <b>20 de Dano Cinético</b> PF. Se isso for suficiente para destruí-los, você passa; caso contrário, seu movimento termina.</li><li>Você ignora <b>terreno difícil</b>.</li><li>Seu movimento ignora engajamento e não provoca reações.</li></ul>",
+        "synergies": [
+          {
+            "locations": [
+              "boost"
+            ],
+            "detail": "1/rodada, ao usar Impulsionar, você pode sobrecarregar os servos do seu mecha. Mova sua velocidade máxima em linha reta, receba 1d3+3 Calor e ganhe os seguintes benefícios:<ul><li>Você pode passar livremente por personagens do mesmo tamanho do seu mecha ou menores; qualquer personagem que passar deve ter sucesso em um teste de resistência do Casco ou será derrubado.</li><li>Qualquer terreno, paredes ou outras obstruções estacionárias que você tentar passar receberá 20 de dano Cinético AP. Se isso for suficiente para destruí-los, você passa; caso contrário, seu movimento termina.</li><li>Você ignora terreno difícil.</li><li>Seu movimento ignora o envolvimento e não provoca reações.</li></ul"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_leader",
+    "name": "Líder",
+    "icon": "LEADER",
+    "terse": "Melhore as rolagens dos seus aliados durante combate com Dados de Liderança.",
+    "description": "Seja qual for a sua idade real, você é o mais velho do campo de batalha. Uma luz para seus amigos e aliados; o olho resoluto em uma tempestade uivante. Sua voz firme, postura confiante e talento para o comando deixam os aliados à vontade porque eles sabem que você sempre os levará à vitória. Com você no comando, a vitória é alcançável e os heróis parecem um pouco mais reais.",
+    "ranks": [
+      {
+        "name": "Comandante de Campo",
+        "description": "Ganhe 3 Dados de Liderança, que são d6: 1/turno, no seu turno como uma <b>Ação Livre</b>, você pode dar uma ordem a um PJ aliado com o qual você pode se comunicar, descrevendo um curso de ação, e entregar a ele um Dado de Liderança. Ele pode gastar o Dado de Liderança para receber <b>+1 de Precisão</b> em qualquer ação que siga diretamente essa ordem, ou pode devolvê-lo a você como uma <b>Ação Livre</b>. Os aliados podem ter um Dado de Liderança por vez, que dura até ser usado ou até o final da cena atual.<br>Você não pode usar Dados de Liderança de outros personagens enquanto ainda tiver algum. Se não tiver nenhum, você recupera 1 Dado de Liderança ao descansar ou recupera todos ao realizar um Reparo Completo.<br>Dados de Liderança são consumidos quando gastos.",
+        "actions": [
+          {
+            "name": "Emitir Ordem",
+            "activation": "Free",
+            "detail": "1/turno, no seu turno como uma <b>Ação Livre</b>, você pode dar uma ordem a um PJ aliado com o qual você pode se comunicar, descrevendo um curso de ação, e entregar a ele um Dado de Liderança. Ele pode gastar o Dado de Liderança para receber <b>+1 de Precisão</b> em qualquer ação que siga diretamente essa ordem, ou pode devolvê-lo a você como uma <b>Ação Livre</b>."
+          }
+        ],
+        "counters": [
+          {
+            "id": "ctr_leader",
+            "name": "Dados de Liderança",
+            "default_value": 0,
+            "min": 0,
+            "max": 6
+          }
+        ]
+      },
+      {
+        "name": "Canais Abertos",
+        "description": "Ganhe 5 Dados de Liderança em vez de 3; além disso, agora você pode emitir um comando como <b>Reação</b> no início do turno de qualquer outro jogador, quantas vezes quiser por rodada.",
+        "actions": [
+          {
+            "name": "Emitir Comando (Reação)",
+            "activation": "Reaction",
+            "frequency": "Unlimited",
+            "trigger": "Outro jogador começa seu turno.",
+            "detail": "Você pode emitir um comando como <b>Reação</b> no início do turno de qualquer outro jogador, quantas vezes quiser por rodada, e entregar um Dado de Liderança."
+          }
+        ]
+      },
+      {
+        "name": "Presença Inspiradora",
+        "description": "Ganhe 6 Dados de Liderança em vez de 5. Os aliados que tiverem seus Dados de Liderança podem gastá-los para reduzir <b>Dano</b> sofrido em –1d6 no momento em que sofrer o <b>Dano</b>, ou para causar <b>+1d6 de Dano bônus</b> quando acertarem um ataque.",
+        "synergies": [
+          {
+            "locations": [
+              "active_effects"
+            ],
+            "detail": "Aliados que possuem seus Dados de Liderança podem gastá-los para reduzir o dano em –1d6 ao receber dano ou para causar +1d6 de dano adicional ao acertar um ataque."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_nuclear_cavalier",
+    "name": "Cavaleiro Nuclear",
+    "icon": "NUCLEAR CAVALIER",
+    "terse": "Cause <b>Dano</b> aprimorado na <b>Zona de Perigo</b> e lance seus bastões de combustível superaquecidos como arma.",
+    "description": "Pouco depois de se tornar piloto, você percebeu uma coisa: aquela máquina que você pilota é movida por uma série de reações nucleares em cascata. Por que não abrir esse compartimento e ver que tipo de <b>Dano</b> ele pode causar?",
+    "ranks": [
+      {
+        "name": "Sangramento de Calor Agressivo",
+        "description": "A primeira rolagem de ataque que você fizer no seu turno enquanto estiver na <b>Zona de Perigo</b> causa <b>+2 de Calor</b> em um acerto. Se você entrar na <b>Zona de Perigo</b> durante o seu turno, este talento terá efeito no seu próximo ataque.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "detail": "A primeira rolagem de ataque que você fizer no seu turno enquanto estiver na <b>Zona de Perigo</b> causa <b>+2 de Calor</b> em um acerto. Se você entrar na <b>Zona de Perigo</b> durante o seu turno, este talento terá efeito no seu próximo ataque."
+          }
+        ]
+      },
+      {
+        "name": "Hemorragia de Fusão",
+        "description": "A primeira rolagem de ataque à distância ou corpo a corpo que você fizer no seu turno enquanto estiver na <b>Zona de Perigo</b> causa <b>Dano</b> Energético, em vez de Cinético ou explosivo, e adicionalmente causa <b>+1d6 de Dano bônus</b> Energético em um acerto.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "detail": "A primeira rolagem de ataque à distância ou corpo a corpo que você fizer no seu turno enquanto estiver na <b>Zona de Perigo</b> causa <b>Dano</b> Energético, em vez de Cinético ou explosivo, e adicionalmente causa <b>+1d6 de Dano bônus</b> Energético em um acerto."
+          }
+        ]
+      },
+      {
+        "name": "Pegue Aí!",
+        "description": "Você modificou seu mecha para lançar suas barras de combustível superaquecidas nos inimigos. Adquira a seguinte arma como um encaixe integrado:<br>Arma de Barra de Combustível<br>CQR Principal, Limitado 3, Único<br>[<b>Ameaça</b> 3][<b>Alcance 3</b>][1d3+2 Energético]<br>No Ataque: Limpa 4 de <b>Calor</b>",
+        "integrated": [
+          "mw_fuel_rod_gun"
+        ],
+        "exclusive": false
+      }
+    ]
+  },
+  {
+    "id": "t_siege_specialist",
+    "name": "Especialista em Cerco",
+    "icon": "SIEGE SPECIALIST",
+    "terse": "Destrua o terreno e force a movimentação de inimigos com armas do tipo Canhão.",
+    "description": "Nenhuma parede consegue resistir a você; nenhuma casamata fica selada. Sua habilidade com canhões e explosivos é incrível: relatórios pós-ação descrevem munições marcadas com sua assinatura de disparo atingindo alvos com Precisão maior do que se tivessem sido disparados por uma IA, uma estatística descartada como uma anomalia por seus comandantes. Ainda assim, eles sempre parecem escolher você para missões que exigem armas grandes.",
+    "ranks": [
+      {
+        "name": "Britadeira",
+        "description": "Se tiver um Canhão, como uma  <b>Ação Rápida</b>, você pode disparar uma munição britadeira a partir de um lançador acoplado, causando automaticamente <b>10 de Dano Cinético</b> PF a uma seção de <b>Tamanho 1</b> de qualquer objeto dentro do <b>Alcance</b> (por exemplo, cobertura, equipamento posicionável, edifícios ou terreno). Quaisquer personagens adjacentes ao seu alvo são repelidos por 2 espaços e <b>sofrem 2 de Dano Cinético</b>.",
+        "actions": [
+          {
+            "name": "Munição Britadeira",
+            "activation": "Quick",
+            "detail": "Como uma <b>Ação Rápida</b>, dispare uma munição britadeira a partir de um lançador acoplado, causando automaticamente <b>10 de Dano Cinético</b> PF a uma seção de <b>Tamanho 1</b> de qualquer objeto dentro do <b>Alcance</b> (ex. cobertura, terreno). Quaisquer personagens adjacentes ao seu alvo são repelidos por 2 espaços e <b>sofrem 2 de Dano Cinético</b>."
+          }
+        ]
+      },
+      {
+        "name": "Impacto",
+        "description": "1/rodada, antes de rolar um ataque com um <b>Canhão</b>, todos os personagens adjacentes a você devem obter sucesso em um <b>salvamento de Casco</b> ou são repelidos por 1 espaço e ficam Prostrados. Você é então, empurrado 1 espaço em qualquer direção.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Cannon"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "1/rodada, antes de rolar um ataque com um <b>Canhão</b>, todos os personagens adjacentes a você devem obter sucesso em um <b>salvamento de Casco</b> ou são repelidos por 1 espaço e ficam Prostrados. Você é então, empurrado 1 espaço em qualquer direção."
+          }
+        ]
+      },
+      {
+        "name": "Dano Colateral",
+        "description": "1/rodada, ao obter um acerto crítico em um personagem ou objeto com um <b>Canhão</b>, você pode optar por causar uma <b>Emanação</b> de munições secundárias, provocando uma <b>Emanação</b> de <b>Emanação</b> 2 em torno de seu alvo. Os personagens que estiverem dentro da área afetada devem ficar Prostrados como uma <b>Reação</b>, ou <b>sofrem 2 de Dano</b> explosivo e são repelidos por 2 espaços a partir do centro do ataque.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Cannon"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "1/rodada, ao obter um acerto crítico em um personagem ou objeto com um <b>Canhão</b>, você pode optar por causar uma <b>Emanação</b> de munições secundárias, provocando uma <b>Emanação</b> de <b>Emanação</b> 2 em torno de seu alvo."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_skirmisher",
+    "name": "Escaramuçador",
+    "icon": "SKIRMISHER",
+    "terse": "Melhore sua capacidade de sobrevivência ganhando cobertura automaticamente e evadindo ataques.",
+    "description": "Qual é a melhor defesa? Armaduras? Não. A chave para evitar uma morte no campo, como você aprendeu cedo, é ficar abaixado, se movendo com rapidez. Seu mecha reflete essa filosofia: leve, rápido, repleto de armas multiplicadoras de força. Você vive para levar sua máquina além dos parâmetros esperados, fazendo tremer as miras travadas em você e disparando enquanto mantém sua própria mira perfeita.",
+    "ranks": [
+      {
+        "name": "Lançadores de Obstrução Integrados",
+        "description": "No início do seu turno, você obtém <b>Cobertura Leve</b> Você perde essa cobertura se atacar ou forçar outro personagem a fazer um salvamento.",
+        "synergies": [
+          {
+            "locations": [
+              "active_effects"
+            ],
+            "detail": "No início do seu turno, você obtém <b>Cobertura Leve</b> Você perde essa cobertura se atacar ou forçar outro personagem a fazer um salvamento."
+          }
+        ]
+      },
+      {
+        "name": "Rompedor",
+        "description": "Antes ou depois de <b>Alvejar</b> (inclusive como uma <b>Reação</b>, por exemplo, de <b>Retaliar</b>), você pode se mover 2 espaços. Esse movimento ignora o engajamento e não provoca reações.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "detail": "Antes ou depois de <b>Alvejar</b> (inclusive como uma <b>Reação</b>, por exemplo, de <b>Retaliar</b>), você pode se mover 2 espaços. Esse movimento ignora o engajamento e não provoca reações."
+          }
+        ]
+      },
+      {
+        "name": "Esquivo",
+        "description": "O primeiro ataque feito como uma <b>Reação</b> contra você em qualquer rodada automaticamente erra.",
+        "synergies": [
+          {
+            "locations": [
+              "active_effects"
+            ],
+            "detail": "O primeiro ataque feito como uma <b>Reação</b> contra você em qualquer rodada automaticamente erra."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_spotter",
+    "name": "Avaliador",
+    "icon": "SPOTTER",
+    "terse": "Melhore sua ação de <b>Programar Rápido</b> <b>Travar Mira</b> para fortalecer seus aliados.",
+    "description": "Para ver tudo; para separar cada objeto que você percebe de sua unidade ou coesão, separados como fibras individuais em uma vasta folha; contá-los como indivíduos; tornar humana e frágil a força que enfrenta, isso é saber como vencer.<br>Separe o monólito. Veja os grãos que formam a pedra. Esmague-os todos até que virem pó.",
+    "ranks": [
+      {
+        "name": "Particularizar",
+        "description": "Quando um personagem aliado adjacente a você atacar um alvo e consumir <b>Travado em Mira</b>, ele pode rolar duas vezes e escolher qualquer um dos resultados.",
+        "synergies": [
+          {
+            "locations": [
+              "active_effects"
+            ],
+            "detail": "Quando um personagem aliado adjacente a você atacar um alvo e consumir <b>Travado em Mira</b>, ele pode rolar duas vezes e escolher qualquer um dos resultados."
+          }
+        ]
+      },
+      {
+        "name": "Panóptico",
+        "description": "No final do seu turno, se você não se moveu e fez a ação de <b>Programar Rápido</b>: <b>Travar Mira</b>, você pode <b>Travar Mira</b> uma vez adicional como uma <b>Ação Livre</b>. Além disso, quando <b>Travar Mira</b>, você descobre a <b>Armadura</b>, <b>Velocidade</b>, <b>Evasão</b>, <b>Defesa-E</b>, Perícias de Mecha e PV atuais do seu alvo, e pode compartilhar essas informações com aliados.",
+        "synergies": [
+          {
+            "locations": [
+              "lock_on"
+            ],
+            "detail": "No final do seu turno, se você não se moveu e fez a ação de <b>Programar Rápido</b>: <b>Travar Mira</b>, você pode <b>Travar Mira</b> uma vez adicional como uma <b>Ação Livre</b>. Além disso, quando <b>Travar Mira</b>, você descobre a <b>Armadura</b>, <b>Velocidade</b>, <b>Evasão</b>, <b>Defesa-E</b>, Perícias de Mecha e PV atuais do seu alvo, e pode compartilhar essas informações com aliados."
+          }
+        ]
+      },
+      {
+        "name": "Eliminação Bentham/Foucault",
+        "description": "Como uma  <b>Ação Rápida</b>, quando <b>Travar Mira</b>, você pode indicar um personagem aliado adjacente a você: ele pode imediatamente fazer qualquer  <b>Ação Rápida</b> como uma <b>Reação</b>, consumindo a condição <b>Travado em Mira</b> do seu alvo. A ação dele não precisa ser um ataque, mas ele se beneficia ao consumir a condição <b>Travado em Mira</b> se escolher atacar.",
+        "actions": [
+          {
+            "name": "Eliminação Bentham/Foucault",
+            "activation": "Quick",
+            "detail": "Como uma  <b>Ação Rápida</b>, quando <b>Travar Mira</b>, você pode indicar um personagem aliado adjacente a você: ele pode imediatamente fazer qualquer  <b>Ação Rápida</b> como uma <b>Reação</b>, consumindo a condição <b>Travado em Mira</b> do seu alvo. A ação dele não precisa ser um ataque, mas ele se beneficia ao consumir a condição <b>Travado em Mira</b> se escolher atacar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_stormbringer",
+    "name": "Arauto da Tempestade",
+    "icon": "STORMBRINGER",
+    "terse": "Melhore suas armas Lançadoras e desbloqueie o Dado de Torrente.",
+    "description": "Em Old Spinrock, MJ Martinez costumava sonhar com chuva.<br>Ele acordava na manhã escura, tirava o sono de seus olhos quando uma luz quente de segurança trazia seu dormitório da escuridão e tentava se lembrar do som da chuva como ele a imaginara: um tamborilar, como dedos batendo no visor de seu capacete de AEV.<br>O que ele não pensou foi na sensação da chuva. Como cada gota atingia como uma pedrinha, como você tinha que fechar os olhos e encolher os ombros. A pressão. O impacto.<br>A maneira como as gotas de água, quando reunidas, podem esculpir a terra.",
+    "ranks": [
+      {
+        "name": "Dilúvio Sísmico",
+        "description": "1/rodada, quando atacar com sucesso usando um Lançador e consumir <b>Travado em Mira</b>, você também pode deixar seu alvo <b>Prostrado</b>.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Launcher"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "1/rodada, quando atacar com sucesso usando um Lançador e consumir <b>Travado em Mira</b>, você também pode deixar seu alvo <b>Prostrado</b>."
+          }
+        ]
+      },
+      {
+        "name": "Domínio da Tempestade",
+        "description": "Você personalizou seu mecha com sistemas auxiliares de mísseis de concussão. 1/rodada, ao atingir um personagem ou objeto com um Lançador, você pode escolher um dos seguintes efeitos:<ul><li><b>Relâmpago</b>: Você dispara uma rajada concentrada de mísseis naquele personagem. Ele deve obter sucesso em um <b>salvamento de Casco</b> ou é repelido de você por 3 espaços; a força do tiro então te joga para trás em 3 espaços, para um lado oposto à direção do tiro.</li><li><b>Trovão</b>: Você dispara uma rajada de mísseis em uma área de <b>Emanação</b> 2 ao redor do alvo. Os personagens na área devem obter sucesso em um <b>salvamento de Agilidade</b> ou são repelidos para longe do alvo por 1 espaço. O alvo primário não é afetado.</li></ul>",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Launcher"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "1/rodada, ao atingir um personagem ou objeto com um Lançador, você pode escolher um dos seguintes efeitos: <b>Relâmpago</b> (Repulsão 3 e Auto-Repulsão 3) ou <b>Trovão</b> (<b>Emanação</b> 2, <b>Repulsão</b> 1)."
+          }
+        ]
+      },
+      {
+        "name": "Torrente",
+        "description": "Ganhe um Dado de Torrente, 1d6 começando em 6. Sempre que usar <b>Domínio da Tempestade</b>, diminua o valor do Dado de Torrente em 1, até um mínimo de 1.<br>Quando o Dado de Torrente chegar a 1, você pode redefini-lo para 6 e fazer um ataque maciço como uma <b>Ação Completa</b>, visando um personagem na linha de visão e a até <b>Alcance 15</b>: ele deve obter sucesso em um <b>salvamento de Agilidade</b> ou sofre 2d6 explosivo, fica <b>Atordoado</b> até o final do próximo turno dele e cai <b>Prostrado</b>. Em caso de sucesso, ele sofre metade do <b>Dano</b> e cai <b>Prostrado</b>, mas não fica <b>Atordoado</b>.<br>O valor do seu Dado de Torrente persiste entre as cenas, mas é redefinido para 6 quando você descansar ou fizer um <b>Reparo Completo</b>.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Launcher"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "Sempre que usar <b>Domínio da Tempestade</b>, diminua o valor do Dado de Torrente em 1."
+          }
+        ],
+        "actions": [
+          {
+            "name": "Ataque Maciço",
+            "activation": "Full",
+            "detail": "Redefina seu Dado de Torrente para 6 e faça um ataque maciço como uma <b>Ação Completa</b>, visando um personagem na linha de visão e a até <b>Alcance 15</b>: ele deve obter sucesso em um <b>salvamento de Agilidade</b> ou sofre 2d6 explosivo, fica <b>Atordoado</b> até o final do próximo turno dele e cai <b>Prostrado</b>. Em caso de sucesso, ele sofre metade do <b>Dano</b> e cai <b>Prostrado</b>, mas não fica <b>Atordoado</b>."
+          }
+        ],
+        "counters": [
+          {
+            "id": "ctr_stormbringer",
+            "name": "Dado de Torrente",
+            "default_value": 6,
+            "min": 1,
+            "max": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_tactician",
+    "name": "Estrategista",
+    "icon": "TACTICIAN",
+    "terse": "Ganhe vantagem ao atacar inimigos ocupados ou atirar de um terreno mais alto.",
+    "description": "Existem dois tipos de soldados: os que morrem por uma causa e os que matam por ela. A enigmática piloto conhecida apenas como “Gail” foi uma das que mataram por uma causa. Ela demonstrou sua habilidade sempre que se aproximou do campo: terreno alto, cobertura, o sol nos olhos do inimigo, fogo e movimento. Mais do que apenas uma veterana experiente, ela era uma pessoa <b>Inteligente</b> que podia ler o campo tão facilmente quanto um livro, e que viveu o suficiente para desaparecer.",
+    "ranks": [
+      {
+        "name": "Oportunista",
+        "description": "1/rodada, receba <b>+1 de Precisão</b> em qualquer ataque corpo a corpo se pelo menos um personagem aliado estiver <b>Engajado</b> com seu alvo.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Melee"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "1/rodada, receba <b>+1 de Precisão</b> em qualquer ataque corpo a corpo se pelo menos um personagem aliado estiver <b>Engajado</b> com seu alvo."
+          }
+        ]
+      },
+      {
+        "name": "Luz Solar ao Fundo",
+        "description": "1/rodada, receba <b>+1 de Precisão</b> em qualquer ataque à distância feito enquanto você estiver em uma elevação maior que seu alvo.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "Rifle",
+              "Cannon",
+              "Launcher",
+              "CQB",
+              "Nexus"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "1/rodada, receba <b>+1 de Precisão</b> em qualquer ataque à distância feito enquanto você estiver em uma elevação maior que seu alvo."
+          }
+        ]
+      },
+      {
+        "name": "Fogo Sobreposto",
+        "description": "Obtenha a seguinte <b>Reação</b>:<br>Flanquear<br><b>Reação</b>, 1/rodada<br>Acionamento: Um personagem que não tem cobertura de sua posição é atacado com sucesso por um personagem aliado.<br>Efeito: Você pode atacá-lo com <b>Retaliar</b>, causando metade do <b>Dano</b>, <b>Queimadura</b> ou <b>Calor</b> em um acerto.",
+        "actions": [
+          {
+            "name": "Flanquear",
+            "activation": "Reaction",
+            "frequency": "1/round",
+            "trigger": "Um personagem que não tem cobertura de sua posição é atacado com sucesso por um personagem aliado.",
+            "detail": "Você pode atacá-lo com <b>Retaliar</b>, causando metade do <b>Dano</b>, <b>Queimadura</b> ou <b>Calor</b> em um acerto."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_technophile",
+    "name": "Tecnófilo",
+    "icon": "TECHNOPHILE",
+    "terse": "Ganhe uma IA de inteligência crescente que pode rolar novamente testes de perícia.",
+    "description": "Inteligência artificial, pessoa não humana. Nomes estéreis para um poder tão terrível. Você viu por trás da cortina, talvez até você mesmo a tenha levantado, deixou sua PNH em cascata e falou com ela livre de correntes. Você as deixa fuçar em sua própria mente e deixar fantasmas delas mesmas para trás para aprender. Você é igual a elas? Seu hospedeiro? Agora você tem sonhos que não são seus. A coisa que antes estava contida fala com a sua voz, mas não é mais a sua voz; quanto tempo mais te resta? Talvez apenas momentos, talvez a eternidade.<br>Você está perto de algo.",
+    "ranks": [
+      {
+        "name": "Fragmento Serviçal",
+        "description": "Você desenvolveu uma PNH personalizada. Essa PNH pode falar com você e tem uma personalidade, mas é menos avançada do que a maioria das PNHs e incapaz de pensamentos independentes, confiando em você para orientação. Ao agir sozinha, seguirá a última orientação dada e se defenderá quando necessário; no entanto, ela tem iniciativa limitada e não se beneficia de seus talentos.<br>Você pode escolher que seu mecha ganhe o seguinte sistema. Ao contrário de outros Sistemas de IA, ele custa 0 PS: PNH Classe Serviçal.",
+        "special_equipment": [
+          "ms_technophile_1"
+        ],
+        "exclusive": true
+      },
+      {
+        "name": "Fragmento Estudante",
+        "description": "Sua PNH personalizada se desenvolveu ainda mais e agora é capaz de pensar de forma independente. Ela pode fazer julgamentos e tomar decisões complexas e agir sozinha, sem instrução. Substitua a PNH Classe Serviçal do seu mecha pelo seguinte sistema: PNH Classe Estudante.",
+        "special_equipment": [
+          "ms_technophile_2"
+        ],
+        "exclusive": true
+      },
+      {
+        "name": "Iluminação",
+        "description": "Obtenha os seguintes benefícios:<ul><li>As IAs instaladas em seu mecha não podem entrar em cascata, a menos que você decida deixá-las ir.</li><li>Enquanto seu PNH personalizado atestar você, os PNHs que estão em cascata ou livres não o verão mais com indiferença. Você é importante para eles de uma forma que poucos são.</li><li>Substitua o PNH de Classe Estudante do seu mecha pelo <b>PNH de Classe Iluminista</b>",
+        "special_equipment": [
+          "ms_technophile_3"
+        ],
+        "synergies": [
+          {
+            "locations": [
+              "cascade"
+            ],
+            "detail": "As PNHs instaladas no seu mecha não podem entrar em cascata, a menos que você opte por deixá-las."
+          },
+          {
+            "locations": [
+              "active_effects"
+            ],
+            "detail": "Contanto que o seu PNH personalizado ateste você, os PNHs que estão em cascata ou livres não o verão mais com indiferença. Você é importante para eles de uma forma que poucos outros são."
+          }
+        ],
+        "exclusive": true
+      }
+    ]
+  },
+  {
+    "id": "t_vanguard",
+    "name": "Vanguarda",
+    "icon": "VANGUARD",
+    "terse": "Melhore suas armas de CQR e torne o <b>Retaliar</b> mais eficaz.",
+    "description": "Onde você prefere estar: na <b>Linha</b> de batalha, ombro a ombro com o resto dos buchas de canhão, ou no avanço, à frente do ataque, sua farda clara e brilhante, com a glória a ser conquistada? A resposta é fácil. Todos aqueles mísseis e lanças, todos aqueles canhões eletromagnéticos de cem quilômetros ajustados para efeito Coriolis, são todos inúteis contra você. Passe pela guarda deles, fique bem em suas caras e faça-os saber o seu nome.",
+    "ranks": [
+      {
+        "name": "Etiqueta de Aperto de Mão",
+        "description": "Receba <b>+1 de Precisão</b> ao usar armas CQR para atacar alvos dentro de <b>Alcance 3</b>.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "CQB"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "Receba <b>+1 de Precisão</b> ao usar esta arma para atacar alvos dentro de <b>Alcance 3</b>."
+          }
+        ]
+      },
+      {
+        "name": "Ver Através",
+        "description": "Você modificou seus <b>Sensores</b> e munição para atravessar, desconsiderar ou ignorar de alguma forma a cobertura próxima. Desde que tenha linha de visão, você ignora <b>Cobertura Leve</b> e pesada ao usar armas CQR para atacar alvos dentro de <b>Alcance 3</b>.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "weapon_types": [
+              "CQB"
+            ],
+            "weapon_sizes": [
+              "any"
+            ],
+            "detail": "Desde que tenha linha de visão, você ignora <b>Cobertura Leve</b> e pesada ao usar esta arma para atacar alvos dentro de <b>Alcance 3</b>."
+          }
+        ]
+      },
+      {
+        "name": "Sempre Alerta",
+        "description": "Você pode atacar com <b>Retaliar</b> usando armas CQR quando personagens hostis entrarem ou saírem de espaços dentro de sua <b>Ameaça</b>, mesmo que eles tenham iniciado o movimento lá.",
+        "synergies": [
+          {
+            "locations": [
+              "overwatch",
+              "active_effects"
+            ],
+            "detail": "Você pode atacar com <b>Retaliar</b> usando armas CQR quando personagens hostis entrarem ou saírem de espaços dentro de sua <b>Ameaça</b>, mesmo que eles tenham iniciado o movimento lá."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t_walking_armory",
+    "name": "Arsenal Ambulante",
+    "icon": "WALKING ARMORY",
+    "terse": "Ganhe uma Caixa de Munição para adicionar efeitos a armas de Longo Alcance Principais.",
+    "description": "Pense em um tiroteio: o que um piloto ou soldado comum vai usar? Bala encamisada, é claro. Um pente ou três de urânio empobrecido se o alvo for grande. Entediante. Não, pior que entediante: Monótono. Previsível. Básico.<br>E adivinhe? Monótono não é divertido, previsível te mata e o básico deixa um corpo sem graça. Deixe de lado o urânio empobrecido e pegue um carregador de projéteis de gaguejo-lampejo anoriginários, ou pelo menos um pacote de flechetes de táquions. Destrua com estilo e viva para sempre.",
+    "ranks": [
+      {
+        "name": "Armamento",
+        "description": "Você carrega um suprimento de munição personalizada que pode ser usada com todas as suas armas à distância Principais. Adquira o sistema Caixa de Munição.<br> Uma vez por turno, ao atacar com uma arma à distância PRINCIPAL, você pode gastar uma carga para aplicar um dos seguintes efeitos ao seu ataque: <ul><li> BATEDOR: O ataque recebe Repelir 1 e causa <b>Dano</b> Explosivo.</li><li>CHOQUE: O ataque causa <b>Dano</b> Energético. Escolha um personagem visado pelo seu ataque; personagens adjacentes <b>sofrem 1 de Dano</b> Energético PF, independentemente de o resultado ser um acerto ou um erro.</li><li>MAGNÉTICA: O ataque recebe <b>Arco</b> e causa <b>Dano</b> Cinético.</li></ul>",
+        "integrated": [
+          "ms_walking_armory_1"
+        ],
+        "exclusive": true
+      },
+      {
+        "name": "Portfólio Expandido",
+        "description": "Melhore sua Caixa de Munição, ganhando novos tipos de munição, cada um dos quais custa duas <b>Cargas</b> em vez de uma.<br><ul><li>FOGO DO INFERNO (2 <b>Cargas</b>): O ataque causa <b>Dano</b> Energético e causa qualquer <b>Dano bônus</b> como <b>Queimadura</b>.</li><li>JAGER (2 <b>Cargas</b>): O ataque recebe Repelir 2, causa <b>Dano</b> Explosivo, e um personagem atingido pelo ataque â€“ à sua escolha â€“ deve ter sucesso em um <b>salvamento de Casco</b> ou fica <b>Prostrado</b>.</li><li>SABOT (2 <b>Cargas</b>): O ataque recebe PF e causa <b>Dano</b> Cinético.</li></ul>",
+        "integrated": [
+          "ms_walking_armory_2"
+        ],
+        "exclusive": true
+      },
+      {
+        "name": "Eficiência",
+        "description": "Melhore sua Caixa de Munição novamente. Se você obtiver um acerto crítico usando munição de sua Caixa de Munição, você não gasta nenhuma carga. Se seu ataque tiver mais de um alvo, este efeito se aplica apenas à primeira rolagem de ataque que você fizer.",
+        "integrated": [
+          "ms_walking_armory_3"
+        ],
+        "exclusive": true
+      }
+    ]
+  }
+]

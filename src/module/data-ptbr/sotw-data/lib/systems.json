@@ -1,0 +1,48 @@
+[
+  {
+    "id": "ms_champions_favor",
+    "name": "Favor do Campeão",
+    "sp": 1,
+    "source": "EXOTIC",
+    "effect": "No início do seu turno, ganhe 1 Escudo Superior.",
+    "description": "Esses louros dourados em escala mecânica concedidos aos campeões da mecânica pankration abrigam um gerador de escudo pequeno, mas sofisticado. O escudo fornece proteção e um brilho visual de cor distinta, conhecido como “aura” ou “halo” do campeão.",
+    "license_id": "",
+    "tags": [
+      {
+        "id": "tg_exotic"
+      },
+      {
+        "id": "tg_unique"
+      }
+    ]
+  },
+  {
+    "id": "ms_entangled_co-consciousness_rig",
+    "name": "Plataforma de co-consciência emaranhada",
+    "sp": 3,
+    "source": "EXOTIC",
+    "type": "AI",
+    "effect": "<p>Seu mecha ganha a etiqueta AI e Campeões, Guie Minhas Mãos. Este sistema não é um PNH e não pode entrar em cascata.</p><p>Além disso, se um personagem hostil ou uma verificação de dano à estrutura fizer com que você fique atordoado, você pode transferir o controle do seu mecha para o equipamento de co-consciência emaranhado. Se fizer isso, você não ficará atordoado, mas não poderá retomar os controles ou entregá-los a qualquer outra IA no seu próximo turno.</p>",
+    "description": "<p>A Casa Montmorency realizou uma das sequências de vitórias mais impressionantes já vistas sob os céus brilhantes de Ispahsalar até o Kreoss, e conquistou vitória após vitória até que uma equipe de elite de Homens da Areia deu suas vidas para extrair o segredo de seu desempenho excepcional.</p><p>Interfaces Neurolink equipadas com sistemas de emaranhamento paracausal personalizados conectaram cada um dos pilotos da Casa Montmorency, permitindo que eles aproveitassem a experiência uns dos outros e até mesmo reações subconscientes para ganhar uma vantagem em combate. Uma vez revelado o mistério, os comitês de regras foram incentivados a se opor ao uso desses sistemas nos House Games. Outras competições seguiram o exemplo e o domínio da casa menor finalmente chegou ao fim.</p>",
+    "tags": [
+      {
+        "id": "tg_exotic"
+      },
+      {
+        "id": "tg_ai"
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "actions": [
+      {
+        "name": "Campeões, guiem minhas mãos",
+        "activation": "Other",
+        "frequency": "1/scene",
+        "detail": "1/cena, quando você faz um ataque, você pode optar por não rolar, em vez disso tratar seu ataque como se tivesse rolado um 10 no d20. Se este ataque acertar, ele automaticamente se tornará um acerto crítico.",
+        "description": "<p>\"Às vezes eu os vejo quando sonho. Não conte a ninguém, certo? É como se eles estivessem comigo de alguma forma, mesmo depois de eu sair. Eu sei que não é assim que o link funciona. É mais como... ecos, memórias, só que são de coisas que você nunca fez, lugares onde você nunca esteve, batalhas que você nunca travou.\"</p><p>\"Talvez em algum lugar lá fora, um deles sonhe com os campos dourados - correndo por eles, dançando e rindo como costumávamos fazer, voltamos antes de sermos chamados para lutar.”</p><p>–Lady Karida, para sua irmã Zuleika</p>"
+      }
+    ]
+  }
+]

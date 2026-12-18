@@ -1,0 +1,377 @@
+[
+  {
+    "id": "reserve_skill",
+    "name": "Ponto de Gatilho",
+    "type": "Bonus",
+    "label": "Bônus",
+    "description": "Adicione um Ponto de <b>Gatilho</b> para ganhar ou melhorar um gatilho, tipicamente como parte da <b>Ação de Recesso</b> 'Ficar Focado'.",
+    "bonuses": [
+      {
+        "id": "skill_point",
+        "val": 1
+      }
+    ]
+  },
+  {
+    "id": "reserve_mechskill",
+    "name": "Ponto de Perícia de Mecha",
+    "type": "Bonus",
+    "label": "Bônus",
+    "description": "Adicione um Ponto de <b>Perícia de Mecha</b> para aumentar a classificação de <b>Casco</b>, <b>Agilidade</b>, <b>Sistemas</b> ou <b>Engenharia</b> do seu Piloto.",
+    "bonuses": [
+      {
+        "id": "mech_skill_point",
+        "val": 1
+      }
+    ]
+  },
+  {
+    "id": "reserve_talent",
+    "name": "Ponto de Talento",
+    "type": "Bonus",
+    "label": "Bônus",
+    "description": "Adicione um Ponto de <b>Talento</b> para ganhar ou melhorar um <b>Talento de Piloto</b>.",
+    "bonuses": [
+      {
+        "id": "talent_point",
+        "val": 1
+      }
+    ]
+  },
+  {
+    "id": "reserve_license",
+    "name": "Ponto de Licença",
+    "type": "Bonus",
+    "label": "Bônus",
+    "description": "Adicione um <b>Ponto de Licença</b> para avançar ou desbloquear uma nova <b>Licença</b>.",
+    "bonuses": [
+      {
+        "id": "license_point",
+        "val": 1
+      }
+    ]
+  },
+  {
+    "id": "reserve_corebonus",
+    "name": "Bônus de Núcleo Extra",
+    "type": "Bonus",
+    "label": "Bônus",
+    "description": "Adicione um <b>Bônus de Núcleo</b> adicional.",
+    "bonuses": [
+      {
+        "id": "cb_point",
+        "val": 1
+      }
+    ]
+  },
+  {
+    "id": "reserve_access",
+    "name": "Acesso",
+    "type": "Resource",
+    "label": "Recurso",
+    "description": "Um cartão-chave, convite, suborno ou acesso interno a um determinado local."
+  },
+  {
+    "id": "reserve_backing",
+    "name": "Apoio",
+    "type": "Resource",
+    "label": "Contato",
+    "description": "Influência útil por meio do apoio político de uma figura poderosa."
+  },
+  {
+    "id": "reserve_supplies",
+    "name": "Suprimentos",
+    "type": "Resource",
+    "label": "Recurso",
+    "description": "Equipamentos que permitem a travessia fácil de uma área perigosa ou hostil."
+  },
+  {
+    "id": "reserve_disguise",
+    "name": "Disfarce",
+    "type": "Resource",
+    "label": "Identidade",
+    "description": "Um disfarce eficaz ou identidade oculta, permitindo acesso incontestável a um local."
+  },
+  {
+    "id": "reserve_diversion",
+    "name": "Distração",
+    "type": "Resource",
+    "label": "Distração",
+    "description": "Uma distração que fornece tempo para agir sem medo das consequências."
+  },
+  {
+    "id": "reserve_blackmail",
+    "name": "Chantagem",
+    "type": "Resource",
+    "label": "Alvo",
+    "description": "Materiais de chantagem ou informações confidenciais relativas a uma pessoa em particular."
+  },
+  {
+    "id": "reserve_reputation",
+    "name": "Reputação",
+    "type": "Resource",
+    "label": "Status",
+    "description": "Um bom nome na área da missão, causando boas primeiras impressões com os locais."
+  },
+  {
+    "id": "reserve_safe_harbor",
+    "name": "Porto Seguro",
+    "type": "Resource",
+    "label": "Localização",
+    "description": "Segurança garantida para reunião, planejamento ou recuperação."
+  },
+  {
+    "id": "reserve_tracking",
+    "name": "Rastreamento",
+    "type": "Resource",
+    "label": "Alvo",
+    "description": "Detalhes sobre a localização de objetos ou pessoas importantes."
+  },
+  {
+    "id": "reserve_knowledge",
+    "name": "Conhecimento",
+    "type": "Resource",
+    "label": "Assunto",
+    "description": "Uma compreensão da história local, costumes, cultura ou etiqueta."
+  },
+  {
+    "id": "reserve_ammo",
+    "name": "Munição",
+    "type": "Mech",
+    "label": "Munição",
+    "description": "Uso extra (+1 ou +2) de uma arma ou <b>Sistema Limitado</b>."
+  },
+  {
+    "id": "reserve_rented_gear",
+    "name": "Equipamento Alugado",
+    "type": "Mech",
+    "label": "Equipamento",
+    "description": "Acesso temporário a uma nova arma ou equipamento de mecha."
+  },
+  {
+    "id": "reserve_extra_repairs",
+    "name": "Reparos Extras",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "Suprimentos que dão ao mecha <b>+2 de Cap. de Reparo</b>.",
+    "bonuses": [
+      {
+        "id": "repcap",
+        "val": 2
+      }
+    ]
+  },
+  {
+    "id": "reserve_core_battery",
+    "name": "Bateria Principal",
+    "type": "Mech",
+    "label": "Bateria",
+    "description": "Você tem acesso a uma bateria de Núcleo — um pacote de energia concentrada que pode <b>Recarregar</b> os Sistemas de Núcleo de um mecha. Como uma  <b>Ação Rápida</b>, você pode usar esta reserva para recuperar 1 Ponto de Núcleo. Esta reserva é consumida quando usada.",
+    "bonuses": [
+      {
+        "id": "core_power",
+        "val": 2
+      }
+    ]
+  },
+  {
+    "id": "reserve_deployable_shield",
+    "name": "Escudo Posicionável",
+    "type": "Mech",
+    "label": "Escudo",
+    "description": "Um gerador de escudo posicionável de uso único com <b>Tamanho 1</b> que concede <b>Cobertura Leve</b> para todos os personagens amigáveis em uma área de <b>Emanação 2</b>.",
+    "deployables": [
+      {
+        "name": "Escudo Posicionável (Reserva)",
+        "type": "Deployable",
+        "size": 1,
+        "detail": "Concede <b>Cobertura Leve</b> para todos os personagens amigáveis em uma área de <b>Emanação</b> 2."
+      }
+    ]
+  },
+  {
+    "id": "reserve_redundant_repair",
+    "name": "Reparo Redundante",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "A capacidade de <b>Estabilizar</b> como uma ação gratuita uma vez por missão.",
+    "actions": [
+      {
+        "name": "Reparo Redundante",
+        "activation": "Free",
+        "detail": "<b>Estabilizar</b> como uma <b>Ação Livre</b>."
+      }
+    ]
+  },
+  {
+    "id": "reserve_systems_reinforcement",
+    "name": "Reforços de Sistemas",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "<b>+1 de Precisão</b> para testes de perícia feitos com uma perícia – <b>Casco</b>, <b>Agilidade</b>, <b>Sistemas</b> ou <b>Engenharia</b>.",
+    "synergies": [
+      {
+        "locations": [
+          "hase"
+        ],
+        "detail": "<b>+1 de Precisão</b> para testes de perícia feitos com uma perícia – <b>Casco</b>, <b>Agilidade</b>, <b>Sistemas</b> ou <b>Engenharia</b>."
+      }
+    ]
+  },
+  {
+    "id": "reserve_smart_ammo",
+    "name": "Munição Inteligente",
+    "type": "Mech",
+    "label": "Munição",
+    "description": "Todas as armas à sua escolha podem ser disparadas como se fossem <b>Inteligentes</b>.",
+    "synergies": [
+      {
+        "locations": [
+          "weapon"
+        ],
+        "detail": "Todas as armas de sua escolha podem ser disparadas como se fossem SMART"
+      }
+    ]
+  },
+  {
+    "id": "reserve_boosted_servos",
+    "name": "Servomecanismos",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "<b>Imunidade à condição <b>Lento</b></b>.",
+    "synergies": [
+      {
+        "locations": [
+          "move"
+        ],
+        "detail": "Seu mecha tem IMUNIDADE à condição LENTO."
+      }
+    ]
+  },
+  {
+    "id": "reserve_jump_jets",
+    "name": "Jatos de Salto",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "Durante esta missão, seu mecha pode Voar ao se mover, mas deve terminar o movimento em terra.",
+    "synergies": [
+      {
+        "locations": [
+          "move"
+        ],
+        "detail": "Seu mecha pode Voar ao se mover, mas deve terminar o movimento em terra."
+      }
+    ]
+  },
+  {
+    "id": "reserve_scouting",
+    "name": "Exploração",
+    "type": "Tactical",
+    "label": "Localização",
+    "description": "Informações detalhadas sobre os tipos de mechas e ameaças que você enfrentará na missão, como quantidade, tipo e estatísticas."
+  },
+  {
+    "id": "reserve_vehicle",
+    "name": "Veículo",
+    "type": "Tactical",
+    "label": "Designação",
+    "description": "Uso de um veículo de transporte ou nave estelar (por exemplo, um PNJ RANQUE 1 com o modelo VEÍCULO ou NAVE.)"
+  },
+  {
+    "id": "reserve_reinforcements",
+    "name": "Reforços",
+    "type": "Tactical",
+    "label": "Designação",
+    "description": "A capacidade de convocar um mecha PNJ amigável de qualquer ranque, uma vez por missão."
+  },
+  {
+    "id": "reserve_environmental_shielding",
+    "name": "Blindagem Ambiental",
+    "type": "Tactical",
+    "label": "Ambiente",
+    "description": "Equipamento que permite ignorar um determinado perigo no campo de batalha ou terreno, como calor ou frio extremos."
+  },
+  {
+    "id": "reserve_accuracy",
+    "name": "Precisão",
+    "type": "Tactical",
+    "label": "Habilidade/Ação",
+    "description": "Treinamento ou aprimoramento que fornece <b>+1 de Precisão</b> para uma perícia de mecha ou ação específica durante esta missão.",
+    "synergies": [
+      {
+        "locations": [
+          "other"
+        ],
+        "detail": "+1 de <b>Precisão</b> para uma perícia de mecha ou ação específica durante esta missão."
+      }
+    ]
+  },
+  {
+    "id": "reserve_bombardment",
+    "name": "Bombardeio",
+    "type": "Tactical",
+    "label": "Recurso",
+    "description": "Você tem acesso a suporte de bombardeio de fogo à distância. Uma vez durante a próxima missão, você pode chamar um bombardeio como uma  <b>Ação Rápida</b>. Escolha um ponto dentro da linha de visão: todos os personagens em <b>Explosão 2</b>  desse ponto devem fazer um <b>salvamento de Agilidade</b> ou receber <b>3d6 de Dano explosivo PF</b>, ou metade em um sucesso.",
+    "actions": [
+      {
+        "name": "Bombardeio",
+        "activation": "Full",
+        "detail": "Convocar artilharia ou bombardeio orbital:<br><b>Alcance 30</b> na linha de visão, <b>Explosão 2</b> , 3d6 de <b>Dano Explosivo</b>.",
+        "range": [
+          {
+            "type": "Range",
+            "val": 30
+          },
+          {
+            "type": "Blast",
+            "val": 2
+          }
+        ],
+        "damage": [
+          {
+            "type": "Explosive",
+            "val": "3d6"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "reserve_extended_harness",
+    "name": "Coldre Estendido",
+    "type": "Tactical",
+    "label": "Recurso",
+    "description": "Um coldre personalizado que permite que você carregue uma arma de piloto extra e duas peças de equipamento de piloto durante esta missão.",
+    "bonuses": [
+      {
+        "id": "pilot_gear_slots",
+        "val": 2
+      },
+      {
+        "id": "pilot_weapon_slots",
+        "val": 1
+      }
+    ]
+  },
+  {
+    "id": "reserve_ambush",
+    "name": "Emboscada",
+    "type": "Tactical",
+    "label": "Localização",
+    "description": "Informação que permite que você escolha exatamente onde sua próxima batalha acontecerá, incluindo a disposição do terreno e cobertura."
+  },
+  {
+    "id": "reserve_orbital_drop",
+    "name": "Queda Orbital",
+    "type": "Tactical",
+    "label": "Localização",
+    "description": "A capacidade de iniciar a missão caindo da órbita em um local fortemente protegido ou de difícil acesso."
+  },
+  {
+    "id": "reserve_nhp_assistant",
+    "name": "Assistente PNH",
+    "type": "Tactical",
+    "label": "Designação",
+    "description": "Uma pessoa não humana (PNH) – uma inteligência artificial avançada – controlada pelo MJ, que pode lhe dar conselhos sobre a situação atual."
+  }
+]

@@ -1,0 +1,311 @@
+[
+  {
+    "id": "mw_brutus_wrecker",
+    "name": "O Destruidor de Brutus",
+    "mount": "Heavy",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "2d6+4"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 2
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_inaccurate"
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      },
+      {
+        "id": "tg_thrown",
+        "val": 5
+      },
+      {
+        "id": "tg_knockback",
+        "val": 1
+      }
+    ],
+    "source": "EXOTIC",
+    "license_level": 0,
+    "effect": "",
+    "on_crit": "O alvo é derrubado.",
+    "description": "A arma característica do ex-campeão perpétuo de Crater Pit. Desde a derrota de Brutus em um combate glorioso, outra pessoa agora empunha esta enorme bola de tungstênio em uma corrente reforçada. Em última análise, uma arma primitiva, este destruidor compensa a sua falta de elegância com pura brutalidade.",
+    "license_id": ""
+  },
+  {
+    "id": "mw_brutus_shield",
+    "name": "Escudo de Brutus",
+    "mount": "Main",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d3+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "source": "EXOTIC",
+    "license_level": 0,
+    "actions": [
+      {
+        "activation": "Protocol",
+        "detail": "Como protocolo, você pode aumentar este escudo para ganhar 4+Grit Sobre-escudo até o início do seu próximo turno, quando então você perde todo o Sobre-escudo. Você fica lento enquanto tiver este Sobre-escudo. <br>Você não pode usar este Protocolo dois turnos seguidos."
+      }
+    ],
+    "description": "A arma característica do ex-campeão perpétuo de Crater Pit. Desde a derrota de Brutus em um combate glorioso, outra pessoa agora empunha este escudo relativamente avançado. Incorporando tecnologia Harrison Armory surpreendentemente complexa, este escudo pode projetar um campo de força localizado de força significativa.",
+    "sp": 1,
+    "license_id": ""
+  },
+  {
+    "id": "mw_blast_pick",
+    "name": "Escolha Explosiva",
+    "mount": "Heavy",
+    "type": "Melee",
+    "profiles": [
+      {
+        "name": "Balanço regular",
+        "range": [
+          {
+            "type": "Threat",
+            "val": 1
+          }
+        ],
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "2d6"
+          }
+        ],
+        "tags": []
+      },
+      {
+        "name": "Balanço Explosivo",
+        "range": [
+          {
+            "type": "Threat",
+            "val": 1
+          }
+        ],
+        "damage": [
+          {
+            "type": "Explosive",
+            "val": "2d6+6"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_loading"
+          },
+          {
+            "id": "tg_knockback",
+            "val": 2
+          }
+        ]
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "source": "EXOTIC",
+    "license_level": 0,
+    "effect": "Antes de fazer um ataque, você pode declarar que descarrega esta arma. Se fizer isso, o ataque causa 2d6+6 de dano Explosivo e ganha Empurrão 2. Caso contrário, esta arma não descarrega.",
+    "description": "Originalmente usada em operações de mineração IPS-N, esta escolha em particular acabou chegando aos Garfields em Port Conroy, um popular restaurante de massas de fusão. Usado como peça de decoração de destaque no restaurante, este instrumento de mineração envelhecido ainda tem um impacto sério. As palhetas explosivas operam por meio de uma carga explosiva integrada que pode ser acionada manualmente para aumentar exponencialmente a força do balanço e o impacto resultante.",
+    "license_id": ""
+  },
+  {
+    "id": "mw_shock_baton",
+    "name": "Bastão de choque",
+    "mount": "Main",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d6+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "source": "EXOTIC",
+    "license_level": 0,
+    "effect": "",
+    "on_crit": "Seu alvo deve ter sucesso em um salvamento de Sistemas ou ficará Preso até o final do próximo turno. Com um sucesso, eles ficam Prejudicados pela mesma duração. Cada personagem só pode ser afetado desta forma 1/Cena.",
+    "description": "O bastão de choque é um desenvolvimento relativamente recente no campo do armamento “menos letal” mecha-to-mecha. Uma escolha popular para as autoridades que buscam desativar os frames em vez de destruí-los, permitindo que seus pilotos sejam capturados com vida.",
+    "sp": 1,
+    "license_id": ""
+  },
+  {
+    "id": "mw_reaper_assault_cannon",
+    "name": "Canhão de assalto Reaper",
+    "mount": "Main",
+    "type": "Cannon",
+    "profiles": [
+      {
+        "name": "Padrão",
+        "range": [
+          {
+            "type": "Range",
+            "val": 8
+          }
+        ],
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "2d3+1"
+          }
+        ],
+        "tags": []
+      },
+      {
+        "name": "Superpesado",
+        "range": [
+          {
+            "type": "Range",
+            "val": 8
+          }
+        ],
+        "damage": [
+          {
+            "type": "Kinetic",
+            "val": "4d3+2"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_reliable",
+            "val": 5
+          }
+        ]
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_overkill"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "source": "EXOTIC",
+    "license_level": 0,
+    "effect": "Você pode disparar esta arma como se fosse uma arma Superpesada. Se fizer isso, ele ganha Confiança 5 e causa 4d3+2 de dano Cinético em vez do dano padrão.",
+    "description": "A mais recente incursão da IPS-N no campo dos canhões automáticos, o Reaper representa o meio termo entre um canhão de assalto regular e o onipresente Leviathan. Capaz de lançar uma chuva angustiante de balas, o Reaper não possui o típico recurso de “giro” do canhão de assalto, contando, em vez disso, com ainda mais canos e dois conjuntos rotativos para atingir uma cadência de tiro superior. Distribuído para impressoras selecionadas com licença IPS-N, este modelo mais recente ainda está em fase de teste.",
+    "license_id": ""
+  },
+  {
+    "id": "mw_tempest_charged_blade",
+    "name": "Lâmina Carregada de Tempestade",
+    "mount": "Superheavy",
+    "type": "Melee",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "3d6+4"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 2
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_ap"
+      },
+      {
+        "id": "tg_knockback",
+        "val": 2
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "description": "As mais recentes inovações da linha Tipo II de armas motorizadas e de energia da GMS produziram uma lâmina carregada de proporções surpreendentes. Atualmente é transportado na linha “Storm” de equipamentos superpesados.",
+    "license_id": ""
+  },
+  {
+    "id": "mw_hurricane_cluster_projector",
+    "name": "Projetor de cluster de furacão",
+    "mount": "Superheavy",
+    "type": "Cannon",
+    "damage": [
+      {
+        "type": "Explosive",
+        "val": "1d6+6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 10
+      },
+      {
+        "type": "Blast",
+        "val": 2
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_smart"
+      },
+      {
+        "id": "tg_seeking"
+      },
+      {
+        "id": "tg_ordnance"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 2
+      }
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 0,
+    "description": "Esta enorme plataforma de artilharia montada em chassis é capaz de desencadear uma barragem devastadora. Com um alcance máximo curto para uma arma deste tipo, é, no entanto, capaz de saturar uma área alvo com uma saraivada angustiante de munições cluster inteligentes e autocorretivas. Atualmente é transportado na linha “Storm” de equipamentos superpesados.",
+    "license_id": ""
+  }
+]

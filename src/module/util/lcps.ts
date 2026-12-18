@@ -369,6 +369,9 @@ function convertNpmDataToContentPack(data: NpmLancerData, id: string, manifest?:
       reserves: data.reserves?.filter(removePlaceholders),
       tags: data.tags?.filter(removePlaceholders),
       statuses: data.statuses?.filter(removePlaceholders),
+      environments: data.environments?.filter(removePlaceholders),
+      sitreps: data.sitreps?.filter(removePlaceholders),
+      manufacturers: data.manufacturers,
       npcClasses: data.npc_classes?.filter(removePlaceholders),
       npcFeatures: data.npc_features?.filter(removePlaceholders),
       npcTemplates: data.npc_templates?.filter(removePlaceholders),
@@ -383,9 +386,9 @@ function convertNpmDataToContentPack(data: NpmLancerData, id: string, manifest?:
  */
 export async function getBaseContentPack(): Promise<LCPData> {
   const lancerDataPackage = await import("@massif/lancer-data/package.json");
-  const lancerData = (await import("@massif/lancer-data")) as NpmLancerData;
+  const lancerData = ((await import("../data-ptbr/lancer-data")).default) as unknown as NpmLancerData;
   const author = "Massif Press";
-  const name = "Lancer Core Book Data";
+  const name = "Dados do Livro Básico do Lancer";
   const version = lancerDataPackage.version;
   const url = "https://massif-press.itch.io/corebook-pdf-free";
   const manifest = {
@@ -416,43 +419,43 @@ async function massifContentPacks(): Promise<{ id: string; manifest: IContentPac
   return [
     {
       id: "long-rim",
-      manifest: await import("@massif/long-rim-data/lib/lcp_manifest.json"),
-      cpData: (await import("@massif/long-rim-data")) as NpmLancerData,
+      manifest: (await import("../data-ptbr/long-rim-data/lib/lcp_manifest.json")).default,
+      cpData: ((await import("../data-ptbr/long-rim-data")).default) as unknown as NpmLancerData,
     },
     {
       id: "wallflower",
-      manifest: await import("@massif/wallflower-data/lib/lcp_manifest.json"),
-      cpData: (await import("@massif/wallflower-data")) as NpmLancerData,
+      manifest: (await import("../data-ptbr/wallflower-data/lib/lcp_manifest.json")).default,
+      cpData: ((await import("../data-ptbr/wallflower-data")).default) as unknown as NpmLancerData,
     },
     {
       id: "ktb",
-      manifest: await import("@massif/ktb-data/lib/lcp_manifest.json"),
-      cpData: (await import("@massif/ktb-data")) as NpmLancerData,
+      manifest: (await import("../data-ptbr/ktb-data/lib/lcp_manifest.json")).default,
+      cpData: ((await import("../data-ptbr/ktb-data")).default) as unknown as NpmLancerData,
     },
     {
       id: "osr",
-      manifest: await import("@massif/osr-data/lib/lcp_manifest.json"),
-      cpData: (await import("@massif/osr-data")) as NpmLancerData,
+      manifest: (await import("../data-ptbr/osr-data/lib/lcp_manifest.json")).default,
+      cpData: ((await import("../data-ptbr/osr-data")).default) as unknown as NpmLancerData,
     },
     {
       id: "dustgrave",
-      manifest: await import("@massif/dustgrave-data/lib/lcp_manifest.json"),
-      cpData: (await import("@massif/dustgrave-data")) as NpmLancerData,
+      manifest: (await import("../data-ptbr/dustgrave-data/lib/lcp_manifest.json")).default,
+      cpData: ((await import("../data-ptbr/dustgrave-data")).default) as unknown as NpmLancerData,
     },
     {
       id: "ssmr",
-      manifest: await import("@massif/ssmr-data/lib/lcp_manifest.json"),
-      cpData: (await import("@massif/ssmr-data")) as NpmLancerData,
+      manifest: (await import("../data-ptbr/ssmr-data/lib/lcp_manifest.json")).default,
+      cpData: ((await import("../data-ptbr/ssmr-data")).default) as unknown as NpmLancerData,
     },
     {
       id: "ows",
-      manifest: await import("@massif/ows-data/lib/lcp_manifest.json"),
-      cpData: (await import("@massif/ows-data")) as NpmLancerData,
+      manifest: (await import("../data-ptbr/ows-data/lib/lcp_manifest.json")).default,
+      cpData: ((await import("../data-ptbr/ows-data")).default) as unknown as NpmLancerData,
     },
     {
       id: "sotw",
-      manifest: await import("@massif/sotw-data/lib/lcp_manifest.json"),
-      cpData: (await import("@massif/sotw-data")) as NpmLancerData,
+      manifest: (await import("../data-ptbr/sotw-data/lib/lcp_manifest.json")).default,
+      cpData: ((await import("../data-ptbr/sotw-data")).default) as unknown as NpmLancerData,
     },
   ];
 }

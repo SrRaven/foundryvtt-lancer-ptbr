@@ -1,5 +1,5 @@
 _id: angOaW77n9ZZZqgq
-name: Custom Paint Job
+name: Pintura Personalizada
 type: script
 author: 2a2IgZ2kiAqXSGqu
 img: systems/lancer/assets/icons/macro-icons/system.svg
@@ -20,7 +20,7 @@ command: >-
   };
 
   if (canvas.tokens.controlled.length !== 1) {
-      ui.notifications.error("Select one and only one token");
+      ui.notifications.error("Selecione um e apenas um token");
       return;
   }
 
@@ -28,13 +28,13 @@ command: >-
       i => i.system.lid === "ms_custom_paint_job"
   ); if (cpj) {
     if (!cpj.system.destroyed) {
-        console.log("Custom Paint Job found.");
+        console.log("Pintura Personalizada encontrada.");
         let roll = new Roll('1d6');
         await roll.roll();
       const html = await renderTemplate(
         `systems/${game.system.id}/templates/chat/generic-card.hbs`,
       {
-        title: "CUSTOM PAINT JOB",
+        title: "PINTURA PERSONALIZADA",
         description: "",
         roll,
         roll_tt: await roll.getTooltip(),
@@ -50,7 +50,7 @@ command: >-
         content: html,
       }
       await ChatMessage.create(chatData);
-      console.log(`CPJ rolled ${roll.total}`);
+      console.log(`Pintura Personalizada rolou ${roll.total}`);
       if (roll.total === 6) {
         await scratchedThePaint(cpj._id)
       } else {
@@ -58,7 +58,7 @@ command: >-
       }
       return;
     } else {
-      console.log("Custom Paint Job has already been used.");
+      console.log("Pintura Personalizada já foi usada.");
     }
   } // If we reach here, either the actor doesn't have CPJ or it's already been
   used. canvas.tokens.controlled[0].actor.beginStructureFlow();

@@ -1,0 +1,31 @@
+[
+  {
+    "id": "mw_bounder_class_comp_con",
+    "name": "Comp/Con Classe BOUNDER",
+    "sp": 3,
+    "allowed_types": [
+      "CQB",
+      "Rifle",
+      "Cannon"
+    ],
+    "source": "EXOTIC",
+    "license": "",
+    "license_level": 0,
+    "effect": "Este Mod não funciona com armas Blast, Burst, Line ou Cone. 1/rodada você pode escolher uma das seguintes opções:<ul><li>Quando você errar um ataque com esta arma, você pode rolar novamente esse ataque contra um alvo diferente, traçando o Alcance e a linha de visão da localização do alvo original.</li><li>Você pode inclinar seu tiro pelos cantos e fora do ambiente para atingir alvos distantes. Escolha um pedaço de terreno ou objeto de tamanho 1 ou maior dentro do alcance e linha de visão da arma. Ao fazer seu ataque, você pode traçar o Alcance e a linha de visão daquele local.</li><li>Quando você rola um 20 em um dado para este ataque (às vezes chamado de \"20 natural\"), você pode fazer um ricochete no tiro para atingir uma área crítica do alvo. O dano do ataque não pode ser reduzido de forma alguma e, ao ser atingido, o alvo fica caído.</li></ul><br><br>Este sistema não é um PNH completo e não pode entrar em cascata.",
+    "description": "Originalmente planejado como parte do pacote de licença \"Campbell\", que acabou perdendo para o Caliban durante os testes de seleção, o comp/con da classe BOUNDER, no entanto, representa um dos mais recentes desenvolvimentos do IPS-N no design de armas inteligentes de próxima geração. O programa Campbell pretendia facilitar ações de abordagem bem-sucedidas por meio de soluções de direcionamento indireto, minimizando o risco de fogo retaliatório e, embora o Campbell nunca tenha sido adotado, o BOUNDER permanece disponível como uma licença independente para requisição.<br><br>BOUNDER é um pacote conjunto de hardware/software adequado para a maioria dos armamentos de linha principal, projetado para maximizar a refletividade da superfície e a coesão do projétil/forma de onda por meio de uma combinação de munição especializada, lentes eletromagnéticas variáveis ​​e perfis de disparo ajustáveis. Graças aos avançados recursos de cálculo balístico do sistema, os usuários são capazes de mapear com precisão soluções de disparo oblíquo em superfícies duras em tempo real com precisão aceitável.<br><br>As lições aprendidas com o infame comp/con classe UNCLE resultaram em uma experiência muito mais estável e fácil de usar, embora alguns pilotos com experiência em ambos os sistemas afirmem que acham as idiossincrasias do UNCLE mais cativantes do que a personalidade polida, mas menos excêntrica, do BOUNDER.",
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_ai"
+      },
+      {
+        "id": "tg_no_cascade"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ]
+  }
+]

@@ -1,5 +1,5 @@
 _id: Yx1pdJKNYFKkIYAZ
-name: Mimic Gun
+name: Arma Mímica
 type: script
 author: 2a2IgZ2kiAqXSGqu
 img: systems/lancer/assets/icons/macro-icons/d20-framed.svg
@@ -19,10 +19,10 @@ command: |-
   // Construct HTML message table for chat message.
   async function buildMessageTable() {
     const messageTable =  
-      "<b><h2>Mimic Gun Ranges</h2></b>" + 
-      "<p><b>Range 1: </b>" + await getRange() +
-      "<hr><p><b>Range 2: </b>" + await getRange() +
-      "<hr><p><b>Range 3: </b>" + await getRange()
+      "<b><h2>Alcances da Arma Mímica</h2></b>" + 
+      "<p><b>Alcance 1: </b>" + await getRange() +
+      "<hr><p><b>Alcance 2: </b>" + await getRange() +
+      "<hr><p><b>Alcance 3: </b>" + await getRange()
     return messageTable;
   }
 

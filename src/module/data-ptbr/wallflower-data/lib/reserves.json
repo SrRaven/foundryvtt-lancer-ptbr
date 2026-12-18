@@ -1,0 +1,72 @@
+[
+  {
+    "id": "reserve_ammo_crate",
+    "name": "Caixa de munição",
+    "type": "Tactical",
+    "label": "Recurso",
+    "description": "Uma vez, enquanto descansa, gaste esta reserva para restaurar 1 carga para os sistemas e armas LIMITADOS de todo o seu grupo."
+  },
+  {
+    "id": "reserve_shielding",
+    "name": "Blindagem",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "Faça um ajuste mecânico com o pessoal da Fazenda do Governador. Gaste esta reserva para iniciar o próximo combate apenas com SOBRE-ESCUDO 5."
+  },
+  {
+    "id": "reserve_weathering",
+    "name": "Intemperismo",
+    "type": "Mech",
+    "label": "Recurso",
+    "description": "Gaste esta reserva para conceder IMUNIDADE ao seu mecha em terrenos difíceis e RETARDADO para a próxima missão."
+  },
+  {
+    "id": "reserves_scouting_encounter",
+    "name": "Escotismo (Encontro)",
+    "type": "Tactical",
+    "label": "Recurso",
+    "description": "Gaste esta reserva para assistir a um encontro e aprender todas as informações sobre os NPCs e sitrep envolvidos antes de começar. Você deve gastar isso no início do combate."
+  },
+  {
+    "id": "reserve_high_caliber_ammo",
+    "name": "Munição de alto calibre",
+    "type": "Tactical",
+    "label": "Recurso",
+    "description": "Gaste esta reserva no início de qualquer cena de combate para dar AP a todas as suas armas até o final da cena."
+  },
+  {
+    "id": "reserve_stash_of_private_moonshine",
+    "name": "Estoque de luar privado",
+    "type": "Resource",
+    "label": "Recurso",
+    "description": "Negocie com alguém da colônia os favores devidos. Ganhe +1 de PRECISÃO em todos os testes de perícia que não sejam de combate, desde que essa pessoa possa ajudá-lo. Este efeito termina no final do tempo de inatividade seguinte."
+  },
+  {
+    "id": "reserve_colony_drop",
+    "name": "Queda de Colônia",
+    "type": "Tactical",
+    "label": "Recurso",
+    "description": "Gaste esta reserva para que você e seus aliados saiam de um navio de carga Landmark, permitindo que todos vocês se posicionem em qualquer lugar do mapa no próximo encontro."
+  },
+  {
+    "id": "reserve_governors_farm_advanced_access",
+    "name": "Acesso Avançado à Fazenda do Governador",
+    "type": "Resource",
+    "label": "Recurso",
+    "description": "Ganhe permanentemente +1 de PRECISÃO em todos os testes de habilidade que não sejam de combate para coletar informações, escrever novos programas ou hackear, desde que você execute essas ações na Fazenda do Governador."
+  },
+  {
+    "id": "reserve_fieldings_workshop_access",
+    "name": "Acesso ao workshop de Fielding",
+    "type": "Resource",
+    "label": "Recurso",
+    "description": "Ganhe permanentemente +1 de PRECISÃO e preencha um segmento extra sempre que você progredir nos relógios para inventar, criar ou reparar itens ou equipamentos, desde que faça isso na Oficina de Fielding."
+  },
+  {
+    "id": "reserve_patience_hookup",
+    "name": "Conexão de paciência",
+    "type": "Resource",
+    "label": "Recurso",
+    "description": "Você tem uma linha direta com Patience. Gaste esta reserva para ganhar +1 de PRECISÃO em todos os testes de habilidade e salvamentos para uma cena (mesmo em combate), enquanto a Paciência o ajuda."
+  }
+]

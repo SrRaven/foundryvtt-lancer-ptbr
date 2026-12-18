@@ -1,0 +1,437 @@
+[
+  {
+    "id": "mf_kidd",
+    "source": "IPS-N",
+    "name": "Criança",
+    "mechtype": [
+      "Support"
+    ],
+    "y_pos": 25,
+    "license_level": 2,
+    "description": "<p>Um primo lateral da estrutura de suporte Lancaster do IPS-N, o Kidd foi produzido sob um contrato de desenvolvimento conjunto entre o Titan-Enceladus Field Project do IPS-N e a Northstar Branch Robotics. O padrão original da estrutura foi adquirido de uma comuna de mineração que havia equipado seus drones de apoio com uma malha neural descuidada, mas engenhosa, que os fortaleceu contra a intrusão tecnológica e aumentou sua eficiência operacional muitas vezes. A lenda urbana dizia que o construtor original da plataforma havia usado sua equipe de drones para enterrar esconderijos de tecnologia Volador do mercado negro em vários asteróides errantes e, devido à paranóia extrema, tornou seus sistemas quase impossíveis de quebrar. Até hoje, a Northstar Branch Robotics tenta corajosamente reprimir rumores persistentes de que pistas sobre a localização dos caches estão escondidas na base de código do Kidd.</p> <p>Projetado para fornecer uma solução de suporte agressiva e abrangente para equipes de campo robustas em ambientes hostis, o Kidd monta um trio de sistemas poderosos para garantir um amplo envelope operacional. A plataforma orbital pessoal semiautônoma Jolly Roger, incluída em todas as plataformas Kidd com licença genuína, estabelece o controle do teatro em qualquer ambiente aberto ou próximo à superfície. Um esquadrão de subalternos agrupados (juntamente com um conjunto de manutenção a bordo) garante apoio amigável em qualquer ambiente e fornece um amplo conjunto de possibilidades táticas. Finalmente, o pilar dissipador de calor SMOKESTACK da Titan-Enceladus representa a vanguarda da axiomática termodinâmica do IPS-N, permitindo aos usuários compensar o excesso de calor através da criação de uma janela pinhole para um estado ômega de zero absoluto.</p> <p>O Kidd é um chassi popular em Evergreen, onde é empregado como uma plataforma de comando subalterna para fins civis e de engenharia. Seu volume familiar também pode ser visto regularmente acompanhando os comerciantes em seu caminho para fazer negócios com as Cidades Cinzentas.</p>",
+    "mounts": [
+      "Main"
+    ],
+    "stats": {
+      "size": 1,
+      "stress": 4,
+      "structure": 4,
+      "armor": 2,
+      "hp": 6,
+      "evasion": 6,
+      "edef": 12,
+      "heatcap": 4,
+      "repcap": 5,
+      "sensor_range": 8,
+      "tech_attack": 1,
+      "save": 11,
+      "speed": 6,
+      "sp": 10
+    },
+    "traits": [
+      {
+        "name": "Implantação rápida",
+        "description": "Em seu primeiro turno em qualquer cena de combate, o Kidd pode implantar ou ativar qualquer sistema com o drone ou etiqueta implantável como uma ação livre.",
+        "synergies": [
+          {
+            "locations": [
+              "deployable",
+              "drone"
+            ],
+            "detail": "Em seu primeiro turno em qualquer combate, o Kidd pode implantar ou ativar qualquer sistema com a tag DRONE ou DEPLOYABLE como uma ação livre."
+          }
+        ]
+      },
+      {
+        "name": "Redirecionar energia",
+        "description": "Como uma ação rápida 1/rodada, o Kidd pode destruir um de seus IMPLEMENTÁVEIS ou DRONES que não foram implantados ou criados na mesma rodada para conceder 1d6+1 SOBRE-ESCUDO a um personagem aliado ou causar 1d6+1 de Dano de Energia PA a um personagem hostil. O alvo, aliado ou hostil, deve estar adjacente ao que quer que seja destruído. Os sistemas sem LIMITED que são destruídos desta forma devem ser reparados antes de poderem ser usados ​​novamente.",
+        "actions": [
+          {
+            "name": "Redirecionar energia",
+            "activation": "Quick",
+            "frequency": "1/round",
+            "detail": "Destrua um de seus implantáveis ​​ou drones para conceder 1d6+1 SOBRE-ESCUDO a um personagem aliado ou causar 1d6+1 PA de Dano de Energia a um personagem hostil. O alvo, aliado ou hostil, deve estar adjacente ao que quer que seja destruído. Os sistemas sem LIMITED que são destruídos desta forma devem ser reparados antes de poderem ser usados ​​novamente."
+          }
+        ]
+      },
+      {
+        "name": "Reciclar",
+        "description": "No final de qualquer cena em que Kidd usou REROUTE POWER, ele restaura 1 carga para um sistema LIMITADO de sua escolha com a etiqueta DRONE ou DEPLOYABLE.",
+        "synergies": [
+          {
+            "locations": [
+              "deployable",
+              "drone"
+            ],
+            "detail": "No final de qualquer cena em que Kidd usou REROUTE POWER, ele restaura 1 carga para um sistema LIMITADO de sua escolha com a etiqueta DRONE ou DEPLOYABLE."
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "O Jolly Roger",
+      "description": "",
+      "active_name": "Caveira e Ossos",
+      "active_effect": "Pelo resto da cena, Plunder e Swindle se tornam Blast 2 e Shiver Timbers afeta todos os personagens no caminho da Linha 10.",
+      "activation": "Protocol",
+      "use": "Encounter",
+      "passive_name": "Jolly Roger",
+      "passive_effect": "<p>No início de cada cena de combate, seu Kidd se conecta automaticamente à arma satélite orbital Jolly Roger emparelhada. A eficácia do Jolly Roger depende da manutenção de um alto nível de calibração com o Kidd, que é rastreado com um DADO JOLLY ROGER - 1d6, começando em 1.</p> <p>O dado aumenta em 1 sempre que você:</p> <ul> <li>implantar um DRONE ou IMPLEMENTÁVEL</li> <li>realizar uma ação tecnológica que tenha como alvo pelo menos um personagem aliado.</li> </ul> <p>Cada opção só pode aumentar o valor do JOLLY ROGER DIE uma vez por rodada de forma independente; no entanto, o dado também aumenta 1 sempre que um personagem hostil realiza uma ação tecnológica contra um personagem aliado dentro de seus SENSORES, sem limite.</p> <p>1/rodada, você pode ativar o Jolly Roger como uma ação rápida, redefinindo o DADO JOLLY ROGER para 1. Escolha um dos seguintes efeitos, com base no valor do dado:</p> <p><b class='accent--text'>3+</b> <b>Pilhagem</b>: VERIFIQUE todos os personagens hostis em uma área de Explosão 1 e dê-lhes BLOQUEIO.</p> <p><b class='accent--text'>5+</b> <b>Fraude</b>: Cada personagem hostil em uma área de Explosão 1 deve ter sucesso em um salvamento de SISTEMAS ou ficará PREJUDICIAL, ATOLADO e LENTO até o final do próximo turno.</p> <p><b class='accent--text'>6</b> <b>Shiver Timbers</b>: Dispara uma arma de raio, perfurando um buraco estreito através de paredes e obstruções. Um personagem hostil deve ter sucesso em um teste de AGILIDADE ou sofrerá 3d6 de Dano de Energia PA. Em caso de sucesso, eles sofrem metade do dano</p> <p>Você não precisa de linha de visão para nenhum desses efeitos, eles têm o alcance efetivo do campo de batalha e penetram facilmente em objetos e terrenos, embora barreiras mais potentes (por exemplo, escudos de energia que evitam que os efeitos os cruzem devido à linha de visão) os bloqueiem normalmente</p>",
+      "passive_actions": [
+        {
+          "name": "Pilhagem 3+",
+          "activation": "Quick",
+          "detail": "SCAN todos os personagens hostis em uma área Blast 1 e dê-lhes LOCK ON.",
+          "frequency": "1/round"
+        },
+        {
+          "name": "Fraude 5+",
+          "activation": "Quick",
+          "detail": "Cada personagem hostil em uma área de Explosão 1 deve ter sucesso em um salvamento de SISTEMAS ou ficará PREJUDICIAL, ATOLADO e LENTO até o final do próximo turno.",
+          "frequency": "1/round"
+        },
+        {
+          "name": "Shiver Madeiras 6",
+          "activation": "Quick",
+          "detail": "Dispare uma arma de raio, abrindo um buraco estreito nas paredes e obstruções. Um personagem hostil deve ter sucesso em um teste de AGILIDADE ou sofrerá 3d6 de Dano de Energia PA. Se obtiver sucesso, eles sofrem metade do dano.",
+          "frequency": "1/round"
+        }
+      ],
+      "counters": [
+        {
+          "id": "ctr_jolly_roger",
+          "name": "Jolly Roger",
+          "default_value": 1,
+          "min": 1,
+          "max": 6
+        }
+      ]
+    },
+    "data_type": "frame",
+    "image_url": "https://compcon-image-assets.s3.amazonaws.com/frames/mf_kidd.png",
+    "license_id": "mf_kidd"
+  },
+  {
+    "id": "mf_sagarmatha",
+    "variant": "Evereste",
+    "source": "GMS",
+    "name": "Sagarmatha",
+    "mechtype": [
+      "Defender"
+    ],
+    "y_pos": 25,
+    "license_level": 0,
+    "description": "<p>O SAGARMATHA é um chassi GMS legado TAMANHO 2 ao qual todos os personagens têm acesso a partir de LL0. Esta variante CHASSI não é mutuamente exclusiva com o EVEREST.</p><p>O Sagarmatha tem um padrão mais antigo que o Everest, mais resistente e volumoso por necessidade, mais do que por design. É visto como um tanto antiquado pelas lentes dos padrões de fabricação modernos. No entanto, é utilizado em colônias fronteiriças, nos Baronatos e no Albatroz.</p>",
+    "mounts": [
+      "Main",
+      "Flex",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 2,
+      "stress": 4,
+      "structure": 4,
+      "armor": 1,
+      "hp": 8,
+      "evasion": 8,
+      "edef": 8,
+      "heatcap": 6,
+      "repcap": 4,
+      "sensor_range": 10,
+      "tech_attack": 0,
+      "save": 10,
+      "speed": 4,
+      "sp": 6
+    },
+    "traits": [
+      {
+        "name": "Guardião",
+        "description": "Personagens aliados adjacentes podem usar o Sagarmatha como capa dura."
+      },
+      {
+        "name": "Heroísmo",
+        "description": "1/cena, o Sagarmatha pode se preparar sem sacrificar nenhuma ação ou movimento no turno seguinte.",
+        "synergies": [
+          {
+            "locations": [
+              "active_effects"
+            ],
+            "detail": "1/cena, o Sagarmatha pode se preparar sem sacrificar nenhuma ação ou movimento no turno seguinte."
+          }
+        ]
+      },
+      {
+        "name": "Partes Substituíveis",
+        "description": "Enquanto descansa, o Sagarmatha pode ser reparado a uma taxa de 1 reparo por dano estrutural em vez de 2.",
+        "bonuses": [
+          {
+            "id": "cheap_struct",
+            "val": 1
+          }
+        ],
+        "synergies": [
+          {
+            "locations": [
+              "rest"
+            ],
+            "detail": "O Sagarmatha pode ser reparado a uma taxa de 1 reparo para cada 1 dano à estrutura."
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Grito de guerra",
+      "description": "",
+      "active_name": "Levante a bandeira",
+      "active_effect": "Você levanta uma bandeira de manifestação. Todos os personagens aliados na linha de visão do seu mecha quando você faz isso ganham RESISTÊNCIA a todos os danos e calor e ganham +1 de Precisão em todos os testes e salvamentos. Esses efeitos duram até o final do seu próximo turno.",
+      "activation": "Quick",
+      "use": "Next Turn"
+    },
+    "data_type": "frame",
+    "image_url": "https://compcon-image-assets.s3.amazonaws.com/frames/nodata.png",
+    "license_id": "mf_standard_pattern_i_everest"
+  },
+  {
+    "id": "mf_tokugawa_alt_enkidu",
+    "variant": "Tokugawa",
+    "source": "HA",
+    "name": "Enkidu",
+    "mechtype": [
+      "Striker",
+      "Defender"
+    ],
+    "y_pos": 25,
+    "license_level": 2,
+    "description": "<p>O ENKIDU pode ser obtido no nível II da licença TOKUGAWA em vez do CHASSI base, ou adaptado durante o Ato 1 da campanha No Room for a Wallflower.</p><p>Este quadro experimental foi secretamente projetado como um chassi TBK para combate de ação tardia na Crise Hercínica. Implantada em número limitado contra as colmeias Egrégorianas remanescentes nos brutais últimos estágios da guerra, a interface neurológica do Enkidu era perigosa: crua e desprotegida. O poder e a agressão que fluem através das sub-rotinas que governam o mecha penetraram na subjetividade do seu piloto, fazendo-o perder-se numa tempestade de violência, empurrando-se constantemente para atos cada vez maiores de destruição. Este efeito foi incrivelmente difícil para os pilotos lidarem – a taxa de precipitação do programa foi extremamente alta, e os sobreviventes necessitaram de condicionamento extensivo, implantes e um coquetel de supressores neurológicos para continuar.</p> <p>O verdadeiro objetivo do programa Enkidu não era lutar contra os Egregorianos, que estavam nos estágios finais de extinção prática, mas usar o campo de batalha como um campo de testes para a eventual implantação do chassi contra revolucionários e dissidentes do ThirdComm. Embora a base de código do Enkidu tenha sido eventualmente descontinuada e moldada no que hoje é o Tokugawa, as dificuldades com o projeto inicial impediram que ele decolasse antes que a revolução se instalasse. Os protótipos restantes foram enterrados junto com o resto da história de Hercynia.</p>",
+    "mounts": [
+      "Flex",
+      "Flex"
+    ],
+    "stats": {
+      "size": 2,
+      "stress": 4,
+      "structure": 4,
+      "armor": 1,
+      "hp": 10,
+      "evasion": 8,
+      "edef": 8,
+      "heatcap": 8,
+      "repcap": 5,
+      "sensor_range": 5,
+      "tech_attack": -2,
+      "save": 10,
+      "speed": 3,
+      "sp": 5
+    },
+    "traits": [
+      {
+        "name": "Fúria Primordial",
+        "description": "<p>Quando o Enkidu termina seu turno na ZONA DE PERIGO, ele se levanta, estende suas GARRAS DE PLASMA (veja abaixo) e entra em um estado de fúria primitiva com os seguintes efeitos:</p> <ul> <li>Ao acertar, os personagens atingidos pelas GARRAS DE PLASMA do Enkidu ficam imediatamente IMOBILIZADOS até o final do próximo turno.</li> <li>Como reação especial, o Enkidu deve usar suas GARRAS DE PLASMA para atacar qualquer personagem (hostil ou aliado) que entre, saia ou se mova mais de 1 espaço dentro de sua AMEAÇA. Esta reação especial pode ser usada uma vez por turno, qualquer número de vezes por rodada, e não conta no número máximo de reações por turno, então o Enkidu pode realizar outras reações normalmente.</li> </ul> <p>Este estado termina no início do turno do Enkidu, ou se o Enkidu sair da ZONA DE PERIGO.</p>",
+        "synergies": [
+          {
+            "locations": [
+              "heat"
+            ],
+            "detail": "Quando o Enkidu termina seu turno na Zona de Perigo, ele entra no estado de Fúria Primordial."
+          }
+        ]
+      },
+      {
+        "name": "Todos os quatro",
+        "description": "Enquanto estiver na ZONA DE PERIGO, o Enkidu não pode fazer ataques de longo alcance ou tecnológicos, mas tem 6 VELOCIDADE base.",
+        "synergies": [
+          {
+            "locations": [
+              "heat"
+            ],
+            "detail": "Enquanto estiver na ZONA DE PERIGO, o Enkidu não pode fazer ataques de longo alcance ou tecnológicos, mas tem 6 VELOCIDADE base."
+          }
+        ]
+      },
+      {
+        "name": "Força Bruta",
+        "description": "O Enkidu obtém +1 de precisão em verificações e salvamentos de casco.",
+        "synergies": [
+          {
+            "locations": [
+              "hull"
+            ],
+            "detail": "O Enkidu obtém +1 de precisão em verificações e salvamentos de casco."
+          }
+        ]
+      },
+      {
+        "name": "Sentido de Sangue",
+        "description": "O Enkidu sempre sabe se os personagens estão na metade ou abaixo de seu HP máximo, mas não o número exato."
+      }
+    ],
+    "core_system": {
+      "name": "Limite de Restrição Zero",
+      "description": "<p>\"Eu argumento que o homem é informe; longe de ser imutável, ele recebe forma do ambiente ao seu redor. Na civilização, o homem é tão divino quanto o velho Deus, que julga e cria; ele está vestido com elegância e gosta de literatura, arte, companhia e propósito. Quando deixado sozinho na natureza selvagem, o homem se comporta de acordo.\"</p><p>— Harrison II, “Mandate, Vol II: On Nature, On Savagery, On Razão”</p>",
+      "active_name": "Limitador de esmagamento",
+      "active_effect": "Pelo resto da cena, o Enkidu ganha a ação Bifurcar, que só pode ser usada na ZONA DE PERIGO",
+      "activation": "Protocol",
+      "use": "Encounter",
+      "active_actions": [
+        {
+          "name": "Bifurcado",
+          "activation": "Full",
+          "detail": "<p>O Enkidu usa sua força monstruosa, ataca um personagem adjacente (aliado ou hostil) e tenta parti-lo ao meio com suas garras. Se o alvo tiver 7 HP ou menos, apenas 1 ESTRUTURA restante e não tiver IMUNIDADE a danos, ele é imediatamente destruído, o custo de ação desta habilidade é reembolsado e o Enkidu pode REFORÇAR como uma ação livre. Se esta ação falhar em destruir o alvo, o alvo sofre 1 Dano Cinético.</p> <p>No final da cena, o custo de CP de BIFURCATE é reembolsado se o Enkidu não o usou para destruir nenhum personagem.</p>"
+        }
+      ],
+      "integrated": [
+        "mw_tokugawa_alt_enkidu_integrated"
+      ]
+    },
+    "data_type": "frame",
+    "aptitude": {},
+    "image_url": "https://compcon-image-assets.s3.amazonaws.com/frames/alt_tokugawa.png",
+    "license_id": "mf_tokugawa"
+  },
+  {
+    "id": "mf_genghis_alt_worldkiller_genghis_mk_i",
+    "variant": "Gengis",
+    "source": "HA",
+    "name": "“Destruidor de Mundos” Genghis Mk I",
+    "mechtype": [
+      "Striker",
+      "Defender"
+    ],
+    "y_pos": 25,
+    "license_level": 2,
+    "description": "<p>Esta variante pode ser obtida no nível II da licença GENGHIS em vez do CHASSI base. Ele também pode ser desenterrado e reparado como parte de No Room For A Wallflower.</p><p>Embora o Genghis Mk I seja classificado como Harrison Armory CHASSI para fins de jogo, os modelos originais do Genghis foram baseados em power armor SecComm aprimorado e são tecnicamente quadros GMS. Hoje, eles só são compatíveis com a licença HA Genghis devido a uma partição tecnológica de última hora por partidários do SecComm nos últimos estágios da revolução.</p><p>Esses antigos mechas Genghis estão enterrados por toda Hercynia em vários estados de degradação. Eles são um lembrete sombrio da carnificina que ocorreu aqui. Ao contrário do Mk II, com sua estrutura mais elegante e fina, o Mk I é muito mais brutal em sua simplicidade – produzido em massa, uma arma rudimentar.</p>",
+    "mounts": [
+      "Main",
+      "Main",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 2,
+      "stress": 4,
+      "structure": 4,
+      "armor": 3,
+      "hp": 6,
+      "evasion": 6,
+      "edef": 8,
+      "heatcap": 8,
+      "repcap": 4,
+      "sensor_range": 5,
+      "tech_attack": -2,
+      "save": 10,
+      "speed": 3,
+      "sp": 5
+    },
+    "traits": [
+      {
+        "name": "Isolado",
+        "description": "O Genghis tem imunidade a Burn."
+      },
+      {
+        "name": "Munições TBK",
+        "description": "Os ataques do Genghis ignoram a resistência à Queimadura e ao Calor."
+      },
+      {
+        "name": "Computador fraco",
+        "description": "O Genghis recebe +1 de dificuldade em todos os testes e salvamentos do SISTEMA.",
+        "synergies": [
+          {
+            "locations": [
+              "systems"
+            ],
+            "detail": "O Genghis recebe +1 de dificuldade em todos os testes e salvamentos do SISTEMA."
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Reator Juggernaut",
+      "description": "Dentro do seu grande fato, o bombeiro sorri. Ele é uma salamandra no mundo, arrotando chamas, limpando a história e deixando uma nova terra para os vivos.",
+      "passive_name": "Furioso",
+      "passive_effect": "Enquanto estiver na ZONA DE PERIGO, você estará cercado por um calor cintilante que interfere na mira. Você ganha cobertura mole. Além disso, além de você, os personagens do Burst 1 não podem reagir.",
+      "passive_synergies": [
+        {
+          "locations": [
+            "heat"
+          ],
+          "detail": "Enquanto estiver na ZONA DE PERIGO, você estará cercado por um calor cintilante que interfere na mira. Você ganha cobertura mole. Além disso, além de você, os personagens do Burst 1 não podem reagir."
+        }
+      ],
+      "active_name": "Um prazer queimar",
+      "active_effect": "<p>No resto da cena, Gêngis está envolto em um calor reluzente. Sua aura FURIOSA cresce até Burst 2, e seu mecha ignora todos os terrenos difíceis, simplesmente derretendo através dele.</p> <p>Se você superaquecer durante esse período, seu mecha libera uma rajada de calor que derrete o solo abaixo dele. Personagens que não sejam você dentro da área afetada de FURIOSA sofrem 1d6 de dano de Energia PA e devem ter sucesso em um teste de resistência de CASCO ou ficarão IMOBILIZADOS até o final do próximo turno. A área então se torna um terreno difícil para o resto da cena.</p>",
+      "activation": "Protocol",
+      "use": "Encounter"
+    },
+    "data_type": "frame",
+    "aptitude": {},
+    "image_url": "https://compcon-image-assets.s3.amazonaws.com/frames/alt_genghis.png",
+    "license_id": "mf_genghis"
+  },
+  {
+    "id": "mf_swallowtail_alt_swallowtail_ranger_variant",
+    "variant": "Papilionídeo",
+    "source": "SSC",
+    "name": "Rabo de andorinha (variante Ranger)",
+    "mechtype": [
+      "Support"
+    ],
+    "y_pos": 25,
+    "license_level": 2,
+    "description": "<p>Esta variante pode ser obtida no nível II da licença SWALLOWTAIL em vez do CHASSI base, ou obtida como EQUIPAMENTO EXÓTICO ajudando Dthall Ordo durante a campanha.</p><p>Esta variante Swallowtail é comum entre as forças de rangers do HUC. Ele foi adotado e submetido à engenharia reversa a partir dos restos materiais das primeiras expedições de pesquisa abandonadas do SSC. Sem capacidade de replicar o mecanismo, os rangers fabricaram e montaram meticulosamente cada unidade com altas especificações. Ao contrário do luxo elegante de outras armações SSC, este Swallowtail é robusto. Cada um tem um conjunto de marcas deixadas por seus proprietários anteriores – pintura, pintura de batalha, equipamento personalizado, camuflagem e desgaste. Eles foram reparados e mantidos por duas gerações e cada um deles é precioso para as Cidades Unidas.</p>",
+    "mounts": [
+      "Flex",
+      "Main"
+    ],
+    "stats": {
+      "size": 1,
+      "stress": 4,
+      "structure": 4,
+      "armor": 0,
+      "hp": 6,
+      "evasion": 10,
+      "edef": 8,
+      "heatcap": 4,
+      "repcap": 5,
+      "sensor_range": 20,
+      "tech_attack": 1,
+      "save": 10,
+      "speed": 6,
+      "sp": 6
+    },
+    "traits": [
+      {
+        "name": "Campo de Batalha Escoteiro",
+        "description": "<p>Antes da primeira rodada de qualquer combate e antes de qualquer implantação ocorrer, coloque até dois dos seguintes itens em espaços livres em qualquer lugar do campo de batalha:</p> <ul> <li>Uma zona 2 x 2 que não impeça o movimento e conceda cobertura mole aos personagens, pelo menos parcialmente dentro dela.</li> <li>Uma zona 2 x 2 que seja terreno difícil.</li> <li>Uma peça de cobertura dura TAMANHO 1.</li> </ul> <p>Eles não podem ser colocados a 4 espaços um do outro. A mesma opção pode ser escolhida mais de uma vez. Esses objetos e zonas representam terrenos que ocorrem naturalmente no campo de batalha, e você pode trabalhar com o Mestre para decidir quais são.</p>"
+      },
+      {
+        "name": "Scanners revigorantes",
+        "description": "1/rodada quando o Rabo de Andorinha inflige Lock On, um personagem aliado em seu alcance de sensor e linha de visão pode se mover até sua velocidade como reação.",
+        "synergies": [
+          {
+            "locations": [
+              "lock_on"
+            ],
+            "detail": "1/rodada quando o Rabo de Andorinha inflige Lock On, um personagem aliado em seu alcance de sensor e linha de visão pode se mover até sua velocidade como reação."
+          }
+        ]
+      },
+      {
+        "name": "Intemperismo",
+        "description": "O Rabo de Andorinha ignora terrenos difíceis."
+      }
+    ],
+    "core_system": {
+      "name": "Herança de Gaia",
+      "description": "Em menor número, desarmados e sem capacidade de produzir mechas em massa, os rangers tiveram que confiar no legado da própria Hercynia para protegê-los. Cada um de seus Swallowtails é um conjunto engenhoso e rápido de software e equipamentos interligados, ajustados exclusivamente por gerações de guerreiros experientes – imperfeitos de uma forma que faria qualquer ferreiro do SSC estremecer. Cada um tem seu próprio nome, tem sua própria balada e está registrado na osteomemética de sua cidade natal.",
+      "passive_name": "De castigo",
+      "passive_effect": "Quando você termina seu turno em uma zona que concede cobertura suave, você se torna INVISÍVEL até sair dessa cobertura, sofrer dano, atacar, forçar um salvamento ou realizar qualquer outra ação hostil que afete outro personagem.",
+      "active_name": "Guerra de Guerrilha",
+      "active_effect": "<p>Você cria três manchas de fumaça de Explosão 1 em espaços dentro da linha de visão e alcance 5. Essas manchas concedem cobertura suave aos personagens, pelo menos parcialmente dentro deles. Eles duram pelo resto da cena.</p> <p>Além disso, pelo resto da cena, personagens aliados dentro de SENSORES ganham os benefícios de ATERRADO.</p>",
+      "activation": "Protocol",
+      "use": "Encounter"
+    },
+    "data_type": "frame",
+    "aptitude": {},
+    "image_url": "https://compcon-image-assets.s3.amazonaws.com/frames/alt_ranger.png",
+    "license_id": "mf_swallowtail"
+  }
+]

@@ -1,5 +1,5 @@
 _id: 3KPsYon0LoANWX54
-name: Scan
+name: Escanear
 type: script
 author: 2a2IgZ2kiAqXSGqu
 img: systems/lancer/assets/icons/macro-icons/sensor.svg
@@ -17,8 +17,8 @@ command: >-
   }
 
 
-  ui.notifications.error("You do not own any tokens in the current scene to
-  initiate a scan from!");
+  ui.notifications.error("Você não controla nenhum token na cena atual para
+  iniciar um escaneamento!");
 folder: yxTxiLixDsbyThYC
 sort: 112500
 flags: {}

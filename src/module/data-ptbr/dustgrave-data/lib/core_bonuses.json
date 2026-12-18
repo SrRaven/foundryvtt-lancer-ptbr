@@ -1,0 +1,9 @@
+[
+  {
+    "id": "cb_superheavy_mounting",
+    "name": "Montagem superpesada",
+    "source": "GMS",
+    "effect": "Se o seu mecha tiver menos de 3 montarias (excluindo montagens integradas), ele ganha uma montaria superpesada adicional. Só pode levar ARMAS SUPERPESADAS. Eles ainda exigem a instalação de uma montagem adicional. Se o seu mecha também tiver uma montagem pesada, a ARMA SUPERPESADA deve usar essa montagem como montagem adicional.",
+    "description": "Você ficaria surpreso com o tamanho de uma arma que caberia em um chassi se você eliminasse sistemas periféricos e redundâncias à prova de falhas."
+  }
+]

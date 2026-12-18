@@ -1,5 +1,7 @@
 # Lancer System for FoundryVTT
 
+> Tradução pt-BR: veja [README.pt-BR.md](README.pt-BR.md).
+
 A Foundry VTT system for the [Lancer RPG](https://massif-press.itch.io/corebook-pdf) by [Massif Press](https://massif-press.itch.io/).
 
 ## Attribution and Acknowledgements

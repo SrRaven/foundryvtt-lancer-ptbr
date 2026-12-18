@@ -1,0 +1,222 @@
+[
+  {
+    "id": "missing_weaponmod",
+    "name": "ERRO: DADOS NÃO ENCONTRADOS",
+    "sp": 1,
+    "allowed_types": [
+      "Melee"
+    ],
+    "source": "GMS",
+    "license": "GMS",
+    "license_level": 1,
+    "effect": "A COMP/CON não consegue recuperar os dados necessários para fornecer este Sistema. Provavelmente, isso é resultado de um pacote de conteúdo ausente ou desatualizado.",
+    "description": "A COMP/CON não consegue recuperar os dados necessários para fornecer este Sistema. Provavelmente, isso é resultado de um pacote de conteúdo ausente ou desatualizado.",
+    "tags": [],
+    "license_id": ""
+  },
+  {
+    "id": "wm_thermal_charge",
+    "name": "Carga Térmica",
+    "sp": 2,
+    "allowed_types": [
+      "Melee"
+    ],
+    "source": "IPS-N",
+    "license": "Nelson",
+    "license_level": 2,
+    "effect": "Ao acertar com essa arma, gaste uma carga como uma <b>Ação Livre</b> para ativar seu detonador e causar <b>+1d6 de Dano bônus Explosivo</b>.",
+    "description": "Uma modificação popular no clássico pique de guerra envolve substituir a longa ponta perfurante por uma carga explosiva descartável, acionada por impacto. Na penetração, a ponta do pique é separada do cabo — momentos depois, a ponta embutida detona em uma explosão cônica para frente. Cargas térmicas sobressalentes são estáveis e transportadas em tubos externos.<br>A EIP-EN também fabrica cargas térmicas compatíveis com a linha de lâminas, martelos e picaretas da SMG.",
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 3
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "added_damage": [
+      {
+        "type": "Explosive",
+        "val": "1d6"
+      }
+    ],
+    "license_id": "mf_nelson"
+  },
+  {
+    "id": "wm_uncle_class_comp_con",
+    "name": "Comp/Con Classe TIO",
+    "sp": 3,
+    "allowed_types": [
+      "Melee",
+      "CQB",
+      "Rifle",
+      "Launcher",
+      "Cannon",
+      "Nexus"
+    ],
+    "source": "IPS-N",
+    "license": "Raleigh",
+    "license_level": 3,
+    "effect": "A sua comp/con classe TIO controla essa arma e seus Sistemas associados.<br>1/turno, você pode atacar com <b>+2 de Dificuldade</b> usando a arma de TIO como uma <b>Ação Livre</b>. TIO não pode usar armas que já foram usadas neste turno, e qualquer arma que TIO usar para atacar não pode ser usada novamente até o início do seu próximo turno.<br>TIO não é uma PNH completa, então não pode entrar em cascata.",
+    "description": "O sistema comp/con TIO da EIP-EN é o resultado do programa ESTRELANEGRA-2, um projeto temporário que buscava desenvolver armas inteligentes mais avançadas. Os primeiros protótipos foram prejudicados por uma combinação de alto consumo de energia, condicionamento instável e orientação frustrante para tarefas únicas, o que eventualmente levou ao encerramento do projeto.<br>Embora a EIP-EN não esteja mais desenvolvendo novas versões da TIO, eles ainda possuem um estoque de Sistemas antigos aprovados pelo Controle de Qualidade acessíveis a pilotos qualificados.<br>Pilotos sortudos o suficiente para testar os modelos juram ao falar bem da eficiência e raciocínio paralelo da TIO, embora as comp/cons desatualizadas sejam conhecidas por suas personalidades um tanto instáveis.",
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_ai"
+      },
+      {
+        "id": "tg_no_cascade"
+      }
+    ],
+    "restricted_sizes": [
+      "Superheavy"
+    ],
+    "license_id": "mf_raleigh"
+  },
+  {
+    "id": "wm_throughbolt_rounds",
+    "name": "Munição de Penetração Profunda",
+    "sp": 2,
+    "allowed_types": [
+      "CQB",
+      "Cannon",
+      "Rifle"
+    ],
+    "source": "IPS-N",
+    "license": "Tortuga",
+    "license_level": 3,
+    "effect": "Escolha entre CQR, Canhão ou Fuzil: Ao atacar com uma dessas armas, você pode disparar uma munição de penetração profunda em vez de atacar normalmente. Trace um caminho de <b>Linha</b> 3 a partir de você, passando por terreno ou outros obstáculos — qualquer personagem ou objeto no caminho sofre 2kinetic PF conforme o projétil perfura através deles e sai do outro lado. A Distância, cobertura e linha de visão para o ataque são então medidas a partir do final deste caminho, continuando na mesma direção.",
+    "description": "As munição de penetração profunda são uma invenção antiarmadura patenteada da EIP-EN. Quando disparadas, as munições inflamam e projetam um <b>Cone</b> superaquecido de plasma à sua frente, criando um efeito como uma lança em miniatura que penetra facilmente em múltiplos alvos — até mesmo através de superfícies duras.",
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "license_id": "mf_tortuga"
+  },
+  {
+    "id": "wm_shock_wreath",
+    "name": "Coroa de Choque",
+    "sp": 2,
+    "allowed_types": [
+      "Melee"
+    ],
+    "source": "SSC",
+    "license": "Metalmark",
+    "license_level": 3,
+    "effect": "além do seu <b>Dano</b> usual, 1/rodada você pode ativar a coroa como uma Ação Rápida quando acertar um personagem com esta arma para fazê-lo sofrer 1d6 de <b>Queimadura</b>. Se ele já estiver sofrendo de <b>Queimadura</b>, adicionalmente ele só pode ter linha de visão para espaços adjacentes até o final do próximo turno dele.",
+    "actions": [
+      {
+        "name": "Ativar Coroa de Choque",
+        "activation": "Quick",
+        "detail": "1/rodada, você pode ativar sua Coroa de Choque equipada como uma ação rápida ao atingir um personagem com a arma à qual ela está aplicada, fazendo com que ele sofra 1d6 de queimadura. Se já estiver sofrendo queimaduras, ele só poderá traçar linha de visão para espaços adjacentes até o final do próximo turno."
+      }
+    ],
+    "description": "Uma modificação pós-fábrica popular entre especialistas em combate corpo a corpo, as Coroas de Choque integram um feixe de filamentos condutores dentro da lâmina, ponta ou superfície de uma arma de combate próximo. Combinadas com uma fonte de <b>Energia</b> — tipicamente no cabo ou metade inferior de uma arma, mas às vezes externa — as Coroas de Choque conferem às armas cinéticas uma vantagem térmica e um marcador visual distinto: finas linhas de luz branca quente como filigrana, envolvendo a arma modificada em <b>Calor</b> cintilante.",
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "license_id": "mf_metalmark"
+  },
+  {
+    "id": "wm_stabilizer_mod",
+    "name": "Modificação de Estabilização",
+    "sp": 2,
+    "allowed_types": [
+      "Launcher",
+      "Cannon"
+    ],
+    "source": "SSC",
+    "license": "Monarch",
+    "license_level": 2,
+    "effect": "Escolha um Lançador ou <b>Canhão</b>: ele adquire <b>+5 de Alcance</b> e <b>Artilharia</b>.",
+    "description": "Modificações de estabilização aprimoram encaixes físicos e softwares de mira, garantindo que as armas permaneçam niveladas, firmes e em ângulo apropriado independentemente do terreno ou das manobras do piloto.",
+    "added_range": [
+      {
+        "type": "Range",
+        "val": 5
+      }
+    ],
+    "added_tags": [
+      {
+        "id": "tg_ordnance"
+      }
+    ],
+    "license_id": "mf_monarch"
+  },
+  {
+    "id": "wm_nanocomposite_adaptation",
+    "name": "Adaptação Nanocompósita",
+    "sp": 2,
+    "allowed_types": [
+      "Melee",
+      "CQB",
+      "Rifle",
+      "Launcher",
+      "Cannon",
+      "Nexus"
+    ],
+    "source": "HORUS",
+    "license": "Balor",
+    "license_level": 2,
+    "effect": "Escolha uma arma: Ela adquire <b>Inteligente</b> e Guiado.",
+    "description": "As armas nanocompósitas condensam enxames agressivos de drones em projéteis individuais, um feixe contínuo ou a borda de uma lâmina.<br>As armas de projéteis adaptadas disparam projéteis em formato de COLMEIA/CONSUMO que se despedaçam ao impacto, liberando sua carga: uma porção de nanitas autônomos. Após serem libertados, os nanitas começam a consumir tecido ou superestrutura circundante. Eles continuam até se esgotarem ou consumirem totalmente o alvo, o que ocorrer primeiro. Em voo, a porção é capaz de se <b>Ligar</b> à colmeia e fazer pequenos ajustes na trajetória do projétil, garantindo um impacto positivo.<br>As armas de feixe contínuo transportam porções diretamente, enquanto as armas corpo a corpo convencionais são substituídas por análogos compostos inteiramente por nanorrobôs.",
+    "added_tags": [
+      {
+        "id": "tg_smart"
+      },
+      {
+        "id": "tg_seeking"
+      }
+    ],
+    "license_id": "mf_balor"
+  },
+  {
+    "id": "wm_phase_ready_mod",
+    "name": "Modificação Pronta-para-Fase",
+    "sp": 2,
+    "allowed_types": [
+      "Melee",
+      "CQB",
+      "Rifle",
+      "Launcher",
+      "Cannon",
+      "Nexus"
+    ],
+    "source": "HA",
+    "license": "Napoleon",
+    "license_level": 2,
+    "effect": "Escolha uma arma: Enquanto você souber o local aproximado do seu alvo, ela pode atacar através de paredes sólidas e obstruções, não requer linha de visão e ignora toda cobertura, mas os alvos contam como Invisíveis.",
+    "description": "Assim como foi batizada depois de seu primeiro uso durante as hostilidades civis em Luna de Oro, a munição de pronta-para-fase é a “bala do diabo”. Cada cartucho tem um pacote de nanoprocessadores em rede com sua arma de origem que calcula e traduz a natureza específica da relação superposicional do cartucho com uma duplicata projetada no futuro que se manifesta no espaço imediatamente antes de seu alvo pretendido. Em palavras simples, quando atirados, os cartuchos de pronta-para-fase existem em dois lugares ao mesmo tempo: no caño da arma de onde foram disparados e diretamente na frente do alvo, antes do impacto. O cartucho primário pode nunca acertar seu alvo, mas dado que ele já existe no momento do impacto, o cartucho duplicata atingirá o alvo de forma confiável.",
+    "license_id": "mf_napoleon"
+  },
+  {
+    "id": "wm_paracausal_mod",
+    "name": "Mod Paracausal",
+    "sp": 4,
+    "allowed_types": [
+      "Melee",
+      "CQB",
+      "Rifle",
+      "Launcher",
+      "Cannon",
+      "Nexus"
+    ],
+    "source": "HA",
+    "license": "Saladin",
+    "license_level": 3,
+    "effect": "Escolha uma arma: ela recebe Exagerado e seu <b>Dano</b> não pode ser reduzido de forma alguma, incluindo por outros efeitos e Sistemas (como <b>Resistência</b>, <b>Armadura</b> etc.).",
+    "description": "Armas paracausais são uma dor de cabeça para planejadores militares; suas funções de A a Z geralmente são obscuras, apesar de elas consistentemente produzirem a mesma saída \"Z\" pela entrada \"A\".<br>Os primeiros registros de armas paracausais não registradas ocorreram durante os conflitos civis em Tian Shen. Forças locais do sistema receberam pentes selados com instruções para serem carregados e disparados normalmente, embora a inspeção dos conteúdos dos pentes tenha sido proibida enquanto em campo, porque iria \"danificar a carga\". Gravações de capacetes e armas provam os efeitos anômalos dessa munição, apesar de que relatórios de pós-ação descobriram um aparentemente pequeno, porém incrível fato: cada um dos soldados equipados com a munição paracausal atingiu uma taxa de impacto positivo de 100%.<br>A União marcou todas as armas e munições paracausais não reguladas para serem recolhidas, e o departamento está atualmente investigando a Arsenal Harrison por seu papel em desenvolver a tecnologia. Apesar disso, munição paracausal ainda está em uso, com <b>Cargas</b> e códigos vazando para partes interessadas.",
+    "added_tags": [
+      {
+        "id": "tg_overkill"
+      }
+    ],
+    "license_id": "mf_saladin"
+  }
+]

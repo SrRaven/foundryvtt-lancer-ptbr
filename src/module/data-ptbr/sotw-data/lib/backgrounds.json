@@ -1,0 +1,57 @@
+[
+  {
+    "id": "pbg_noble_heir",
+    "name": "Nobre Herdeiro",
+    "description": "Através de um acidente de nascimento ou resultado de astúcia política, você está destinado a herdar e a suportar o peso de grandes expectativas. <i>Que relacionamento você tem com sua casa nobre? O que as pessoas ao seu redor esperam de você? Como isso o restringe?</i><br>As casas nobres de Karrakin são focos de lutas políticas internas. <i>Quem você teve que passar para ganhar ou manter sua posição? Quem te apoia? Quem procura usurpar você? Por quê?</i>",
+    "skills": [
+      "sk_lead_or_inspire",
+      "sk_pull_rank",
+      "sk_read_a_situation",
+      "sk_take_control"
+    ]
+  },
+  {
+    "id": "pbg_second_choice",
+    "name": "Segunda escolha",
+    "description": "Existe toda uma indústria para aliviar o tédio existencial da jovem nobreza Karrakin através de viagens e programas de intercâmbio com a Terra, Ras Shamra e além. <i>Onde mais na galáxia você esteve? Que paisagens estranhas você viu? Quem você conheceu? Como isso afetou seu relacionamento com a sociedade Karrakin?</i><br>Você se beneficia de grandes privilégios, mas tem comparativamente pouca responsabilidade. <i>Qual ​​é o seu relacionamento com seus colegas nobres? Com poder? Com seu próprio privilégio?</i>",
+    "skills": [
+      "sk_charm",
+      "sk_invent_or_create",
+      "sk_survive",
+      "sk_word_on_the_street"
+    ]
+  },
+  {
+    "id": "pbg_company_squire",
+    "name": "Escudeiro da Empresa",
+    "description": "O caminho tradicional para se tornar um kavaliere é aprender com pilotos mais experientes como parte de sua equipe de apoio. <i>Para quem você foi escudeiro? Como eles trataram você? Quais eram suas responsabilidades?  O que você aprendeu com eles?</i><br>O sistema das Grandes Empresas é uma estrutura política em si. <i>Você foi escudeiro de uma empresa nobre ou de uma empresa mercenária livre? Você já viu combate com eles? Como sua empresa influenciou você?</i>",
+    "skills": [
+      "sk_assault",
+      "sk_get_a_hold_of_something",
+      "sk_hack_or_fix",
+      "sk_spot"
+    ]
+  },
+  {
+    "id": "pbg_pankrati",
+    "name": "Pankrati",
+    "description": "O esporte de combate mecânico Pankration Mekani produz um grande número dos pilotos mais talentosos do BUC. <i>Qual ​​é o seu recorde em partidas competitivas? Quais formatos eram sua especialidade? O que o motivou a treinar para um combate real? O que você achou difícil na transição?</i><br>Pankrati talentosos frequentemente alcançam grande renome em toda a Concern e além dela. <i>Você tem fãs? Como eles veem você? Você se entrega ao seu status de celebridade?</i>",
+    "skills": [
+      "sk_apply_fists_to_faces",
+      "sk_charm",
+      "sk_get_somewhere_quickly",
+      "sk_show_off"
+    ]
+  },
+  {
+    "id": "pbg_young_buck",
+    "name": "Jovem fanfarrão",
+    "description": "O BUC celebra seus “jovens”, os soldados talentosos que sobem na hierarquia como resultado de habilidade e dedicação. <i>Como você ingressou no BUC e qual foi sua função? O que levou à sua ascensão meteórica? Que obstáculos você enfrentou e como os superou?</i><br>As viagens com o BUC variam desde missões silenciosas de manutenção da paz até guerras acirradas em planetas distantes. <i>Onde você foi destacado e o que você fez lá? Como essa experiência moldou você? Qual é a sua relação com a guerra? Com seus colegas soldados? Com as pessoas que você ajudou ou magoou?</i>",
+    "skills": [
+      "sk_assault",
+      "sk_blow_something_up",
+      "sk_patch",
+      "sk_stay_cool"
+    ]
+  }
+]

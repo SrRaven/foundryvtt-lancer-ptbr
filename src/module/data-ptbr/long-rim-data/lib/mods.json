@@ -1,0 +1,46 @@
+[
+  {
+    "id": "wm_supermassive_mod",
+    "name": "Mod supermassivo",
+    "sp": 1,
+    "allowed_types": [
+      "Melee",
+      "CQB",
+      "Cannon"
+    ],
+    "source": "IPS-N",
+    "license": "Caliban",
+    "license_level": 1,
+    "effect": "Escolha uma arma CQB, CANNON ou MELEE: ela ganha OVERKILL e REPULSÃO +1. Durante um REPARO COMPLETO, você pode ajustá-lo para remover limitadores de segurança, aumentando esse benefício para REPULSÃO +2; entretanto, ele também ganha ARTILHARIA (se for de longo alcance) ou IMPRECISO (se for corpo a corpo).",
+    "description": "Os primeiros de um conjunto de modificações de práticas recomendadas para combate corpo a corpo do mesmo Projeto de Campo Titã-Enceladus que produziu o Caliban, os mods supermassivos incluem uma série de alterações em armas corpo a corpo projetadas para aumentar sua letalidade geral e utilidade, suspendendo as precauções de segurança.",
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "added_tags": [
+      {
+        "id": "tg_overkill"
+      },
+      {
+        "id": "tg_knockback",
+        "val": 1
+      }
+    ],
+    "license_id": "mf_caliban"
+  },
+  {
+    "id": "wm_molten_wreathe",
+    "name": "Coroa Derretida",
+    "sp": 2,
+    "allowed_types": [
+      "Melee"
+    ],
+    "source": "IPS-N",
+    "license": "Zheng",
+    "license_level": 2,
+    "effect": "Escolha uma arma CORPO A CORPO: 1/rodada, depois de acertar um personagem com esta arma, você recebe 1 Calor e ela projeta uma nuvem Cone 3 superaquecida orientada para longe de seu alvo na direção de sua escolha. Seu alvo e quaisquer personagens pegos nesta nuvem recebem 2 de Dano Explosivo cada.",
+    "description": "Precisando de um aumento significativo na capacidade corpo a corpo de seu Raleigh, Xiong decidiu por uma solução rudimentar, mas eficaz: ela redirecionaria os sistemas de dispersão coldcore de seu Raleigh para as palmas das mãos do chassi com um simples botão liga/desliga, permitindo superaquecer as armas equipadas. A arma térmica ad hoc resultante é tão quente que provoca uma vaporização explosiva de superfícies duras e macias no momento do impacto, criando uma nuvem secundária de backblast que é uma arma mortal por si só. A versão de produção deste sistema simplesmente adiciona um sistema de roteamento dedicado mais robusto e melhor isolamento.",
+    "license_id": "mf_zheng"
+  }
+]

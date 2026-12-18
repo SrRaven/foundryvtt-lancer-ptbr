@@ -1,0 +1,687 @@
+[
+  {
+    "id": "npcf_abomination_horror",
+    "name": "Abominável",
+    "origin": {
+      "type": "Template",
+      "name": "Horror",
+      "base": false
+    },
+    "locked": false,
+    "type": "Trait",
+    "effect": "A varredura não revela nenhuma informação sobre o Horror, exceto que eles são um Horror."
+  },
+  {
+    "id": "npcf_mutations_horror",
+    "name": "Mutações",
+    "origin": {
+      "type": "Template",
+      "name": "Horror",
+      "base": true
+    },
+    "locked": false,
+    "type": "Trait",
+    "effect": "O Horror pode escolher 1 opção da lista Horror Mutations mais uma opção adicional por nível."
+  },
+  {
+    "id": "npcf_disruptor_whip_horror",
+    "name": "Chicote Disruptor",
+    "origin": {
+      "type": "Template",
+      "name": "Horror",
+      "base": false
+    },
+    "locked": false,
+    "type": "Weapon",
+    "effect": "",
+    "weapon_type": "Main Melee",
+    "attack_bonus": [
+      2,
+      4,
+      6
+    ],
+    "accuracy": [
+      1,
+      1,
+      1
+    ],
+    "damage": [
+      {
+        "type": "Kinetic",
+        "damage": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 3
+      }
+    ],
+    "on_hit": "O alvo perde todo o Sobre-escudo."
+  },
+  {
+    "id": "npcf_quadruped_horror",
+    "name": "Quadrúpede",
+    "origin": {
+      "type": "Template",
+      "name": "Horror",
+      "base": false
+    },
+    "locked": false,
+    "type": "Trait",
+    "effect": "O Horror ganha Imunidade a Propenso e pode mover-se até 4 espaços como protocolo."
+  },
+  {
+    "id": "npcf_superfluous_extremeties_horror",
+    "name": "Extremidades supérfluas",
+    "origin": {
+      "type": "Template",
+      "name": "Horror",
+      "base": false
+    },
+    "locked": false,
+    "type": "Trait",
+    "effect": "O Horror ganha +1 de Precisão para Agarrar e pode realizar Ataque Improvisado como uma ação rápida."
+  },
+  {
+    "id": "npcf_artificial_horror",
+    "name": "Artificial",
+    "origin": {
+      "type": "Template",
+      "name": "Horror",
+      "base": false
+    },
+    "locked": false,
+    "type": "Trait",
+    "effect": "Esta característica só pode ser aplicada se o Horror for Biológico. O Horror não é mais Biológico e ganha Heat Cap 6."
+  },
+  {
+    "id": "npcf_terrifying_horror",
+    "name": "Aterrorizante",
+    "origin": {
+      "type": "Template",
+      "name": "Horror",
+      "base": false
+    },
+    "locked": false,
+    "type": "Trait",
+    "effect": "Ataques contra o Horror sofrem +1 de dificuldade se o atacante tiver linha de visão para o alvo."
+  },
+  {
+    "id": "npcf_abhorrent_redundancies_horror",
+    "name": "Redundâncias abomináveis",
+    "origin": {
+      "type": "Template",
+      "name": "Horror",
+      "base": false
+    },
+    "locked": false,
+    "type": "Trait",
+    "effect": "Sempre que o Horror for reduzido a 0 HP, eles podem rolar 1d6. Com 5+, eles retornam a 1 HP e ganham {3/4/5} Sobre-escudo. Depois que esta característica é desencadeada uma vez, ela só é desencadeada novamente com 6+."
+  },
+  {
+    "id": "npcf_assimilaiton_maw_horror",
+    "name": "Assimilação Maw",
+    "origin": {
+      "type": "Template",
+      "name": "Horror",
+      "base": false
+    },
+    "locked": false,
+    "type": "Weapon",
+    "effect": "Além disso, se o Horror destruir outro personagem com esta arma, aliado ou hostil, ou atingir um destroço, ele recupera {10/15/20} HP. Naufrágios e aliados são automaticamente atingidos por esta arma. Os destroços atingidos por esta arma são automaticamente destruídos.",
+    "weapon_type": "Superheavy Melee",
+    "attack_bonus": [
+      1,
+      2,
+      3
+    ],
+    "damage": [
+      {
+        "type": "Kinetic",
+        "damage": [
+          8,
+          10,
+          12
+        ]
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "on_hit": "Se o alvo estiver com metade ou menos do HP após o ataque ser resolvido, ele deverá ter sucesso em um salvamento de Casco ou será reduzido a 0 HP."
+  },
+  {
+    "id": "npcf_phase_shift_generator_horror",
+    "name": "Gerador de mudança de fase",
+    "origin": {
+      "type": "Template",
+      "name": "Horror",
+      "base": false
+    },
+    "locked": false,
+    "type": "System",
+    "effect": "Como protocolo, o Horror pode se tornar Intangível até o início do próximo turno. Alternativamente, eles podem compensar o Intangível. O Horror não pode se tornar Intangível se ele usou este sistema no último turno.",
+    "tags": [
+      {
+        "id": "tg_protocol"
+      },
+      {
+        "id": "tg_recharge",
+        "val": 4
+      }
+    ]
+  },
+  {
+    "id": "npcf_construction_tools_industrial_mech",
+    "name": "Ferramentas de construção",
+    "origin": {
+      "type": "Template",
+      "name": "Industrial",
+      "base": true
+    },
+    "locked": false,
+    "type": "Trait",
+    "effect": "O Industrial pode escolher uma arma da lista de Armas Industriais. Eles podem demorar um segundo, mas devem substituir uma de suas armas básicas ao fazer isso."
+  },
+  {
+    "id": "npcf_civilian_machine_industrial_mech",
+    "name": "Máquina Civil",
+    "origin": {
+      "type": "Template",
+      "name": "Industrial",
+      "base": true
+    },
+    "locked": false,
+    "type": "Trait",
+    "effect": "O Industrial recebe +1 de dificuldade em testes e salvamentos. Ataques tecnológicos ganham +1 de Precisão contra o Industrial."
+  },
+  {
+    "id": "npcf_bulky_construction_industrial_mech",
+    "name": "Construção volumosa",
+    "origin": {
+      "type": "Template",
+      "name": "Industrial",
+      "base": true
+    },
+    "locked": false,
+    "type": "Trait",
+    "effect": "O Industrial ganha +1 de Armadura, mas o Impulso se torna uma ação completa em vez de uma ação rápida.",
+    "bonus": {
+      "armor": 1
+    }
+  },
+  {
+    "id": "npcf_rock_drill_industrial_mech",
+    "name": "Perfuratriz",
+    "origin": {
+      "type": "Template",
+      "name": "Industrial",
+      "base": false
+    },
+    "locked": false,
+    "type": "Weapon",
+    "effect": "Além disso, o Industrial pode causar automaticamente 50 PA de dano cinético a um terreno adjacente como uma ação rápida.",
+    "tags": [
+      {
+        "id": "tg_ap"
+      }
+    ],
+    "weapon_type": "Superheavy Melee",
+    "attack_bonus": [
+      1,
+      2,
+      3
+    ],
+    "damage": [
+      {
+        "type": "Kinetic",
+        "damage": [
+          8,
+          10,
+          12
+        ]
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 2
+      }
+    ],
+    "on_hit": "O alvo é derrubado."
+  },
+  {
+    "id": "npcf_fusion_cutter_industrial_mech",
+    "name": "Cortador de fusão",
+    "origin": {
+      "type": "Template",
+      "name": "Industrial",
+      "base": false
+    },
+    "locked": false,
+    "type": "Weapon",
+    "effect": "",
+    "weapon_type": "Heavy Melee",
+    "attack_bonus": [
+      1,
+      2,
+      3
+    ],
+    "damage": [
+      {
+        "type": "Energy",
+        "damage": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "type": "Burn",
+        "damage": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "type": "Heat",
+        "damage": [
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "on_hit": ""
+  },
+  {
+    "id": "npcf_industrial_clamps_industrial_mech",
+    "name": "Grampos Industriais",
+    "origin": {
+      "type": "Template",
+      "name": "Industrial",
+      "base": false
+    },
+    "locked": false,
+    "type": "Weapon",
+    "effect": "O Industrial ganha +1 de Precisão para Agarrar. Esta arma atinge automaticamente personagens Grappled.",
+    "tags": [],
+    "weapon_type": "Main Melee",
+    "attack_bonus": [
+      1,
+      2,
+      3
+    ],
+    "damage": [
+      {
+        "type": "Kinetic",
+        "damage": [
+          5,
+          7,
+          9
+        ]
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "on_hit": ""
+  },
+  {
+    "id": "npcf_rivet_cannon_industrial_mech",
+    "name": "Canhão de Rebite",
+    "origin": {
+      "type": "Template",
+      "name": "Industrial",
+      "base": false
+    },
+    "locked": false,
+    "type": "Weapon",
+    "effect": "Este ataque pode realizar {1/2/3} ataques. Se um desses ataques empurrar um personagem para um pedaço de terreno que interrompa seu movimento, ele ficará Imobilizado até o final do próximo turno.",
+    "weapon_type": "Main Cannon",
+    "attack_bonus": [
+      1,
+      2,
+      3
+    ],
+    "tags": [
+      {
+        "id": "tg_knockback",
+        "val": 1
+      }
+    ],
+    "damage": [
+      {
+        "type": "Kinetic",
+        "damage": [
+          3,
+          3,
+          3
+        ]
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 3
+      },
+      {
+        "type": "Threat",
+        "val": 3
+      }
+    ],
+    "on_hit": ""
+  },
+  {
+    "id": "npcf_buzzsaw_industrial_mech",
+    "name": "Serra circular",
+    "origin": {
+      "type": "Template",
+      "name": "Industrial",
+      "base": false
+    },
+    "locked": false,
+    "type": "Weapon",
+    "effect": "Em caso de acerto crítico: o dano base desta arma é duplicado.",
+    "weapon_type": "Main Melee",
+    "attack_bonus": [
+      2,
+      4,
+      6
+    ],
+    "accuracy": [
+      1,
+      1,
+      1
+    ],
+    "damage": [
+      {
+        "type": "Kinetic",
+        "damage": [
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "on_hit": ""
+  },
+  {
+    "id": "npcf_wrecker_industrial_mech",
+    "name": "Destruidor",
+    "origin": {
+      "type": "Template",
+      "name": "Industrial",
+      "base": false
+    },
+    "locked": false,
+    "type": "Weapon",
+    "effect": "Sempre que esta arma é usada para atacar, ela ataca todos os personagens dentro da Ameaça.",
+    "weapon_type": "Heavy Melee",
+    "attack_bonus": [
+      1,
+      2,
+      3
+    ],
+    "accuracy": [
+      -1,
+      -1,
+      -1
+    ],
+    "damage": [
+      {
+        "type": "Kinetic",
+        "damage": [
+          5,
+          7,
+          9
+        ]
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 3
+      }
+    ],
+    "on_hit": ""
+  },
+  {
+    "id": "npcf_operatives_spec_op",
+    "name": "Operativos",
+    "origin": {
+      "type": "Template",
+      "name": "Operação de especificação",
+      "base": true
+    },
+    "locked": false,
+    "type": "Trait",
+    "effect": "Ao escolher sistemas e características opcionais, o Spec Ops também pode escolher na lista Spec Ops Systems and Traits. Além disso, Spec Ops não pode aceitar os modelos Grunt, Elite ou Ultra."
+  },
+  {
+    "id": "npcf_active_camo_spec_op",
+    "name": "Camuflagem ativa",
+    "origin": {
+      "type": "Template",
+      "name": "Operação de especificação",
+      "base": true
+    },
+    "locked": false,
+    "type": "System",
+    "effect": "Como protocolo, os Spec Ops podem gastar uma carga para se tornarem Invisíveis até o final do próximo turno. Durante a duração deste efeito, o próximo ataque corpo a corpo ou de longo alcance do Spec Ops se torna um acerto crítico se acertar.",
+    "tags": [
+      {
+        "id": "tg_protocol"
+      },
+      {
+        "id": "tg_limited",
+        "val": 1
+      }
+    ]
+  },
+  {
+    "id": "npcf_deadly_precision_spec_op",
+    "name": "Precisão Mortal",
+    "origin": {
+      "type": "Template",
+      "name": "Operação de especificação",
+      "base": true
+    },
+    "locked": false,
+    "type": "Trait",
+    "effect": "O Spec Ops causa +{2/3/3} de dano adicional em acertos críticos."
+  },
+  {
+    "id": "npcf_coordinated_carnage_spec_op",
+    "name": "Carnificina Coordenada",
+    "origin": {
+      "type": "Template",
+      "name": "Operação de especificação",
+      "base": true
+    },
+    "locked": false,
+    "type": "Trait",
+    "effect": "Depois que todos os personagens de Spec Ops tiverem realizado seus turnos em uma rodada, um único personagem de Spec Ops poderá realizar um turno adicional na ordem normal de turno."
+  },
+  {
+    "id": "npcf_full_spectrum_sensor_suite_spec_op",
+    "name": "Conjunto de sensores de espectro total",
+    "origin": {
+      "type": "Template",
+      "name": "Operação de especificação",
+      "base": false
+    },
+    "locked": false,
+    "type": "System",
+    "effect": "O Spec Ops pode ser bloqueado como um protocolo. Sempre que um personagem aliado de Spec Ops dentro do Alcance 10 consome qualquer Lock On, seu ataque não é afetado pela cobertura. Este sistema só pode ser tomado por um Spec Ops por combate."
+  },
+  {
+    "id": "npcf_automated_battlefield_awareness_node_spec_op",
+    "name": "Nó automatizado de conscientização do campo de batalha",
+    "origin": {
+      "type": "Template",
+      "name": "Operação de especificação",
+      "base": false
+    },
+    "locked": false,
+    "type": "System",
+    "effect": "O Spec Ops ganha a reação Battlefield Awareness, que pode ser usada quantas vezes por rodada. Este sistema só pode ser tomado por um Spec Ops por combate. <br><b>Consciência do Campo de Batalha </b><br><b>Acionamento:</b> Um personagem aliado de Operações Especiais dentro do Alcance 8 e linha de visão faria um salvamento. <br><b>Efeito:</b> Eles são automaticamente bem-sucedidos no salvamento antes de lançar qualquer dado."
+  },
+  {
+    "id": "npcf_serrated_machete_spec_op",
+    "name": "Facão Serrilhado",
+    "origin": {
+      "type": "Template",
+      "name": "Operação de especificação",
+      "base": false
+    },
+    "locked": false,
+    "type": "Weapon",
+    "effect": "Em caso de acerto crítico: o alvo fica Despedaçado até o final do próximo turno.",
+    "tags": [
+      {
+        "id": "tg_thrown",
+        "val": 5
+      }
+    ],
+    "weapon_type": "Main Melee",
+    "attack_bonus": [
+      2,
+      4,
+      6
+    ],
+    "damage": [
+      {
+        "type": "Kinetic",
+        "damage": [
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "on_hit": ""
+  },
+  {
+    "id": "npcf_special_munitions_spec_op",
+    "name": "Munições Especiais",
+    "origin": {
+      "type": "Template",
+      "name": "Operação de especificação",
+      "base": false
+    },
+    "locked": false,
+    "type": "Trait",
+    "effect": "Os Ataques à Distância deste personagem ganham “<b>Em caso de acerto crítico:</b> O alvo é derrubado”. <br>Além disso, antes de realizar um Ataque à Distância que cause Dano Cinético, Energético ou Explosivo, as Operações Especiais podem trocar esse tipo de dano por um dos outros dois."
+  },
+  {
+    "id": "npcf_bulwark_mods_spec_op",
+    "name": "Modificações Baluarte",
+    "origin": {
+      "type": "Template",
+      "name": "Operação de especificação",
+      "base": false
+    },
+    "locked": false,
+    "type": "Trait",
+    "effect": "O Spec Ops ignora terrenos difíceis e perigosos."
+  },
+  {
+    "id": "npcf_gyrojet_cannon_spec_op",
+    "name": "Canhão Giroscópio",
+    "origin": {
+      "type": "Template",
+      "name": "Operação de especificação",
+      "base": false
+    },
+    "locked": false,
+    "type": "Weapon",
+    "effect": "",
+    "tags": [
+      {
+        "id": "tg_loading"
+      },
+      {
+        "id": "tg_knockback",
+        "val": 2
+      }
+    ],
+    "weapon_type": "Main Launcher",
+    "attack_bonus": [
+      2,
+      4,
+      6
+    ],
+    "damage": [
+      {
+        "type": "Explosive",
+        "damage": [
+          6,
+          8,
+          10
+        ]
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 8
+      }
+    ],
+    "on_hit": ""
+  },
+  {
+    "id": "npcf_burst_jets_spec_op",
+    "name": "Pacotes de salto",
+    "origin": {
+      "type": "Template",
+      "name": "Operação de especificação",
+      "base": false
+    },
+    "locked": false,
+    "type": "System",
+    "effect": "O Spec Ops pode voar sempre que for reforçado. Deve terminar este movimento numa superfície sólida ou começar a cair."
+  },
+  {
+    "id": "npcf_null_perception_coating_spec_op",
+    "name": "Revestimento de percepção nula",
+    "origin": {
+      "type": "Template",
+      "name": "Operação de especificação",
+      "base": false
+    },
+    "locked": false,
+    "type": "Trait",
+    "effect": "O Spec Ops ganha imunidade para bloquear."
+  }
+]

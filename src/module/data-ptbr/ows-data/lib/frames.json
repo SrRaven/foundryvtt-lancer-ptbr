@@ -1,0 +1,232 @@
+[
+  {
+    "id": "mf_gilgamesh",
+    "license_level": 2,
+    "source": "HA",
+    "name": "Gilgamesh",
+    "mechtype": [
+      "Striker"
+    ],
+    "description": "O Gilgamesh é o chassi modelo Legionário multifuncional da Harrison Armory, projetado para ser distribuído às legiões do Armory e às equipes de aquisição e gerenciamento em todo o alcance e além. Construído para ser totalmente compatível com inúmeras melhorias de sistema tático e munições montadas em pontos rígidos, o Gilgamesh não se destaca em nenhuma tarefa em particular, mas sua construção modular abrangente e engenharia robusta permitem que ele execute uma variedade de tarefas de combate sem dificuldade em vários teatros. Além da eficiência logística de um chassi padronizado e fácil de manusear, destinado a agilizar as preocupações com o material e o treinamento de aptidão em vários mundos e culturas, o Gilgamesh também tem outro propósito; reduzindo ainda mais a dependência remanescente do Arsenal de designs de chassis fabricados no exterior, em particular o GMS Everest.<br><br>Alguns oficiais comissionados têm a tendência de desprezar os pilotos de Gilgamesh por usarem o que consideram um chassi de \"treinador\" nada glamoroso, mas outros comandantes são defensores ferozes do projeto, até escolhendo pilotá-lo eles próprios para liderar pelo exemplo, e em certas regiões do Purview o Gilgamesh é visto com tanta admiração quanto modelos mais sofisticados, como o Sherman.",
+    "mounts": [
+      "Main",
+      "Flex",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 1,
+      "hp": 8,
+      "evasion": 8,
+      "edef": 8,
+      "heatcap": 7,
+      "repcap": 4,
+      "sensor_range": 10,
+      "tech_attack": 0,
+      "save": 11,
+      "speed": 4,
+      "sp": 6
+    },
+    "traits": [
+      {
+        "name": "Pontos rígidos de suporte de carga",
+        "description": "Todos os sistemas e armas limitadas equipadas no Gilgamesh ganham +1 carga.",
+        "bonuses": [
+          {
+            "id": "limited_bonus",
+            "val": 1
+          }
+        ]
+      },
+      {
+        "name": "Bloqueado e carregado",
+        "description": "O Gilgamesh tem um dado de equipamento, 1d6 começando em 6. Cada vez que ele gasta uma carga limitada, reduza o valor do dado de equipamento em 1. Quando o dado de equipamento atingir 1, você pode redefini-lo para 6 para rolar novamente um ataque, verificação ou salvamento, embora o segundo resultado deva ser mantido. O valor do dado de carregamento persiste entre as cenas, mas é redefinido para 6 quando você realiza um reparo completo.",
+        "counters": [
+          {
+            "id": "gilgamesh_arsenal",
+            "name": "Arsenal morre",
+            "default_value": 6,
+            "min": 1,
+            "max": 6
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Engenharia Exoframe",
+      "description": "O Gilgamesh foi projetado desde o início para ser fácil e barato de construir e manter, mas para Harrison Armory \"barato\" não significa má qualidade ou ineficiente. Em vez disso, o Gilgamesh utiliza um design de chassi exclusivo de dois estágios no qual um \"chassi central\" interno é criado primeiro antes que um \"exoframe\" externo secundário seja construído sobre esse núcleo, incluindo armadura adicional, extensões braquiais/membros e pontos rígidos. O resultado final é um design aparentemente elegante, capaz não apenas de ampla personalização, mas também de reparos em campo excepcionalmente simples. Uma série de grampos interligados e parafusos explosivos ancoram vários componentes e apêndices da exoframe no lugar e, quando a integridade estrutural suficiente é comprometida, essas seções podem ser rapidamente descartadas e substituídas com a mesma rapidez, permitindo que os Legionários continuem lutando contra danos catastróficos que tornariam outros chassis inoperantes.<br><br>Esta construção também permite que a energia seja redirecionada seletivamente entre o chassi principal e os componentes da exoframe, contornando falhas do sistema e até mesmo melhorando o desempenho geral por breves períodos, apesar da tensão que isso causa. coloca o exoframe necessariamente limita seu uso apenas a situações críticas.",
+      "passive_name": "Engenharia Exoframe",
+      "passive_effect": "O Gilgamesh possui uma estrutura de construção modular que permite fazer facilmente reparos em campo, explodindo e substituindo membros e componentes danificados por peças sobressalentes. 1/cena como uma ação livre, você pode escolher uma das seguintes opções:<ul><li>Recuperar 1/2 do seu HP total.</li><li>Reparar uma arma ou sistema destruído.</li></ul>Se você não usar essa habilidade durante o combate, no próximo descanso você poderá recuperar todo o HP ou reparar automaticamente uma arma ou sistema destruído.<br><br>Usar esta habilidade durante o combate conta como gastar uma carga Limitada.",
+      "active_name": "Amplificação Exo",
+      "activation": "Protocol",
+      "active_effect": "Você ganha imunidade a todas as condições não causadas por seus próprios sistemas, talentos, etc., até o final do seu próximo turno, e elimina todas as condições que já possui (incluindo aquelas que não podem ser eliminadas normalmente). Você também elimina Exposto, fica de bruços e ganha Grit + 4 Sobre-escudo. No final do seu próximo turno, limpe este Sobre-escudo. Esta habilidade pode ser usada mesmo se você normalmente não seria capaz de realizar esta ação (por exemplo, se você estiver Atordoado).<br><br>Usar esta habilidade durante o combate conta como gastar uma carga Limitada."
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/gilgamesh.png",
+    "y_pos": 0
+  },
+  {
+    "id": "mf_amber_phantom",
+    "license_level": 2,
+    "source": "SSC",
+    "name": "Fantasma Âmbar",
+    "variant": "Marco Metálico",
+    "mechtype": [
+      "Striker"
+    ],
+    "description": "Criado como um chassi de ataque avançado para o programa de avaliação de armas de próxima geração INSIGHT ORDINAL da SSC, o Amber Phantom representa o culminar de inúmeras tecnologias desenvolvidas sob a linha BELLA CIAO em uma única estrutura hiperespecífica e de alto desempenho. Baseado principalmente na plataforma Metalmark, o Amber Phantom incorpora uma ponte neural avançada derivada do sistema de mira precognitiva do Death's Head em conjunto com processadores corais TACSIM, a fim de amplificar a consciência situacional do piloto para níveis além do humano.<br><br>O resultado desta sinergia é um nível estranho de desempenho integrado mente/máquina, semelhante a ver o futuro. Os pilotos do Amber Phantom parecem evitar casualmente o fogo recebido e seus ataques são perfeitamente sincronizados para cruzar as posições inimigas sem qualquer movimento desperdiçado. Este sistema tem suas desvantagens; Diz-se que o uso prolongado da ponte neural resulta em sentimentos de intenso déjà vu, dissociação temporal e discronometria, e os pilotos são fortemente aconselhados a manter ciclos regulares de rotação e exercícios de centralização para minimizar esses riscos.<br><br>Atualmente não está em ampla distribuição, o Amber Phantom tem sido amplamente utilizado entre as forças especiais Constellar e também está disponível para clientes SSC selecionados sob um acordo de compartilhamento de dados de divulgação completa e direitos promocionais.",
+    "mounts": [
+      "Flex",
+      "Main",
+      "Main/Aux"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 0,
+      "hp": 8,
+      "evasion": 12,
+      "edef": 6,
+      "heatcap": 5,
+      "repcap": 4,
+      "sensor_range": 10,
+      "tech_attack": 0,
+      "save": 10,
+      "speed": 5,
+      "sp": 5
+    },
+    "traits": [
+      {
+        "name": "Hiperconsciência",
+        "description": "No início de cada rodada, até o turno do Fantasma Âmbar, todos os ataques contra ele são feitos com +1 de Dificuldade e ele faz todos os salvamentos com +1 de Precisão."
+      },
+      {
+        "name": "Oráculo de Batalha",
+        "description": "1/rodada, quando um personagem hostil erra o Fantasma Âmbar em um ataque, ele pode puxar um personagem dentro dos Sensores até 2 espaços em qualquer direção."
+      }
+    ],
+    "core_system": {
+      "name": "Mapeamento de possibilidades",
+      "description": "Os sistemas de pontes neurais precognitivas do SSC não são paracausais como o nome pode sugerir. Usando estimulação e aceleração neural cuidadosamente moduladas, a capacidade do operador de processar e assimilar conscientemente até mesmo informações sensoriais derivadas do subconsciente é bastante amplificada, reduzindo o atraso do feedback e melhorando o tempo de reação a níveis quase instintivos. Isso permite que os usuários prevejam com mais precisão ocorrências futuras imediatas com base na consciência sensorial abrangente e na análise intuitiva, portanto, na precognição.<br><br>Para aprimorar ainda mais a capacidade deste sistema, o Amber Phantom combina pontes precognitivas com um coro de modelagem preditiva e sistemas de simulação tática para fornecer ao piloto ainda mais informações. O resultado é a criação de uma linha do tempo holística do campo de batalha que se estende continuamente vários segundos antes do tempo real, concedendo aos usuários uma capacidade incomparável de escolher o momento preciso e ideal para agir em todas as situações, reagindo aos eventos em andamento antes mesmo de eles ocorrerem.",
+      "passive_name": "Mapeamento de possibilidades",
+      "passive_effect": "No início de cada rodada, escolha um ponto durante a ordem de turno dos PJs para agir (ou seja, se houver três PJs, você pode escolher agir em primeiro, segundo ou terceiro entre eles). 1/rodada, se você jogar seu turno durante esse ponto, você pode causar +1d6 de dano adicional ao acertar com um ataque à distância ou corpo a corpo contra um alvo dentro dos Sensores. Se você jogar seu turno em outro ponto da rodada, você ainda poderá ganhar esse dano adicional, mas receberá 1d6 de calor ao fazer isso.",
+      "active_name": "Ponto de Convergência",
+      "activation": "Protocol",
+      "active_effect": "Escolha um personagem aliado que não tenha jogado nesta rodada. Esse personagem pode jogar seu turno imediatamente após o término do seu turno ou pode jogar agora, antes de você fazer qualquer outra coisa, pausando seu próprio turno até o final do turno dele. Se eles escolherem agir agora, eles contam como agindo antes de você na ordem de turno dos PJs. Esta habilidade é <b>Eficiente</b> e devolverá 1 Ponto Central no final de qualquer cena em que esta habilidade tenha sido usada."
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/amber_phantom.png",
+    "y_pos": 0
+  },
+  {
+    "id": "mf_lycan",
+    "license_level": 2,
+    "source": "HORUS",
+    "name": "Licano",
+    "variant": "Mantícora",
+    "mechtype": [
+      "Defender",
+      "Striker"
+    ],
+    "description": "Apesar de seu aparecimento recente, o Manticore rapidamente se tornou um dos grupos de padrões HORUS mais facilmente identificáveis ​​devido à sua assinatura eletromagnética distinta e à liberação de energia indiscriminadamente destrutiva. Embora esse reconhecimento se preste bem à temível reputação do Manticore, ele também limita as aplicações estratégicas do projeto a ataques diretos onde a detecção precoce e os danos colaterais são de consequências mínimas.<br><br>Ainda não está claro se o Lycan foi projetado em paralelo ao Manticore ou se representa um desenvolvimento subsequente, mas embora esteja claro que o Lycan é derivado do Manticore PG, ele dissocia a armadura pesada do chassi base e a capacidade de hardpoint do mais volátil do Manticore. sistemas. O design resultante é muito menos perigoso para o piloto e muito mais capaz de ocultar sua assinatura, bem como toda a extensão de suas capacidades, permitindo que ele opere com maior discrição até que seja absolutamente necessário.<br><br>Como resultado, o Lycan se destaca em táticas de emboscada e contra-emboscada, capaz de se disfarçar como um chassi mais convencional até que a oportunidade se apresente, depois se desfaz de sua carapaça externa revestida de defletores e muda para um modo de combate corpo a corpo hiperagressivo para despachar seus alvos.",
+    "mounts": [
+      "Flex",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 2,
+      "hp": 8,
+      "evasion": 6,
+      "edef": 10,
+      "heatcap": 6,
+      "repcap": 3,
+      "sensor_range": 8,
+      "tech_attack": 1,
+      "save": 10,
+      "speed": 3,
+      "sp": 6
+    },
+    "traits": [
+      {
+        "name": "Casco de Escória",
+        "description": "O Lycan tem resistência a danos energéticos e queimaduras."
+      },
+      {
+        "name": "Campo de interferência",
+        "description": "Todos os personagens hostis dentro do alcance 3 do Lycan recebem +1 de dificuldade em todos os ataques que não tenham como alvo o Lycan."
+      },
+      {
+        "name": "Fluxo de potência",
+        "description": "1/rodada, quando o Lycan leva calor, um personagem hostil dentro do Alcance 3 deve passar em um salvamento de Sistemas ou ficará Prejudicado e Lento até o final do próximo turno."
+      }
+    ],
+    "core_system": {
+      "name": "Assinatura Subversiva",
+      "description": "Como um chassi projetado para operações secretas, o Lycan aproveita a afinidade do Manticore com o eletromagnetismo para obscurecer ainda mais sua natureza precisa, envolvendo-se em uma malha em camadas de defletores de sensores e sinais de interferência de banda larga que perturbam e distorcem varreduras de reconhecimento e sistemas de mira. Os efeitos deste campo de distorção são tão intensos que até causam flutuações de energia esporádicas e descontroladas em sistemas próximos, e os pilotos que sobreviveram ao combate com o chassi Lycan PG relatam experimentar blecautes eletrônicos intermitentes e até mesmo redução na produção do reator durante a aproximação.<br><br>No entanto, a característica mais distintiva do Lycan, de longe, é sua capacidade de mudar de sua configuração padrão, fortemente blindada, para um modo de ataque mais agressivo. Esta transformação é dramática e conhecida por causar pânico entre as forças inimigas, pois a verdadeira natureza do Lycan é repentinamente revelada em um alijamento explosivo da blindagem e uma violenta onda de energia desviada para as garras de choque ocultas do chassi, uma série de lâminas de arco retráteis de alta temperatura baseadas em projetos de armamento Manticore e incorporadas com uma série de heurísticas de \"autoafiação\" retaliatórias.",
+      "active_name": "Vá alto",
+      "activation": "Full",
+      "active_effect": "Você descarta violentamente a carapaça externa do Lycan, estendendo garras brutais e sobrecarregando seu reator. Pelo resto da cena, sua Armadura base se torna 0, sua Velocidade base se torna 6, a Carapaça de Escória e o Campo de Interferência são desativados e você ganha a arma integrada Garras de Choque.<br<br>Você pode então avançar para atacar, movendo sua Velocidade e atacando um alvo dentro do Alcance usando as Garras de Choque. Este ataque conta como uma Barragem para fins de restrições de ação duplicada.<br><br>Antes da ativação, o resultado desta arma pode ser aprimorado pela proximidade de danos estruturais extremos. Na primeira vez em uma cena em que um personagem Mecha aliado dentro de Sensores sofre dano estrutural de uma fonte hostil antes de você ativar Go Loud, esta arma se torna Ameaça 2. Se isso acontecer uma segunda vez antes de ativá-la, esta arma agora também causa 4d6+6 de dano de energia em vez de 3d6+6.<br><br>Se um personagem Mecha aliado for destruído antes de você ativar Go Loud, ou se você ativá-lo enquanto estiver com 2 Estrutura ou menos, você automaticamente ganha ambos adicionais benefícios.<br><br>Esta habilidade é <b>Eficiente</b> e devolverá 1 Ponto Central no final de qualquer cena em que esta habilidade tenha sido usada.",
+      "integrated": [
+        "mw_integrated_shock_claws"
+      ]
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/lycan.png",
+    "y_pos": 0
+  },
+  {
+    "id": "mf_kutuzov",
+    "license_level": 2,
+    "source": "HA",
+    "name": "Kutuzov",
+    "variant": "Napoleão",
+    "mechtype": [
+      "Defender",
+      "Support"
+    ],
+    "description": "Após o desenvolvimento inicial do Napoleão e sua bem-sucedida demonstração de prova de conceito de inúmeras tecnologias avançadas de blinkspace e stasis, a Harrison Armory aprovou imediatamente uma série de programas de desenvolvimento contínuos para expandir a aplicação desses sistemas em uma série de chassis sucessores e pacotes de atualização de bloco. Um dos primeiros programas sucessores, o Kutuzov foi projetado para o Comando Naval do Arsenal como um multiplicador de força de ação de embarque, pegando a incrível auto-sustentabilidade do Napoleão e virando-o para fora para criar uma plataforma de defesa projetada compacta e manobrável, ideal para acompanhar esquadrões de fuzileiros navais ou chassis em combates corpo-a-corpo.<br><br>Ao contrário do mais icónico Saladino, o Kutuzov continua inadequado para o envolvimento na linha da frente e as suas próprias métricas pessoais de sobrevivência são notavelmente reduzidas em relação ao próprio Napoleão. No entanto, o seu conjunto robusto de projetores de forma de onda foi concebido para uma operação sustentada mesmo sob tensões críticas do sistema, e a sua capacidade de disseminar rapidamente barreiras projetadas por flash em resposta ao fogo que se aproxima têm mostrado resultados extremamente promissores, tanto durante exercícios de treino como em combates limitados ao vivo durante operações antipirataria. Juntamente com o Iskander-CC, o Kutuzov também começou a ser cada vez mais utilizado como unidade de segurança perimetral e de controlo de distúrbios durante ações defensivas de baixa intensidade em Nova Madrassa.",
+    "mounts": [
+      "Main/Aux"
+    ],
+    "stats": {
+      "size": 0.5,
+      "structure": 4,
+      "stress": 4,
+      "armor": 2,
+      "hp": 6,
+      "evasion": 8,
+      "edef": 10,
+      "heatcap": 8,
+      "repcap": 3,
+      "sensor_range": 5,
+      "tech_attack": 0,
+      "save": 11,
+      "speed": 4,
+      "sp": 7
+    },
+    "traits": [
+      {
+        "name": "Zona de Expulsão",
+        "description": "1/rodada, quando o Kutuzov Ativa ou usa um sistema de Escudo durante seu turno, ele pode empurrar todos os personagens hostis de sua escolha dentro dos Sensores para trás 3 espaços."
+      },
+      {
+        "name": "Campos intermitentes de emergência",
+        "description": "Sempre que Kutuzov ou qualquer personagem aliado dentro dos Sensores realiza a reação Suportar, eles eliminam Shredded (ou ignoram seus efeitos se não puder ser eliminado normalmente) de fontes hostis, e os ataques contra os quais eles se preparam não podem infligir Shredded."
+      }
+    ],
+    "core_system": {
+      "name": "Projetores paralelos",
+      "description": "Uma das características mais distintas do Kutuzov é sua série de emissores de campo integrados com rastreamento paralelo, permitindo a modulação e projeção simultânea de múltiplos padrões de formas de onda sobrepostos. Isto inclui barreiras sobrepostas padrão e campos de estase, bem como campos mais agressivamente ajustados projetados para as operações de captura e retenção que Kutuzov está encarregado, deslocando à força ameaças durante combates próximos e limpando zonas para posterior implantação de barreiras para estabelecer pontos fortes reforçados.<br><br>Entre esses outros usos, esses emissores são capazes de \"lançar\" uma forma de plano único do Trueblack Aegis de Napoleão como uma contramedida interposicional de curta duração. Sem as exigências excessivas de manter um envelope de cobertura total, o alcance operacional do Aegis pode ser aumentado através de uma série de protocolos de rastreamento de defesa pontual e configurado para neutralizar todo o envolvimento hostil de alvos seleccionados. No entanto, a desvantagem desta implementação é imediatamente óbvia, com um perfil de blindagem reduzido, interferência não resolvida com o fogo de saída e os emissores de campo que requerem um extenso período de ciclo de energia antes de poderem ser reativados mais uma vez.",
+      "passive_name": "Projetores paralelos",
+      "passive_effect": "1/rodada, quando você realiza a ação Estabilizar, Reforçar a ação Tecnologia Rápida ou Ativar ou de outra forma usar um sistema de Escudo durante seu turno, você pode conceder a um personagem aliado dentro dos Sensores um benefício baseado no custo geral dessa ação:<ul><li>Ação Livre: Eles ganham cobertura suave até o final do próximo turno.</li><li>Ação Rápida: Eles ignoram o envolvimento, seu movimento não provoca reações e eles podem passar (mas não parar em) espaços ocupados por obstruções e outros personagens até o final do próximo turno.</li><li>Ação Completa: Eles podem limpar uma condição que não foi causada por um de seus próprios sistemas, talentos, etc.</li></ul><br><br>Você pode escolher um benefício de um custo de ação mais baixo se quiser (por exemplo, se você executou uma ação completa, você pode escolher a ação rápida ou opções de ação livre).",
+      "active_name": "Égide Projetada",
+      "activation": "Quick",
+      "active_effect": "Escolha um personagem aliado dentro da linha de visão e, em seguida, escolha um personagem hostil dentro da linha de visão. Até o final do seu próximo turno, esses personagens não podem atacar uns aos outros ou forçar salvamentos uns contra os outros por meio de ações. Esta habilidade conta como um sistema com a tag <b>Escudo</b>.<br><br>Esta habilidade é <b>Eficiente</b> e irá reembolsar 1 Ponto Central no final de qualquer cena em que esta habilidade foi usada."
+    },
+    "image_url": "https://d2c79xe1p61csc.cloudfront.net/frames/kutuzov.png",
+    "y_pos": 0
+  }
+]

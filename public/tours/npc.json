@@ -45,34 +45,36 @@
       "content": "lancer.tour.npc.npcTemplates.content"
     }
   ],
-  "suggestedNextTours": ["lancer.pilot-import"],
+  "suggestedNextTours": [
+    "lancer.pilot-import"
+  ],
   "localization": {
     "lancer.tour.npc": {
-      "title": "Building NPCs",
-      "description": "Build an NPC after NPC data has been imported.",
+      "title": "Criando PNJs",
+      "description": "Crie um PNJ depois que os dados de PNJ tiverem sido importados.",
       "importTheLCP": {
-        "title": "Import an NPC LCP",
-        "content": "Before you can build NPCs, you need to import an LCP with NPC data, such as from the <a href=\"https://massif-press.itch.io/corebook-pdf\">Core Book.</a> Open the Compendium Manager and import your NPC LCPs there."
+        "title": "Importe um LCP de PNJ",
+        "content": "Antes de criar PNJs, você precisa importar um LCP com dados de PNJ, como o do <a href=\"https://massif-press.itch.io/corebook-pdf\">Livro Básico.</a> Abra o Gerenciador de Compêndios e importe seus LCPs de PNJ por lá."
       },
       "compendiumItems": {
-        "title": "NPC Items",
-        "content": "Items for building NPCs are located in this compendium pack. This compendium will be empty until an lcp with npc data has been imported."
+        "title": "Itens de PNJ",
+        "content": "Os itens para criar PNJs ficam neste pacote de compêndio. Este compêndio ficará vazio até que um lcp com dados de PNJ seja importado."
       },
       "addClass": {
-        "title": "Adding a Class",
-        "content": "Drag an NPC Class from the compendium to the NPC sheet. You can click the class to open the sheet for customization."
+        "title": "Adicionando uma Classe",
+        "content": "Arraste uma Classe de PNJ do compêndio para a ficha do PNJ. Você pode clicar na classe para abrir a ficha e personalizá-la."
       },
       "baseFeatures": {
-        "title": "Base Features",
-        "content": "The base features from the Class are listed here. They will automatically be added to the npc when the Class is added."
+        "title": "Características Base",
+        "content": "As características base da Classe estão listadas aqui. Elas serão adicionadas automaticamente ao PNJ quando a Classe for adicionada."
       },
       "optionalFeatures": {
-        "title": "Optional Features",
-        "content": "Optional Features are listed here. They can be added to the NPC by dragging them from the Class sheet to the NPC sheet."
+        "title": "Características Opcionais",
+        "content": "As Características Opcionais estão listadas aqui. Elas podem ser adicionadas ao PNJ arrastando-as da ficha da Classe para a ficha do PNJ."
       },
       "npcTemplates": {
-        "title": "NPC Templates",
-        "content": "NPC Templates can be added by dragging them to the sheet. All base features will be added and any desired optional features can be added by dragging them from the Template sheet, similar to Class features."
+        "title": "Modelos de PNJ",
+        "content": "Modelos de PNJ podem ser adicionados arrastando-os para a ficha. Todas as características base serão adicionadas, e quaisquer características opcionais desejadas podem ser adicionadas arrastando-as da ficha do Modelo, de forma semelhante às características da Classe."
       }
     }
   }

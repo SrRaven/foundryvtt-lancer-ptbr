@@ -1,0 +1,319 @@
+[
+  {
+    "id": "tg_burn",
+    "name": "Queimadura {VAL}",
+    "description": "Em um acerto, esta arma causa {VAL} de <b>Queimadura</b> em seu alvo. Ele imediatamente sofre essa quantidade de <b>Dano</b> de <b>Queimadura</b>, ignorando <b>Armadura</b>, e então marca {VAL} de <b>Queimadura</b> em sua ficha, somando a qualquer <b>Queimadura</b> existente. No final de seu turno, personagens com <b>Queimadura</b> marcada fazem um teste de ENGENHARIA. Em um sucesso, eles removem toda a <b>Queimadura</b> marcada; em uma falha, eles sofrem <b>Dano</b> igual ao total de <b>Queimadura</b> marcada."
+  },
+  {
+    "id": "tg_heat_target",
+    "name": "Calor {VAL} (Alvo)",
+    "description": "Em um acerto, esta arma ou sistema causa {VAL} de <b>Calor</b> em seu alvo."
+  },
+  {
+    "id": "tg_line",
+    "name": "Linha {VAL}",
+    "description": "Ataques feitos com esta arma afetam personagens em uma <b>Linha</b> reta, com {VAL} espaços de comprimento.",
+    "filter_ignore": true
+  },
+  {
+    "id": "tg_cone",
+    "name": "Cone {VAL}",
+    "description": "Ataques feitos com esta arma afetam personagens dentro de um <b>Cone</b>, com {VAL} espaços de comprimento e {VAL} espaços de largura em seu ponto mais distante. O <b>Cone</b> começa com 1 espaço de largura.",
+    "filter_ignore": true
+  },
+  {
+    "id": "tg_blast",
+    "name": "Explosão {VAL}",
+    "description": "Ataques feitos com esta arma afetam personagens dentro de um raio de {VAL} espaços, a partir de um ponto dentro do <b>Alcance</b> e da linha de visão. Cobertura e linha de visão são calculadas com base no centro da <b>Explosão</b>, em vez da posição do atacante.",
+    "filter_ignore": true
+  },
+  {
+    "id": "tg_burst",
+    "name": "Emanação {VAL}",
+    "description": "Ataques feitos com esta arma afetam personagens dentro de um raio de {VAL} espaços, centrados e incluindo o espaço ocupado pelo usuário (ou alvo). Se a <b>Emanação</b> for um ataque, o usuário ou alvo não é afetado pelo ataque, a menos que especificado. Cobertura e linha de visão são calculadas a partir do personagem. Se um efeito de <b>Emanação</b> for contínuo, ele se move com o personagem em seu centro.",
+    "filter_ignore": true
+  },
+  {
+    "id": "tg_accurate",
+    "name": "Preciso",
+    "description": "Ataques feitos com esta arma recebem +1 de Precisão."
+  },
+  {
+    "id": "tg_arcing",
+    "name": "Arco",
+    "description": "Esta arma pode ser disparada sobre obstáculos, geralmente lançando um projétil em um <b>Arco</b>. Ataques feitos com esta arma não exigem linha de visão, desde que seja possível traçar um caminho para o alvo; no entanto, eles ainda são afetados pela cobertura."
+  },
+  {
+    "id": "tg_ap",
+    "name": "Perfurante (PF)",
+    "description": "O <b>Dano</b> causado por esta arma ignora <b>Armadura</b>."
+  },
+  {
+    "id": "tg_inaccurate",
+    "name": "Impreciso",
+    "description": "Ataques feitos com esta arma recebem +1 de dificuldade."
+  },
+  {
+    "id": "tg_knockback",
+    "name": "Repulsão {VAL}",
+    "description": "Em um acerto, o usuário pode escolher repulsar seu alvo {VAL} espaços em uma <b>Linha</b> reta diretamente para longe do ponto de origem (por exemplo, o mecha atacante ou o centro de uma <b>Explosão</b>). Múltiplos efeitos de <b>Repulsão</b> se acumulam. Isso significa que um ataque feito com uma arma com <b>Repulsão</b> 1 e um talento que concede <b>Repulsão</b> 1 conta como tendo <b>Repulsão</b> 2."
+  },
+  {
+    "id": "tg_loading",
+    "name": "Recarga",
+    "description": "Esta arma deve ser recarregada após cada uso. Mechas podem <b>Recarregar</b> com a ação <b>Estabilizar</b> e alguns Sistemas."
+  },
+  {
+    "id": "tg_ordnance",
+    "name": "Artilharia",
+    "description": "Esta arma só pode ser disparada antes que o usuário se mova ou realize qualquer outra ação em seu turno, exceto Protocolos. O usuário ainda pode agir e se mover normalmente após atacar. Adicionalmente, por causa de seu <b>Tamanho</b>, esta arma não pode ser usada contra alvos em engajamento com o mecha do usuário, e não pode ser usada para <b>Retaliar</b>."
+  },
+  {
+    "id": "tg_overkill",
+    "name": "Exagero",
+    "description": "Ao rolar o dano com esta arma, qualquer dado de dano que cair em 1 faz com que o atacante receba 1 Calor e, em seguida, seja rolado novamente. 1s adicionais continuam a desencadear este efeito."
+  },
+  {
+    "id": "tg_overshield",
+    "name": "Blindagem",
+    "description": "Este sistema fornece PV que desaparecem no final da cena ou quando uma condição especificada é atendida. O usuário retém apenas o maior valor de <b>Blindagem</b> aplicado – ele não se acumula. Por exemplo, se um sistema fornecer <b>Blindagem</b> 5 e o usuário ganhar outro efeito que forneça <b>Blindagem</b> 7, ele terá <b>Blindagem</b> 7. O <b>Dano</b> é causado primeiro à <b>Blindagem</b>, depois aos PV. A <b>Blindagem</b> pode levar um personagem além de seus PV máximos. Ele não pode se beneficiar de cura, mas, de resto, se beneficia normalmente de qualquer coisa que afete PV e <b>Dano</b> (ou seja, redução, <b>Armadura</b>, etc.)."
+  },
+  {
+    "id": "tg_reliable",
+    "name": "Confiável {VAL}",
+    "description": "Esta arma tem algum grau de autocorreção ou é simplesmente poderosa o suficiente para causar <b>Dano</b> mesmo com um golpe de raspão. Ela sempre causa {VAL} de <b>Dano</b>, mesmo que erre o alvo ou role menos <b>Dano</b>. O <b>Dano</b> <b>Confiável</b> herda outras tags (como PF) e o tipo de <b>Dano</b> base, mas não tags que exigem um acerto, como Repelir."
+  },
+  {
+    "id": "tg_seeking",
+    "name": "Guiada",
+    "description": "Esta arma tem uma forma limitada de autoguiagem e propulsão interna, permitindo que siga caminhos complicados até seus alvos. Desde que seja possível traçar um caminho para seu alvo, esta arma ignora cobertura e não requer linha de visão."
+  },
+  {
+    "id": "tg_smart",
+    "name": "Inteligente",
+    "description": "Esta arma possui sistemas de autoguiagem, projéteis autopropelidos ou até munição nanorrobótica. Esses sistemas são eficazes o suficiente para que seus ataques não possam ser simplesmente esquivados – eles devem ser embaralhados ou Bloqueados. Por causa disso, todos os ataques com esta arma – incluindo ataques corpo a corpo e à distância – usam a <b>Defesa-E</b> do alvo em vez da <b>Evasão</b>. Alvos sem <b>Defesa-E</b> contam como tendo <b>8 de Defesa-E</b>."
+  },
+  {
+    "id": "tg_threat",
+    "name": "Ameaça {VAL}",
+    "description": "Esta arma pode ser usada para fazer ataques de <b>Retaliar</b> dentro de {VAL} espaços. Se for uma arma corpo a corpo, pode ser usada para fazer ataques corpo a corpo dentro de {VAL} espaços."
+  },
+  {
+    "id": "tg_thrown",
+    "name": "Arremessável {VAL}",
+    "description": "Esta arma corpo a corpo pode ser arremessada em alvos dentro de {VAL} espaços. Ataques de arremesso seguem as regras para ataques corpo a corpo, mas são afetados pela cobertura; adicionalmente, uma arma arremessada para em um espaço adjacente ao seu alvo e deve ser recuperada como uma <b>Ação Livre</b> enquanto adjacente a essa arma antes que possa ser usada novamente."
+  },
+  {
+    "id": "tg_turn",
+    "name": "{VAL}/Turno",
+    "description": "Este sistema, característica ou <b>Reação</b> pode ser usado {VAL} vezes em qualquer turno."
+  },
+  {
+    "id": "tg_round",
+    "name": "{VAL}/Rodada",
+    "description": "Este sistema, característica ou <b>Reação</b> pode ser usado {VAL} vezes entre o início do turno do usuário e o início de seu próximo turno."
+  },
+  {
+    "id": "tg_ai",
+    "name": "IA",
+    "description": "Um mecha só pode ter um sistema com esta tag instalado por vez. Alguns Sistemas de IA concedem a tag IA ao mecha. Um mecha com a tag IA tem uma unidade PNH ou COMP/CON instalada que pode agir de forma um tanto autônoma. Um piloto pode optar por entregar os controles à sua IA ou retomar o controle como um protocolo. Seu mecha ganha seu próprio conjunto de ações e reações quando controlado por uma IA, mas o piloto não pode realizar ações ou reações com ele até o início de seu próximo turno. IAs não podem se beneficiar de talentos e têm uma pequena chance de entrar em cascata quando sofrem <b>Dano de Estrutura</b> ou de <b>Estresse</b>."
+  },
+  {
+    "id": "tg_danger_zone",
+    "name": "ZONA DE PERIGO",
+    "description": "Este sistema, talento ou arma só pode ser usado se o usuário estiver na <b>Zona de Perigo</b> (<b>Calor</b> igual a pelo menos metade de sua <b>Cap. de Calor</b>)."
+  },
+  {
+    "id": "tg_deployable",
+    "name": "Posicionável",
+    "description": "Este sistema é um objeto que pode ser posicionado no campo. A menos que especificado de outra forma, pode ser posicionado em um espaço adjacente, livre e válido como uma  <b>Ação Rápida</b>, e tem 5 de <b>Evasão</b> e 10 PV por <b>Tamanho</b>."
+  },
+  {
+    "id": "tg_drone",
+    "name": "Drone",
+    "description": "Esta é uma unidade autopropelida e semiautônoma com inteligência rudimentar. A menos que especificado de outra forma, <b>Drones</b> são personagens de <b>Tamanho 1/2</b> que são aliados do usuário e têm <b>Evasão</b> 10, 5 PV e 0 de <b>Armadura</b>. Para serem usados, devem ser implantados em um espaço livre e válido dentro do <b>Alcance</b> dos <b>Sensores</b> e na linha de visão, tipicamente como uma  <b>Ação Rápida</b>. Uma vez implantados, eles podem ser recolhidos com a mesma ação usada para implantá-los ( <b>Ação Rápida</b> ou completa, etc.), reunindo-se com seu mecha. Por padrão, <b>Drones</b> não podem realizar ações ou se mover; se tiverem ações ou movimento, eles agem no turno de seu usuário. Eles se beneficiam de cobertura e outras defesas como de costume, e fazem todos os testes de perícia e salvamentos de mecha com +0. Se um Drone chegar a 0 PV, ele é destruído e deve ser reparado antes que possa ser usado novamente – como qualquer sistema. Desde que um Drone não tenha sido destruído, ele é restaurado aos PV máximos quando o usuário descansa ou realiza um Reparo COMPLETO. <b>Drones</b> implantados persistem pelo resto da cena, até serem destruídos, ou até que seja especificado de outra forma."
+  },
+  {
+    "id": "tg_full_action",
+    "name": "Ação Completa",
+    "description": "Este sistema requer uma <b>Ação Completa</b> para Ativar."
+  },
+  {
+    "id": "tg_grenade",
+    "name": "Granada",
+    "description": "Como uma  <b>Ação Rápida</b>, este explosivo ou outro dispositivo pode ser arremessado para um espaço dentro da linha de visão e do <b>Alcance</b> especificado."
+  },
+  {
+    "id": "tg_heat_self",
+    "name": "Calor {VAL} (Próprio)",
+    "description": "Imediatamente após usar esta arma ou sistema, o usuário sofre {VAL} de <b>Calor</b>."
+  },
+  {
+    "id": "tg_limited",
+    "name": "Limitado {VAL}",
+    "description": "Esta arma ou sistema só pode ser usado {VAL} vezes antes de precisar de um Reparo Completo. Alguns Sistemas Limitados, como Granadas, descrevem esses usos como '<b>Cargas</b>'. Para usar o sistema, o usuário gasta uma carga."
+  },
+  {
+    "id": "tg_mine",
+    "name": "Mina",
+    "description": "Como uma  <b>Ação Rápida</b>, este dispositivo pode ser plantado em um espaço adjacente, livre e válido em qualquer superfície, mas não adjacente a outras minas. Após a implantação, ela se arma no final do turno do personagem que a implantou e – a menos que especificado de outra forma – é acionada quando qualquer personagem entra em um espaço adjacente. Personagens que saem de um espaço adjacente não acionarão uma mina. Uma vez acionada, uma mina cria um ataque de <b>Emanação</b> a partir do espaço em que foi colocada. Minas dentro dos <b>Sensores</b> de um personagem podem ser detectadas com um teste de Sistemas bem-sucedido como uma  <b>Ação Rápida</b>, caso contrário, elas ficam ESCONDIDAS e não podem ser alvo. Minas detectadas podem ser desarmadas de espaços adjacentes com um teste de Sistemas bem-sucedido como uma  <b>Ação Rápida</b>; a tentativa ocorre antes da detonação da mina e, em uma falha, a mina detona normalmente."
+  },
+  {
+    "id": "tg_mod",
+    "name": "Modificação",
+    "description": "Esta modificação pode ser aplicada a uma arma. Cada arma só pode ter uma Modificação, e não pode ter mais de uma da mesma Modificação. As modificações são aplicadas quando o usuário constrói seu mecha ou durante um Reparo COMPLETO."
+  },
+  {
+    "id": "tg_protocol",
+    "name": "Protocolo",
+    "description": "Este sistema pode ser ativado como uma <b>Ação Livre</b>, mas apenas no início do turno do usuário. Outra ação pode ser necessária para desativá-lo."
+  },
+  {
+    "id": "tg_quick_action",
+    "name": "Ação Rápida",
+    "description": "Este sistema requer uma  <b>Ação Rápida</b> para Ativar."
+  },
+  {
+    "id": "tg_reaction",
+    "name": "Reação",
+    "description": "Este sistema pode ser ativado como uma <b>Reação</b>."
+  },
+  {
+    "id": "tg_shield",
+    "name": "Escudo",
+    "description": "Este sistema é um escudo de energia de algum tipo."
+  },
+  {
+    "id": "tg_unique",
+    "name": "Único",
+    "description": "Esta arma ou sistema não pode ser duplicado – cada personagem só pode ter uma cópia dele instalada por vez."
+  },
+  {
+    "id": "tg_archaic",
+    "name": "Arcaica",
+    "description": "Esta arma é antiquada e não pode ferir mechas."
+  },
+  {
+    "id": "tg_personal_armor",
+    "name": "Armadura Pessoal",
+    "description": "Este equipamento oferece proteção em combate, mas é óbvio para os observadores e geralmente não pode ser <b>Escondido</b>. Apenas uma peça de <b>Armadura</b> Pessoal pode ser usada por vez. Colocar a <b>Armadura</b> Pessoal leva de 10 a 20 minutos, e ao usá-la, os pilotos têm mobilidade e destreza restritas. Ninguém usa <b>Armadura</b> a menos que espere entrar em uma zona de guerra."
+  },
+  {
+    "id": "tg_pilot_weapon",
+    "name": "Arma de Piloto",
+    "description": "Em missões, os pilotos podem levar até duas armas. Todas as armas de piloto são de escala de piloto e não podem ser usadas por mechas."
+  },
+  {
+    "id": "tg_gear",
+    "name": "Equipamento",
+    "description": "Esta é uma ferramenta, peça de equipamento ou outro item. Os pilotos podem ter até três destes por vez."
+  },
+  {
+    "id": "tg_sidearm",
+    "name": "Arma Secundária",
+    "description": "Esta arma pode ser usada para <b>Lutar</b> como uma  <b>Ação Rápida</b> em vez de uma <b>Ação Completa</b>."
+  },
+  {
+    "id": "tg_invade",
+    "name": "Invadir",
+    "description": "Este sistema fornece opções adicionais para a Ação Rápida de Programar <b>Invadir</b>."
+  },
+  {
+    "id": "tg_quick_tech",
+    "name": "Programar Rápido",
+    "description": "Esta tecnologia pode ser usada como uma Ação de <b>Programar Rápido</b>."
+  },
+  {
+    "id": "tg_full_tech",
+    "name": "Programar Completo",
+    "description": "Esta tecnologia pode ser usada como uma Ação de <b>Programar Completo</b>."
+  },
+  {
+    "id": "tg_free_action",
+    "name": "Ação Livre",
+    "description": "Personagens podem realizar ações livres a qualquer momento durante seu turno, e elas não contam para o número de ações rápidas ou completas que realizam. Elas também podem ser usadas para realizar ações mais de uma vez por turno.",
+    "filter_ignore": true
+  },
+  {
+    "id": "tg_range",
+    "name": "Alcance ({VAL})",
+    "description": "Este sistema pode ser ativado a um <b>Alcance</b> de {VAL} espaços.",
+    "filter_ignore": true
+  },
+  {
+    "id": "tg_modded",
+    "name": "Modificada",
+    "description": "Esta arma foi equipada com uma modificação de arma."
+  },
+  {
+    "id": "tg_resistance",
+    "name": "Resistência",
+    "description": "Reduz pela metade todo o <b>Dano</b> de uma fonte à qual você tem <b>Resistência</b>."
+  },
+  {
+    "id": "tg_exotic",
+    "name": "Equipamento Exótico",
+    "description": "Equipamento Exótico é uma tag geral para equipamentos que existem fora do sistema de licenciamento tradicional.",
+    "filter_ignore": true
+  },
+  {
+    "id": "tg_recharge",
+    "name": "Recarregar {VAL}+",
+    "description": "Uma vez que este sistema ou arma tenha sido usado, ele não pode ser usado novamente até ser recarregado. No início do turno deste PNJ, role 1d6: se o resultado for igual ou maior que {VAL}, o equipamento pode ser usado novamente. Apenas uma rolagem é necessária para cada PNJ, mesmo que um PNJ tenha múltiplos Sistemas ou armas com <b>Recarga</b>. Se este PNJ tiver dois Sistemas de <b>Recarga</b> com números-alvo de 4+ e 5+, uma rolagem de 5 <b>Recarregará</b> ambos.",
+    "filter_ignore": true
+  },
+  {
+    "id": "tg_unlimited",
+    "name": "ILimitado",
+    "description": "Esta habilidade pode ser usada qualquer número de vezes por rodada.",
+    "filter_ignore": true
+  },
+  {
+    "id": "tg_indestructible",
+    "name": "Indestrutível",
+    "description": "Este equipamento não pode ser marcado como Destruído.",
+    "filter_ignore": true
+  },
+  {
+    "id": "tg_invulnerable",
+    "name": "Invulnerável",
+    "description": "Este equipamento é imune a todos os danos.",
+    "filter_ignore": true
+  },
+  {
+    "id": "tg_invisible",
+    "name": "INVISÍVEL",
+    "description": "Esta unidade é <b>Invisível</b>.",
+    "filter_ignore": true
+  },
+  {
+    "id": "tg_resistall",
+    "name": "Resistência (Tudo)",
+    "description": "Esta unidade tem <b>Resistência</b> a todos os tipos de <b>Dano</b>.",
+    "filter_ignore": true
+  },
+  {
+    "id": "tg_set_max_uses",
+    "name": "Definir Usos Máximos",
+    "description": "Permite ao jogador definir o número máximo de usos para este equipamento.",
+    "hidden": true
+  },
+  {
+    "id": "tg_set_damage_type",
+    "name": "Definir Tipo de Dano",
+    "description": "Permite ao jogador definir o tipo de <b>Dano</b> para este equipamento.",
+    "hidden": true
+  },
+  {
+    "id": "tg_set_damage_value",
+    "name": "Definir Valor do Dano",
+    "description": "Permite ao jogador definir o valor do <b>Dano</b> para este equipamento.",
+    "hidden": true
+  },
+  {
+    "id": "tg_no_cascade",
+    "name": "Previne Cascata",
+    "description": "Proíbe um sistema de IA de ser reconhecido como um alvo válido para Cascata.",
+    "hidden": true
+  }
+]

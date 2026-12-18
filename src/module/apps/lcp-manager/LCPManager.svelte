@@ -126,7 +126,10 @@
       if (!importing && !importingMany) importingLcp = null;
     }, 1000);
 
-    if (cp.manifest.name === "Lancer Core Book Data" && cp.manifest.author === "Massif Press") {
+    if (
+      (cp.manifest.name === "Dados do Livro Básico do Lancer" || cp.manifest.name === "Lancer Core Book Data") &&
+      cp.manifest.author === "Massif Press"
+    ) {
       await game.settings.set(game.system.id, LANCER.setting_core_data, cp.manifest.version);
     }
     updateLcpIndex(manifest);

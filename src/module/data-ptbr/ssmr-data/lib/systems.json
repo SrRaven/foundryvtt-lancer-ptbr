@@ -1,0 +1,91 @@
+[
+  {
+    "id": "ms_exo_kinesthetic_suit_upgrade",
+    "name": "Atualização do traje cinestésico",
+    "type": "System",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_reaction"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "source": "EXOTIC",
+    "effect": "Você ganha a reação de Consciência Espacial",
+    "description": "<p><em>&ldquo;Eu escolhi a vida.&rdquo;<br>&ldquo;Escute, o fato é que você&rsquo;não. Quantas vezes devemos passar por isso? Que fique registrado, o culpado é incompatível e implacável. Suas ações violam contrato; por meio deste, o SSC retém os direitos e autoridade para aplicar todas as ações punitivas que achar adequadas&rdquo;<br>&ldquo;Eu escolhi a vida&rdquo;<br>&ldquo;Você não escolheu. Isso é um fato. Por favor, leve este embora. Eles enfrentarão descomissionamento pela manhã pelos crimes de extinção antecipada de ativos biológicos do SSC em campo. O sujeito notou que foi compelido pela intenção de outra pessoa; registre isso para investigação posterior pelos novos ativos de segurança extraestelares.&rdquo;<br>&ldquo;Eu escolho a vida!&rdquo;<br>&ldquo;Sim, e o amanhã escolheu a morte.&rdquo;<br> &ndash; um trecho do interrogatório do cantor </em></p> <p>Um aparelho cibernético ancorado por punção lombar, a atualização do traje cinestésico é um substituto neurológico completo. Após a instalação, o aparelho se ancora na medula espinhal, na máquina de amarrar e na biologia e permite ao usuário abrir mão de cotas cognitivas, relacionadas à manutenção da homeostase biológica. Ele atua como um processador temporal duplo que concede ao usuário a capacidade de concentrar o excesso de cognição em uma grande variedade de tarefas. Nos últimos anos, o SSC explorou o aprimoramento da consciência cinestésica, especificamente para pilotos mecânicos espaciais.</p>",
+    "actions": [
+      {
+        "name": "Consciência Espacial",
+        "activation": "Reaction",
+        "frequency": "1/round",
+        "trigger": "Um personagem termina um movimento adjacente a você.",
+        "detail": "Você pode impulsionar, ignorando as reações e o envolvimento. Depois de fazer isso, os ataques contra você recebem +1 de dificuldade até o final do seu próximo turno."
+      }
+    ],
+    "license_id": ""
+  },
+  {
+    "id": "ms_exo_emi_theater",
+    "name": "Teatro Emi",
+    "type": "System",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 1
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 4
+      },
+      {
+        "id": "tg_exotic"
+      },
+      {
+        "id": "tg_quick_action"
+      }
+    ],
+    "source": "EXOTIC",
+    "effect": "Escolha um mecanismo destruído na linha de visão. Ele é imediatamente restaurado como um NPC Grunt aliado com 5 Sobre-escudo e depois recebe todo o Calor como dano de energia. O alvo perde todos os outros modelos que tinha anteriormente, mas mantém todos os outros recursos, incluindo a recuperação de todas as armas e sistemas destruídos. O alvo ganha seu próprio turno a cada rodada a partir desta rodada e pode realizar todas as ações disponíveis para um NPC normal. No final da cena, o alvo é destruído e vira um destroço.",
+    "description": "<p><em>\"Um exército de mortos. Deixe H0RUS se alimentar disso, vazar a história pela omninet, ver o que morde - Oni não cobiçará mais egoisticamente seus segredos.\" <br>– Um burocrata constelar de Arushan </em></p> <p>O “teatro espiritual”, como é frequentemente referido, foi descoberto em [REMOVIDO], assim como o piloto chamado Oni, que anteriormente se pensava ter desaparecido durante a implantação. Após a recuperação, Oni foi considerado funcionalmente extinto e foi descartado. Foi determinado, no entanto, que os seus componentes mecânicos não partilhavam quaisquer ancestrais identificáveis ​​com tecnologias conhecidas da União. Os testes de campo implicaram que o objetivo do Teatro Emi era empregar táticas de emboscada necromântica em complicações de guerra em massa; no entanto, registros discerníveis de seu uso pelo mecha de Oni foram [REDIGIDOS]. Empregado pela primeira vez na Asset Rebellion na 14ª crono-cadeia operacional de Kibo, o sistema provou ser mais eficaz quando usado em sequência com bombardeios orbitais de morte cinética. O sistema projeta uma onda de subjetividade para-ressonante de área ampla que pode reanimar massas não biológicas funcionalmente destruídas, permitindo que sejam usadas e descartadas uma última vez. Embora não seja amplamente adotado em todo o Constellar, o Emi Theatre tem sido usado nas operações mais ilícitas realizadas pelo Constellar Midnights do SSC.</p>",
+    "license_id": ""
+  },
+  {
+    "id": "ms_exo_upgraded_network_array",
+    "name": "Matriz de rede atualizada",
+    "type": "System",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_exotic"
+      },
+      {
+        "id": "tg_free_action"
+      }
+    ],
+    "source": "EXOTIC",
+    "effect": "1/cena, escolha um personagem aliado. Até o final do seu próximo turno, você pode usar os sistemas deles no lugar dos seus para fins de verificações e salvamentos, e realizar ações técnicas usando os sensores deles, desenhando linha de visão a partir da posição deles.",
+    "description": "<p><em>\"Este é o lugar? Você tem certeza de que Pettenouk disse que estava aqui?\"</em></p> <p><em>\"Sim, tenho certeza. A propósito, mude para o nível atmosférico dois. Como você sabe, o ar aqui em Kibo é nocivo para nós. Sem os ajustes adequados, você entrará em coma em horas... Shou! Droga, alguém chame Shou, ele se foi e desmaiou. Faça as malas, equipe, vamos começar de novo amanhã.”</em></p> <p><em>“Bass Harbor, senhora, estou pegando vários corpos se aproximando de nossa posição do sopé do nordeste.”</em></p> <p><em>“Ah, estou lendo, entendi em alto e bom som. Droga, adoro fazer essas missões para aqueles sapos do SSC. empresa.”</em></p>",
+    "license_id": ""
+  },
+  {
+    "id": "ms_exo_mist_feathers",
+    "name": "Penas de névoa",
+    "type": "System",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_quick_action"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "source": "EXOTIC",
+    "effect": "<p>1/cena, quando ativado, você ganha os seguintes efeitos até o final do seu próximo turno:</p> <ul> <li>Seu mecha é considerado pairando</li> <li>Você pode aumentar como uma ação livre, 1/turno.</li> <li>Quando estiver invisível ou se beneficiando de cobertura no final do seu turno, você pode escolher ficar oculto sem realizar uma ação</li> </ul>",
+    "description": "<p><em>\"Você já se perguntou como a névoa voa? ... Hmm, tudo bem. Bem, eu faço isso todos os dias. Eu a invejo. Ela se curva infinitamente com junções de vapor efervescente e nu. Eu não estou sonhando - pare, não seja como a vovó - suas mãos sempre foram tão pressionadas e firmes. Você vê - eu quero voar - voar tão alto que a névoa fica com ciúmes. Pense nisso, e se eu pudesse trazer você também? As coisas seriam melhores para o nós dois. Melhor do que cultivar essas terras dia após dia, ridicularizado pela névoa. Eu prometo que um dia vou criar penas de névoa e ser a rainha da cordilheira Kimawense. Você está prestando atenção? Eu sei que você está aí... Dá um tempo, certo? cree---pe---”</em><br><em>“</em><em>Solo escarlate, semeado em tons carmesim.”</em></p> <p>Extensões efervescentes e infinitas. O Mist Feather é um aparelho flutuante licenciado especializado, projetado especificamente para atmosferas finas. O sistema de voo – se é que se pode chamar assim – não é uma simples manipulação aeronáutica. Desenhadas pelo ilustre artesão Ololade Omatanwa, as Penas da Névoa na verdade não voam; em vez disso, induzem ligações moleculares forçadas entre triliões e triliões de partículas atmosféricas. Em vez disso, esse processo de ligação puxa, em vez de impulsionar, o usuário para frente, pois a cada ligação molecular o usuário é puxado um milionésimo de polegada. Quando alimentado por reatores de núcleo frio, a produção do Mist Feather é multiplicada exponencialmente, permitindo que os mechas pairem indefinidamente em ambientes sem vácuo.</p>",
+    "license_id": ""
+  }
+]

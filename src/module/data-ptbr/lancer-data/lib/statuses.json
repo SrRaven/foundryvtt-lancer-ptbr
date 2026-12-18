@@ -1,0 +1,111 @@
+[
+  {
+    "name": "ZONA DE PERIGO",
+    "icon": "danger-zone",
+    "type": "Status",
+    "terse": "Nível de <b>Calor</b> em metade da capacidade ou mais.",
+    "exclusive": "Mech",
+    "effects": "Um personagem está na <b>ZONA DE PERIGO</b> quando metade ou mais da metade do seu calor está preenchido. Ele está sobrecarregado de calor, o que permite alguns ataques, talentos e efeitos."
+  },
+  {
+    "name": "CAÍDOS E APAGADOS",
+    "icon": "downandout",
+    "type": "Status",
+    "terse": "Piloto está inconsciente; qualquer dano adicional o mata.",
+    "exclusive": "Pilot",
+    "effects": "Um piloto <b>CAÍDO E APAGADO</b> está inconsciente e <b>ATORDOADO</b> — se sofrer mais dano, ele morrerá. Ele recupera a consciência e metade dos PV quando descansa."
+  },
+  {
+    "name": "ENGAJADO",
+    "icon": "engaged",
+    "type": "Status",
+    "terse": "Ataques à distância feitos por este personagem recebem <b>+1 de Dificuldade</b>. Todo movimento adicional é perdido se <b>ENGAJADO</b> por um alvo de <b>Tamanho</b> igual ou maior.",
+    "effects": "Se um personagem se mover e ficar adjacente a um personagem hostil, ambos recebem o estado <b>ENGAJADO</b> enquanto permanecerem adjacentes um ao outro. Ataques à distância feitos por um personagem <b>ENGAJADO</b> sofrem <b>+1 de Dificuldade</b>. Além disso, personagens que fiquem <b>ENGAJADOS</b> com alvos de Tamanho igual ou maior durante o curso de um movimento param imediatamente de se mover e perdem qualquer movimento não utilizado."
+  },
+  {
+    "name": "EXPOSTO",
+    "icon": "exposed",
+    "type": "Status",
+    "terse": "Todo o <b>Dano Cinético, Explosivo ou Energético</b> recebido por este personagem é dobrado.",
+    "exclusive": "Mech",
+    "effects": "Os personagens ficam EXPOSTOS quando lidam com o acúmulo de calor descontrolado – sua armadura é enfraquecida pelo superaquecimento, suas aberturas de ventilação estão abertas e suas armas estão girando, fornecendo muitos pontos fracos. Todo dano cinético, explosivo ou energético sofrido por personagens EXPOSTOS é duplicado, antes de aplicar qualquer redução. Um mecha pode eliminar EXPOSTO executando a ação ESTABILIZAR."
+  },
+  {
+    "name": "ESCONDIDO",
+    "icon": "hidden",
+    "type": "Status",
+    "terse": "Este personagem não pode ser alvo de ataques ou ações hostis, não causa engajamento e inimigos só conhecem sua localização aproximada.",
+    "effects": "Um personagem <b>ESCONDIDO</b> não pode ser alvo de ataques ou ações hostis, não causa engajamento e os inimigos só sabem sua localização aproximada. Atacar, forçar testes de resistência, usar reações, <b>IMPULSIONAR</b> e perder cobertura removem o estado <b>ESCONDIDO</b> após serem resolvidos. É possível encontrar alguém <b>ESCONDIDO</b> com a ação <b>PROCURAR</b>."
+  },
+  {
+    "name": "INVISÍVEL",
+    "icon": "invisible",
+    "type": "Status",
+    "terse": "Todos os ataques contra personagens <b>INVISÍVEIS</b> têm 50% de chance de errar antes de uma rolagem de ataque. Personagens <b>INVISÍVEIS</b> podem sempre <b>ESCONDER-SE</b>, mesmo sem cobertura.",
+    "effects": "Todos os ataques feitos contra um personagem <b>INVISÍVEL</b>, independentemente do tipo, têm 50% de chance de errar por completo, antes mesmo de ser feita a rolagem de ataque. Role um dado ou jogue uma moeda para determinar se o ataque erra. Além disso, um personagem <b>INVISÍVEL</b> sempre pode <b>ESCONDER-SE</b>, mesmo sem cobertura."
+  },
+  {
+    "name": "PROSTRADO",
+    "icon": "prone",
+    "type": "Status",
+    "terse": "Ataques contra alvos <b>PROSTRADOS</b> recebem <b>+1 de Precisão</b>. Personagens <b>PROSTRADOS</b> são <b>LENTOS</b> e contam como se movendo em <b>Terreno Difícil</b>.",
+    "effects": "Ataques contra um alvo <b>PROSTRADO</b> recebem <b>+1 de Precisão</b>. Além disso, um personagem <b>PROSTRADO</b> fica <b>LENTO</b> e é considerado como se estivesse se movendo em terreno difícil. Um personagem pode remover o estado <b>PROSTRADO</b> levantando-se em vez de realizar sua movimentação padrão, a menos que esteja <b>IMOBILIZADO</b>. Levantar não é considerado uma movimentação, portanto, não aciona <b>RETALIAR</b> ou outros efeitos."
+  },
+  {
+    "name": "Desligar",
+    "icon": "shut-down",
+    "type": "Status",
+    "terse": "Enquanto DESLIGADO, mechas são <b>ATORDOADOS</b> indefinidamente.",
+    "exclusive": "Mech",
+    "effects": "Quando um mecha está <b>DESLIGADO</b>:<br>• Todo o calor é dissipado e o estado <b>EXPOSTO</b> é removido;<br>• Qualquer PNH em cascata é estabilizada e não está mais em cascata;<br>•Quaisquer estados e condições afetando o mecha causados por ações de programar, como <b>TRAVAR MIRA</b>, terminam imediatamente.<br>Um mecha <b>DESLIGADO</b> tem <b>IMUNIDADE</b> a todas as ações de programar e ataques tecnológicos, incluindo aquelas de personagens aliados. Enquanto está <b>DESLIGADO</b>, um mecha está indefinidamente <b>ATORDOADO</b>. Nada pode impedir esta condição, e ela permanece até que o mecha deixe de estar <b>DESLIGADO</b>."
+  },
+  {
+    "name": "IMOBILIZADO",
+    "icon": "immobilized",
+    "type": "Condition",
+    "terse": "Personagens <b>IMOBILIZADOS</b> não podem fazer nenhum movimento voluntário.",
+    "effects": "Um personagem <b>IMOBILIZADO</b> não pode fazer nenhum movimento voluntário, embora movimentos involuntários não sejam afetados."
+  },
+  {
+    "name": "IMPEDIDO",
+    "icon": "impaired",
+    "type": "Condition",
+    "terse": "Personagens <b>IMPEDIDOS</b> recebem <b>+1 de Dificuldade</b> em todos os ataques, salvamentos e testes de perícia.",
+    "effects": "Personagens <b>IMPEDIDOS</b> recebem <b>+1 de Dificuldade</b> em todos os ataques, salvamentos e testes de perícia."
+  },
+  {
+    "name": "BLOQUEADO",
+    "icon": "jammed",
+    "type": "Condition",
+    "terse": "Personagens BLOQUEADOS não podem usar comunicações, fazer ataques que não sejam ATAQUE IMPROVISADO, AGARRAR e EMPURRAR, reagir ou realizar ou se beneficiar de ações tecnológicas",
+    "effects": "Um personagem <b>BLOQUEADO</b> não pode::<br>•Usar comunicação para falar com outros personagens;<br>•Fazer ataques, exceto <b>IMPROVISAR ATAQUE</b>, <b>AGARRAR</b> e <b>EMPURRAR</b>;<br>•Usar reações nem usar ou se beneficiar de ações de programar."
+  },
+  {
+    "name": "Travar Mira",
+    "icon": "lock-on",
+    "type": "Condition",
+    "terse": "Personagens hostis podem consumir <b>TRAVADO EM MIRA</b> para <b>+1 de Precisão</b> em seu próximo ataque contra este personagem.",
+    "effects": "Personagens hostis podem optar por consumir a condição <b>TRAVADO EM MIRA</b> de um personagem em troca de <b>+1 de Precisão</b> em seu próximo ataque contra esse personagem.<br><b>TRAVADO EM MIRA</b> também é necessário para usar alguns talentos e sistemas."
+  },
+  {
+    "name": "DILACERADO",
+    "icon": "shredded",
+    "type": "Condition",
+    "terse": "Personagens <b>DILACERADOS</b> não se beneficiam de <b>ARMADURA</b> ou <b>RESISTÊNCIA</b>.",
+    "effects": "Um personagem <b>DILACERADO</b> não se beneficia de <b>ARMADURA</b> ou <b>RESISTÊNCIA</b>."
+  },
+  {
+    "name": "LENTO",
+    "icon": "slow",
+    "type": "Condition",
+    "terse": "Este personagem não pode <b>IMPULSIONAR</b> ou fazer quaisquer movimentos especiais concedidos por talentos, sistemas ou armas.",
+    "effects": "Um personagem <b>LENTO</b> só pode fazer o movimento padrão na sua vez e não pode <b>IMPULSIONAR</b> nem realizar movimentos especiais concedidos por talentos, sistemas ou armas."
+  },
+  {
+    "name": "ATORDOADO",
+    "icon": "stunned",
+    "type": "Condition",
+    "terse": "Mechas <b>ATORDOADOS</b> não podem <b>SOBRECARREGAR</b>, mover-se ou realizar quaisquer ações.",
+    "effects": "Um mecha <b>ATORDOADO</b> não pode <b>SOBRECARREGAR</b>, se mover ou usar qualquer ação, incluindo ações livres e reações. Pilotos ainda podem <b>MONTAR</b>, <b>DESMONTAR</b> ou <b>EJETAR</b> de um mecha <b>ATORDOADO</b> e podem usar ações normalmente.<br>SUm mecha <b>ATORDOADO</b> tem um máximo de 5 de EVASÃO e automaticamente falha em todos os testes e salvamentos de Casco e Agilidade."
+  }
+]

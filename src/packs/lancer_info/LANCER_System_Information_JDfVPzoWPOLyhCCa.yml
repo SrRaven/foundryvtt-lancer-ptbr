@@ -1,8 +1,9 @@
-name: LANCER System Information
+# Translated to pt-BR
+name: Informações do Sistema LANCER
 _id: JDfVPzoWPOLyhCCa
 pages:
   - sort: 0
-    name: Migrating from Earlier Versions
+    name: Migrando de Versões Anteriores
     type: text
     _id: gotpldNfOwLxauXi
     title:
@@ -11,60 +12,19 @@ pages:
     image: {}
     text:
       format: 1
-      content: >-
-        <div class="desc-text"><p><span class="horus--subtle"
-        style="white-space:pre">      WELCOME, LANCER. </span></p> <p><span
-        class="horus--subtle" style="white-space:pre"> PLEASE STAND BY WHILE WE
-        MAKE SOME CHANGES.</span></p> <p><span class="horus--subtle"
-        style="white-space:pre">               (this won't hurt a bit)
-        </span></p></div>
-
+      content: |-
+        <div class="desc-text"><p><span class="horus--subtle" style="white-space:pre">      BEM-VINDO, LANCER. </span></p> <p><span class="horus--subtle" style="white-space:pre"> AGUARDE ENQUANTO FAZEMOS ALGUMAS ALTERAÇÕES.</span></p> <p><span class="horus--subtle" style="white-space:pre">               (isso não vai doer nada) </span></p></div>
         <p></p>
-
-        <p>If this journal popped up automatically, migration of Actors, Items,
-        Scenes, and Tokens is ongoing in the background.</p>
-
+        <p>Se este diário apareceu automaticamente, a migração de Atores, Itens, Cenas e Tokens está em andamento em segundo plano.</p>
         <p></p>
-
-        <p><strong>DO NOT LOG OFF OR CLOSE THE GAME WHILE MIGRATIONS ARE IN
-        PROGRESS!</strong></p>
-
+        <p><strong>NÃO SAIA DA CONTA NEM FECHE O JOGO ENQUANTO AS MIGRAÇÕES ESTIVEREM EM ANDAMENTO!</strong></p>
         <p></p>
-
-        <p>Please be patient and wait until you see the notification "<em>LANCER
-        System Migration to version X.Y.Z completed</em>".</p><p>
-
+        <p>Tenha paciência e aguarde até ver a notificação "<em>Migração do Sistema LANCER para a versão X.Y.Z concluída</em>".</p><p>
         </p><p>
-
-        </p><p>For more information on what has changed recently, read the other
-        pages in this journal and <a
-        href="https://github.com/Eranziel/foundryvtt-lancer/blob/master/CHANGELOG.md">check
-        the changelog</a>.</p>
-
-        <h2>Migration Troubleshooting</h2>
-
-        <p>If the migration seems to never finish, or if it runs every time you
-        load Foundry, then most likely it is encountering errors during the
-        migration process and not finishing properly. Here are some common
-        issues:</p>
-
-        <ul> <li><b>Unlinked tokens inside of scenes inside of compendiums.</b>
-        If you have a compendium of old scenes from v10 or earlier, you should:
-        <ul><li>import them in your v10 world</li> <li>remove them from the
-        compendium</li> <li>migrate to Lancer 2.X/Foundry v11</li> <li>move them
-        back to the compendium</li> </ul></li> <li><b>Items of invalid
-        types.</b> As detailed in the next page of this journal, the Tag,
-        Manufacturer, Sitrep, Environment, Faction, and Quirk item types have
-        been deprecated in Lancer 2.0. If you had items of these types in your
-        world, they will show up in Settings tab -&gt; Support &amp; Issues
-        -&gt; Document Issues. <ul><li>If you wish to get rid of these items,
-        you can do so by copying the following code into a new script macro and
-        running it, then refreshing the page.
-        <code>game.items.invalidDocumentIds.map(id =&gt;
-        game.items.getInvalid(id).delete())</code></li> </ul></li> <li><b>Some
-        modules can interfere with the migration process.</b> If none of the
-        above apply to you, disable all modules and let the migration finish,
-        then re-enable your desired modules.</li> </ul>
+        </p><p>Para mais informações sobre o que mudou recentemente, leia as outras páginas deste diário e <a href="https://github.com/Eranziel/foundryvtt-lancer/blob/master/CHANGELOG.md">confira o changelog</a>.</p>
+        <h2>Solução de Problemas de Migração</h2>
+        <p>Se a migração parecer nunca terminar, ou se ela rodar todas as vezes que você carregar o Foundry, provavelmente está encontrando erros durante o processo de migração e não está sendo concluída corretamente. Aqui estão alguns problemas comuns:</p>
+        <ul> <li><b>Tokens não vinculados dentro de cenas dentro de compêndios.</b> Se você tem um compêndio de cenas antigas da v10 ou anterior, você deve: <ul><li>importá-las para o seu mundo v10</li> <li>removê-las do compêndio</li> <li>migrar para o Lancer 2.X/Foundry v11</li> <li>mover as cenas de volta para o compêndio</li> </ul></li> <li><b>Itens de tipos inválidos.</b> Como detalhado na próxima página deste diário, os tipos de item Tag, Fabricante, Sitrep, Ambiente, Facção e Peculiaridade foram descontinuados no Lancer 2.0. Se você tinha itens desses tipos em seu mundo, eles aparecerão na aba Configurações -&gt; Suporte e Problemas -&gt; Problemas de Documentos. <ul><li>Se quiser se livrar desses itens, copie o código a seguir para uma nova macro de script, execute-a e atualize a página. <code>game.items.invalidDocumentIds.map(id =&gt; game.items.getInvalid(id).delete())</code></li> </ul></li> <li><b>Alguns módulos podem interferir no processo de migração.</b> Se nada acima se aplicar a você, desative todos os módulos e deixe a migração terminar; depois reative os módulos que desejar.</li> </ul>
     video:
       controls: true
       volume: 0.5
@@ -77,7 +37,7 @@ pages:
     _stats:
       systemId: lancer
       systemVersion: 2.0.0-rc1
-      coreVersion: '13.351'
+      coreVersion: "13.351"
       createdTime: 1717039148554
       modifiedTime: 1717039451373
       lastModifiedBy: s7zimNuhog9aoiot
@@ -85,9 +45,9 @@ pages:
       duplicateSource: null
       exportSource: null
     category: null
-    _key: '!journal.pages!JDfVPzoWPOLyhCCa.gotpldNfOwLxauXi'
+    _key: "!journal.pages!JDfVPzoWPOLyhCCa.gotpldNfOwLxauXi"
   - sort: -100000
-    name: Migrating from 1.X -> 2.X
+    name: Migrando de 1.X -> 2.X
     type: text
     _id: 3VVd9FeG9bFeRzkv
     title:
@@ -96,42 +56,8 @@ pages:
     image: {}
     text:
       format: 1
-      content: >-
-        <h2>Migration from 1.X - what you need to know</h2><p>The Lancer system
-        has undergone a fairly significant change since the 1.x versions,
-        including simplifications of most of of the data model, as well as the
-        removal of our machine-minds. More importantly, Foundry has evolved
-        significantly as a platform, allowing us to do a lot of nice cleanup in
-        how we store and work with data. As such, we once again need to migrate!
-        Improvements in how Foundry tracks and validates data should make this a
-        fairly painless operation.</p><p>Unfortunately, your Lancer compendiums
-        will be cleared to prevent issues from old data, so you will need to
-        re-import your LCPs. Some things are also not fully migratable, so you
-        may need to do a bit of reconnecting:</p><ul><li>Existing mechs may not
-        be set as active mechs for their pilots, and will not get HASE bonuses
-        etc... You can set a pilot's active mech in the "MECH//ACTIVE" tab on
-        their sheet.</li><li>Deployables will likely lose the link to their
-        deployers, and will need to be reconnected.</li><li>Deployable tokens in
-        existing scenes may not be the correct size
-        post-migration.</li></ul><h2>What Happened to All the
-        Compendiums?</h2><p>We have consolidated the Lancer compendiums, making
-        use of the new feature of folders within compendiums. They are now
-        grouped by which type of actor will use the items in the
-        compendium.</p><p>Also, after lengthy debate, we have trimmed some of
-        the fat in our item types. The following item types are now
-        deprecated:</p><ul><li><code>tag</code>s - which are now tracked via the
-        world settings for efficiency and
-        consistency.</li><li><code>manufacturer</code>s - which never really
-        warranted an "item", and are now just a string on licensed
-        items.</li><li><code>sitreps</code>s - which were barely supported to
-        begin with, and didn't make sense to keep as an
-        item.</li><li><code>environments</code>s - which may see an eventual
-        return, were not supported or implemented to our
-        liking.</li><li><code>factions</code>s - which may see an eventual
-        return as a journal entry type when those are
-        supported</li><li><code>quirks</code>s - which seemed to fit better as
-        just a text box.</li></ul>
-      markdown: ''
+      content: <h2>Migração de 1.X — o que você precisa saber</h2><p>O sistema Lancer passou por uma mudança bastante significativa desde as versões 1.x, incluindo simplificações na maior parte do modelo de dados, bem como a remoção das nossas mentes-máquina. Mais importante ainda, o Foundry evoluiu bastante como plataforma, permitindo uma boa limpeza em como armazenamos e trabalhamos com os dados. Assim, mais uma vez precisamos migrar! As melhorias na forma como o Foundry rastreia e valida dados devem tornar essa operação bem tranquila.</p><p>Infelizmente, seus compêndios do Lancer serão esvaziados para evitar problemas com dados antigos, então você precisará reimportar seus LCPs. Algumas coisas também não são totalmente migráveis, então talvez seja necessário reconectar alguns pontos:</p><ul><li>Mechas existentes podem não estar definidos como mechas ativos de seus pilotos e não receberão bônus HASE etc... Você pode definir o mecha ativo de um piloto na aba "MECHA//ATIVO" da ficha dele.</li><li>Implantáveis provavelmente perderão o vínculo com quem os implantou e precisarão ser reconectados.</li><li>Tokens de implantáveis em cenas existentes podem não ficar com o tamanho correto após a migração.</li></ul><h2>O que aconteceu com todos os compêndios?</h2><p>Consolidamos os compêndios do Lancer, aproveitando o novo recurso de pastas dentro dos compêndios. Agora eles estão agrupados pelo tipo de ator que usará os itens do compêndio.</p><p>Além disso, após longa discussão, reduzimos a gordura dos nossos tipos de item. Os seguintes tipos de item agora estão obsoletos:</p><ul><li><code>tags</code> — que agora são rastreadas pelas configurações de mundo para maior eficiência e consistência.</li><li><code>fabricantes</code> — que nunca justificaram de fato ser um "item" e agora são apenas uma string em itens licenciados.</li><li><code>sitreps</code> — que tinham suporte precário desde o início e não faziam sentido como item.</li><li><code>ambientes</code> — que podem voltar futuramente, mas que não tinham suporte ou implementação do jeito que queríamos.</li><li><code>facções</code> — que podem voltar futuramente como um tipo de entrada de diário quando isso tiver suporte.</li><li><code>peculiaridades</code> — que pareciam se encaixar melhor como uma simples caixa de texto.</li></ul>
+      markdown: ""
     video:
       controls: true
       volume: 0.5
@@ -144,7 +70,7 @@ pages:
     _stats:
       systemId: lancer
       systemVersion: 2.0.0-rc1
-      coreVersion: '13.351'
+      coreVersion: "13.351"
       createdTime: 1717031277945
       modifiedTime: 1779341186619
       lastModifiedBy: SulMOSV4xCr20IqX
@@ -152,9 +78,9 @@ pages:
       duplicateSource: null
       exportSource: null
     category: null
-    _key: '!journal.pages!JDfVPzoWPOLyhCCa.3VVd9FeG9bFeRzkv'
+    _key: "!journal.pages!JDfVPzoWPOLyhCCa.3VVd9FeG9bFeRzkv"
   - sort: -200000
-    name: Acknowledgements & Legal
+    name: Agradecimentos e Legal
     type: text
     _id: LVsmG9EfKH9VpVJX
     system: {}
@@ -164,21 +90,7 @@ pages:
     image: {}
     text:
       format: 1
-      content: >-
-        <h2>Acknowledgements</h2><p><span>Special thanks to <a class="center"
-        href="https://www.retrogrademinis.com/">Retrograde Minis</a> for our
-        default token artwork.</span></p><div
-        style="text-align:center;margin-top:.5em" class="flex-center"><a
-        href="https://www.retrogrademinis.com/"><img
-        src="https://retrograde-minis.nyc3.digitaloceanspaces.com/text/retrograde-logo.png"
-        alt="Retrograde Minis" /></a></div><p></p><h2>Legal</h2><p>"Lancer for
-        FoundryVTT" is not an official <em>Lancer</em> product; it is a third
-        party work, and is not affiliated with Massif Press. "Lancer for
-        FoundryVTT" is published via the <em>Lancer</em> Third Party
-        License.</p><p><em>Lancer</em> is copyright Massif Press.</p><div
-        style="text-align:center"><a href="https://massifpress.com/legal"><img
-        src="https://massifpress.com/_next/image?url=%2Fimages%2Flegal%2Fpowered_by_Lancer-01.svg&amp;w=640&amp;q=75"
-        alt="Powered by Lancer" /></a></div>
+      content: <h2>Agradecimentos</h2><p><span>Agradecimentos especiais à <a class="center" href="https://www.retrogrademinis.com/">Retrograde Minis</a> pela arte padrão dos nossos tokens.</span></p><div style="text-align:center;margin-top:.5em" class="flex-center"><a href="https://www.retrogrademinis.com/"><img src="https://retrograde-minis.nyc3.digitaloceanspaces.com/text/retrograde-logo.png" alt="Retrograde Minis" /></a></div><p></p><h2>Legal</h2><p>"Lancer for FoundryVTT" não é um produto oficial de <em>Lancer</em>; é uma obra de terceiros e não é afiliado à Massif Press. "Lancer for FoundryVTT" é publicado sob a <em>Lancer</em> Third Party License.</p><p><em>Lancer</em> é propriedade de Massif Press.</p><div style="text-align:center"><a href="https://massifpress.com/legal"><img src="https://massifpress.com/_next/image?url=%2Fimages%2Flegal%2Fpowered_by_Lancer-01.svg&amp;w=640&amp;q=75" alt="Powered by Lancer" /></a></div>
     video:
       controls: true
       volume: 0.5
@@ -190,7 +102,7 @@ pages:
     _stats:
       compendiumSource: null
       duplicateSource: null
-      coreVersion: '13.351'
+      coreVersion: "13.351"
       systemId: lancer
       systemVersion: 2.5.0
       createdTime: 1741130110357
@@ -198,9 +110,9 @@ pages:
       lastModifiedBy: noXx6fCk7156FG8X
       exportSource: null
     category: null
-    _key: '!journal.pages!JDfVPzoWPOLyhCCa.LVsmG9EfKH9VpVJX'
+    _key: "!journal.pages!JDfVPzoWPOLyhCCa.LVsmG9EfKH9VpVJX"
   - sort: -150000
-    name: Welcome to Lancer 3.0!
+    name: Bem-vindo ao Lancer 3.0!
     type: text
     _id: wk3DjUFGluLea7ve
     system: {}
@@ -210,16 +122,7 @@ pages:
     image: {}
     text:
       format: 1
-      content: >-
-        <p>This update mainly revolves around Foundry v13 support, including a
-        ton of work on the visuals and styling to work with modern Foundry
-        styling. This may mean that old chat messages and journals look bad or
-        out of place; unfortunately these can't be fixed automatically.
-        </p><p></p><p>Fortunately, the data model changes from 2.X to 3.X are
-        pretty much non-existent, so there should be little to no migration
-        issues. </p><p></p><p>From here we plan to start work on v14 support
-        since it's out already. With any luck we'll be able to move to v14
-        relatively soon.</p><p></p><p>Now, go get in the mech!</p>
+      content: <p>Esta atualização gira principalmente em torno do suporte ao Foundry v13, incluindo muito trabalho em visuais e estilos para funcionar com o estilo moderno do Foundry. Isso pode fazer com que mensagens de chat e diários antigos fiquem com aparência ruim ou fora de lugar; infelizmente, isso não pode ser corrigido automaticamente. </p><p></p><p>Felizmente, as mudanças no modelo de dados de 2.X para 3.X praticamente não existem, então deve haver poucos ou nenhum problema de migração. </p><p></p><p>A partir daqui, pretendemos começar o trabalho de suporte à v14, já que ela foi lançada. Com um pouco de sorte, conseguiremos migrar para a v14 relativamente em breve.</p><p></p><p>Agora, entre no mecha!</p>
     video:
       controls: true
       volume: 0.5
@@ -233,13 +136,13 @@ pages:
       compendiumSource: null
       duplicateSource: null
       exportSource: null
-      coreVersion: '13.351'
+      coreVersion: "13.351"
       systemId: lancer
       systemVersion: 3.0.0-rc2
       createdTime: 1779341196083
       modifiedTime: 1779341513388
       lastModifiedBy: SulMOSV4xCr20IqX
-    _key: '!journal.pages!JDfVPzoWPOLyhCCa.wk3DjUFGluLea7ve'
+    _key: "!journal.pages!JDfVPzoWPOLyhCCa.wk3DjUFGluLea7ve"
 folder: null
 sort: 0
 ownership:
@@ -249,7 +152,7 @@ flags: {}
 _stats:
   systemId: lancer
   systemVersion: 2.0.0-rc1
-  coreVersion: '13.351'
+  coreVersion: "13.351"
   createdTime: 1717031272559
   modifiedTime: 1717039520390
   lastModifiedBy: s7zimNuhog9aoiot
@@ -257,4 +160,4 @@ _stats:
   duplicateSource: null
   exportSource: null
 categories: []
-_key: '!journal!JDfVPzoWPOLyhCCa'
+_key: "!journal!JDfVPzoWPOLyhCCa"

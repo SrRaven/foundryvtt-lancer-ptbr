@@ -1,0 +1,262 @@
+[
+  {
+    "id": "ms_pinning_spire",
+    "name": "Pináculo de fixação",
+    "type": "System",
+    "sp": 1,
+    "source": "SSC",
+    "license": "White Witch",
+    "license_level": 1,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Você e um personagem dentro do Alcance 3 e da linha de visão ficam Imobilizados e não podem ser movidos de forma alguma. Enquanto durar, o alvo sempre considera você dentro do alcance para ataques corpo a corpo. Em qualquer turno subsequente, você pode encerrar este efeito como um protocolo, ou seu alvo pode encerrá-lo acertando você com sucesso com um ataque à distância ou corpo a corpo. Esta condição não pode ser removida de outra forma."
+      }
+    ],
+    "description": "\"Chamamos isso de 'tethering de conformidade com a demanda'. No entanto, isso faz parecer que eles têm a opção de resistir.\"",
+    "data_type": "system",
+    "aptitude": {},
+    "license_id": "mf_white_witch"
+  },
+  {
+    "id": "ms_sympathetic_shield",
+    "name": "Escudo Simpático",
+    "type": "Shield",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_overshield"
+      },
+      {
+        "id": "tg_shield"
+      },
+      {
+        "id": "tg_limited",
+        "val": 3
+      }
+    ],
+    "source": "SSC",
+    "license": "White Witch",
+    "license_level": 2,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Você projeta um escudo de ferrofluido ressonante sobre um personagem aliado dentro do Alcance 5. Eles ganham Escudo Superior igual a 4 + GRIT, mas qualquer dano causado a este Escudo Superior antes de reduções de qualquer tipo também causa dano cinético equivalente a você como se o atacante também tivesse causado dano a você, não importa a distância que você esteja. Este dano não herda tags ou efeitos."
+      }
+    ],
+    "description": "\"Logo percebemos que moldar armas a partir de moléculas e partículas não era suficiente para justificar o carregador cônico como um sistema que valesse a pena usar em plataforma. Precisávamos encontrar uma maneira de torná-lo... mais. Mais visual, tátil, concreto, imponente, emocionante - precisávamos vender o próximo passo no controle do espaço real! Então, com alguns ajustes e, lamentavelmente, informações do Visual, descobrimos como definir a Bruxa Branca: como a coisa mais aterrorizante e alienígena que você já viu.\"",
+    "data_type": "system",
+    "aptitude": {},
+    "license_id": "mf_white_witch"
+  },
+  {
+    "id": "ms_camuss_razor",
+    "name": "Navalha de Camus",
+    "type": "Shield",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_shield"
+      }
+    ],
+    "source": "SSC",
+    "license": "White Witch",
+    "license_level": 2,
+    "actions": [
+      {
+        "name": "Navalha do Primeiro Camus",
+        "activation": "Quick",
+        "detail": "Seu mecha é capaz de projetar uma força magnética pontual de poder incrível. Você pode preparar este sistema como uma ação rápida. Uma vez preparado, você ganha um uso da reação de Intervenção pelo resto da cena."
+      },
+      {
+        "name": "Intervenção",
+        "activation": "Reaction",
+        "frequency": "1/round",
+        "init": "Este sistema deve ser preparado como uma ação rápida.",
+        "trigger": "Um personagem aliado dentro do Alcance 5 e linha de visão é alvo de uma ação que causa dano cinético ou explosivo.",
+        "detail": "Em vez disso, você se torna o alvo da ação. Se a ação foi uma área de efeito, como uma linha, cone, explosão, etc., o atacante deve agora posicioná-la de forma que atinja você, ou o mais próximo possível, o que poderia alterar seus alvos. Esta transferência ocorre mesmo que o original não possa ter atingido você (ou seja, foi um ataque corpo a corpo)."
+      }
+    ],
+    "description": "\"Manipular o mundo ao redor da plataforma não termina com a reorganização do ambiente natural/construído. Essa era a linha que muitos membros da equipe tinham medo de cruzar, a pergunta que todos nós nos perguntamos quando colocamos a plataforma entre colchetes: o que acontece quando a aplicamos a uma pessoa? O que significa a existência quando ela pode ser encerrada com um pensamento?\"",
+    "data_type": "system",
+    "aptitude": {},
+    "license_id": "mf_white_witch"
+  },
+  {
+    "id": "ms_ferrospike_barrier",
+    "name": "Barreira Ferrospike",
+    "type": "Deployable",
+    "sp": 3,
+    "source": "SSC",
+    "license": "White Witch",
+    "license_level": 3,
+    "deployables": [
+      {
+        "name": "Barreira Ferrospike",
+        "type": "Deployable",
+        "activation": "Quick",
+        "instances": 1,
+        "size": 2,
+        "hp": 20,
+        "evasion": 5,
+        "detail": "Você pulveriza uma onda de metal líquido Tamanho 2 em um espaço adjacente livre, onde ele rapidamente endurece em espinhos perversos. Ele não fornece obstrução inicialmente, mas no início do seu próximo turno, ele se torna um objeto sólido (20 HP) que pode ser usado como cobertura rígida. A primeira vez em uma rodada que qualquer personagem se move para seu espaço após a barreira endurecer, aquele personagem sofre 1d6 de dano cinético PA. Você só pode implantar uma barreira por vez; se um novo for implantado, o primeiro se dissolve."
+      }
+    ],
+    "description": "\"Repetidamente, os idiotas da Visual nos pediram para 'ajudá-los a vender' a plataforma. O que mais poderíamos fazer? Entregamos a eles um poder que os deuses da morte e da guerra cobiçavam desde que Caim quebrou uma pedra na cabeça de Abel, e eles nos disseram: 'se não podemos vê-lo, não podemos vendê-lo'. Então, brincamos e fizemos outra pequena maravilha diademática para eles, a Barreira F. É brilhante. Claro que é. Nós somos Materiais exóticos, o brilho é fácil.”",
+    "data_type": "system",
+    "aptitude": {},
+    "license_id": "mf_white_witch"
+  },
+  {
+    "id": "ms_dominions_breadth",
+    "name": "Amplitude do Domínio",
+    "type": "Tech",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_quick_tech"
+      },
+      {
+        "id": "tg_overshield"
+      },
+      {
+        "id": "tg_shield"
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "SSC",
+    "license": "Emperor",
+    "license_level": 1,
+    "actions": [
+      {
+        "activation": "Quick Tech",
+        "detail": "Um personagem mecha dentro de Sensores e linha de visão ganha Escudo Superior 1. Quando este Escudo Superior é perdido por qualquer motivo, esse personagem libera um pulso elétrico de Explosão 2. Todos os personagens hostis na área afetada (incluindo o personagem original, se hostil), sofrem 2 PA de dano de energia e devem ter sucesso em um salvamento de Engenharia ou ficarão Prejudicados até o final do próximo turno."
+      }
+    ],
+    "description": "\"Nossa primeira entrada não foi, como pensávamos, a partir do mapeamento neural do sujeito, mas de uma imagem de uma das amostras igneomeméticas retornadas pela Execução Perfeita durante sua implantação - Darius 1.11: The Golden Fulcrum. Com ele, fomos capazes de quebrar a gestalt e começar a traduzir [Witness]; encontrar nosso caminho para o assunto ocorreu logo em seguida.\"",
+    "data_type": "system",
+    "aptitude": {},
+    "license_id": "mf_emperor"
+  },
+  {
+    "id": "ms_the_imperial_eye",
+    "name": "O Olho Imperial",
+    "type": "Tech",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_shield"
+      }
+    ],
+    "source": "SSC",
+    "license": "Emperor",
+    "license_level": 2,
+    "actions": [
+      {
+        "activation": "Quick Tech",
+        "detail": "Um personagem mecânico aliado dentro de Sensores ganha uma Carga Disruptiva até o início do seu próximo turno. Quando um personagem hostil entra em um espaço dentro do Alcance 3 do alvo, a Carga Disruptiva dispara para aquele personagem e então se dissipa. O personagem atingido pela faísca sofre 2 PA de dano de energia e deve ter sucesso em um salvamento de Engenharia ou será empurrado para trás 2 espaços, derrubado e despedaçado até o final do próximo turno.<br>Personagens que iniciam seus turnos dentro do alcance 3 do alvo não são afetados até que se movam para fora dessa área e entrem nela novamente."
+      }
+    ],
+    "description": "Darius era a porta de entrada; Cyrus era o mapa. A navegação pela topografia parasubjetiva do sujeito foi comprovada no papel. Usando uma ponte ontológica particularizada entre humanos e não-humanos, o EXMAT foi capaz de demonstrar a manifestação da gestalt em pilotos de teste; com ajuda, podemos fazer o que eles fazem — e melhor.<br>As barreiras entre nós e o que vem a seguir caem. O trabalho continua.",
+    "data_type": "system",
+    "aptitude": {},
+    "license_id": "mf_emperor"
+  },
+  {
+    "id": "ms_shahnameh",
+    "name": "Shahnameh",
+    "type": "Tech",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_overshield"
+      },
+      {
+        "id": "tg_shield"
+      },
+      {
+        "id": "tg_limited",
+        "val": 3
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "SSC",
+    "license": "Emperor",
+    "license_level": 2,
+    "actions": [
+      {
+        "activation": "Quick Tech",
+        "detail": "Um personagem mecânico aliado dentro de Sensores e linha de visão ganha Sobre-escudo igual a 4 + GRIT. Embora tenham este Sobre-escudo, eles têm resistência ao calor infligido por outros personagens. Se eles perderem este Sobre-escudo por qualquer motivo, eles eliminarão todo o calor."
+      }
+    ],
+    "description": "“Fique registrado em meu livro dos Reis; viva para sempre e além.”<br>— gestalt traduzida da ferromemética Cyrus Omega, sem texto pré-contato associado; provavelmente um impulso imperativo/corretivo original do sujeito.",
+    "data_type": "system",
+    "aptitude": {},
+    "license_id": "mf_emperor"
+  },
+  {
+    "id": "ms_ayah_of_the_syzygy",
+    "name": "Āyah do Syzygy",
+    "type": "System",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "source": "SSC",
+    "license": "Emperor",
+    "license_level": 3,
+    "actions": [
+      {
+        "activation": "Quick",
+        "detail": "Você cria um campo de energia Explosão 2 em um espaço dentro de Sensores e linha de visão. Na primeira vez em cada turno, qualquer personagem hostil nesta área é atingido por um ataque à distância ou corpo a corpo, ele libera uma descarga de energia e todos os personagens hostis, pelo menos parcialmente na área – incluindo o personagem original – sofrem 2 PA de dano de energia. Este efeito dura pelo resto da cena ou até você realizar esta ação novamente."
+      }
+    ],
+    "description": "\"Então, para onde você está indo? Sua viagem não é apenas um lembrete para os céus? Vá para onde você quiser.\"<br>— Testemunhado pela ferromemética Darius 4.8",
+    "data_type": "system",
+    "aptitude": {},
+    "license_id": "mf_emperor"
+  },
+  {
+    "id": "ms_the_walk_of_kings",
+    "name": "A Caminhada dos Reis",
+    "type": "Tech",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_overshield"
+      },
+      {
+        "id": "tg_shield"
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_limited",
+        "val": 3
+      }
+    ],
+    "source": "SSC",
+    "license": "Emperor",
+    "license_level": 3,
+    "actions": [
+      {
+        "activation": "Quick Tech",
+        "detail": "Um personagem aliado dentro de Sensores e linha de visão ganha Sobre-escudo igual a 4 + GRIT. Enquanto eles tiverem este Sobre-escudo, todos os seus ataques corpo a corpo ganham PA, e na primeira vez em cada turno em que eles acertam um ataque corpo a corpo ou recebem dano de um personagem hostil, eles liberam uma explosão de energia Burst 1 centrada neles. Todos os personagens hostis na área afetada sofrem 1 PA de dano de energia."
+      }
+    ],
+    "description": "“E FOI ASSIM que vimos Seu poder, e queimamos sob Sua glória, e choramos, e nenhuma fortaleza poderia resistir ao nosso poder.”<br>— Testemunhado pela ferromemética de Dario 5.10",
+    "data_type": "system",
+    "aptitude": {},
+    "license_id": "mf_emperor"
+  }
+]

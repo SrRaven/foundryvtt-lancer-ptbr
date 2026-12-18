@@ -1,0 +1,777 @@
+[
+  {
+    "id": "missing_pilotweapon",
+    "name": "ERRO: DADOS NÃO ENCONTRADOS",
+    "type": "Weapon",
+    "description": "A COMP/CON não consegue recuperar os dados necessários para fornecer este Pilot Gear. Provavelmente, isso é resultado de um pacote de conteúdo ausente ou desatualizado.",
+    "tags": [
+      {
+        "id": "tg_pilot_weapon"
+      }
+    ],
+    "range": [],
+    "damage": []
+  },
+  {
+    "id": "pg_archaic_melee",
+    "name": "Arma Arcaica (Corpo a Corpo)",
+    "type": "Weapon",
+    "description": "Essas armas foram feitas com ligas e tecnologia pré-União e podem ser qualquer coisa, desde espadas de aço da era industrial até machados de pedra. Embora permaneçam amplamente utilizadas em alguns mundos, as armas arcaicas usadas por pilotos são geralmente relíquias, heranças de família ou armas cerimoniais.",
+    "tags": [
+      {
+        "id": "tg_archaic"
+      },
+      {
+        "id": "tg_pilot_weapon"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "damage": [
+      {
+        "type": "kinetic",
+        "val": 1
+      }
+    ]
+  },
+  {
+    "id": "pg_archaic_ranged",
+    "name": "Arma Arcaica (À Distância)",
+    "type": "Weapon",
+    "description": "Essas armas são dispositivos pré-modernos como mosquetes e <b>Arcos</b>, todos ainda utilizados em algumas sociedades.",
+    "tags": [
+      {
+        "id": "tg_archaic"
+      },
+      {
+        "id": "tg_pilot_weapon"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 5
+      }
+    ],
+    "damage": [
+      {
+        "type": "kinetic",
+        "val": 1
+      }
+    ]
+  },
+  {
+    "id": "pg_light_a_c",
+    "name": "Arma de L/C Leve",
+    "type": "Weapon",
+    "description": "Armas de L/C leves podem ser facas, baionetas, adagas de soco e espadas curtas.",
+    "tags": [
+      {
+        "id": "tg_sidearm"
+      },
+      {
+        "id": "tg_pilot_weapon"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "damage": [
+      {
+        "type": "kinetic",
+        "val": 1
+      }
+    ]
+  },
+  {
+    "id": "pg_medium_a_c",
+    "name": "Arma de L/C Média",
+    "type": "Weapon",
+    "description": "Armas de L/C médias são tipicamente espadas, sabres de oficial e machados de trincheira.",
+    "tags": [
+      {
+        "id": "tg_pilot_weapon"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": 2
+      }
+    ]
+  },
+  {
+    "id": "pg_heavy_a_c",
+    "name": "Arma de L/C Pesada",
+    "type": "Weapon",
+    "description": "Armas pesadas são projetadas com a força aumentada dos trajes reforçados em mente e incluem martelos de guerra, malhos, aríetes, piques e espadas de assalto pesadas de duas mãos.",
+    "tags": [
+      {
+        "id": "tg_inaccurate"
+      },
+      {
+        "id": "tg_pilot_weapon"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "damage": [
+      {
+        "type": "kinetic",
+        "val": 3
+      }
+    ]
+  },
+  {
+    "id": "pg_light_signature",
+    "name": "Arma Emblemática Leve",
+    "type": "Weapon",
+    "description": "Armas emblemáticas leves podem ser revólveres superdimensionados, pares de pistolas e submetralhadoras.",
+    "tags": [
+      {
+        "id": "tg_sidearm"
+      },
+      {
+        "id": "tg_set_damage_type"
+      },
+      {
+        "id": "tg_pilot_weapon"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 3
+      }
+    ],
+    "damage": [
+      {
+        "type": "variable",
+        "val": 1
+      }
+    ],
+    "effect": "Quando uma arma emblemática é adquirida, escolha seu tipo de <b>Dano</b> – Explosivo, Energético ou Cinético."
+  },
+  {
+    "id": "pg_medium_signature",
+    "name": "Arma Emblemática Média",
+    "type": "Weapon",
+    "description": "Armas emblemáticas médias são fuzis de assalto, escopetas, lasers alimentados por mochila ou armas de disrupção.",
+    "tags": [
+      {
+        "id": "tg_set_damage_type"
+      },
+      {
+        "id": "tg_pilot_weapon"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 5
+      }
+    ],
+    "damage": [
+      {
+        "type": "variable",
+        "val": 2
+      }
+    ],
+    "effect": "Quando uma arma emblemática é adquirida, escolha seu tipo de <b>Dano</b> – Explosivo, Energético ou Cinético."
+  },
+  {
+    "id": "pg_heavy_signature",
+    "name": "Arma Emblemática Pesada",
+    "type": "Weapon",
+    "description": "Armas emblemáticas pesadas são tubos de mísseis, lasers Pesados, metralhadoras leves ou fuzis exóticos.",
+    "tags": [
+      {
+        "id": "tg_ordnance"
+      },
+      {
+        "id": "tg_loading"
+      },
+      {
+        "id": "tg_set_damage_type"
+      },
+      {
+        "id": "tg_pilot_weapon"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 10
+      }
+    ],
+    "damage": [
+      {
+        "type": "variable",
+        "val": 4
+      }
+    ],
+    "effect": "Quando uma arma emblemática é adquirida, escolha seu tipo de <b>Dano</b> – Explosivo, Energético ou Cinético."
+  },
+  {
+    "id": "missing_pilotarmor",
+    "name": "ERRO: DADOS NÃO ENCONTRADOS",
+    "type": "Armor",
+    "description": "A COMP/CON não consegue recuperar os dados necessários para fornecer este Pilot Gear. Provavelmente, isso é resultado de um pacote de conteúdo ausente ou desatualizado.",
+    "tags": [
+      {
+        "id": "tg_personal_armor"
+      }
+    ]
+  },
+  {
+    "id": "pg_light_hardsuit",
+    "name": "Traje Reforçado Leve",
+    "type": "Armor",
+    "description": "Trajes reforçados leves são geralmente feitos de tramas reativas, semelhantes a tecido, com blindagem limitada e poucos componentes energizados para maximizar a mobilidade. Como outros trajes reforçados, eles podem ser selados contra o vácuo e protegem contra uma quantidade decente de radiação e outras partículas nocivas.",
+    "bonuses": [
+      {
+        "id": "pilot_hp",
+        "val": 3
+      },
+      {
+        "id": "pilot_evasion",
+        "val": 10,
+        "replace": true
+      },
+      {
+        "id": "pilot_edef",
+        "val": 10,
+        "replace": true
+      },
+      {
+        "id": "pilot_speed",
+        "val": 4,
+        "replace": true
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_personal_armor"
+      }
+    ]
+  },
+  {
+    "id": "pg_assault_hardsuit",
+    "name": "Traje Reforçado de Assalto",
+    "type": "Armor",
+    "description": "Esses trajes reforçados, comuns entre unidades militares, apresentam blindagem mais pesada que os trajes reforçados leves, mas mais mobilidade que os trajes reforçados Pesados. Eles são energizados, aumentando a força do usuário, e tipicamente apresentam um computador de bordo, conjunto de <b>Sensores</b>, ar integrado, sistema de AEV de rajada e Sistemas de reciclagem de resíduos.",
+    "bonuses": [
+      {
+        "id": "pilot_hp",
+        "val": 3
+      },
+      {
+        "id": "pilot_armor",
+        "val": 1
+      },
+      {
+        "id": "pilot_evasion",
+        "val": 8,
+        "replace": true
+      },
+      {
+        "id": "pilot_edef",
+        "val": 8,
+        "replace": true
+      },
+      {
+        "id": "pilot_speed",
+        "val": 4,
+        "replace": true
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_personal_armor"
+      }
+    ]
+  },
+  {
+    "id": "pg_heavy_hardsuit",
+    "name": "Traje Reforçado Pesado",
+    "type": "Armor",
+    "description": "Os trajes reforçados mais Pesados. São sempre energizados e superblindados com uma espessa blindagem compósita. Os trajes reforçados Pesados frequentemente apresentam armas integradas, poderosos conjuntos de mobilidade e — ao aumentar a força do usuário — permitem que ele utilize armas muito mais pesadas do que a infantaria normal pode carregar. Os trajes reforçados Pesados estão em declínio agora que os Chassis de meio-<b>Tamanho</b> são populares, mas ainda são comuns entre militares privados e forças armadas diaspóricas de nível médio.",
+    "bonuses": [
+      {
+        "id": "pilot_hp",
+        "val": 3
+      },
+      {
+        "id": "pilot_armor",
+        "val": 2
+      },
+      {
+        "id": "pilot_evasion",
+        "val": 6,
+        "replace": true
+      },
+      {
+        "id": "pilot_edef",
+        "val": 8,
+        "replace": true
+      },
+      {
+        "id": "pilot_speed",
+        "val": 3,
+        "replace": true
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_personal_armor"
+      }
+    ]
+  },
+  {
+    "id": "pg_mobility_hardsuit",
+    "name": "Traje Reforçado de Mobilidade",
+    "type": "Armor",
+    "effect": "Esses trajes reforçados possuem Sistemas de voo integrados, permitindo que os pilotos voem ao se moverem ou <b>Impulsionarem</b>. Pilotos voando devem terminar seu turno no chão (ou em outra superfície) ou começarão a cair.",
+    "bonuses": [
+      {
+        "id": "pilot_evasion",
+        "val": 10,
+        "replace": true
+      },
+      {
+        "id": "pilot_edef",
+        "val": 10,
+        "replace": true
+      },
+      {
+        "id": "pilot_speed",
+        "val": 5,
+        "replace": true
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_personal_armor"
+      }
+    ]
+  },
+  {
+    "id": "pg_stealth_hardsuit",
+    "name": "Traje Reforçado Furtivo",
+    "type": "Armor",
+    "effect": "Como uma Ação Rápida, pilotos usando trajes reforçados furtivos podem se tornar <b>Invisíveis</b>. Eles deixam de ser <b>Invisíveis</b> se sofrerem qualquer <b>Dano</b>.",
+    "bonuses": [
+      {
+        "id": "pilot_evasion",
+        "val": 8,
+        "replace": true
+      },
+      {
+        "id": "pilot_edef",
+        "val": 8,
+        "replace": true
+      },
+      {
+        "id": "pilot_speed",
+        "val": 4,
+        "replace": true
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_personal_armor"
+      }
+    ],
+    "actions": [
+      {
+        "name": "Ativar Traje Furtivo",
+        "activation": "Quick",
+        "detail": "Torne-se <b>invisível</b>. Você deixará de ser <b>invisível</b> se sofrer qualquer <b>Dano</b>.",
+        "pilot": true
+      }
+    ]
+  },
+  {
+    "id": "missing_pilotgear",
+    "name": "ERRO: DADOS NÃO ENCONTRADOS",
+    "type": "Gear",
+    "description": "A COMP/CON não consegue recuperar os dados necessários para fornecer este Pilot Gear. Provavelmente, isso é resultado de um pacote de conteúdo ausente ou desatualizado.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_corrective",
+    "name": "Corretivo",
+    "type": "Gear",
+    "effect": "Gaste uma carga para aplicar corretivos em pilotos Caídos e Apagados, trazendo-os imediatamente de volta à consciência com 1 PV.",
+    "description": "Esta folha transparente semelhante a plástico pode ser colocada sobre os ferimentos graves dos pilotos. Ela instantaneamente começa a estabilizá-los, injetando medicamentos e liberando nanorrobôs para costurar os ferimentos.",
+    "actions": [
+      {
+        "name": "Usar Corretivo",
+        "activation": "Full",
+        "detail": "Gaste uma carga para aplicar corretivos em pilotos Caídos e Apagados, trazendo-os imediatamente de volta à consciência com 1 PV.",
+        "pilot": true
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 1
+      },
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_frag_grenades",
+    "name": "Granadas de Fragmentação",
+    "type": "Gear",
+    "effect": "Gaste uma carga para o seguinte efeito:<ul><li>Granada de Fragmentação (Granada, <b>Alcance 5</b>, <b>Explosão</b> 1): Personagens afetados devem obter sucesso em um <b>salvamento de Agilidade</b> ou sofrem 2 de <b>Dano Explosivo</b>.</li></ul>",
+    "actions": [
+      {
+        "name": "Lançar Granada de Fragmentação",
+        "activation": "Quick",
+        "range": [
+          {
+            "type": "Range",
+            "val": 5
+          },
+          {
+            "type": "Blast",
+            "val": 1
+          }
+        ],
+        "damage": [
+          {
+            "type": "Explosive",
+            "val": 2
+          }
+        ],
+        "detail": "Gaste uma carga para lançar uma Granada de Fragmentação em até <b>Alcance 5</b>. Personagens afetados dentro da área de <b>Explosão</b> 1 devem obter sucesso em um <b>salvamento de Agilidade</b> ou sofrem 2 de <b>Dano Explosivo</b>.",
+        "pilot": true
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_grenade"
+      },
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_patch",
+    "name": "Remendo",
+    "type": "Gear",
+    "effect": "Gaste uma carga para aplicar um adesivo em você ou em um piloto adjacente, restaurando metade de seus PV máximos. Remendos não têm efeito em pilotos Caídos e Apagados.",
+    "description": "\"Remendo\" é uma gíria de pilotos para qualquer tipo de kit de primeiros socorros moderno, incluindo spray-gel médico e adesivos médicos de ação instantânea.",
+    "actions": [
+      {
+        "name": "Aplicar Remendo",
+        "activation": "Full",
+        "detail": "Gaste uma carga para aplicar um adesivo em você ou em um piloto adjacente, restaurando metade de seus PV máximos. Remendos não têm efeito em pilotos Caídos e Apagados.",
+        "pilot": true
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 1
+      },
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_stims",
+    "name": "Estimulantes",
+    "type": "Gear",
+    "effect": "Gaste uma carga para um dos seguintes efeitos:<ul><li>Despertar: Mantém um piloto acordado e alerta por até 30 horas.</li><li>Acalmar: Mantém um piloto calmo e emocionalmente estável; diminui o medo e outras reações fortes.</li><li>Aguçar: Aumenta os sentidos e a vigilância, reduz a fadiga e diminui os tempos de <b>Reação</b>.</li></ul>",
+    "description": "Estes estimulantes químicos são às vezes administrados automaticamente por injetores incorporados ao traje de um piloto, ou até mesmo implantados em seu corpo. O uso descontrolado pode ser viciante e prejudicial à saúde a longo prazo e é um problema para alguns pilotos.",
+    "actions": [
+      {
+        "name": "Usar Estimulante",
+        "activation": "Quick",
+        "detail": "Gaste uma carga para um dos seguintes efeitos:<ul><li>Despertar: Mantém um piloto acordado e alerta por até 30 horas.</li><li>Acalmar: Mantém um piloto calmo e emocionalmente estável; diminui o medo e outras reações fortes.</li><li>Aguçar: Aumenta os sentidos e a vigilância, reduz a fadiga e diminui os tempos de <b>Reação</b>.</li></ul>",
+        "pilot": true
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 3
+      },
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_thermite_charge",
+    "name": "Carga de Termita",
+    "type": "Gear",
+    "effect": "Gaste uma carga para o seguinte efeito:<ul><li>Carga de Termita (Mina, ESTOURO 1): Esta carga precisa ser detonada remotamente como uma Ação Rápida. Personagens afetados devem obter sucesso em um salvamento de Engenharia ou sofrem <b>3 de Dano de Energia</b> (PF). <b>Cargas</b> de termita atingem automaticamente objetos, causando <b>10 de Dano de Energia</b> (PF).</li></ul>",
+    "deployables": [
+      {
+        "name": "Carga de Termita",
+        "type": "Mine",
+        "detail": "Esta carga precisa ser detonada remotamente como uma Ação Rápida. Personagens afetados devem obter sucesso em um salvamento de Engenharia ou sofrem <b>3 de Dano de Energia</b> (PF). <b>Cargas</b> de termita atingem automaticamente objetos, causando <b>10 de Dano de Energia</b> (PF).",
+        "pilot": true,
+        "actions": [
+          {
+            "name": "Detonar",
+            "activation": "Quick",
+            "detail": "Personagens afetados devem ter sucesso em um salvamento de Engenharia ou receber 3 PA de Energia. Cargas térmicas atingem objetos automaticamente, distribuindo 10 AP de energia.",
+            "pilot": true
+          }
+        ]
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 1
+      },
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_antiphoton_visor",
+    "name": "Visor Antifótons",
+    "type": "Gear",
+    "description": "Projetado para proteger os olhos do usuário de intensas explosões de luz, os visores antifótons costumam ser encontrados em equipes de invasão e operadores que trabalham próximos a fontes solares. Eles são eficazes contra armas de clarão, luz UV intensa e <b>Cargas</b> acidentais de armas de <b>Energia</b>.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_camo_cloth",
+    "name": "Tecido Camuflado",
+    "type": "Gear",
+    "description": "Um pedaço de material reativo que lentamente se adapta ao ambiente ao redor, o suficiente para cobrir confortavelmente um ser humano. A transição leva cerca de 10 segundos e torna qualquer coisa escondida abaixo dele muito difícil de ser detectada.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_dataplating",
+    "name": "Plaqueta",
+    "type": "Gear",
+    "description": "Plaqueta é um termo geral para qualquer tipo de comunicador em forma de joia, rede subdérmica, placas usáveis no maxilar, sobrancelha etc., que permite a comunicação subvocal e exibe realidade aumentada e informações em tempo real sem a necessidade de usar um capacete. As plaquetas podem traduzir rapidamente quase qualquer língua e permitem que os usuários se comuniquem entre si de forma quase silenciosa.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_extra_rations",
+    "name": "Rações Extras",
+    "type": "Gear",
+    "description": "As rações de pilotos não são muito melhores do que as suas equivalentes náuticas — ambas são variantes de biscoitos duros e pasta de nutrientes. Os pilotos muitas vezes carregam uma reserva de comida extra ou luxos como chocolate, café, álcool ou produtos conservados de seu planeta natal. Essas rações podem ser usadas para barganhar ou aumentar a moral.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_flexsuit",
+    "name": "Traje Multifunção",
+    "type": "Gear",
+    "description": "Uma segunda-pele resistente que recicla água, gera nutrientes e se adapta rapidamente a ambientes hostis, mantendo uma condição estável e estendendo a sobrevivência. Quem usa o traje Multifunção pode passar aproximadamente uma semana sem comer ou beber, graças à pasta ambrosia gerada por seu traje antes que seus Sistemas se esgotem; no entanto, isso não impede a sensação de fome. Retirar o traje por um dia ou dois é suficiente para <b>Recarregar</b> suas reservas. Os trajes multifunção também mantêm uma temperatura estável dentro de parâmetros aceitáveis.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_handheld_printer",
+    "name": "Impressora Portátil",
+    "type": "Gear",
+    "description": "Uma versão miniaturizada das impressoras em <b>Tamanho</b> real da União, as impressoras portáteis podem ser usadas para criar objetos simples feitos de plástico flexível e durável, desde que você tenha o chip correto do modelo do objeto.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_subjectivity_enhancement_suite",
+    "name": "Conjunto de Aprimoramento de Subjetividade",
+    "type": "Gear",
+    "description": "Um conjunto de implantes cibernéticos que permite aos usuários hackear Sistemas sem um terminal. Os usuários desses conjuntos mesclam o orgânico com o sintético, adquirindo a capacidade de extrair cabos universais implantados de dentro de seus corpos para fazer conexões físicas com terminais. Quando conectados, os usuários podem acessar uma interface de realidade alternativa abrangente e totalmente interativa, com acesso direto à omninet, tornando a navegação — ou hackeamento — de Sistemas locais e em rede tão fácil quanto desejar (é claro, é preciso ter cuidado: ao abrir sua mente ao digital, você pode enfrentar perigos dos quais outras pessoas, menos capacitadas, não conhecem).",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_infoskin",
+    "name": "Pele Inteligente",
+    "type": "Gear",
+    "description": "Um polímero sintético reativo com qualidades avançadas, a pele inteligente se une rapidamente à pele e aos cabelos reais. Uma vez aplicada, ela responde a sinais eletrônicos enviados por softwares vinculados, mudando rapidamente de cor e textura — até mesmo distorcendo sua forma, permitindo que os usuários façam mudanças menores em sua aparência. Com a pele inteligente, é fácil alterar características faciais, cor do cabelo ou padrões de maquiagem.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_mag_clamps",
+    "name": "Grampos Magnéticos",
+    "type": "Gear",
+    "description": "Estes grampos se prendem facilmente a qualquer superfície metálica, melhorando a manobrabilidade em ambientes de <b>gravidade zero</b> ou durante a manutenção de mechas. Eles podem ser carregados ou acoplados a botas.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_nanite_spray",
+    "name": "Spray de Nanorrobôs",
+    "type": "Gear",
+    "description": "Uma tinta spray que pode ser aplicada em qualquer superfície. O spray de nanorrobôs é <b>invisível</b> a olho nu, mas capaz de transmitir mensagens simples ou pequenos pacotes de dados quando escaneado.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_omnihook",
+    "name": "Omniconector",
+    "type": "Gear",
+    "description": "Um terminal portátil para a omninet, embora volumoso, permite comunicação, transferência de dados e criação de pontos de acesso Limitados. Os omniconectores são extremamente valiosos, embora a maioria dos esquadrões de mechas tenha pelo menos um. Sintonizar um omniconector requer um alto nível de habilidade, então eles geralmente são montados ou carregados por operadores designados.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_personal_drone",
+    "name": "Drone Pessoal",
+    "type": "Gear",
+    "description": "Pequenos drones não combatentes são uma visão comum no campo. Eles são bastante barulhentos, mas podem voar cerca de oitocentos metros com boa manobrabilidade antes de perder o sinal, transmitindo informações visuais e de áudio enquanto se movem.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_prosocollar",
+    "name": "Holocolar",
+    "type": "Gear",
+    "description": "Um dispositivo em forma de colar que se ajusta firmemente ao redor do pescoço do usuário, projetando uma imagem holográfica sobre seu rosto e cabeça. Os holocolares podem alterar a voz do usuário e embaralhar ou modificar sua aparência. A projeção não resistirá a uma inspeção minuciosa, mas pode facilmente enganar Sistemas eletrônicos e observadores distantes.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_smart_scope",
+    "name": "Luneta Inteligente",
+    "type": "Gear",
+    "description": "Uma luneta eletrônica poderosa que oferece ampliação de alta resolução de cerca de três quilômetros e ajusta automaticamente sua lente para vento, gravidade e pressão. As lunetas inteligentes podem projetar seu campo de visão e todos os dados para a interface de usuário na rede. Elas também podem se conectar a outros dispositivos térmicos, óticos ou de visão simulada para melhorar ainda mais o direcionamento.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_sleeping_bag",
+    "name": "Saco de Dormir",
+    "type": "Gear",
+    "effect": "Você pode entrar em seu saco de dormir, recebendo <b>Imunidade</b> a burnout, proteção contra o vácuo e ar suficiente para durar uma hora; no entanto, enquanto estiver no saco de dormir, você fica <b>Atordoado</b> e não pode realizar ações além de sair do saco como uma <b>Ação Completa</b>.",
+    "description": "Disponível em uma variedade de tamanhos, os sacos de dormir são uma necessidade no campo. Eles são projetados para serem desdobrados de um traje reforçado, caber na cabine de um mecha, resistir ao fogo e a mudanças de temperatura e, quando necessário, vedar contra o vácuo.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_ssc_sylph_undersuit",
+    "name": "Traje Sílfide da SSC",
+    "type": "Gear",
+    "description": "Descoberto em Acrimea IV, um mundo cultivado biologicamente, controlado pela Smith-Shimano Corp (SSC), o sílfide é uma forma de vida orgânica que aparentemente pode sobreviver em quase qualquer ambiente. Usando métodos de reprodução análogos aos de criação definidos por doutrinas de bioengenharia estabelecidas, a SSC desenvolveu esses trajes com sílfides estéreis, vivos e cultivados como envoltórios ajustados aos seus donos. O sílfide se une ao seu usuário, formando uma relação simbiótica: o sílfide é sustentado pelos resíduos do hospedeiro e, em troca, protege o hospedeiro de uma série de fatores ambientais hostis.<br>Esses trajes semibiológicos, justos ao corpo, podem ser usados por períodos prolongados. Eles são translúcidos, semilíquidos e podem ser armazenados quando não estão em uso, se adaptando ao recipiente em que são colocados. Eles limpam o corpo do hospedeiro, auxiliam nos processos de cicatrização natural e eliminam resíduos. Conforme desejado, segmentos podem se tornar opacos, mudar de cor ou adquirir uma nova textura. Os trajes sílfides podem cobrir a cabeça do hospedeiro, vedando contra o vácuo, proporcionando proteção contra radiação e filtrando ar ou líquidos, inclusive fornecendo a capacidade de respirar água por um tempo Limitado.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_sound_system",
+    "name": "Sistema de Som",
+    "type": "Gear",
+    "description": "Embora sua utilidade tática seja questionável, muitos pilotos instalam Sistemas de alto-falantes internos em suas cabines. Isso lhes permite uma comunicação clara com seus companheiros durante o combate, além de ter a capacidade de reproduzir música.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_tertiary_arm",
+    "name": "Braço Terciário",
+    "type": "Gear",
+    "description": "Um terceiro braço energizado que fica montado em um encaixe no traje reforçado. Os braços terciários são alimentados e controlados usando os mesmos processos de conexão neural que permitem que os trajes reforçados respondam às ações do usuário. Eles podem ser equipados com manipuladores para permitir um controle fino, armas para aumentar a eficácia em combate ou ferramentas especializadas.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_wilderness_survival_kit",
+    "name": "Kit de Sobrevivência em Ambientes Selvagens",
+    "type": "Gear",
+    "description": "Este kit contém muitos itens essenciais para sobreviver em ambientes hostis: um respirador, filtros de água, remendos para o traje reforçado, bolsas de <b>Calor</b> instantâneo, um kit de acampamento, entre outros.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  }
+]

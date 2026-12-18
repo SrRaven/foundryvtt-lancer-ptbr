@@ -1,0 +1,131 @@
+[
+  {
+    "id": "ms_emergency_repair_module",
+    "name": "Módulo de reparo de emergência",
+    "source": "HA",
+    "license": "Gilgamesh",
+    "license_level": 1,
+    "description": "Módulos de reparo de emergência costumam ser um dos pilares dos chassis do Armory em toda a galáxia. Através de uma combinação de pasta de nanite ativa, soldagem de remendo rígido e desvio para sistemas redundantes em resposta a danos imediatos, eles garantem que um chassi será capaz de concluir rapidamente reparos não massivos no campo de batalha para permanecer operacional. Uma série de tradições comemorativas informais surgiram nas legiões para comemorar a primeira vez que um piloto sofreu danos suficientes para acionar um ERM em combate.",
+    "effect": "Sempre que você ou um aliado adjacente se prepara, você pode gastar uma carga e gastar 1 Reparo para restaurar o HP desse personagem ao máximo imediatamente após ele sofrer o dano do ataque desencadeador. Se esse personagem sofreu dano estrutural devido ao ataque desencadeador, ele também rola um dado a menos na verificação de dano estrutural até um mínimo de 0 (o que resulta em nenhum efeito).",
+    "type": "System",
+    "sp": 1,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 1
+      },
+      {
+        "id": "tg_unique"
+      }
+    ]
+  },
+  {
+    "id": "ms_spear_charges",
+    "name": "Cargas SPEAR",
+    "source": "HA",
+    "license": "Gilgamesh",
+    "license_level": 3,
+    "description": "Apenas recentemente aprovado para ampla distribuição pelas forças da Legião, o Foguete Antiblindado Aprimorado para Fins Especiais é um sistema leve de entrega de munição projetado para ser usado no lugar de armas de carga útil maiores, como o GMS MC-RPG ou o Snapdragon ACGM. Projetado para facilidade de uso com treinamento mínimo e disparado de lançadores de tubos descartáveis, cada foguete pode ser usado em modo de disparo direto ou configurado para permanecer em uma área, iniciando a interceptação terminal de cima para baixo ao reconhecer contato hostil dentro de seu perímetro de ameaça estabelecido.",
+    "type": "System",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_grenade"
+      }
+    ],
+    "actions": [
+      {
+        "name": "Foguete Anti-Blindagem",
+        "activation": "Quick",
+        "detail": "Você dispara um foguete, visando um único personagem dentro do alcance 10. Seu alvo deve passar em um teste de Agilidade ou sofrerá 6 PA de dano explosivo. Se obtiver sucesso, eles sofrem metade do dano."
+      }
+    ],
+    "deployables": [
+      {
+        "name": "Vagabundagem de carga útil",
+        "type": "Mine",
+        "detail": "Implante uma carga útil ociosa em um espaço livre dentro do alcance 3, onde ela estabelece uma área de Burst 2. Quando implantada, a área desta mina não pode se sobrepor a nenhum personagem hostil. Esta munição avançada não detona normalmente; em vez disso, na próxima vez que um personagem hostil se mover voluntariamente mais de 1 espaço enquanto estiver dentro de sua área, até 10 espaços de altura, a carga imediatamente se lança contra ele, detonando. Eles devem passar em um teste de Agilidade ou sofrer 2d6 PA de dano explosivo e parar imediatamente e perder todo o movimento restante. Em caso de sucesso, eles sofrem apenas metade do dano. Deixar de desarmar esta mina também faz com que ela exploda contra aquele personagem. Um personagem só pode ativar uma carga útil por turno."
+      }
+    ]
+  },
+  {
+    "id": "ms_utility_drone",
+    "name": "Drone Utilitário",
+    "source": "HA",
+    "license": "Gilgamesh",
+    "license_level": 2,
+    "type": "System",
+    "sp": 2,
+    "description": "Produzido em massa e distribuído às legiões do Arsenal onde quer que estejam implantados, o drone utilitário \"Argos\" é uma visão comum em todo o Campo e além. A doutrina legionária exige o uso extensivo de drones Argos para complementar e melhorar o desempenho do esquadrão, com cada drone servindo como uma plataforma multifuncional incorporando vários sistemas e componentes, incluindo matrizes de interceptação de ameaças, projetores de negação/supressão de área de descarga eletrostática e carregamentos de diagnóstico de campo.",
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "deployables": [
+      {
+        "name": "Drone Utilitário",
+        "type": "Drone",
+        "detail": "Gaste de 1 a 2 cargas para implantar tantos drones utilitários para liberar espaços dentro dos Sensores, onde cada um deles cria uma área de Burst 2. Personagens hostis dentro desta área fazem todos os testes e salvamentos com +1 de Dificuldade, e todos os personagens aliados dentro desta área ganham +1 de Precisão em todos os testes e salvamentos. Este efeito não se acumula com outros drones utilitários.<br><br>O drone utilitário pode ser reposicionado em um novo local como uma ação rápida. Não pode ser recuperado e expira no final da cena.",
+        "size": 0.5,
+        "activation": "Quick",
+        "redeploy": "Quick",
+        "instances": 1,
+        "cost": 1,
+        "hp": 5,
+        "evasion": 10,
+        "edef": 10
+      }
+    ]
+  },
+  {
+    "id": "ms_quickfoam_charges",
+    "name": "Cargas de espuma rápida",
+    "source": "EXOTIC",
+    "license": "",
+    "license_level": 0,
+    "description": "Uma peça de equipamento comum a bordo de embarcações espaciais comerciais e militares, a \"espuma rápida\" é uma espuma de polímero autocurável misturada com nanites utilitárias de cal que se expande e endurece rapidamente mesmo em condições de atmosfera nula, usada para selar brechas no casco e sustentar sistemas comprometidos. Embora não sejam considerados parte de uma carga de combate padrão, os pilotos marítimos muitas vezes fazem uso de recipientes de explosão aérea implantáveis ​​cheios da substância para efetuar reparos de emergência em campo ou para instalar armadilhas improvisadas em pontos de estrangulamento e corredores de acesso.",
+    "type": "System",
+    "sp": 3,
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_grenade"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "actions": [
+      {
+        "name": "Granada de remendo",
+        "activation": "Quick",
+        "detail": "Você lança uma granada, visando um personagem dentro do alcance 5. Quando usada em um personagem aliado, você fortalece o alvo e ele pode eliminar uma condição hostil. Quando usados ​​em um personagem hostil, eles ficam prejudicados e desacelerados até o final do próximo turno."
+      }
+    ],
+    "deployables": [
+      {
+        "name": "Mina de selante",
+        "type": "Mine",
+        "detail": "Implante uma mina de selante que estabeleça uma área de Explosão 1. Esta mina detona quando um personagem se move adjacente ou sobre ela. Todos os personagens aliados (incluindo você) dentro da área afetada ganham Grit+4 Sobre-escudo e eliminam todas as queimaduras. Todos os personagens hostis na área afetada ficam imobilizados por um selante de espuma de cura rápida, que endurece no lugar. Eles permanecem imobilizados até que a espuma endurecida sofra danos suficientes para quebrar; conta como um objeto com 10 HP e Evasão 5."
+      }
+    ]
+  }
+]

@@ -1,0 +1,61 @@
+[
+  {
+    "id": "t_house_guard",
+    "name": "Guarda Doméstica",
+    "terse": "Melhore sua capacidade de defender seus aliados.",
+    "description": "Você luta ao lado de seus aliados, seu mecha é um baluarte que lhes concede uma determinação inquebrável e os eleva a uma glória maior.",
+    "ranks": [
+      {
+        "name": "Primeira posição",
+        "description": "Você conta como adjacente quando está dentro do Alcance 2 para fins de efeitos em personagens aliados (de suas características, talentos, sistemas ou armas) que exigem adjacência ao seu mecha."
+      },
+      {
+        "name": "Guardião Maior",
+        "description": "Seu mecha ganha o traço Guardião se ainda não o tiver (aliados adjacentes podem usar seu mecha como cobertura dura). Guardian agora também concede cobertura suave a todos os aliados adjacentes de todas as direções."
+      },
+      {
+        "name": "Escudo da Legião",
+        "description": "1/rodada, quando você reduz o dano a um personagem aliado, cancela um ataque contra ele ou faz com que ele erre, você pode causar 2 de dano de energia ao atacante e derrubá-lo."
+      }
+    ]
+  },
+  {
+    "id": "t_pankrati",
+    "name": "Pankrati",
+    "terse": "Corra e domine oponentes mais lentos",
+    "description": "Sua luta é tão chamativa quanto a dos maiores lutadores de Kreoss, e seu mecha salta para a batalha com grande autoconfiança.",
+    "ranks": [
+      {
+        "name": "Veni",
+        "description": "Você ganha +1 de Precisão para ataques corpo a corpo contra alvos imobilizados ou lentos.",
+        "synergies": [
+          {
+            "locations": [
+              "weapon"
+            ],
+            "detail": "Seus ataques corpo a corpo contra personagens imobilizados ou desacelerados ganham +1 de precisão.",
+            "weapon_types": [
+              "Melee"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vidi",
+        "description": "1/cena, você pode realizar uma Investida Valente como uma ação livre em seu turno, movendo-se até o dobro de sua Velocidade e ignorando penalidades de terreno. Você deve se mover em linha reta e terminar seu ataque adjacente a um personagem hostil, e você não pode iniciar seu ataque adjacente a nenhum personagem hostil. Quando você termina sua investida, todos os personagens hostis adjacentes ficam Lentos até o final do próximo turno.",
+        "actions": [
+          {
+            "name": "Carga Valente",
+            "activation": "Free",
+            "frequency": "1/scene",
+            "detail": "Você investe, movendo-se até o dobro de sua Velocidade e ignorando penalidades de terreno. Você deve se mover em linha reta e terminar seu ataque adjacente a um personagem hostil, e você não pode iniciar seu ataque adjacente a nenhum personagem hostil. Quando você termina sua investida, todos os personagens hostis adjacentes ficam Lentos até o final do próximo turno."
+          }
+        ]
+      },
+      {
+        "name": "Vici",
+        "description": "Se você iniciar sua Investida Valente adjacente a qualquer personagem aliado, eles poderão imediatamente Reforçar como reação após sua investida ser resolvida."
+      }
+    ]
+  }
+]

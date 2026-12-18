@@ -1,0 +1,323 @@
+[
+  {
+    "id": "mw_integrated_shock_claws",
+    "name": "Garras de Choque",
+    "mount": "Superheavy",
+    "type": "Melee",
+    "profiles": [
+      {
+        "name": "Garras de Choque",
+        "range": [
+          {
+            "type": "Threat",
+            "val": 1
+          }
+        ],
+        "damage": [
+          {
+            "type": "Energy",
+            "val": "3d6+6"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ap"
+          },
+          {
+            "id": "tg_accurate"
+          },
+          {
+            "id": "tg_overkill"
+          }
+        ],
+        "effect": "Esta arma só pode ser usada durante o poder central Go Loud. Esta arma não pode ser usada para atacar no mesmo turno que outra arma Pesada ou Superpesada.",
+        "on_attack": "Você pode causar 1d6 de dano de energia PA a um personagem diferente de sua escolha dentro do alcance 3 do alvo."
+      },
+      {
+        "name": "Danificado",
+        "range": [
+          {
+            "type": "Threat",
+            "val": 2
+          }
+        ],
+        "damage": [
+          {
+            "type": "Energy",
+            "val": "3d6+6"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ap"
+          },
+          {
+            "id": "tg_accurate"
+          },
+          {
+            "id": "tg_overkill"
+          }
+        ],
+        "effect": "Esta arma só pode ser usada durante o poder central Go Loud. Na primeira vez em uma cena, um personagem Mecha aliado dentro de Sensores sofre dano estrutural antes de Going Loud, este perfil substitui o perfil padrão Shock Claws. Esta arma não pode ser usada para atacar no mesmo turno que outra arma Pesada ou Superpesada.",
+        "on_attack": "Você pode causar 1d6 de dano de energia PA a um personagem diferente de sua escolha dentro do alcance 3 do alvo."
+      },
+      {
+        "name": "Arruinado",
+        "range": [
+          {
+            "type": "Threat",
+            "val": 2
+          }
+        ],
+        "damage": [
+          {
+            "type": "Energy",
+            "val": "4d6+6"
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ap"
+          },
+          {
+            "id": "tg_accurate"
+          },
+          {
+            "id": "tg_overkill"
+          }
+        ],
+        "effect": "Esta arma só pode ser usada durante o poder central Go Loud. Se você fizer barulho depois que personagens Mecha aliados dentro dos Sensores sofrerem danos à estrutura duas ou mais vezes durante a cena, um personagem Mecha aliado será destruído ou, enquanto estiver com 2 estruturas ou menos, este perfil substituirá o perfil padrão Garras de Choque. Esta arma não pode ser usada para atacar no mesmo turno que outra arma Pesada ou Superpesada.",
+        "on_attack": "Você pode causar 1d6 de dano de energia PA a um personagem diferente de sua escolha dentro do alcance 3 do alvo."
+      }
+    ]
+  },
+  {
+    "id": "mw_legionnaire_battle_rifle",
+    "name": "Rifle de Batalha Legionário",
+    "source": "HA",
+    "license": "Gilgamesh",
+    "license_level": 1,
+    "mount": "Heavy",
+    "type": "Rifle",
+    "description": "O modelo principal do rifle de batalha pesado Legionnaire da Harrison Armory é um dos pilares das forças regulares e auxiliares do Arsenal, independentemente do teatro ou mundo de origem, padronizando a logística e simplificando a integração de ativos estrangeiros e locais. Compartimentada em um cartucho de alto calibre, a arma é barata de imprimir e fácil de operar, apesar de seu tamanho, e seu design robusto permite volumes sustentados de tiro de precisão e saturação, mesmo em combates prolongados. Os pilotos legionários são rigorosamente treinados na disciplina de tiro, mas ainda se sabe que recrutas entusiasmados compensam a falta de experiência com excesso de munição.",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6+3"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 15
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 3
+      }
+    ],
+    "effect": "Você pode atacar com esta arma sem gastar ou exigir cargas, e esta arma pode ser destruída (devido a dano crítico ou outros efeitos) mesmo que não tenha cargas restantes.",
+    "on_attack": "Você pode gastar até 3 cargas. Para cada carga gasta você pode ganhar +2 de Confiança para o ataque ou, ao acertar, empurrar o personagem alvo 1 espaço em qualquer direção."
+  },
+  {
+    "id": "mw_superthermal_blade",
+    "name": "Lâmina Supertérmica",
+    "source": "HA",
+    "license": "Gilgamesh",
+    "license_level": 2,
+    "mount": "Main",
+    "type": "Melee",
+    "description": "Disponível em uma variedade de designs selecionados para máximo apelo cultural, a linha de lâminas termocondutoras do Armory é considerada um símbolo de status entre alguns legionários. Na potência nominal, a lâmina é apenas uma arma corpo-a-corpo tática convencional, embora de design sólido, de nível de chassi, mas quando a lâmina extrai energia adicional do reator de um chassi por meio de cabo rígido ou alimentação de indução, sua borda impressionante é instantaneamente superaquecida a temperaturas extremas.",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d6"
+      },
+      {
+        "type": "Heat",
+        "val": 1
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_ap"
+      },
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 1
+      },
+      {
+        "id": "tg_unique"
+      }
+    ],
+    "effect": "Você pode atacar com esta arma sem gastar ou exigir cargas, e esta arma pode ser destruída (devido a dano crítico ou outros efeitos) mesmo que não tenha cargas restantes.",
+    "on_hit": "1/rodada, se você estiver na Zona de Perigo você pode gastar uma carga para causar +3 de calor; se você não estiver na Zona de Perigo, você pode receber 3 baterias para gastar uma carga para o mesmo efeito."
+  },
+  {
+    "id": "mw_legion_nexus",
+    "name": "Legião Nexus",
+    "source": "HA",
+    "license": "Gilgamesh",
+    "license_level": 3,
+    "mount": "Superheavy",
+    "sp": 2,
+    "type": "Nexus",
+    "description": "O combate subalterno PRAETORIAN é um dos modelos mais recentes e avançados do Arsenal, projetado para doutrinas de ataque de choque, captura e retenção e armas combinadas. Utilizando uma estrutura hierárquica/de comando em níveis que lhes permite operar em níveis que vão desde equipes de bombeiros individuais até força de brigada sob comando local de comp/con ou PNH, um esquadrão de subalternos PRAETORIANOS também pode ser destacado para pilotos sob controle de nó de conexão local, e um ou mais esquadrões são frequentemente atribuídos a unidades legionárias durante operações de combate para fornecer apoio integrado.",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "3d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": "10"
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_smart"
+      },
+      {
+        "id": "tg_limited",
+        "val": 3
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 2
+      }
+    ],
+    "effect": "1/rodada, após atacar com esta arma, você pode gastar uma carga como uma ação livre para incumbir uma equipe de subalternos de operar independentemente da unidade principal. Isso conta como um Drone implantado em um espaço livre adjacente a você. Você pode atacar com esta arma sem gastar ou exigir cargas, e esta arma pode ser destruída (devido a dano crítico ou outros efeitos) mesmo que não tenha cargas restantes.",
+    "deployables": [
+      {
+        "name": "Drone da Legião",
+        "type": "Drone",
+        "detail": "Como protocolo, você pode mover cada drone da legião implantado que você controla até 3 espaços e ordenar que cada um deles execute um dos seguintes comandos:<ul><li>Protocolos de Supressão: Escolha um personagem hostil dentro do Alcance 5 do drone. Seus ataques com o nexo da legião contra eles ganham +1 de Precisão até o final do próximo turno. Este efeito não acumula. Esse personagem também deve passar em um salvamento de Agilidade ou ficará Prejudicado até o final do próximo turno.</li><li>Posição de Ataque: Um personagem hostil adjacente ao drone deve passar em um salvamento de Casco ou será empurrado para trás 1 espaço e será derrubado. Até o início do seu próximo turno, o drone conta como Tamanho 1 e personagens aliados adjacentes podem usá-lo como cobertura dura.</li></ul>Para cada drone de legião implantado que você controla, o nexo da legião causa +2 de dano ao acertar, até um máximo de +6. Os drones da Legião não podem ser recolhidos e expiram no final da cena.",
+        "size": 0.5,
+        "instances": 1,
+        "activation": "Free",
+        "cost": 1,
+        "armor": 1,
+        "hp": 5,
+        "evasion": 10,
+        "edef": 10
+      }
+    ]
+  },
+  {
+    "id": "mw_shrapnel_cannon",
+    "name": "Canhão de estilhaços",
+    "source": "EXOTIC",
+    "license": "",
+    "license_level": 0,
+    "mount": "Main",
+    "type": "Cannon",
+    "description": "Limpar os corredores e corredores apertados das naves espaciais requer armamento capaz de enfrentar ameaças em todos os ângulos, mesmo nas esquinas ou atrás de cobertura. Uma arma simples e brutalmente eficaz, o canhão de estilhaços dispara projéteis explosivos revestidos com um composto de metal/polímero que irrompe em fragmentos mortais após a detonação. A elasticidade do composto é suficiente para permitir que esses fragmentos ricocheteem em superfícies duras sem comprometer a balística terminal, permitindo disparos indiretos de ampla cobertura em espaços onde as armas CQB tradicionais não conseguem alcançar sem expor o operador, por sua vez.",
+    "damage": [
+      {
+        "type": "Explosive",
+        "val": "1d6+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 8
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "on_hit": "Esta arma cria uma área de Cone 5 originada do alvo, orientada para longe dele em uma direção de sua escolha e traçando a linha de visão daquele alvo. Todas as unidades nesta área devem passar em um teste de Agilidade ou sofrerão 1d6 de dano cinético."
+  },
+  {
+    "id": "mw_electrohydraulic_claw",
+    "name": "Garra Eletrohidráulica",
+    "source": "EXOTIC",
+    "license": "",
+    "license_level": 0,
+    "mount": "Main",
+    "type": "Melee",
+    "description": "Uma versão armada em escala de chassi da icônica ferramenta de busca e resgate, a garra eletro-hidráulica cortadora/espalhadora do IPS-N é ainda mais poderosa do que seu primo utilitário. Embora as lâminas de corte reforçadas da garra sirvam como uma arma adequada, embora desajeitada, por si só, seu verdadeiro potencial reside em sua capacidade de literalmente separar o chassi quando devidamente apoiado, capaz de cortar até mesmo compostos de armadura reforçada. A capacidade de contornar facilmente portas seladas e eclusas de ar (ou criar aberturas alternativas durante ações de violação) confere versatilidade adicional à arma.",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6+3"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_inaccurate"
+      },
+      {
+        "id": "tg_overkill"
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "effect": "1/rodada, você pode ativar as garras como uma ação rápida ao acertar um personagem com esta arma para agarrá-lo automaticamente. Os alvos agarrados desta forma devem passar em um teste de resistência de Casco ou ficarão Despedaçados até o final do próximo turno.<br><br>Esta arma causa 10 PA de dano cinético a objetos, cobertura e ambiente. Além disso, você ganha +1 de Precisão em todos os testes de habilidades mecânicas que não sejam de combate para abrir ou separar objetos pesados ​​(por exemplo, câmaras de descompressão seladas, cabines de pilotagem emperradas, portas de cofres, contêineres de carga, etc.); este efeito não acumula."
+  },
+  {
+    "id": "mw_fusion_torch",
+    "name": "Tocha de Fusão",
+    "source": "EXOTIC",
+    "license": "",
+    "license_level": 0,
+    "mount": "Heavy",
+    "type": "CQB",
+    "description": "O feixe de mineração de alto rendimento direcionado FS-90 \"Rockhammer\" é um cortador de energia industrial pesado usado para esculpir cascos de naves estelares e asteróides endurecidos para extração mineral, canalizando um feixe concentrado de energia superaquecida capaz de derreter sem esforço até mesmo através de anteparas reforçadas. Reaproveitada pelo IPS-N como um sistema de armamento ofensivo montado em chassi, a tocha de fusão funciona igualmente bem contra armaduras inimigas e sua eficácia como ferramenta de violação é incomparável. Os operadores referem-se frequentemente aos depósitos de escória brilhantes que frequentemente adornam as suas molduras como “pintura de guerra”.",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "2d6+2"
+      }
+    ],
+    "range": [
+      {
+        "type": "Line",
+        "val": 5
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_ap"
+      },
+      {
+        "id": "tg_overkill"
+      },
+      {
+        "id": "tg_inaccurate"
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 2
+      },
+      {
+        "id": "tg_exotic"
+      }
+    ],
+    "on_attack": "Esta arma causa automaticamente 30 PA de dano de energia a objetos, cobertura e terreno dentro de sua área, deixando para trás nuvens de detritos derretidos em seu lugar que permanecem até o final do seu próximo turno. Personagens além de você que iniciam seu turno nessas nuvens ou que entram nelas pela primeira vez em uma rodada sofrem 1d6 de dano de energia. Contanto que você esteja pelo menos parcialmente dentro de uma nuvem, você ganha cobertura suave."
+  }
+]

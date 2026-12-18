@@ -1,0 +1,67 @@
+[
+  {
+    "id": "sitrep_standardcombat",
+    "name": "Combate Padrão",
+    "pcVictory": "Os PJs derrotam ou expulsam todas as forças inimigas",
+    "enemyVictory": "Os PJs são derrotados ou recuam da batalha",
+    "description": "Um confronto simples, com dois lados se enfrentando até que um deles seja quebrado ou destruído."
+  },
+  {
+    "id": "sitrep_control",
+    "name": "Controle",
+    "description": "Missões de CONTROLE exigem que os PJs mantenham o controle de quatro Zonas de Controle por seis rodadas. As zonas podem conter locais importantes como torres de transmissão, baterias de <b>Artilharia</b>, terminais ou hangares. No final de cada rodada, cada lado ganha 1 ponto para cada Zona de Controle que controla. Se um lado controlar todas as quatro Zonas de Controle, ele ganha +1 ponto adicional.",
+    "pcVictory": "Os PJs têm a maior pontuação ao final da sexta rodada",
+    "enemyVictory": "A força inimiga tem a maior pontuação ao final da sexta rodada.",
+    "noVictory": "Se ambos os lados tiverem pontuação igual ao final da sexta rodada, não há vencedor e ambos os lados devem se retirar.",
+    "controlZone": "Quatro Zonas de Controle (tipicamente 4 espaços de cada lado) em quadrantes diferentes do mapa, cada uma posicionada em qualquer lugar em seu quadrante. Devem ser aproximadamente simétricas, ou o mapa ficará desequilibrado. Se houver apenas personagens de um lado dentro de uma Zona de Controle, eles a controlam; se houver personagens de dois ou mais lados dentro de uma Zona de Controle, ela está contestada.",
+    "deployment": "O Mestre e um jogador rolam 1d6 cada para determinar a ordem de posicionamento. Quem tirar o resultado menor posiciona primeiro."
+  },
+  {
+    "id": "sitrep_escort",
+    "name": "Escolta",
+    "description": "Missões de ESCOLTA exigem que os PJs levem um OBJETIVO em segurança para a Zona de Extração e saiam de lá.",
+    "pcVictory": "O Objetivo é extraído em segurança.",
+    "enemyVictory": "O Objetivo não foi extraído ao final da oitava rodada. Se houver algum PJ restante em campo quando isso ocorrer, eles são capturados ou esmagados.",
+    "noVictory": "O Objetivo é destruído.",
+    "deployment": "Os PJs posicionam primeiro, escolhendo posições para seus personagens e o Objetivo na Zona de Posicionamento Aliada; então o Mestre posiciona as forças inimigas na ZPE.",
+    "extraction": "Enquanto na Zona de Extração, os PJs podem extrair como uma <b>Ação Livre</b> ao final de seu turno. PJs extraídos são removidos do campo de batalha. Se o Objetivo estiver adjacente a um PJ quando eles extraem e não estiver contestado por nenhum personagem do lado oposto, ele é extraído em segurança."
+  },
+  {
+    "id": "sitrep_extraction",
+    "name": "Extração",
+    "description": "Missões de EXTRAÇÃO exigem que os personagens jogadores corram pelo mapa para recuperar um objetivo e trazê-lo de volta em segurança para a extração.",
+    "pcVictory": "O Objetivo é extraído em segurança.",
+    "enemyVictory": "O Objetivo não foi extraído ao final da décima rodada. Se houver algum PJ restante em campo quando isso ocorrer, eles são capturados ou esmagados.",
+    "noVictory": "O Objetivo é destruído.",
+    "deployment": "Os PJs posicionam primeiro, escolhendo posições para seus personagens na Zona de Posicionamento Aliada; em seguida, o Mestre posiciona o Objetivo na Zona do Objetivo.",
+    "objective": "Um objeto ou pessoa de Tamanho 1/2–2. O Objetivo tem 10 PV por nível de Tamanho, Evasão 10, Defesa-E 10 e nenhuma Armadura. As forças inimigas querem o Objetivo e não o danificarão voluntariamente. Quando um personagem começa seu turno adjacente ao Objetivo, este se move com eles durante o movimento regular. Se o Objetivo estiver adjacente a dois personagens de lados opostos, ele para de se mover e não pode se mover até que esteja adjacente apenas a personagens de um lado. O Objetivo não se move sozinho.",
+    "extraction": "Enquanto na Zona de Extração/Zona de Posicionamento Aliada, os PJs podem extrair como uma <b>Ação Livre</b> ao final de seu turno. PJs extraídos são removidos do campo de batalha. Se o Objetivo estiver adjacente a um PJ quando eles extraem e não estiver contestado por nenhum personagem do lado oposto, ele é extraído em segurança."
+  },
+  {
+    "id": "sitrep_gauntlet",
+    "name": "Desafio",
+    "description": "Missões de DESAFIO são geralmente feitas sob coação ou quando não há outras opções disponíveis, e geralmente ocorrem em território hostil. Missões de DESAFIO exigem que os PJs se movam através de uma área perigosa para garantir uma posição.",
+    "pcVictory": "Ao final da oitava rodada, há mais PJs dentro da Zona de Controle do que personagens inimigos. Ultras contam como 4 personagens, elites contam como 2 e soldados rasos contam como 1/4.",
+    "enemyVictory": "Ao final da oitava rodada, há pelo menos tantos personagens inimigos dentro da Zona de Controle quanto PJs.",
+    "deployment": "O Mestre posiciona primeiro na ZPE; os PJs posicionam em seguida, escolhendo posições para seus personagens dentro da Zona de Posicionamento Aliada.",
+    "controlZone": "A área ao redor da ZPE/Zona de Controle é fortificada com cobertura sólida de Tamanho 1–2."
+  },
+  {
+    "id": "sitrep_holdout",
+    "name": "Resistência",
+    "description": "Missões de <b>Resistência</b> são empreendimentos desesperados. Elas exigem que os PJs defendam uma área contra um ataque maciço de inimigos. No melhor cenário, isso compra tempo para que aliados completem um objetivo em outro lugar; no pior, é sobreviver ou morrer. Os PJs começam com 4 pontos. No final da sexta rodada, os pontos são contados: os PJs perdem um ponto para cada inimigo dentro da Zona de Controle. Isso pode resultar em uma pontuação negativa.",
+    "pcVictory": "Ao final da sexta rodada, os PJs têm uma pontuação de 1 ou mais.",
+    "enemyVictory": "Ao final da sexta rodada, os PJs têm uma pontuação menor que 1. Se houver algum PJ restante em campo quando isso ocorrer, eles são capturados ou esmagados.",
+    "controlZone": "Uma área tipicamente de 10 espaços por 5 espaços no centro do mapa, ou posicionada conforme necessário. A área ao redor da Zona de Controle deve ser fortificada com cobertura sólida de Tamanho 1–2.",
+    "deployment": "Os PJs posicionam primeiro, escolhendo posições para seus personagens dentro da Zona de Posicionamento Aliada/Zona de Controle; em seguida, o Mestre posiciona as forças inimigas na ZPE."
+  },
+  {
+    "id": "sitrep_recon",
+    "name": "Reconhecimento",
+    "description": "Missões de RECONHECIMENTO são empreendimentos perigosos envolvendo pequenas equipes entrando em território hostil para identificar alvos ou recuperar informações cruciais.",
+    "pcVictory": "Ao final da sexta rodada, os PJs controlam a Verdadeira Zona de Controle.",
+    "enemyVictory": "Ao final da sexta rodada, os PJs não controlam a Verdadeira Zona de Controle.",
+    "controlZone": "Quatro Zonas de Controle (tipicamente 4 espaços de cada lado) em quadrantes diferentes do mapa, cada uma posicionada em qualquer lugar em seu quadrante. O Mestre designa secretamente uma Zona de Controle como a Verdadeira Zona de Controle. Enquanto dentro de uma Zona de Controle, os PJs podem gastar uma <b>Ação Completa</b> para determinar se é a Verdadeira Zona de Controle. Se houver apenas PJs dentro da Verdadeira Zona de Controle, eles a controlam; se houver personagens de dois ou mais lados dentro dela, ela está contestada.",
+    "deployment": "Os PJs posicionam primeiro, escolhendo posições para seus personagens dentro da Zona de Posicionamento Aliada; em seguida, o Mestre posiciona as forças inimigas na ZPE."
+  }
+]
