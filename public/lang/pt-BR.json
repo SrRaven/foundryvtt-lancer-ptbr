@@ -1005,6 +1005,9 @@
       "loading": "Carregando dados, aguarde…",
       "clear-dialog-title": "Limpar Compêndios",
       "clear-confirm": "<p>Tem certeza de que deseja excluir todos os atores e itens dos compêndios de Lancer?</p><p><i class=\"fas fa-triangle-exclamation i--4\"></i> Esta ação não pode ser desfeita!</p>",
+      "auto-installing": "Instalando dados dos compêndios do LANCER…",
+      "auto-installed": "Dados dos compêndios do LANCER instalados.",
+      "auto-install-failed": "Falha ao instalar os dados dos compêndios do LANCER. Verifique o console.",
       "failed-load": "Falha ao carregar o LCP {name}",
       "could-not-load": "Não foi possível carregar {name}: {error}",
       "col": {

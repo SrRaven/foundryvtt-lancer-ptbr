@@ -1,18 +1,63 @@
 // @ts-nocheck
 // We do not care about this file being super rigorous
 import { LancerActor } from "./actor/lancer-actor";
-import { LCPManager } from "./apps/lcp-manager/lcp-manager";
-import { clearCompendiumData, importCP } from "./comp-builder";
+import { LCPIndex, LCPManager } from "./apps/lcp-manager/lcp-manager";
+import { clearCompendiumData, importCP, IS_IMPORTING } from "./comp-builder";
 import { LANCER } from "./config";
 import { EntryType } from "./enums";
 import { LancerItem } from "./item/lancer-item";
 import { LancerTokenDocument } from "./token";
 import { generateStunnedEffect } from "./models/items/status";
 import { get_pack, get_pack_id } from "./util/doc";
-import { getBaseContentPack } from "./util/lcps";
+import { getBaseContentPack, getOfficialData } from "./util/lcps";
 import { version as coreUpdate } from "@massif/lancer-data/package.json";
 
 const { log_prefix: lp } = LANCER;
+
+/**
+ * Install all bundled official LANCER content packs into the world compendia
+ * when no core data has been installed yet. This makes a fresh world come
+ * with every pt-BR compendium populated without a manual first-run import.
+ */
+export async function installBundledCompendia(): Promise<void> {
+  if (!game.user?.isGM || IS_IMPORTING) return;
+  if (game.settings.get(game.system.id, LANCER.setting_core_data)) return;
+
+  console.log(`${lp} No LANCER core data found. Installing all bundled compendium data.`);
+  const notification = ui.notifications!.info(game.i18n.localize("lancer.lcp-manager.auto-installing"), {
+    progress: true,
+  });
+  try {
+    const officialData = await getOfficialData();
+    const lcpIndex = new LCPIndex(game.settings.get(game.system.id, LANCER.setting_lcps).index);
+    let coreVersion = "";
+    for (const [index, lcp] of officialData.entries()) {
+      const cp = lcp.cp;
+      if (!cp) continue;
+      console.log(`${lp} Installing bundled compendium: ${lcp.title} v${lcp.availableVersion}`);
+      const imported = await importCP(cp, (done, outOf) => {
+        const fraction = outOf > 0 ? Math.min(done / outOf, 1) : 1;
+        notification.update({ pct: (index + fraction) / officialData.length });
+      });
+      if (!imported) throw new Error(`Failed to import ${lcp.title} v${lcp.availableVersion}`);
+      if (lcp.id === "core") {
+        coreVersion = lcp.availableVersion || cp.manifest.version;
+      } else {
+        lcpIndex.updateManifest(cp.manifest);
+        await game.settings.set(game.system.id, LANCER.setting_lcps, lcpIndex);
+      }
+    }
+    if (coreVersion) {
+      await game.settings.set(game.system.id, LANCER.setting_core_data, coreVersion);
+    }
+    notification.update({ pct: 1 });
+    ui.notifications!.info(game.i18n.localize("lancer.lcp-manager.auto-installed"));
+  } catch (err) {
+    console.error(`${lp} Failed to install bundled compendium data`, err);
+    notification.update({ pct: 1 });
+    ui.notifications!.error(game.i18n.localize("lancer.lcp-manager.auto-install-failed"), { permanent: true });
+  }
+}
 
 /**
  * This strips extraneous fields out of our documents so that only the

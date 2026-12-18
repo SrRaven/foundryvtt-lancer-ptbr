@@ -2,7 +2,7 @@
   "id": "lancer",
   "title": "LANCER (pt-BR)",
   "description": "<p>Sistema de jogo Foundry VTT para <a href=\"https://massif-press.itch.io/corebook-pdf\">Lancer</a>, da <a href=\"https://massif-press.itch.io/\">Massif Press</a>, RPG tático de mechas com lama e lasers.</p><p>\"Lancer for FoundryVTT\" não é um produto oficial de <i>Lancer</i>; é uma obra de terceiros não afiliada à Massif Press. \"Lancer for FoundryVTT\" é publicado sob a <i>Lancer</i> Third Party License.</p><p><i>Lancer</i> é propriedade de Massif Press.</p><p>Tradução completa para pt-BR (interface, dados de compêndio, tours e packs) por SrRaven, baseada em Eranziel/foundryvtt-lancer v3.1.3 (GNU GPLv3).</p>",
-  "version": "3.1.3",
+  "version": "3.1.4",
   "compatibility": {
     "minimum": 13,
     "verified": 13,
@@ -210,7 +210,7 @@
   "secondaryTokenAttribute": "heat",
   "url": "https://github.com/SrRaven/foundryvtt-lancer-ptbr",
   "manifest": "https://github.com/SrRaven/foundryvtt-lancer-ptbr/releases/latest/download/system.json",
-  "download": "https://github.com/SrRaven/foundryvtt-lancer-ptbr/releases/download/v3.1.3-ptbr.2/lancer-v3.1.3-ptbr.2.zip",
+  "download": "https://github.com/SrRaven/foundryvtt-lancer-ptbr/releases/download/v3.1.4-ptbr.3/lancer-v3.1.4-ptbr.3.zip",
   "license": "GNU GPLv3",
   "readme": "https://github.com/SrRaven/foundryvtt-lancer-ptbr/blob/main/README.pt-BR.md",
   "bugs": "https://github.com/SrRaven/foundryvtt-lancer-ptbr/issues",

@@ -30,7 +30,7 @@ import { LancerLicenseSheet } from "./module/item/license-sheet";
 import { richTextEdit } from "./module/apps/text-editor";
 
 // Import helpers
-import { LCPManager, addLCPManagerButton } from "./module/apps/lcp-manager/lcp-manager";
+import { addLCPManagerButton } from "./module/apps/lcp-manager/lcp-manager";
 import { preloadTemplates } from "./module/preload-templates";
 import { registerSettings } from "./module/settings";
 import { applyTheme, applySimpleFonts } from "./module/themes";
@@ -649,33 +649,6 @@ Hooks.on("hotbarDrop", (_bar, data, slot) => {
   onHotbarDrop(_bar, data, slot);
 });
 
-/**
- * For use on first run of a new world. Open the LCP manager so user can install core data.
- */
-async function promptInstallCoreData() {
-  // Open the LCP manager
-  let app = new LCPManager();
-  await app.render(true);
-  // Render a dialog on top to explain
-  let content = `
-  <h2 style="text-align: center">WELCOME GAME MASTER</h2>
-  <p style="text-align: center;margin-bottom: 1em">THIS IS YOUR <span class="horus--very--subtle">FIRST</span> TIME LAUNCHING</p>
-  <p style="text-align: center;margin-bottom: 1em">Use the LANCER Compendium Manager window to install the <span class="horus--very--subtle">LANCER DATA</span> you wish to use.</p>`;
-  new foundry.applications.api.DialogV2({
-    window: { title: `Install Core Data`, icon: "cci cci-content-manager i--3" },
-    position: {
-      width: 700,
-    },
-    content,
-    buttons: [
-      {
-        action: "close",
-        label: "Close",
-      },
-    ],
-  }).render(true);
-}
-
 function setupSheets() {
   const actors = foundry.documents.collections.Actors;
   actors.unregisterSheet("core", foundry.appv1.sheets.ActorSheet);
@@ -778,8 +751,8 @@ async function doMigration() {
   // Determine whether a system migration  is needed
   let needsMigrate = await versionCheck();
   if (needsMigrate == "first_run") {
-    game.settings.set(game.system.id, LANCER.setting_migration_version, game.system.version);
-    await promptInstallCoreData();
+    await game.settings.set(game.system.id, LANCER.setting_migration_version, game.system.version);
+    await migrations.installBundledCompendia();
   } else if (needsMigrate == "too_old") {
     // System version is too old for migration
     ui.notifications!.error(
@@ -796,6 +769,7 @@ async function doMigration() {
     await migrations.migrateWorld();
     // Update the stored version number for next migration
     await game.settings.set(game.system.id, LANCER.setting_migration_version, game.system.version);
+    await migrations.installBundledCompendia();
   } else if (needsMigrate == "yes") {
     ui.notifications!.warn(
       "Your GM needs to migrate this world. Please do not attempt to play the game or edit anything until migrations are done.",
@@ -804,6 +778,7 @@ async function doMigration() {
   } else if (needsMigrate == "no" && game.user!.isGM) {
     // Update the stored version number for next migration
     await game.settings.set(game.system.id, LANCER.setting_migration_version, game.system.version);
+    await migrations.installBundledCompendia();
   }
 }
 

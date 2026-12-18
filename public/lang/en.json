@@ -1005,6 +1005,9 @@
       "loading": "Loading data, please wait…",
       "clear-dialog-title": "Clear Compendiums",
       "clear-confirm": "<p>Are you sure you want to delete all actors and items from the Lancer compendiums?</p><p><i class=\"fas fa-triangle-exclamation i--4\"></i> This action cannot be undone!</p>",
+      "auto-installing": "Installing bundled LANCER compendium data…",
+      "auto-installed": "LANCER compendium data installed.",
+      "auto-install-failed": "Failed to install bundled LANCER compendium data. Check the console.",
       "failed-load": "Failed to load LCP {name}",
       "could-not-load": "Could not load {name}: {error}",
       "col": {

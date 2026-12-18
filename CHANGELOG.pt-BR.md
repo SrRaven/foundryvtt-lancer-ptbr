@@ -1,5 +1,17 @@
 # Notas da tradução pt-BR
 
+## v3.1.4-ptbr.3
+
+- Corrige a instalação que chegava sem compêndios de conteúdo:
+  - Diagnóstico: os compêndios de itens, atores e status nunca são packs estáticos do sistema; o fluxo original só os criava em `world.*` depois que o GM clicava em Importar no Gerenciador de Compêndios. O primeiro acesso apenas abria o gerenciador e um diálogo, então um mundo novo exibia só os 2 packs estáticos (`core_macros` e `lancer_info`).
+  - `src/module/world_migration.ts` ganhou `installBundledCompendia()`, chamado no hook `ready` via `doMigration()` quando `coreDataVersion` está vazio. Ele importa automaticamente os 9 pacotes oficiais (livro básico + Long Rim, Wallflower, KTB, OSR, Dustgrave, SSMR, OWS e SotW) com `importCP()`, mostra notificação de progresso, grava `coreDataVersion` e registra as versões no índice de LCPs. Em falha, registra erro no console, mostra notificação permanente e mantém `coreDataVersion` vazio para nova tentativa.
+  - `importCP()` em `src/module/comp-builder.ts` agora retorna `boolean` (`true`/`false`) para a importação automática detectar falhas.
+  - Removido o diálogo manual `promptInstallCoreData()` de `src/lancer.ts`; o Gerenciador de Compêndios LANCER continua disponível na aba de Compêndios.
+  - 3 chaves novas em `public/lang/en.json` e `public/lang/pt-BR.json` (`auto-installing`, `auto-installed`, `auto-install-failed`): 1.206 chaves em cada arquivo, 0 faltando/sobrando.
+  - `version` do sistema elevada de `3.1.3` para `3.1.4` em `src/system.json` para o Foundry reconhecer a atualização; download aponta para a release `v3.1.4-ptbr.3`.
+- Build Vite concluído com 687 arquivos em `dist/` e packs LevelDB `core_macros` (27 entradas) e `lancer_info` (1 diário + 4 páginas) recompilados.
+- Não testado em instância viva do Foundry VTT; a importação automática em si depende de validação no navegador do Foundry.
+
 ## v3.1.3-ptbr.2
 
 - Tradução completa dos dados de compêndio e packs do LANCER v3.1.3 para pt-BR:

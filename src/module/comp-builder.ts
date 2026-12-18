@@ -56,8 +56,9 @@ export async function clearAll(v1 = false): Promise<void> {
 export async function importCP(
   cp: IContentPack,
   progress_callback?: (done: number, out_of: number) => void
-): Promise<void> {
+): Promise<boolean> {
   await setAllLock(false);
+  let success = true;
 
   try {
     // Stub in a progress callback so we don't have to null check it all the time
@@ -254,9 +255,11 @@ export async function importCP(
     }
     progress_callback(transmitCount, totalItems);
   } catch (err) {
+    success = false;
     console.error(err);
   }
   await setAllLock(true);
+  return success;
 }
 
 // Lock/Unlock all packs
